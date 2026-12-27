@@ -1,0 +1,46 @@
+package handlers.targethandlers.affectscope;
+
+import java.util.function.Consumer;
+
+import org.emrgcore.gameserver.handler.AffectObjectHandler;
+import org.emrgcore.gameserver.handler.IAffectObjectHandler;
+import org.emrgcore.gameserver.handler.IAffectScopeHandler;
+import org.emrgcore.gameserver.model.WorldObject;
+import org.emrgcore.gameserver.model.actor.Creature;
+import org.emrgcore.gameserver.model.skill.Skill;
+import org.emrgcore.gameserver.model.skill.targets.AffectScope;
+import org.emrgcore.gameserver.model.skill.targets.TargetType;
+
+/**
+ * Single target affect scope implementation.
+ */
+public class Single implements IAffectScopeHandler
+{
+	@Override
+	public void forEachAffected(Creature creature, WorldObject target, Skill skill, Consumer<? super WorldObject> action)
+	{
+		final IAffectObjectHandler affectObject = AffectObjectHandler.getInstance().getHandler(skill.getAffectObject());
+		
+		if (target.isCreature())
+		{
+			if (skill.getTargetType() == TargetType.GROUND)
+			{
+				action.accept(creature); // Return yourself to mark that effects can use your current skill's world position.
+			}
+			if (((affectObject == null) || affectObject.checkAffectedObject(creature, target.asCreature())))
+			{
+				action.accept(target); // Return yourself to mark that effects can use your current skill's world position.
+			}
+		}
+		else if (target.isItem())
+		{
+			action.accept(target); // Return yourself to mark that effects can use your current skill's world position.
+		}
+	}
+	
+	@Override
+	public Enum<AffectScope> getAffectScopeType()
+	{
+		return AffectScope.SINGLE;
+	}
+}

@@ -1,0 +1,1566 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="xsd/PrimeShop.xsd">
+	<!-- Prime Shop category mapping used by this client: cat -1 = General cat 
+		11 = Accessories cat 12 = Cloaks cat 13 = Agathions cat 14 = Skins cat 15 
+		= Special paymentType: 0 = Emerge Coin 1 = Adena 2 = Hero Coin panelType: 0 = None 
+		1 = Event 2 = Sale 3 = New 4 = Best -->
+
+	<!-- ========================= -->
+	<!-- General (cat -1) -->
+	<!-- ========================= -->
+	<item id="2" cat="-1" paymentType="0" price="9" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13021" count="1" /> <!-- Stylish Color Title -->
+	</item>
+	<item id="3" cat="-1" paymentType="0" price="14" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55002" count="1" /> <!-- Change Sex -->
+	</item>
+	<item id="4" cat="-1" paymentType="0" price="8" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55003" count="1" /> <!-- 200 Recommendations -->
+	</item>
+	<item id="5" cat="-1" paymentType="0" price="8" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55004" count="1" /> <!-- Change Alliance Name -->
+	</item>
+	<item id="6" cat="-1" paymentType="0" price="8" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55005" count="1" /> <!-- Change Clan Name -->
+	</item>
+	<item id="7" cat="-1" paymentType="0" price="8" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55006" count="1" /> <!-- Change Pet Name -->
+	</item>
+	<item id="8" cat="-1" paymentType="0" price="14" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55007" count="1" /> <!-- Change Character Name -->
+	</item>
+	<!-- Disabled: class changes handled through gameplay, not Prime Shop.
+	<item id="9" cat="-1" paymentType="0" price="8" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="90730" count="1" />
+	</item>
+	<item id="10" cat="-1" paymentType="0" price="8" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="90728" count="1" />
+	</item>
+	-->
+	<item id="11" cat="-1" paymentType="0" price="14" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="29505" count="1" /> <!-- Monthly VIP (Vote Coin) -->
+	</item>
+	<item id="12" cat="-1" paymentType="0" price="14" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55001" count="1" /> <!-- Third Class Change -->
+	</item>
+	<item id="13" cat="-1" paymentType="0" price="14" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55008" count="1" /> <!-- Sub Class Quest -->
+	</item>
+	<item id="14" cat="-1" paymentType="0" price="14" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55009" count="1" /> <!-- Noblesse Quest -->
+	</item>
+	<item id="15" cat="-1" paymentType="0" price="3" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55010" count="1" /> <!-- Remove PK Scroll -->
+	</item>
+	<item id="16" cat="-1" paymentType="0" price="12" panelType="4"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="55011" count="1" /> <!-- Sub to Main Class Change -->
+	</item>
+
+	<!-- ========================= -->
+	<!-- Accessories (cat 11) -->
+	<!-- ========================= -->
+
+
+	<item id="168" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="14750" count="1" /> <!-- Bamboo Hat -->
+	</item>
+
+	<item id="167" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="9414" count="1" /> <!-- Silver Feathered Hat -->
+	</item>
+
+	<item id="165" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="23482" count="1" /> <!-- Top Hat -->
+	</item>
+
+	<item id="166" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="45465" count="1" /> <!-- Ruthless Mask -->
+	</item>
+
+	<item id="164" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13495" count="1" /> <!-- Refined Devil Horn -->
+	</item>
+
+	<item id="163" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13494" count="1" /> <!-- Refined Angel Ring -->
+	</item>
+
+	<item id="162" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="23626" count="1" /> <!-- Hat of Cheers -->
+	</item>
+
+	<item id="1021123" cat="11" paymentType="0" price="8"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21122" count="1" /> <!-- Hat of Cheers -->
+	</item>
+
+	<item id="160" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="20322" count="1" /> <!-- Napoleon Hat -->
+	</item>
+
+	<item id="157" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="45464" count="1" /> <!-- Zoro Hat -->
+	</item>
+
+	<item id="156" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="23624" count="1" /> <!-- Gorale Hat -->
+	</item>
+
+	<item id="158" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13238" count="1" /> <!-- AE Karm -->
+	</item>
+
+	<item id="155" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="20401" count="1" /> <!-- Laborer Hat -->
+	</item>
+
+	<item id="153" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13503" count="1" /> <!-- Refined Medieval Party Mask -->
+	</item>
+
+	<item id="151" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="21985" count="1" /> <!-- Refined Romantic Chapeau -->
+	</item>
+
+	<item id="149" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13499" count="1" /> <!-- Refined Jester Hat -->
+	</item>
+
+	<item id="154" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13504" count="1" /> <!-- Refined Dapper Cap -->
+	</item>
+
+	<item id="152" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13502" count="1" /> <!-- Refined Carnival Circet -->
+	</item>
+
+	<item id="150" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13500" count="1" /> <!-- Refined Feather Mask -->
+	</item>
+
+	<item id="157" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="45464" count="1" /> <!-- Zorro Hat -->
+	</item>
+
+	<item id="148" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="21983" count="1" /> <!-- Refined Wizard Hat -->
+	</item>
+
+	<item id="146" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13237" count="1" /> <!-- AR Karm -->
+	</item>
+
+	<item id="1017150" cat="11" paymentType="0" price="8"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="13235" count="1" /> <!-- Ketra Circlet -->
+	</item>
+
+	<item id="142" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="12767" count="1" /> <!-- Silver Circlet -->
+	</item>
+
+	<item id="140" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="10251" count="1" /> <!-- Mediaval Party Mask -->
+	</item>
+
+	<item id="147" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13496" count="1" /> <!-- Refined Pirat Hat -->
+	</item>
+
+	<item id="145" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13236" count="1" /> <!-- AU Karm -->
+	</item>
+
+	<item id="143" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="13234" count="1" /> <!-- Varka Circlet -->
+	</item>
+
+	<item id="141" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="12766" count="1" /> <!-- Gold Circlet -->
+	</item>
+
+	<item id="139" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="10248" count="1" /> <!-- Straw Hat -->
+	</item>
+
+
+	<item id="131" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8947" count="1" /> <!-- L2 Day Rabbit -->
+	</item>
+
+	<item id="129" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8920" count="1" /> <!-- Angel Halo -->
+	</item>
+
+	<item id="1021892" cat="11" paymentType="0" price="8"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21892" count="1" /> <!-- Pirate King Hat -->
+	</item>
+
+	<item id="134" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="16104" count="1" /> <!-- Chic Silver Horn Cap -->
+	</item>
+
+	<item id="130" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8922" count="1" /> <!-- Pirate Hat -->
+	</item>
+
+	<item id="157" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="45464" count="1" /> <!-- Zorro Hat -->
+	</item>
+
+	<item id="128" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8919" count="1" /> <!-- First Mate's Hat -->
+	</item>
+
+	<item id="126" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8913" count="1" /> <!-- Butterfly Hairpin -->
+	</item>
+
+	<item id="157" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="45464" count="1" /> <!-- Zorro Hat -->
+	</item>
+
+	<item id="124" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8910" count="1" /> <!-- Black Feather Mask Event -->
+	</item>
+
+	<item id="150" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8565" count="1" /> <!-- Romantic Chapeau -->
+	</item>
+
+	<item id="150" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8565" count="1" /> <!-- Romantic Chapeau -->
+	</item>
+
+	<item id="120" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8563" count="1" /> <!-- Wizard Hat -->
+	</item>
+
+	<item id="127" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8918" count="1" /> <!-- Leather Cap -->
+	</item>
+
+	<item id="125" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8911" count="1" /> <!-- Black Half Mask -->
+	</item>
+
+	<item id="123" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8569" count="1" /> <!-- Half Face Mask -->
+	</item>
+
+	<item id="121" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8564" count="1" /> <!-- Dapper Cap -->
+	</item>
+
+	<item id="119" cat="11" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="8562" count="1" /> <!-- Jester Hat -->
+	</item>
+
+	<!-- ========================= -->
+	<!-- Cloaks (cat 12) -->
+	<!-- ========================= -->
+
+	<item id="1001" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="21583" count="1" /> <!-- Dark Paladin Cloak -->
+	</item>
+
+	<item id="1002" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="21587" count="1" /> <!-- Blood Cloak -->
+	</item>
+
+	<item id="1003" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="21588" count="1" /> <!-- White Paladin Cloak -->
+	</item>
+
+	<item id="1007" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="22390" count="1" /> <!-- Halloween Cloak -->
+	</item>
+
+	<item id="1009" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="23447" count="1" /> <!-- Commemorative Cloak -->
+	</item>
+
+	<item id="1010" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="23636" count="1" /> <!-- Polish Cloak -->
+	</item>
+
+	<item id="1011" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="28592" count="1" /> <!-- Feiros Legendary Cloak -->
+	</item>
+
+	<item id="1012" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="28591" count="1" /> <!-- Elmore Legendary Cloak -->
+	</item>
+
+	<item id="1013" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="28590" count="1" /> <!-- Aden Legendary Cloak -->
+	</item>
+
+	<item id="1014" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="28589" count="1" /> <!-- Elmoreden Legendary Cloak -->
+	</item>
+
+	<item id="1015" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="28588" count="1" /> <!-- Feiros Cloak -->
+	</item>
+
+	<item id="1016" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="28587" count="1" /> <!-- Elmore Cloak -->
+	</item>
+
+	<item id="1017" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="28585" count="1" /> <!-- Elmoreden Cloak -->
+	</item>
+
+	<item id="1018" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="28586" count="1" /> <!-- Aden Cloak -->
+	</item>
+
+	<item id="1019" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="47153" count="1" /> <!-- Blackbird Cloak -->
+	</item>
+
+	<item id="1020" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="47154" count="1" /> <!-- Royal Guard Cloak -->
+	</item>
+
+	<item id="1021" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="47155" count="1" /> <!-- Guardian Cloak -->
+	</item>
+
+	<item id="1022" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="47156" count="1" /> <!-- Trackers Cloak -->
+	</item>
+
+	<item id="1023" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="47157" count="1" /> <!-- Visitors Cloak -->
+	</item>
+
+	<item id="1024" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="46403" count="1" /> <!-- Aeore Cloak -->
+	</item>
+
+	<item id="1034" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="37763" count="1" /> <!-- Exalted Cloak -->
+	</item>
+
+	<item id="1035" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="30373" count="1" /> <!-- Glorios Cloak -->
+	</item>
+
+	<item id="1037" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="46602" count="1" /> <!-- Blue Dynasty Cloak -->
+	</item>
+
+	<item id="1038" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="26249" count="1" /> <!-- Light Cloak -->
+	</item>
+
+	<item id="1039" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="26250" count="1" /> <!-- Dark Cloak -->
+	</item>
+
+	<item id="1040" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="34926" count="1" /> <!-- Dark Rare Cloak -->
+	</item>
+
+	<item id="1041" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="34996" count="1" /> <!-- Radian Light Cloak -->
+	</item>
+
+	<item id="1042" cat="12" paymentType="0" price="8" panelType="0"
+		recommended="0" startSale="315558000" endSale="2127452400"
+		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
+		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
+		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
+		accountBuyLimit="0">
+		<item itemId="34925" count="1" /> <!-- Light Rare Cloak -->
+	</item>
+
+	<!-- ========================= -->
+	<!-- Agathions (cat 13) -->
+	<!-- ========================= -->
+
+	<item id="10028" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="17203" count="1" /> <!-- Ball trapping gnosian (male) -->
+	</item>
+
+	<item id="10029" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="17204" count="1" /> <!-- Ball trapping gnosian (female) -->
+	</item>
+
+	<item id="10030" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="17205" count="1" /> <!-- Penalty kick -->
+	</item>
+
+	<item id="10031" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="17269" count="1" /> <!-- Antharas -->
+	</item>
+
+	<item id="10032" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="17270" count="1" /> <!-- Nrvit's messenger kanna -->
+	</item>
+
+	<item id="10033" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="17271" count="1" /> <!-- Guardian of dawn kallesin -->
+	</item>
+
+	<item id="10034" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20006" count="1" /> <!-- Majo -->
+	</item>
+
+	<item id="10035" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20007" count="1" /> <!-- Gold Majo -->
+	</item>
+
+	<item id="10036" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20008" count="1" /> <!-- Black Majo -->
+	</item>
+
+	<item id="10037" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20012" count="1" /> <!-- Plaipitak -->
+	</item>
+
+	<item id="10038" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20063" count="1" /> <!-- Baby Panda -->
+	</item>
+
+	<item id="10039" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20064" count="1" /> <!-- Bambo Panda -->
+	</item>
+
+	<item id="10040" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20065" count="1" /> <!-- Sexy Panda -->
+	</item>
+
+	<item id="10041" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20221" count="1" /> <!-- White Maneki Neko -->
+	</item>
+
+	<item id="10042" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20222" count="1" /> <!-- Black Maneki Neko -->
+	</item>
+
+	<item id="10043" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20223" count="1" /> <!-- Brown Maneki Neko -->
+	</item>
+
+	<item id="10002" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20230" count="1" /> <!-- One-eyed Bat Drove -->
+	</item>
+
+	<item id="10025" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20236" count="1" /> <!-- Pegasus -->
+	</item>
+
+	<item id="10044" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20252" count="1" /> <!-- Bugbear -->
+	</item>
+
+	<item id="10045" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20253" count="1" /> <!-- Love Agathion -->
+	</item>
+
+	<item id="10046" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20297" count="1" /> <!-- Red Sumo Wrestler -->
+	</item>
+
+	<item id="10047" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20299" count="1" /> <!-- Blue Sumo Wrestler -->
+	</item>
+
+	<item id="10048" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20301" count="1" /> <!-- Great Sumo match -->
+	</item>
+
+	<item id="10049" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20303" count="1" /> <!-- Button-eyed Bear Doll -->
+	</item>
+
+	<item id="10005" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20307" count="1" /> <!-- God of Fortune -->
+	</item>
+
+	<item id="10050" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20309" count="1" /> <!-- Dryad -->
+	</item>
+
+	<item id="10051" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20310" count="1" /> <!-- Wonboso -->
+	</item>
+
+	<item id="10052" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20312" count="1" /> <!-- Daewoonso -->
+	</item>
+
+	<item id="10053" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20495" count="1" /> <!-- Pomona -->
+	</item>
+
+	<item id="10054" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20591" count="1" /> <!-- Weaver -->
+	</item>
+
+	<item id="10055" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20654" count="1" /> <!-- Lucky Girl -->
+	</item>
+
+	<item id="10056" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20656" count="1" /> <!-- Lucky Boy -->
+	</item>
+
+	<item id="10057" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20658" count="1" /> <!-- Dancing Lucky kid -->
+	</item>
+
+	<item id="10058" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20660" count="1" /> <!-- Monkey King -->
+	</item>
+
+	<item id="10024" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20662" count="1" /> <!-- Uthanka -->
+	</item>
+
+	<item id="10059" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20664" count="1" /> <!-- Bonus B -->
+	</item>
+
+	<item id="10060" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20726" count="1" /> <!-- Zombie -->
+	</item>
+
+	<item id="10061" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20732" count="1" /> <!-- Bluebird -->
+	</item>
+
+	<item id="10062" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20733" count="1" /> <!-- Hatbird -->
+	</item>
+
+	<item id="10008" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20779" count="1" /> <!-- Opera -->
+	</item>
+
+	<item id="10063" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20782" count="1" /> <!-- Nepal Snow -->
+	</item>
+
+	<item id="10064" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20783" count="1" /> <!-- Round Ball Snow -->
+	</item>
+
+	<item id="10065" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20784" count="1" /> <!-- Ladder Snow -->
+	</item>
+
+	<item id="10004" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20968" count="1" /> <!-- Guangong -->
+	</item>
+
+	<item id="10066" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20970" count="1" /> <!-- Babayaga -->
+	</item>
+
+	<item id="10067" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21047" count="1" /> <!-- Ganny Tiger -->
+	</item>
+
+	<item id="10027" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21048" count="1" /> <!-- Flower Fairy Spirit -->
+	</item>
+
+	<item id="10014" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21050" count="1" /> <!-- Cheerleader Orodriel -->
+	</item>
+
+	<item id="10012" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21052" count="1" /> <!-- Cheerleader Lanya -->
+	</item>
+
+	<item id="10022" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21054" count="1" /> <!-- Cheerleader Naonin -->
+	</item>
+
+	<item id="10016" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21056" count="1" /> <!-- Cheerleader Mortia -->
+	</item>
+
+	<item id="10020" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21058" count="1" /> <!-- Cheerleader Kaurin -->
+	</item>
+
+	<item id="10018" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21060" count="1" /> <!-- Cheerleader Meruril -->
+	</item>
+
+	<item id="10068" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21062" count="1" /> <!-- Handy -->
+	</item>
+
+	<item id="10001" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21152" count="1" /> <!-- Sing&Dance -->
+	</item>
+
+	<item id="10010" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20781" count="1" /> <!-- Miss Chipao -->
+	</item>
+
+	<item id="10003" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21165" count="1" /> <!-- Zaken's Spirit Swords -->
+	</item>
+
+	<item id="10069" cat="13" paymentType="0" price="8" silverCoin="0"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="21335" count="1" /> <!-- Griffin -->
+	</item>
+
+	<!-- ========================= -->
+	<!-- Skins and Mounts (cat 14) -->
+	<!-- ========================= -->
+	<item id="1044425" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="22356" count="1" /> <!-- Mount - Tame Princess Ant -->
+	</item>
+
+	<item id="1044428" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="22364" count="1" /> <!-- Mount - Black Bear -->
+	</item>
+
+	<item id="1044424" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="20502" count="1" /> <!-- Mount - Gold Maned Lion -->
+	</item>
+
+	<item id="100025" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="47226" count="1" /> <!-- Red Nobless Garment -->
+	</item>
+
+	<item id="100027" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="47222" count="1" /> <!-- Pirate Shipmate -->
+	</item>
+
+	<item id="100029" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="46261" count="1" /> <!-- Ninja Outfit -->
+	</item>
+
+	<item id="100031" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="46182" count="1" /> <!-- Bikini No.2 -->
+	</item>
+
+	<item id="100024" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="47230" count="1" /> <!-- Blue Musketeer Garment -->
+	</item>
+
+	<item id="100026" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="47225" count="1" /> <!-- Wizard Garment -->
+	</item>
+
+	<item id="100028" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="47221" count="1" /> <!-- Blue Pirate Garment -->
+	</item>
+
+	<item id="100030" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="46181" count="1" /> <!-- Bikini No.1 -->
+	</item>
+
+	<item id="100032" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="26328" count="1" /> <!-- School Uniform A -->
+	</item>
+
+	<item id="100022" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="47826" count="1" /> <!-- Hanbok -->
+	</item>
+
+	<item id="100018" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="46595" count="1" /> <!-- Blue Dynasty -->
+	</item>
+
+	<item id="100016" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="23171" count="1" /> <!-- Swimsuit -->
+	</item>
+
+	<item id="100023" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="47232" count="1" /> <!-- Cowboy Purple -->
+	</item>
+
+	<item id="100021" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="48018" count="1" /> <!-- Chevalier -->
+	</item>
+
+	<item id="100019" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="48021" count="1" /> <!-- Valkyrie Outfit -->
+	</item>
+
+	<item id="100017" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="26255" count="1" /> <!-- Halloween Outfit -->
+	</item>
+
+	<item id="100015" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="23458" count="1" /> <!-- Maid outfit Female ONLY -->
+	</item>
+
+	<item id="100004" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="40240" count="1" /> <!-- Dark Assassin Suit -->
+	</item>
+
+	<item id="100000" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="23879" count="1" /> <!-- Samurai Outfit -->
+	</item>
+
+	<item id="100006" cat="14" paymentType="0" price="14"
+		panelType="0" recommended="0" startSale="315558000"
+		endSale="2127452400" dayOfWeek="127" startHour="0" startMinute="0"
+		stopHour="23" stopMinute="59" stock="-1" maxStock="-1" salePercent="0"
+		minLevel="0" maxLevel="0" minBirthday="0" maxBirthday="0"
+		accountDailyLimit="0" accountBuyLimit="0">
+		<item itemId="46192" count="1" /> <!-- Vampiric Outfit -->
+	</item>
+
+</list>

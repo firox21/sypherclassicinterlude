@@ -1,0 +1,10 @@
+*.class
+*.bin
+*.log
+/log/
+/log/GMAudit/*.txt
+*.log.lck
+*.lck
+*.csv
+dist/game/data/spawns/Others/22_22.xml
+/bin/

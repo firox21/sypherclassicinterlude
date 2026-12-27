@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- A-grade armor — IDs match stats/armorsets/Sets.xml (C4 primary items, not 114xx duplicates) -->
+
+	<!-- Shared helmets / circlet (1x each, used across the whole grade) -->
+	<item><ingredient count="1750000" id="57" /><production count="1" id="512" /></item> <!-- Dark Crystal Helmet -->
+	<item><ingredient count="1750000" id="57" /><production count="1" id="547" /></item> <!-- Tallum Helmet -->
+	<item><ingredient count="2050000" id="57" /><production count="1" id="2418" /></item> <!-- Helm of Nightmare -->
+	<item><ingredient count="2650000" id="57" /><production count="1" id="2419" /></item> <!-- Majestic Circlet -->
+
+	<!-- Dark Crystal heavy: breastplate, gaiters, gloves, boots, shield -->
+	<item><ingredient count="4700000" id="57" /><production count="1" id="365" /></item>
+	<item><ingredient count="2900000" id="57" /><production count="1" id="388" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5765" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5777" /></item>
+	<item><ingredient count="1250000" id="57" /><production count="1" id="641" /></item>
+
+	<!-- Dark Crystal light -->
+	<item><ingredient count="3500000" id="57" /><production count="1" id="2385" /></item>
+	<item><ingredient count="2200000" id="57" /><production count="1" id="2389" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5766" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5778" /></item>
+
+	<!-- Dark Crystal robe (robe body = 2407) -->
+	<item><ingredient count="4350000" id="57" /><production count="1" id="2407" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5767" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5779" /></item>
+
+	<!-- Tallum heavy: plate, gloves, boots -->
+	<item><ingredient count="6800000" id="57" /><production count="1" id="2382" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5768" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5780" /></item>
+
+	<!-- Tallum light -->
+	<item><ingredient count="3550000" id="57" /><production count="1" id="2393" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5769" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5781" /></item>
+
+	<!-- Tallum robe: tunic, stockings, gloves, boots -->
+	<item><ingredient count="2700000" id="57" /><production count="1" id="2400" /></item>
+	<item><ingredient count="1700000" id="57" /><production count="1" id="2405" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5770" /></item>
+	<item><ingredient count="1200000" id="57" /><production count="1" id="5782" /></item>
+
+	<!-- Nightmare heavy: armor, gauntlets, boots, shield -->
+	<item><ingredient count="8800000" id="57" /><production count="1" id="374" /></item>
+	<item><ingredient count="1400000" id="57" /><production count="1" id="5771" /></item>
+	<item><ingredient count="1400000" id="57" /><production count="1" id="5783" /></item>
+	<item><ingredient count="1450000" id="57" /><production count="1" id="2498" /></item>
+
+	<!-- Nightmare light -->
+	<item><ingredient count="6600000" id="57" /><production count="1" id="2394" /></item>
+	<item><ingredient count="1400000" id="57" /><production count="1" id="5772" /></item>
+	<item><ingredient count="1400000" id="57" /><production count="1" id="5784" /></item>
+
+	<!-- Nightmare robe -->
+	<item><ingredient count="6600000" id="57" /><production count="1" id="2408" /></item>
+	<item><ingredient count="1400000" id="57" /><production count="1" id="5773" /></item>
+	<item><ingredient count="1400000" id="57" /><production count="1" id="5785" /></item>
+
+	<!-- Majestic heavy -->
+	<item><ingredient count="10300000" id="57" /><production count="1" id="2383" /></item>
+	<item><ingredient count="1800000" id="57" /><production count="1" id="5774" /></item>
+	<item><ingredient count="1800000" id="57" /><production count="1" id="5786" /></item>
+
+	<!-- Majestic light -->
+	<item><ingredient count="7750000" id="57" /><production count="1" id="2395" /></item>
+	<item><ingredient count="1750000" id="57" /><production count="1" id="5775" /></item>
+	<item><ingredient count="1750000" id="57" /><production count="1" id="5787" /></item>
+
+	<!-- Majestic robe -->
+	<item><ingredient count="7750000" id="57" /><production count="1" id="2409" /></item>
+	<item><ingredient count="1750000" id="57" /><production count="1" id="5776" /></item>
+	<item><ingredient count="1750000" id="57" /><production count="1" id="5788" /></item>
+</list>

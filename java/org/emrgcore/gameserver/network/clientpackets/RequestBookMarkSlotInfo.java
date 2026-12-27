@@ -1,0 +1,22 @@
+package org.emrgcore.gameserver.network.clientpackets;
+
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.network.serverpackets.ExGetBookMarkInfoPacket;
+
+public class RequestBookMarkSlotInfo extends ClientPacket
+{
+	@Override
+	protected void readImpl()
+	{
+	}
+	
+	@Override
+	protected void runImpl()
+	{
+		final Player player = getPlayer();
+		if (player != null)
+		{
+			player.sendPacket(new ExGetBookMarkInfoPacket(player));
+		}
+	}
+}

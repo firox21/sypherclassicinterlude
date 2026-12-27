@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- ========================================================= -->
+	<!-- C-GRADE JEWELERY -->
+	<!-- ========================================================= -->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="282000" id="57" />
+		<!-- Blessed Ring -->
+		<production count="1" id="888" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="429000" id="57" />
+		<!-- Blessed Earring -->
+		<production count="1" id="857" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="586000" id="57" />
+		<!-- Blessed Necklace -->
+		<production count="1" id="919" />
+	</item>
+</list>

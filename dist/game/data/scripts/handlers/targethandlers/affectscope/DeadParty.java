@@ -1,0 +1,88 @@
+package handlers.targethandlers.affectscope;
+
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.function.Consumer;
+import java.util.function.Predicate;
+
+import org.emrgcore.gameserver.handler.AffectObjectHandler;
+import org.emrgcore.gameserver.handler.IAffectObjectHandler;
+import org.emrgcore.gameserver.handler.IAffectScopeHandler;
+import org.emrgcore.gameserver.model.Party;
+import org.emrgcore.gameserver.model.World;
+import org.emrgcore.gameserver.model.WorldObject;
+import org.emrgcore.gameserver.model.actor.Creature;
+import org.emrgcore.gameserver.model.actor.Playable;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.skill.Skill;
+import org.emrgcore.gameserver.model.skill.targets.AffectScope;
+
+public class DeadParty implements IAffectScopeHandler
+{
+	@Override
+	public void forEachAffected(Creature creature, WorldObject target, Skill skill, Consumer<? super WorldObject> action)
+	{
+		final IAffectObjectHandler affectObject = AffectObjectHandler.getInstance().getHandler(skill.getAffectObject());
+		final int affectRange = skill.getAffectRange();
+		final int affectLimit = skill.getAffectLimit();
+		
+		if (target.isPlayable())
+		{
+			final Player player = target.asPlayer();
+			final Party party = player.getParty();
+			
+			// Create the target filter.
+			final AtomicInteger affected = new AtomicInteger(0);
+			final Predicate<Playable> filter = plbl ->
+			{
+				if ((affectLimit > 0) && (affected.get() >= affectLimit))
+				{
+					return false;
+				}
+				
+				final Player p = plbl.asPlayer();
+				if ((p == null) || !p.isDead())
+				{
+					return false;
+				}
+				
+				if (p != player)
+				{
+					final Party targetParty = p.getParty();
+					if ((party == null) || (targetParty == null) || (party.getLeaderObjectId() != targetParty.getLeaderObjectId()))
+					{
+						return false;
+					}
+				}
+				
+				if ((affectObject != null) && !affectObject.checkAffectedObject(creature, p))
+				{
+					return false;
+				}
+				
+				affected.incrementAndGet();
+				return true;
+			};
+			
+			// Affect object of origin since it is skipped in the forEachVisibleObjectInRange method.
+			if (filter.test(target.asPlayable()))
+			{
+				action.accept(target);
+			}
+			
+			// Check and add targets.
+			World.getInstance().forEachVisibleObjectInRange(target, Playable.class, affectRange, c ->
+			{
+				if (filter.test(c))
+				{
+					action.accept(c);
+				}
+			});
+		}
+	}
+	
+	@Override
+	public Enum<AffectScope> getAffectScopeType()
+	{
+		return AffectScope.DEAD_PARTY;
+	}
+}

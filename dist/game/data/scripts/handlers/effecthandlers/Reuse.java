@@ -1,0 +1,32 @@
+package handlers.effecthandlers;
+
+import org.emrgcore.gameserver.model.StatSet;
+import org.emrgcore.gameserver.model.actor.Creature;
+import org.emrgcore.gameserver.model.effects.AbstractEffect;
+import org.emrgcore.gameserver.model.item.instance.Item;
+import org.emrgcore.gameserver.model.skill.Skill;
+import org.emrgcore.gameserver.util.MathUtil;
+
+public class Reuse extends AbstractEffect
+{
+	private final int _magicType;
+	private final double _amount;
+	
+	public Reuse(StatSet params)
+	{
+		_magicType = params.getInt("magicType", 0);
+		_amount = params.getDouble("amount", 0);
+	}
+	
+	@Override
+	public void onStart(Creature effector, Creature effected, Skill skill, Item item)
+	{
+		effected.getStat().mergeReuseTypeValue(_magicType, (_amount / 100) + 1, MathUtil::mul);
+	}
+	
+	@Override
+	public void onExit(Creature effector, Creature effected, Skill skill)
+	{
+		effected.getStat().mergeReuseTypeValue(_magicType, (_amount / 100) + 1, MathUtil::div);
+	}
+}

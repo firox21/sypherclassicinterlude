@@ -1,0 +1,226 @@
+package org.emrgcore.gameserver.network.clientpackets.primeshop;
+
+import java.util.Calendar;
+
+import org.emrgcore.Config;
+import org.emrgcore.commons.threads.ThreadPool;
+import org.emrgcore.gameserver.data.sql.CharInfoTable;
+import org.emrgcore.gameserver.data.xml.PrimeShopData;
+import org.emrgcore.gameserver.enums.ExBrProductReplyType;
+import org.emrgcore.gameserver.enums.MailType;
+import org.emrgcore.gameserver.instancemanager.MailManager;
+import org.emrgcore.gameserver.model.Message;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.actor.request.PrimeShopRequest;
+import org.emrgcore.gameserver.model.itemcontainer.Inventory;
+import org.emrgcore.gameserver.model.itemcontainer.Mail;
+import org.emrgcore.gameserver.model.primeshop.PrimeShopGroup;
+import org.emrgcore.gameserver.model.primeshop.PrimeShopItem;
+import org.emrgcore.gameserver.network.clientpackets.ClientPacket;
+import org.emrgcore.gameserver.network.serverpackets.primeshop.ExBRBuyProduct;
+import org.emrgcore.gameserver.network.serverpackets.primeshop.ExBRGamePoint;
+import org.emrgcore.gameserver.util.Util;
+
+public class RequestBRPresentBuyProduct extends ClientPacket
+{
+	private static final int HERO_COINS = 23805;
+	
+	private int _brId;
+	private int _count;
+	private String _charName;
+	private String _mailTitle;
+	private String _mailBody;
+	
+	@Override
+	protected void readImpl()
+	{
+		_brId = readInt();
+		_count = readInt();
+		_charName = readString();
+		_mailTitle = readString();
+		_mailBody = readString();
+	}
+	
+	@Override
+	protected void runImpl()
+	{
+		final Player player = getPlayer();
+		if (player == null)
+		{
+			return;
+		}
+		
+		final int receiverId = CharInfoTable.getInstance().getIdByName(_charName);
+		if (receiverId <= 0)
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER));
+			return;
+		}
+		
+		if (player.hasItemRequest() || player.hasRequest(PrimeShopRequest.class))
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER_STATE));
+			return;
+		}
+		
+		player.addRequest(new PrimeShopRequest(player));
+		
+		final PrimeShopGroup item = PrimeShopData.getInstance().getItem(_brId);
+		
+		if (item.isVipGift())
+		{
+			player.sendMessage("You cannot gift a Vip Gift!");
+			return;
+		}
+		
+		if (validatePlayer(item, _count, player))
+		{
+			final int price = item.getPrice() * _count;
+			if (price < 1)
+			{
+				player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.LACK_OF_POINT));
+				player.removeRequest(PrimeShopRequest.class);
+				return;
+			}
+			
+			final int paymentId = validatePaymentId(item, price);
+			if (paymentId < 0)
+			{
+				player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.LACK_OF_POINT));
+				player.removeRequest(PrimeShopRequest.class);
+				return;
+			}
+			else if (paymentId > 0)
+			{
+				if (!player.destroyItemByItemId("PrimeShop-" + item.getBrId(), paymentId, price, player, true))
+				{
+					player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.LACK_OF_POINT));
+					player.removeRequest(PrimeShopRequest.class);
+					return;
+				}
+			}
+			else if (paymentId == 0)
+			{
+				if (!player.tryDeductPrimePoints(price))
+				{
+					player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.LACK_OF_POINT));
+					player.removeRequest(PrimeShopRequest.class);
+					return;
+				}
+				if (Config.VIP_SYSTEM_PRIME_AFFECT)
+				{
+					player.updateVipPoints(price);
+				}
+			}
+			
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.SUCCESS));
+			player.sendPacket(new ExBRGamePoint(player));
+			
+			final Message mail = new Message(receiverId, _mailTitle, _mailBody, MailType.PRIME_SHOP_GIFT);
+			final Mail attachement = mail.createAttachments();
+			for (PrimeShopItem subItem : item.getItems())
+			{
+				attachement.addItem("Prime Shop Gift", subItem.getId(), subItem.getCount() * _count, player, this);
+			}
+			MailManager.getInstance().sendMessage(mail);
+		}
+		
+		ThreadPool.schedule(() -> player.removeRequest(PrimeShopRequest.class), 1000);
+	}
+	
+	/**
+	 * @param item
+	 * @param count
+	 * @param player
+	 * @return
+	 */
+	private static boolean validatePlayer(PrimeShopGroup item, int count, Player player)
+	{
+		final long currentTime = System.currentTimeMillis() / 1000;
+		if (item == null)
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_PRODUCT));
+			Util.handleIllegalPlayerAction(player, player + " tried to buy invalid brId from Prime", Config.DEFAULT_PUNISH);
+			return false;
+		}
+		else if ((count < 1) || (count > 99))
+		{
+			Util.handleIllegalPlayerAction(player, player + " tried to buy invalid itemcount [" + count + "] from Prime", Config.DEFAULT_PUNISH);
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER_STATE));
+			return false;
+		}
+		else if ((item.getMinLevel() > 0) && (item.getMinLevel() > player.getLevel()))
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER));
+			return false;
+		}
+		else if ((item.getMaxLevel() > 0) && (item.getMaxLevel() < player.getLevel()))
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER));
+			return false;
+		}
+		else if ((item.getMinBirthday() > 0) && (item.getMinBirthday() > player.getBirthdays()))
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER_STATE));
+			return false;
+		}
+		else if ((item.getMaxBirthday() > 0) && (item.getMaxBirthday() < player.getBirthdays()))
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER_STATE));
+			return false;
+		}
+		else if ((Calendar.getInstance().get(Calendar.DAY_OF_WEEK) & item.getDaysOfWeek()) == 0)
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.NOT_DAY_OF_WEEK));
+			return false;
+		}
+		else if ((item.getStartSale() > 1) && (item.getStartSale() > currentTime))
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.BEFORE_SALE_DATE));
+			return false;
+		}
+		else if ((item.getEndSale() > 1) && (item.getEndSale() < currentTime))
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.AFTER_SALE_DATE));
+			return false;
+		}
+		
+		final int weight = item.getWeight() * count;
+		final long slots = item.getCount() * count;
+		if (player.getInventory().validateWeight(weight))
+		{
+			if (!player.getInventory().validateCapacity(slots))
+			{
+				player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVENTORY_OVERFLOW));
+				return false;
+			}
+		}
+		else
+		{
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVENTORY_OVERFLOW));
+			return false;
+		}
+		
+		return true;
+	}
+	
+	private static int validatePaymentId(PrimeShopGroup item, long amount)
+	{
+		switch (item.getPaymentType())
+		{
+			case 0: // Emerge Coin
+			{
+				return 0;
+			}
+			case 1: // Adenas
+			{
+				return Inventory.ADENA_ID;
+			}
+			case 2: // Hero coins
+			{
+				return HERO_COINS;
+			}
+		}
+		return -1;
+	}
+}

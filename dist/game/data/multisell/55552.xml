@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- HEAVY SET -->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="185000" id="57"/>
+		<!-- Mithril Breastplate -->
+		<production count="1" id="58"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="131000" id="57"/>
+		<!-- Mithril Gaiters -->
+		<production count="1" id="59"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="77000" id="57"/>
+		<!-- Helmet -->
+		<production count="1" id="47"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="53500" id="57"/>
+		<!-- Hoplon -->
+		<production count="1" id="628"/>
+	</item>
+
+	<!-- BRIGANDINE SET -->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="300000" id="57"/>
+		<!-- Brigandine Tunic -->
+		<production count="1" id="352"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="187000" id="57"/>
+		<!-- Brigandine Gaiters -->
+		<production count="1" id="2378"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="112000" id="57"/>
+		<!-- Brigandine Helmet -->
+		<production count="1" id="2411"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="76000" id="57"/>
+		<!-- Brigandine Boots -->
+		<production count="1" id="2425"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="75000" id="57"/>
+		<!-- Brigandine Gauntlets -->
+		<production count="1" id="2449"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="79000" id="57"/>
+		<!-- Brigandine Shield -->
+		<production count="1" id="2493"/>
+	</item>
+
+	<!-- LIGHT SETS -->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="152000" id="57"/>
+		<!-- Reinforced Leather Shirt -->
+		<production count="1" id="394"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="96000" id="57"/>
+		<!-- Reinforced Leather Gaiter -->
+		<production count="1" id="416"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="51000" id="57"/>
+		<!-- Reinforced Leather Boots -->
+		<production count="1" id="2422"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="51000" id="57"/>
+		<!-- Reinforced Leather Gloves -->
+		<production count="1" id="2446"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="225000" id="57"/>
+		<!-- Manticore Skin Shirt -->
+		<production count="1" id="395"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="140000" id="57"/>
+		<!-- Manticore Skin Gaiters -->
+		<production count="1" id="417"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="74500" id="57"/>
+		<!-- Manticore Skin Boots -->
+		<production count="1" id="2424"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="74500" id="57"/>
+		<!-- Manticore Skin Gloves -->
+		<production count="1" id="2448"/>
+	</item>
+
+	<!-- ROBE / MAGE SETS -->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="152000" id="57"/>
+		<!-- Tunic of Knowledge -->
+		<production count="1" id="436"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="96000" id="57"/>
+		<!-- Stockings of Knowledge -->
+		<production count="1" id="469"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="51000" id="57"/>
+		<!-- Gloves of Knowledge -->
+		<production count="1" id="2447"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="225000" id="57"/>
+		<!-- Mithril Tunic -->
+		<production count="1" id="437"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="140000" id="57"/>
+		<!-- Mithril Stockings -->
+		<production count="1" id="470"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="75000" id="57"/>
+		<!-- Elven Mithril Gloves -->
+		<production count="1" id="2450"/>
+	</item>
+
+</list>

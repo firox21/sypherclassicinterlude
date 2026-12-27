@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gameserver address="127.0.0.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../data/xsd/ipconfig.xsd">
+	<define subnet="127.0.0.0/8" address="127.0.0.1" />
+	<define subnet="10.0.0.0/8" address="10.0.0.0" />
+	<define subnet="172.16.0.0/12" address="172.16.0.0" />
+	<define subnet="192.168.0.0/16" address="192.168.0.0" />
+	<define subnet="192.168.1.0/24" address="192.168.1.0" />
+	<define subnet="0.0.0.0/0" address="127.0.0.1" />
+</gameserver>

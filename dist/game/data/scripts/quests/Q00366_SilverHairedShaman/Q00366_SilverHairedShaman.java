@@ -1,0 +1,116 @@
+package quests.Q00366_SilverHairedShaman;
+
+import java.util.HashMap;
+import java.util.Map;
+
+import org.emrgcore.gameserver.model.actor.Npc;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.quest.Quest;
+import org.emrgcore.gameserver.model.quest.QuestState;
+
+/**
+ * Silver Haired Shaman (366)
+ */
+public class Q00366_SilverHairedShaman extends Quest
+{
+	// NPC
+	private static final int DIETER = 30111;
+	// Item
+	private static final int SAIRONS_SILVER_HAIR = 5874;
+	// Misc
+	private static final int MIN_LEVEL = 48;
+	// Mobs
+	private static final Map<Integer, Integer> MOBS = new HashMap<>();
+	static
+	{
+		MOBS.put(20986, 80); // saitnn
+		MOBS.put(20987, 73); // saitnn_doll
+		MOBS.put(20988, 80); // saitnn_puppet
+	}
+	
+	public Q00366_SilverHairedShaman()
+	{
+		super(366);
+		addStartNpc(DIETER);
+		addTalkId(DIETER);
+		addKillId(MOBS.keySet());
+		registerQuestItems(SAIRONS_SILVER_HAIR);
+	}
+	
+	@Override
+	public boolean checkPartyMember(Player member, Npc npc)
+	{
+		final QuestState qs = getQuestState(member, false);
+		return ((qs != null) && qs.isStarted());
+	}
+	
+	@Override
+	public String onEvent(String event, Npc npc, Player player)
+	{
+		final QuestState qs = getQuestState(player, false);
+		if (qs == null)
+		{
+			return null;
+		}
+		
+		String htmltext = null;
+		switch (event)
+		{
+			case "30111-02.htm":
+			{
+				qs.startQuest();
+				htmltext = event;
+				break;
+			}
+			case "30111-05.html":
+			{
+				qs.exitQuest(true, true);
+				htmltext = event;
+				break;
+			}
+			case "30111-06.html":
+			{
+				htmltext = event;
+				break;
+			}
+		}
+		return htmltext;
+	}
+	
+	@Override
+	public String onTalk(Npc npc, Player player)
+	{
+		final QuestState qs = getQuestState(player, true);
+		String htmltext = getNoQuestMsg(player);
+		if (qs.isCreated())
+		{
+			htmltext = (player.getLevel() >= MIN_LEVEL) ? "30111-01.htm" : "30111-03.html";
+		}
+		else if (qs.isStarted())
+		{
+			if (hasQuestItems(player, SAIRONS_SILVER_HAIR))
+			{
+				final long itemCount = getQuestItemsCount(player, SAIRONS_SILVER_HAIR);
+				giveAdena(player, (itemCount * 500) + 29000, true);
+				takeItems(player, SAIRONS_SILVER_HAIR, -1);
+				htmltext = "30111-04.html";
+			}
+			else
+			{
+				htmltext = "30111-07.html";
+			}
+		}
+		return htmltext;
+	}
+	
+	@Override
+	public String onKill(Npc npc, Player killer, boolean isSummon)
+	{
+		final QuestState qs = getRandomPartyMemberState(killer, 1, 3, npc);
+		if ((qs != null) && (getRandom(100) < MOBS.get(npc.getId())))
+		{
+			giveItemRandomly(qs.getPlayer(), npc, SAIRONS_SILVER_HAIR, 1, 0, 1, true);
+		}
+		return super.onKill(npc, killer, isSummon);
+	}
+}

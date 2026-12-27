@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Disabled: same area is defined in pvp_zone.xml as CustomPvpZone (avoid overlapping ArenaZone + CustomPvpZone). -->
+<list enabled="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/zones.xsd">
+	<!-- XSD requires at least one <zone>, even if list is disabled. -->
+	<zone name="DISABLED_ITPVPZONE" type="ArenaZone" shape="NPoly" minZ="-5000" maxZ="5000">
+		<node X="183047" Y="-77962" />
+		<node X="182097" Y="-77032" />
+		<node X="180724" Y="-77017" />
+		<node X="179766" Y="-78018" />
+		<node X="179789" Y="-79386" />
+		<node X="180760" Y="-80340" />
+		<node X="182121" Y="-80327" />
+		<node X="183042" Y="-79401" />
+	</zone>
+</list>

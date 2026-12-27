@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/zones.xsd">
+	<!--
+		Custom combat zones (CustomPvpZone): green combat-zone name inside, flagged after exit.
+		Add more <zone> blocks or nodes as needed.
+	-->
+	<zone name="IT_COMBAT_ZONE" type="CustomPvpZone" shape="NPoly" minZ="-5000" maxZ="5000">
+		<node X="183047" Y="-77962" />
+		<node X="182097" Y="-77032" />
+		<node X="180724" Y="-77017" />
+		<node X="179766" Y="-78018" />
+		<node X="179789" Y="-79386" />
+		<node X="180760" Y="-80340" />
+		<node X="182121" Y="-80327" />
+		<node X="183042" Y="-79401" />
+	</zone>
+	
+	<zone name="ANTHARAS_COMBAT_ZONE" type="CustomPvpZone" shape="NPoly" minZ="-3992" maxZ="-3592">
+		<node X="151320" Y="118446" />
+		<node X="151504" Y="118227" />
+		<node X="152128" Y="118808" />
+		<node X="152687" Y="118827" />
+		<node X="153174" Y="119008" />
+		<node X="153478" Y="118467" />
+		<node X="154174" Y="118195" />
+		<node X="154590" Y="118332" />
+		<node X="154750" Y="118560" />
+		<node X="154792" Y="118889" />
+		<node X="154726" Y="119135" />
+		<node X="154577" Y="119292" />
+		<node X="154371" Y="119411" />
+		<node X="153995" Y="119502" />
+		<node X="153629" Y="119551" />
+		<node X="153376" Y="119657" />
+		<node X="153228" Y="119951" />
+		<node X="153006" Y="120254" />
+		<node X="152805" Y="120434" />
+		<node X="152590" Y="120514" />
+		<node X="152372" Y="120794" />
+		<node X="152254" Y="120916" />
+		<node X="152190" Y="121145" />
+		<node X="152307" Y="121370" />
+		<node X="152561" Y="121504" />
+		<node X="152819" Y="121559" />
+		<node X="153214" Y="121323" />
+		<node X="153428" Y="121126" />
+		<node X="153461" Y="120963" />
+		<node X="153863" Y="120992" />
+		<node X="154159" Y="120849" />
+		<node X="154292" Y="120664" />
+		<node X="154494" Y="120582" />
+		<node X="154674" Y="120589" />
+		<node X="154791" Y="120611" />
+		<node X="154827" Y="120660" />
+		<node X="154771" Y="120756" />
+		<node X="155149" Y="121309" />
+		<node X="155074" Y="121463" />
+		<node X="154900" Y="121647" />
+		<node X="154726" Y="121727" />
+		<node X="154581" Y="121729" />
+		<node X="154264" Y="121868" />
+		<node X="154044" Y="122053" />
+		<node X="153927" Y="122016" />
+		<node X="153734" Y="121979" />
+		<node X="153401" Y="122066" />
+		<node X="153132" Y="122167" />
+		<node X="152645" Y="122236" />
+		<node X="152182" Y="122120" />
+		<node X="151891" Y="121929" />
+		<node X="151674" Y="121671" />
+		<node X="151499" Y="121287" />
+		<node X="151469" Y="120972" />
+		<node X="151532" Y="120605" />
+		<node X="151666" Y="120449" />
+		<node X="151876" Y="120243" />
+	</zone>
+	
+	<zone name="QUEENANT_COMBAT_ZONE" type="CustomPvpZone" shape="NPoly" minZ="-5905" maxZ="-5505">
+		<node X="-20270" Y="183642" />
+		<node X="-20400" Y="184024" />
+		<node X="-20765" Y="184265" />
+		<node X="-20929" Y="184300" />
+		<node X="-21133" Y="184373" />
+		<node X="-21088" Y="184479" />
+		<node X="-21200" Y="184549" />
+		<node X="-21241" Y="184670" />
+		<node X="-21351" Y="184851" />
+		<node X="-21667" Y="184870" />
+		<node X="-21799" Y="184720" />
+		<node X="-21922" Y="184657" />
+		<node X="-22119" Y="184602" />
+		<node X="-22266" Y="184593" />
+		<node X="-22378" Y="184454" />
+		<node X="-22421" Y="184337" />
+		<node X="-22408" Y="184291" />
+		<node X="-22992" Y="184273" />
+		<node X="-23060" Y="183954" />
+		<node X="-22525" Y="181411" />
+		<node X="-22285" Y="180983" />
+		<node X="-22304" Y="178970" />
+		<node X="-22147" Y="178712" />
+		<node X="-21909" Y="178500" />
+		<node X="-21447" Y="178456" />
+		<node X="-21204" Y="178536" />
+		<node X="-21002" Y="178649" />
+		<node X="-20845" Y="179015" />
+	</zone>
+</list>

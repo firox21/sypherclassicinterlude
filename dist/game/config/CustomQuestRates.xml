@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../data/xsd/CustomQuestRates.xsd">
+	<quest id="376" name="Exploration of the Giants' Cave Part 1" rate="1" />
+	<quest id="377" name="Exploration of the Giants' Cave Part 2" rate="1" />
+	<quest id="375" name="Whispers of Dream Part 2" rate="2" />
+	<quest id="372" name="Legacy of Insolence" rate="1" />
+	<quest id="619" name="Relics of the Old Empire" rate="1" />
+	<quest id="617" name="Gather the Flames" rate="1" />
+	<quest id="611" name="Alliance with Varka Silenos" rate="1" />
+	<quest id="605" name="Alliance with Ketra Orcs" rate="1" />
+	<quest id="612" name="War with Ketra" rate="1" />
+	<quest id="606" name="War with Varka" rate="1" />
+	<quest id="623" name="The Finest Food" rate="1" />
+	<quest id="628" name="Golden Ram Mercenary" rate="2" />
+	<quest id="640" name="The Zero Hour" rate="2" />
+	<quest id="648" name="An Ice Merchant's Dream" rate="2" />
+	<quest id="374" name="Whispers of Dream Part 1" rate="1" />
+	<quest id="631" name="Delicious Top Choice Meat" rate="2" />
+	<quest id="385" name="Yoke of the Past" rate="2" />
+	<quest id="634" name="In Search of Fragments of Dimension" rate="2" />
+	<quest id="625" name="The Finest Ingredients" rate="3" />
+	<quest id="halisha_marks" name="3rd Class Halisha Marks Drop" rate="3" />
+	<quest id="373" name="Supplier of Reagents" rate="3" />
+	<quest id="618" name="Into the Flames" rate="3" />
+	<quest id="337" name="Audience with the Land Dragon" rate="3" />
+	<quest id="348" name="An Arrogant Search" rate="3" />
+	<quest id="119" name="Last Imperial Prince" rate="3" />
+</list>

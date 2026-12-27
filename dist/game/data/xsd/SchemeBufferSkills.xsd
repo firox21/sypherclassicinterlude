@@ -1,0 +1,65 @@
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="list">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="preset" maxOccurs="unbounded" minOccurs="0">
+					<xs:annotation>
+						<xs:documentation>A named preset of buffs that can be applied all at once.</xs:documentation>
+					</xs:annotation>
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="buff" maxOccurs="unbounded" minOccurs="0">
+								<xs:annotation>
+									<xs:documentation>A buff entry within a preset. Only the skill id is required.</xs:documentation>
+								</xs:annotation>
+								<xs:complexType>
+									<xs:simpleContent>
+										<xs:extension base="xs:string">
+											<xs:attribute type="xs:short" name="id" use="required"/>
+										</xs:extension>
+									</xs:simpleContent>
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
+						<xs:attribute type="xs:short" name="id" use="required"/>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="category" maxOccurs="unbounded" minOccurs="0">
+					<xs:annotation>
+						<xs:documentation>Magnus' Chant	Siren's Dance	Song of Champion</xs:documentation>
+					</xs:annotation>
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="buff" maxOccurs="unbounded" minOccurs="0">
+								<xs:annotation>
+									<xs:documentation>Mental Shield	Magic Barrier	Shield	Blessed Body	Blessed Soul	Empower	Berserker Spirit	Might	Focus	Concentration	Acumen	Haste	Agility	Wind Walk	Guidance	Death Whisper	Bless Shield	Resist Shock	Vampiric Rage	Wild Magic	Advanced Block	Elemental Protection	Divine Protection	Arcane Protection	Prophecy of Water	Prophecy of Fire	Prophecy of Wind	Chant of Victory	Greater Might	Greater Shield	War Chant	Earth Chant	Clarity	Dance of the Warrior	Dance of Inspiration	Dance of the Mystic	Dance of Fire	Dance of Fury	Dance of Concentration	Dance of Light	Dance of Aqua Guard	Dance of Earth Guard	Dance of the Vampire	Dance of Protection	Song of Earth	Song of Life	Song of Water	Song of Warding	Song of Wind	Song of Hunter	Song of Invocation	Song of Vitality	Song of Vengeance	Song of Flame Guard	Song of Storm Guard	Song of Renewal	Song of Meditation</xs:documentation>
+								</xs:annotation>
+								<xs:complexType>
+									<xs:simpleContent>
+										<xs:extension base="xs:string">
+											<xs:attribute type="xs:short" name="id" use="required"/>
+											<xs:attribute type="xs:byte" name="level" use="required"/>
+											<xs:attribute type="xs:byte" name="price" use="required"/>
+											<xs:attribute type="xs:string" name="desc" use="required"/>
+											<xs:attribute type="xs:int" name="abnormalTime" use="optional">
+												<xs:annotation>
+													<xs:documentation>Optional abnormal duration in seconds when the buffer NPC applies this buff. Overrides the category default. Use 0 to force retail skill duration.</xs:documentation>
+												</xs:annotation>
+											</xs:attribute>
+										</xs:extension>
+									</xs:simpleContent>
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
+						<xs:attribute type="xs:string" name="type" use="required"/>
+						<xs:attribute type="xs:int" name="abnormalTime" use="optional">
+							<xs:annotation>
+								<xs:documentation>Default abnormal duration in seconds for buffs in this category when applied by the buffer NPC. Buff entries may override with their own abnormalTime.</xs:documentation>
+							</xs:annotation>
+						</xs:attribute>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

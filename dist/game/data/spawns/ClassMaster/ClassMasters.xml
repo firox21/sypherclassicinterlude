@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="ClassMasters" ai="ClassMaster">
+		<group spawnByDefault="false">
+			<!-- from Others/20_18.xml -->
+			<npc id="31756" x="12169" y="16349" z="-4584" heading="12806" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/17_22.xml -->
+			<npc id="31756" x="-81639" y="150191" z="-3120" heading="15930" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/19_21.xml -->
+			<npc id="31756" x="-13718" y="122106" z="-2984" heading="15229" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/18_14.xml -->
+			<npc id="31756" x="-45088" y="-112963" z="-240" heading="63813" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/17_25.xml -->
+			<npc id="31756" x="-84441" y="243440" z="-3728" heading="49823" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/21_19.xml -->
+			<npc id="31756" x="45218" y="49366" z="-3064" heading="40381" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/20_22.xml -->
+			<npc id="31756" x="17894" y="145334" z="-3048" heading="18548" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/20_23.xml -->
+			<npc id="31756" x="17436" y="170233" z="-3504" heading="27076" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/23_20.xml -->
+			<npc id="31756" x="117037" y="77159" z="-2688" heading="43161" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/24_16.xml -->
+			<npc id="31756" x="147347" y="-55441" z="-2728" heading="57139" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/24_18.xml -->
+			<npc id="31756" x="147785" y="25930" z="-2008" heading="46539" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/22_22.xml -->
+			<npc id="31756" x="83191" y="147864" z="-3464" heading="40644" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/22_19.xml -->
+			<npc id="31756" x="81955" y="53797" z="-1488" heading="64381" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/22_13.xml -->
+			<npc id="31756" x="87725" y="-143262" z="-1288" heading="22892" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/21_16.xml -->
+			<npc id="31756" x="43990" y="-47713" z="-792" heading="48319" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/23_12.xml -->
+			<npc id="31756" x="114874" y="-178197" z="-840" respawnTime="60sec" /> <!-- Charlie -->
+			<!-- from Others/23_24.xml -->
+			<npc id="31756" x="110638" y="220159" z="-3648" heading="64001" respawnTime="60sec" /> <!-- Charlie -->
+		</group>
+	</spawn>
+</list>

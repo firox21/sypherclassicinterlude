@@ -1,0 +1,47 @@
+package handlers.effecthandlers;
+
+import org.emrgcore.gameserver.model.Party;
+import org.emrgcore.gameserver.model.StatSet;
+import org.emrgcore.gameserver.model.actor.Creature;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.effects.AbstractEffect;
+import org.emrgcore.gameserver.model.item.instance.Item;
+import org.emrgcore.gameserver.model.skill.Skill;
+
+/**
+ * GM Effect: Call Target's Party around target effect implementation.
+ */
+public class CallTargetParty extends AbstractEffect
+{
+	public CallTargetParty(StatSet params)
+	{
+	}
+	
+	@Override
+	public boolean isInstant()
+	{
+		return true;
+	}
+	
+	@Override
+	public void instant(Creature effector, Creature effected, Skill skill, Item item)
+	{
+		final Player player = effected.asPlayer();
+		if ((player == null))
+		{
+			return;
+		}
+		
+		final Party party = player.getParty();
+		if (party != null)
+		{
+			for (Player member : party.getMembers())
+			{
+				if ((member != player) && CallPc.checkSummonTargetStatus(member, effector))
+				{
+					member.teleToLocation(player.getLocation(), true);
+				}
+			}
+		}
+	}
+}

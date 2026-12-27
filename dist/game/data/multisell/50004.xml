@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- Sword of Revolution -->
+		<production count="1" id="129"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1800000" id="57"/>
+		<!-- Elven Long Sword -->
+		<production count="1" id="2499"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="967000" id="57"/>
+		<!-- Elven Sword -->
+		<production count="1" id="130"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1800000" id="57"/>
+		<!-- Glaive -->
+		<production count="1" id="297"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- War Pick -->
+		<production count="1" id="294"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="644000" id="57"/>
+		<!-- Dwarven Trident -->
+		<production count="1" id="295"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- Bich'Hwa -->
+		<production count="1" id="261"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="967000" id="57"/>
+		<!-- Triple-Edged Jamadhr -->
+		<production count="1" id="260"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1800000" id="57"/>
+		<!-- Scallop Jamadhr -->
+		<production count="1" id="262"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- Saber*Elven Sword -->
+		<production count="1" id="2522"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="900000" id="57"/>
+		<!-- Saber*Saber -->
+		<production count="1" id="2516"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1700000" id="57"/>
+		<!-- Spinebone Sword*Elven Sword -->
+		<production count="1" id="2537"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="971000" id="57"/>
+		<!-- Dagger of Mana -->
+		<production count="1" id="238"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="971000" id="57"/>
+		<!-- Shilen Knife -->
+		<production count="1" id="241"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1900000" id="57"/>
+		<!-- Mithril Dagger -->
+		<production count="1" id="225"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- Maingauche -->
+		<production count="1" id="224"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1800000" id="57"/>
+		<!-- Light Crossbow -->
+		<production count="1" id="280"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- Strengthened Long Bow -->
+		<production count="1" id="279"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1800000" id="57"/>
+		<!-- Staff of Life -->
+		<production count="1" id="189"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- Tarbar -->
+		<production count="1" id="158"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- Skull Breaker -->
+		<production count="1" id="169"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1400000" id="57"/>
+		<!-- Titan Sword -->
+		<production count="1" id="7881"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="970000" id="57"/>
+		<!-- Two-Handed Sword -->
+		<production count="1" id="124"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1800000" id="57"/>
+		<!-- Claymore -->
+		<production count="1" id="70"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1800000" id="57"/>
+		<!-- Atuba Mace -->
+		<production count="1" id="190"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1800000" id="57"/>
+		<!-- Atuba Hammer -->
+		<production count="1" id="187"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1500000" id="57"/>
+		<!-- Titan Hammer -->
+		<production count="1" id="7896"/>
+	</item>
+
+</list>

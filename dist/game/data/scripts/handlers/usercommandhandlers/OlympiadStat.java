@@ -1,0 +1,60 @@
+package handlers.usercommandhandlers;
+
+import org.emrgcore.Config;
+import org.emrgcore.gameserver.handler.IUserCommandHandler;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.olympiad.Olympiad;
+import org.emrgcore.gameserver.network.SystemMessageId;
+import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+
+/**
+ * Olympiad Stat user command.
+ */
+public class OlympiadStat implements IUserCommandHandler
+{
+	private static final int[] COMMAND_IDS =
+	{
+		109
+	};
+	
+	@Override
+	public boolean useUserCommand(int id, Player player)
+	{
+		if (!Config.OLYMPIAD_ENABLED)
+		{
+			player.sendPacket(SystemMessageId.THE_OLYMPIAD_GAMES_ARE_NOT_CURRENTLY_IN_PROGRESS);
+			return false;
+		}
+		
+		if (id != COMMAND_IDS[0])
+		{
+			return false;
+		}
+		
+		if (!player.isNoble())
+		{
+			player.sendPacket(SystemMessageId.THIS_COMMAND_CAN_ONLY_BE_USED_BY_A_NOBLESSE);
+			return false;
+		}
+		
+		final int nobleObjId = player.getObjectId();
+		final SystemMessage sm = new SystemMessage(SystemMessageId.FOR_THE_CURRENT_OLYMPIAD_YOU_HAVE_PARTICIPATED_IN_S1_MATCH_ES_AND_HAD_S2_WIN_S_AND_S3_DEFEAT_S_YOU_CURRENTLY_HAVE_S4_OLYMPIAD_POINT_S);
+		sm.addInt(Olympiad.getInstance().getCompetitionDone(nobleObjId));
+		sm.addInt(Olympiad.getInstance().getCompetitionWon(nobleObjId));
+		sm.addInt(Olympiad.getInstance().getCompetitionLost(nobleObjId));
+		sm.addInt(Olympiad.getInstance().getNoblePoints2(nobleObjId));
+		player.sendPacket(sm);
+		
+		// final SystemMessage sm2 = new SystemMessage(SystemMessageId.THE_MATCHES_THIS_WEEK_ARE_ALL_CLASS_BATTLES_THE_NUMBER_OF_MATCHES_THAT_ARE_ALLOWED_TO_PARTICIPATE_IS_S1);
+		// sm2.addInt(Olympiad.getInstance().getRemainingWeeklyMatches(nobleObjId));
+		// player.sendPacket(sm2);
+		
+		return true;
+	}
+	
+	@Override
+	public int[] getUserCommandList()
+	{
+		return COMMAND_IDS;
+	}
+}

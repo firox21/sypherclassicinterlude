@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xml>
+<project name="emrgcore" default="cleanup" basedir=".">
+	<description>
+	This project dosen't have any legal value. Is made only under education propuse.
+	All rigths about game are belong NCsfot.
+	
+	You use this project under your responsability.
+	</description>
+
+	<property name="build" location="../build" />
+	<property name="build.bin" location="${build}/bin" />
+	<property name="eclipse.bin" location="bin" />
+	<property name="build.dist" location="${build}/dist" />
+	<property name="build.dist.libs" location="${build.dist}/libs" />
+	<property name="build.dist.dbinstaller" location="${build.dist}/db_installer" />
+	<property name="datapack" location="dist" />
+	<property name="libs" location="${datapack}/libs" />
+	<property name="runtime.libs" location="${libs}" />
+	<property name="src" location="java" />
+
+	<path id="classpath">
+		<fileset dir="${libs}">
+			<include name="*.jar" />
+			<exclude name="**/*-sources.jar" />
+		</fileset>
+	</path>
+
+	<pathconvert property="manifest.libs" pathsep=" ">
+		<path refid="classpath" />
+		<mapper>
+			<chainedmapper>
+				<flattenmapper />
+				<globmapper from="*.jar" to="../libs/*.jar" />
+			</chainedmapper>
+		</mapper>
+	</pathconvert>
+
+	<target name="clean" depends="checkRequirements" description="Remove compiled output and runtime jars.">
+		<delete dir="${build.bin}" quiet="true" />
+		<delete dir="${eclipse.bin}" quiet="true" />
+		<delete dir="${build.dist}" quiet="true" />
+		<delete file="${runtime.libs}/GameServer.jar" quiet="true" />
+		<delete file="${runtime.libs}/LoginServer.jar" quiet="true" />
+		<delete file="${runtime.libs}/Dashboard.jar" quiet="true" />
+	</target>
+
+	<target name="checkRequirements" description="Check Requirements.">
+		<fail message="Ant 1.8.2 is required. But your version is ${ant.version} and if you are using Eclipse probably is outdated.">
+			<condition>
+				<not>
+					<antversion atleast="1.8.2" />
+				</not>
+			</condition>
+		</fail>
+		<available classname="java.util.stream.Stream" property="JDK21.present" />
+		<fail unless="JDK21.present" message="Java 21 is required. But your version is Java ${ant.java.version} and probably JDK is not installed." />
+	</target>
+
+	<target name="init" depends="checkRequirements" description="Create the output directories.">
+		<delete dir="${build.bin}" quiet="true" />
+		<mkdir dir="${build.bin}" />
+	</target>
+
+	<target name="compile" depends="init" description="Compile the source.">
+		<javac srcdir="${src}" classpathref="classpath" destdir="${build.bin}" compiler="modern" debug="true" debuglevel="lines,vars,source" includeantruntime="false" source="21" target="21" encoding="UTF-8" />
+	</target>
+
+	<!-- Eclipse uses project-relative output folder bin/; Ant writes to ../build/bin. Run after compile so Run/Debug finds classes. -->
+	<target name="eclipse-bin" depends="compile" description="Copy compiled classes into Eclipse bin (for Run/Debug).">
+		<delete dir="${eclipse.bin}" quiet="true" />
+		<mkdir dir="${eclipse.bin}" />
+		<copy todir="${eclipse.bin}" overwrite="true">
+			<fileset dir="${build.bin}" />
+		</copy>
+	</target>
+
+	<target name="jar" depends="compile" description="Create the jar files.">
+		<tstamp>
+			<format property="time.stamp" pattern="yyyy-MM-dd HH:mm:ss z" />
+		</tstamp>
+
+		<jar destfile="${build.dist.libs}/LoginServer.jar" level="9">
+			<fileset dir="${build.bin}">
+				<exclude name="**/dbinstaller/**" />
+				<exclude name="**/gameserver/**" />
+				<exclude name="org/emrgcore/tools/dashboard/**" />
+			</fileset>
+			<fileset dir="${build.bin}">
+				<include name="org/emrgcore/tools/dashboard/bridge/**" />
+			</fileset>
+			<manifest>
+				<attribute name="Build-By" value="${user.name}" />
+				<attribute name="Build-Date" value="${time.stamp}" />
+				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
+				<attribute name="Class-Path" value="${manifest.libs}" />
+				<attribute name="Main-Class" value="org.emrgcore.loginserver.LoginServer" />
+			</manifest>
+		</jar>
+		<jar destfile="${build.dist.libs}/GameServer.jar" level="9">
+			<fileset dir="${build.bin}">
+				<exclude name="**/dbinstaller/**" />
+				<exclude name="**/loginserver/**" />
+				<exclude name="**/accountmanager/**" />
+				<exclude name="**/gsregistering/**" />
+				<exclude name="org/emrgcore/tools/dashboard/**" />
+			</fileset>
+			<fileset dir="${build.bin}">
+				<include name="org/emrgcore/tools/dashboard/bridge/**" />
+			</fileset>
+			<manifest>
+				<attribute name="Build-By" value="${user.name}" />
+				<attribute name="Build-Date" value="${time.stamp}" />
+				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
+				<attribute name="Class-Path" value="${manifest.libs}" />
+				<attribute name="Main-Class" value="org.emrgcore.gameserver.GameServer" />
+			</manifest>
+		</jar>
+		<jar destfile="${build.dist.dbinstaller}/Database_Installer_GS.jar" level="9">
+			<fileset dir="${build.bin}">
+				<include name="**/dbinstaller/**" />
+				<include name="**/commons/ui/**" />
+				<include name="**/commons/util/**" />
+				<include name="**/SQLFilter**" />
+				<exclude name="**/LauncherLS*" />
+			</fileset>
+			<manifest>
+				<attribute name="Build-By" value="${user.name}" />
+				<attribute name="Build-Date" value="${time.stamp}" />
+				<attribute name="Class-Path" value="${manifest.libs}" />
+				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
+				<attribute name="Main-Class" value="org.emrgcore.tools.dbinstaller.LauncherGS" />
+			</manifest>
+		</jar>
+		<jar destfile="${build.dist.dbinstaller}/Database_Installer_LS.jar" level="9">
+			<fileset dir="${build.bin}">
+				<include name="**/dbinstaller/**" />
+				<include name="**/commons/ui/**" />
+				<include name="**/commons/util/**" />
+				<include name="**/SQLFilter**" />
+				<exclude name="**/LauncherGS*" />
+			</fileset>
+			<manifest>
+				<attribute name="Build-By" value="${user.name}" />
+				<attribute name="Build-Date" value="${time.stamp}" />
+				<attribute name="Class-Path" value="${manifest.libs}" />
+				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
+				<attribute name="Main-Class" value="org.emrgcore.tools.dbinstaller.LauncherLS" />
+			</manifest>
+		</jar>
+		<jar destfile="${build.dist.libs}/Dashboard.jar" level="9">
+			<fileset dir="${build.bin}">
+				<include name="org/emrgcore/tools/dashboard/**" />
+				<include name="org/emrgcore/commons/ui/**" />
+			</fileset>
+			<zipfileset dir="${datapack}/images" prefix="org/emrgcore/tools/dashboard/ui/images">
+				<include name="classiclude_16x16.png" />
+				<include name="classiclude_32x32.png" />
+				<include name="classiclude_64x64.png" />
+				<include name="classiclude_128x128.png" />
+			</zipfileset>
+			<manifest>
+				<attribute name="Build-By" value="${user.name}" />
+				<attribute name="Build-Date" value="${time.stamp}" />
+				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
+				<attribute name="Class-Path" value="${manifest.libs}" />
+				<attribute name="Main-Class" value="org.emrgcore.tools.dashboard.ControlCenterApplication" />
+			</manifest>
+		</jar>
+		<mkdir dir="${runtime.libs}" />
+		<copy file="${build.dist.libs}/GameServer.jar" tofile="${runtime.libs}/GameServer.jar" overwrite="true" />
+		<copy file="${build.dist.libs}/LoginServer.jar" tofile="${runtime.libs}/LoginServer.jar" overwrite="true" />
+		<copy file="${build.dist.libs}/Dashboard.jar" tofile="${runtime.libs}/Dashboard.jar" overwrite="true" />
+	</target>
+
+	<target name="adding-core" depends="jar" description="Adding the compiled jars to the Zip file.">
+		<zip destfile="${build}/EmrgCore.zip" basedir="${build.dist}" level="9" />
+	</target>
+
+	<target name="adding-datapack" depends="adding-core" description="Updating the Zip file with datapack content.">
+		<zip destfile="${build}/EmrgCore.zip" basedir="${datapack}" excludes="**/*-sources.jar" update="true" level="9" />
+	</target>
+
+	<target name="adding-readme" depends="adding-datapack" description="Adding readme.txt to the Zip file.">
+		<zip destfile="${build}/EmrgCore.zip" basedir="." includes="readme.txt" update="true" level="9" />
+	</target>
+
+	<target name="cleanup" depends="adding-readme" description="Cleaning the build folder.">
+		<delete dir="${build.dist}" />
+	</target>
+</project>

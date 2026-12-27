@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+
+	<!-- ========================================================= -->
+	<!-- PRIMEVAL ISLE - FOREST MOBS -->
+	<!-- ========================================================= -->
+	<spawn name="primeval_isle_forest">
+		<group>
+			<npc id="22203" x="16571" y="-16325" z="-3224" heading="10551" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="15019" y="-16900" z="-3184" heading="33216" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="14651" y="-19258" z="-3112" heading="63393" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="13941" y="-18150" z="-3079" heading="22191" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="14200" y="-17146" z="-3054" heading="9529" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="18344" x="16343" y="-16689" z="-3240" heading="9763" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="17689" y="-15985" z="-3192" heading="5372" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18345" x="16449" y="-16897" z="-3240" heading="867" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="15258" y="-18120" z="-3200" heading="36051" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="16429" y="-18326" z="-3188" heading="59570" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="17555" y="-17486" z="-3184" heading="5671" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="19751" y="-17127" z="-3128" heading="62466" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="20135" y="-18387" z="-3208" heading="46733" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="18864" y="-19318" z="-3280" heading="32467" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="19750" y="-20186" z="-3264" heading="63633" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="21872" y="-18176" z="-2872" heading="17016" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="22354" y="-16788" z="-2979" heading="8792" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="22643" y="-15722" z="-3015" heading="20951" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="21934" y="-14420" z="-3082" heading="21793" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="20640" y="-14569" z="-3051" heading="35073" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="19270" y="-15380" z="-3064" heading="38824" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="17874" y="-15448" z="-3152" heading="20554" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="17106" y="-14416" z="-3160" heading="46058" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="17632" y="-13254" z="-3128" heading="12091" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="16502" y="-12973" z="-3131" heading="35843" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="15766" y="-14098" z="-3160" heading="45057" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="13987" y="-14399" z="-3165" heading="29678" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="14317" y="-13154" z="-3165" heading="7376" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="16799" y="-11216" z="-3203" heading="18441" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="16742" y="-9466" z="-3237" heading="13106" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="16240" y="-8488" z="-3250" heading="22864" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="14866" y="-9420" z="-3272" heading="40852" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="14825" y="-11145" z="-3256" heading="16113" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="19279" y="-10393" z="-2808" heading="9304" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="20693" y="-9292" z="-2793" heading="912" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="21243" y="-10854" z="-2786" heading="46876" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="21596" y="-12235" z="-2672" heading="58840" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="22754" y="-10698" z="-2712" heading="8835" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="24731" y="-10229" z="-2508" heading="61992" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="24622" y="-11770" z="-2513" heading="39306" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="26211" y="-11969" z="-2497" heading="4377" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="27254" y="-10609" z="-2384" heading="7559" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="24716" y="-15265" z="-2802" heading="62648" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="25809" y="-15678" z="-2741" heading="61635" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="27350" y="-15936" z="-2667" heading="9483" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="26990" y="-17441" z="-2704" heading="35575" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="25768" y="-18298" z="-2662" heading="46088" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="24769" y="-19056" z="-2682" heading="35986" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="24315" y="-20412" z="-2654" heading="51040" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="22851" y="-20219" z="-2638" heading="20015" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="22200" x="24081" y="-19599" z="-2657" heading="2598" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="25687" y="-19001" z="-2587" heading="6212" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22223" x="26386" y="-17750" z="-2687" heading="13239" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="18344" x="25734" y="-16240" z="-2736" heading="21700" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22223" x="24557" y="-16289" z="-2758" heading="45464" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="18344" x="24187" y="-17407" z="-2749" heading="45967" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22203" x="22920" y="-16545" z="-2971" heading="21586" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="23255" y="-15399" z="-3020" heading="15412" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22223" x="22231" y="-15159" z="-3050" heading="37298" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22203" x="20899" y="-15409" z="-3048" heading="29015" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22223" x="19865" y="-14662" z="-3025" heading="29495" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="18344" x="18973" y="-15687" z="-3088" heading="43827" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22200" x="19470" y="-18284" z="-3264" heading="61374" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="18430" y="-19434" z="-3261" heading="44214" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22223" x="19645" y="-20072" z="-3272" heading="62083" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22203" x="20357" y="-19050" z="-3276" heading="6241" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="20725" y="-17898" z="-3112" heading="17918" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="20408" y="-16346" z="-3056" heading="13980" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="21786" y="-16082" z="-3016" heading="47587" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22200" x="21819" y="-13708" z="-3152" heading="12841" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22223" x="18825" y="-13871" z="-3048" heading="21642" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22200" x="17410" y="-13796" z="-3122" heading="35924" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="15753" y="-14889" z="-3152" heading="33143" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="16906" y="-14841" z="-3184" heading="59051" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22223" x="15950" y="-13669" z="-3185" heading="20246" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22203" x="15084" y="-12980" z="-3143" heading="32883" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="13553" y="-14569" z="-3182" heading="34974" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22223" x="14094" y="-13256" z="-3168" heading="14755" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22203" x="16797" y="-12620" z="-3112" heading="7848" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="18344" x="16790" y="-11370" z="-3206" heading="24175" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="15515" y="-9880" z="-3280" heading="16316" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="15325" y="-8259" z="-3219" heading="12556" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="16681" y="-7759" z="-3177" heading="4986" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22200" x="17320" y="-7900" z="-3125" heading="60248" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="17382" y="-8630" z="-3137" heading="42105" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="16448" y="-9330" z="-3212" heading="33650" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="14505" y="-8945" z="-3230" heading="30875" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="13531" y="-9499" z="-3187" heading="40948" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22223" x="14344" y="-10725" z="-3304" heading="52618" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="18344" x="15196" y="-11557" z="-3182" heading="53445" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22223" x="17019" y="-9838" z="-3216" heading="12106" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="18345" x="19177" y="-10447" z="-2811" heading="9717" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18345" x="20103" y="-8955" z="-2759" heading="6785" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18344" x="20125" y="-8994" z="-2784" heading="12490" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="21108" y="-10616" z="-2808" heading="39034" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="19495" y="-11840" z="-2784" heading="35912" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22203" x="20426" y="-12145" z="-2760" heading="63990" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="18344" x="21683" y="-11773" z="-2715" heading="65001" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="23007" y="-10734" z="-2662" heading="8382" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="24328" y="-10056" z="-2506" heading="1870" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="25352" y="-12128" z="-2515" heading="47697" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="27267" y="-12747" z="-2364" heading="63891" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18344" x="26683" y="-10371" z="-2440" heading="21472" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22200" x="25674" y="-11022" z="-2474" heading="36590" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="24400" y="-11448" z="-2525" heading="35935" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="23559" y="-9788" z="-2592" heading="20465" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="21898" y="-9144" z="-2759" heading="26241" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="20928" y="-9423" z="-2814" heading="39516" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="20124" y="-10358" z="-2835" heading="41298" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="20627" y="-11699" z="-2816" heading="55664" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="22161" y="-10930" z="-2760" heading="8755" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22200" x="25535" y="-10230" z="-2456" heading="60895" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22200" x="26661" y="-11519" z="-2456" heading="53953" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22200" x="20907" y="-8159" z="-2696" heading="21650" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22217" x="19180" y="-9287" z="-2760" heading="18888" respawnTime="15min" /> <!-- Tyrannosaurus -->
+			<npc id="22217" x="24732" y="-12499" z="-2528" heading="48694" respawnTime="15min" /> <!-- Tyrannosaurus -->
+			<npc id="22217" x="22610" y="-14395" z="-3096" heading="28988" respawnTime="15min" /> <!-- Tyrannosaurus -->
+			<npc id="22217" x="27657" y="-17228" z="-2608" heading="60995" respawnTime="15min" /> <!-- Tyrannosaurus -->
+			<npc id="22200" x="28329" y="-17824" z="-2497" heading="57524" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="28484" y="-16318" z="-2616" heading="21901" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="18344" x="28244" y="-14946" z="-2520" heading="9990" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="18345" x="27737" y="-15588" z="-2656" heading="47017" respawnTime="60sec" /> <!-- Sprigant -->
+			<npc id="18344" x="27755" y="-15637" z="-2656" heading="47017" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22199" x="17727" y="-14979" z="-3088" heading="19875" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22199" x="19179" y="-14489" z="-3000" heading="2235" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22199" x="17342" y="-12203" z="-3116" heading="10669" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22199" x="21147" y="-11336" z="-2793" heading="64482" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22199" x="24591" y="-10700" z="-2541" heading="62964" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22199" x="22263" y="-16548" z="-2976" heading="48027" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22199" x="25299" y="-17462" z="-2771" heading="58230" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22199" x="23695" y="-19824" z="-2758" heading="41533" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22203" x="23473" y="-21080" z="-2586" heading="59426" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22199" x="20854" y="-18693" z="-3249" heading="25546" respawnTime="60sec" /> <!-- Pterosaur -->
+			<npc id="22200" x="15889" y="-18633" z="-3192" heading="1692" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="18344" x="17095" y="-17793" z="-3200" heading="40484" respawnTime="60sec" /> <!-- Ancient Egg -->
+			<npc id="22203" x="15590" y="-17828" z="-3216" heading="41448" respawnTime="60sec" /> <!-- Deinonychus -->
+		</group>
+	</spawn>
+
+	<!-- ========================================================= -->
+	<!-- PRIMEVAL ISLE - OUTSIDE MOBS -->
+	<!-- ========================================================= -->
+	<spawn name="primeval_isle_outside">
+		<group>
+			<npc id="22208" x="7285" y="-18847" z="-3696" heading="8974" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22224" x="7913" y="-19632" z="-3592" heading="54181" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="5967" y="-20374" z="-3504" heading="36551" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22223" x="4867" y="-20181" z="-3568" heading="29931" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22208" x="4986" y="-18833" z="-3672" heading="6520" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22224" x="4695" y="-17457" z="-3672" heading="20144" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="3637" y="-17315" z="-3664" heading="30871" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22211" x="2757" y="-17626" z="-3568" heading="57173" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22224" x="3145" y="-18892" z="-3400" heading="54480" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22224" x="3192" y="-19131" z="-3360" heading="65113" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22202" x="3192" y="-19131" z="-3360" heading="65113" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22200" x="3192" y="-19131" z="-3360" heading="65113" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="4291" y="-19469" z="-3568" heading="60544" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22208" x="5193" y="-21659" z="-3312" heading="45463" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22211" x="4473" y="-16214" z="-3648" heading="3511" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22203" x="5586" y="-15276" z="-3640" heading="53678" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22208" x="3925" y="-15024" z="-3544" heading="32069" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22224" x="2453" y="-15101" z="-3336" heading="50183" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22223" x="3535" y="-13870" z="-3576" heading="11284" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22211" x="2624" y="-12445" z="-3560" heading="21672" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22208" x="2414" y="-10833" z="-3568" heading="28434" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22203" x="2486" y="-9269" z="-3616" heading="6049" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22211" x="3840" y="-9527" z="-3631" heading="62798" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22208" x="5034" y="-9018" z="-3624" heading="5301" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22203" x="6073" y="-8453" z="-3648" heading="11517" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22224" x="5299" y="-7596" z="-3538" heading="22774" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22208" x="4234" y="-7428" z="-3464" heading="33221" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22223" x="2677" y="-8332" z="-3400" heading="37995" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22203" x="3778" y="-8537" z="-3552" heading="2413" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22211" x="6702" y="-9416" z="-3672" heading="63892" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22208" x="7041" y="-8282" z="-3649" heading="15310" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22224" x="7107" y="-6953" z="-3552" heading="15378" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="7854" y="-8631" z="-3583" heading="47519" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22223" x="7584" y="-10240" z="-3656" heading="54014" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22208" x="6227" y="-10553" z="-3632" heading="27399" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22211" x="4989" y="-10723" z="-3653" heading="35549" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22224" x="4531" y="-11873" z="-3600" heading="48941" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22203" x="4758" y="-13085" z="-3664" heading="50948" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22223" x="6229" y="-12783" z="-3672" heading="3671" respawnTime="60sec" /> <!-- Velociraptor -->
+			<npc id="22211" x="6294" y="-11640" z="-3640" heading="22388" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22211" x="6124" y="-14060" z="-3704" heading="62212" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22208" x="7002" y="-15077" z="-3712" heading="30" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22224" x="8041" y="-15018" z="-3696" heading="1998" respawnTime="60sec" /> <!-- Ornithomimus -->
+			<npc id="22208" x="7734" y="-16513" z="-3648" heading="43970" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+			<npc id="22211" x="7125" y="-17292" z="-3640" heading="39001" respawnTime="60sec" /> <!-- Wild Strider -->
+			<npc id="22203" x="6422" y="-16893" z="-3672" heading="17687" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="7158" y="-15852" z="-3680" heading="63572" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22214" x="6077" y="-17396" z="-3696" heading="33154" respawnTime="60sec" /> <!-- Elroki -->
+			<npc id="22214" x="3736" y="-17782" z="-3632" heading="30212" respawnTime="60sec" /> <!-- Elroki -->
+			<npc id="22214" x="3463" y="-15501" z="-3544" heading="37217" respawnTime="60sec" /> <!-- Elroki -->
+			<npc id="22214" x="7505" y="-14533" z="-3704" heading="4437" respawnTime="60sec" /> <!-- Elroki -->
+			<npc id="22214" x="5110" y="-11341" z="-3632" heading="17158" respawnTime="60sec" /> <!-- Elroki -->
+			<npc id="22214" x="3096" y="-11018" z="-3640" heading="58696" respawnTime="60sec" /> <!-- Elroki -->
+			<npc id="22214" x="5216" y="-8421" z="-3576" heading="7805" respawnTime="60sec" /> <!-- Elroki -->
+			<npc id="22214" x="5630" y="-14290" z="-3704" heading="13193" respawnTime="60sec" /> <!-- Elroki -->
+			<npc id="22203" x="7710" y="-18149" z="-3568" heading="3658" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="6630" y="-18104" z="-3672" heading="29608" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22203" x="7191" y="-20773" z="-3504" heading="17251" respawnTime="60sec" /> <!-- Deinonychus -->
+			<npc id="22208" x="6206" y="-15999" z="-3720" heading="41614" respawnTime="60sec" /> <!-- Pachycephalosaurus -->
+		</group>
+	</spawn>
+
+</list>

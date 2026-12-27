@@ -1,0 +1,95 @@
+package quests.Q00353_PowerOfDarkness;
+
+import org.emrgcore.commons.util.Rnd;
+import org.emrgcore.gameserver.model.actor.Npc;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.quest.Quest;
+import org.emrgcore.gameserver.model.quest.QuestState;
+import org.emrgcore.gameserver.model.quest.State;
+
+public class Q00353_PowerOfDarkness extends Quest
+{
+	// Item
+	private static final int STONE = 5862;
+	
+	public Q00353_PowerOfDarkness()
+	{
+		super(353);
+		registerQuestItems(STONE);
+		addStartNpc(31044); // Galman
+		addTalkId(31044);
+		addKillId(20244, 20245, 20283, 20284);
+	}
+	
+	@Override
+	public String onEvent(String event, Npc npc, Player player)
+	{
+		String htmltext = event;
+		final QuestState st = getQuestState(player, false);
+		if (st == null)
+		{
+			return htmltext;
+		}
+		
+		if (event.equals("31044-04.htm"))
+		{
+			st.startQuest();
+		}
+		else if (event.equals("31044-08.htm"))
+		{
+			st.exitQuest(true, true);
+		}
+		
+		return htmltext;
+	}
+	
+	@Override
+	public String onTalk(Npc npc, Player player)
+	{
+		String htmltext = getNoQuestMsg(player);
+		final QuestState st = getQuestState(player, true);
+		
+		switch (st.getState())
+		{
+			case State.CREATED:
+			{
+				htmltext = (player.getLevel() < 55) ? "31044-01.htm" : "31044-02.htm";
+				break;
+			}
+			case State.STARTED:
+			{
+				final int stones = (int) getQuestItemsCount(player, STONE);
+				if (stones == 0)
+				{
+					htmltext = "31044-05.htm";
+				}
+				else
+				{
+					htmltext = "31044-06.htm";
+					takeItems(player, STONE, -1);
+					giveAdena(player, 2500 + (230 * stones), true);
+				}
+				break;
+			}
+		}
+		
+		return htmltext;
+	}
+	
+	@Override
+	public String onKill(Npc npc, Player killer, boolean isPet)
+	{
+		final QuestState st = getQuestState(killer, false);
+		if (st == null)
+		{
+			return null;
+		}
+		
+		if (st.isCond(1) && (Rnd.get(100) < ((npc.getId() == 20244) || (npc.getId() == 20283) ? 48 : 50)))
+		{
+			giveItems(killer, STONE, 1);
+		}
+		
+		return null;
+	}
+}

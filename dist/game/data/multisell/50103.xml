@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- Beta: A-grade jewelry (Adena) — Majestic -->
+
+	<item>
+		<ingredient count="2600000" id="57" />
+		<production count="1" id="862" />
+	</item>
+	<item>
+		<ingredient count="1750000" id="57" />
+		<production count="1" id="893" />
+	</item>
+	<item>
+		<ingredient count="4100000" id="57" />
+		<production count="1" id="924" />
+	</item>
+</list>

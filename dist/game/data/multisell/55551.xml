@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="2" id="57" />
+		<!-- Wooden Arrow -->
+		<production count="1" id="17" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="3" id="57" />
+		<!-- Bone Arrow -->
+		<production count="1" id="1341" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="5" id="57" />
+		<!-- Fine Steel Arrow -->
+		<production count="1" id="1342" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="7" id="57" />
+		<!-- Silver Arrow -->
+		<production count="1" id="1343" />
+	</item>
+
+	<!-- x10 launch: A/S arrows disabled (reactivate by uncommenting)
+	1344 Mithril Arrow (A-Grade), 1345 Shining Arrow (S-Grade)
+	<item>
+		<ingredient count="8" id="57" />
+		<production count="1" id="1344" />
+	</item>
+	<item>
+		<ingredient count="10" id="57" />
+		<production count="1" id="1345" />
+	</item>
+	-->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="9" id="57" />
+		<!-- Soulshot: No Grade -->
+		<production count="1" id="1835" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="10" id="57" />
+		<!-- Soulshot: D-grade -->
+		<production count="1" id="1463" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="15" id="57" />
+		<!-- Soulshot: C-grade -->
+		<production count="1" id="1464" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="50" id="57" />
+		<!-- Soulshot: B-grade -->
+		<production count="1" id="1465" />
+	</item>
+
+	<!-- x10 launch: A/S soulshots disabled (reactivate by uncommenting)
+	1466 Soulshot: A-grade, 1467 Soulshot: S-grade
+	<item>
+		<ingredient count="80" id="57" />
+		<production count="1" id="1466" />
+	</item>
+	<item>
+		<ingredient count="100" id="57" />
+		<production count="1" id="1467" />
+	</item>
+	-->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="17" id="57" />
+		<!-- Spiritshot: No Grade -->
+		<production count="1" id="2509" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="18" id="57" />
+		<!-- Spiritshot: D-grade -->
+		<production count="1" id="2510" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="35" id="57" />
+		<!-- Spiritshot: C-grade -->
+		<production count="1" id="2511" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="100" id="57" />
+		<!-- Spiritshot: B-grade -->
+		<production count="1" id="2512" />
+	</item>
+
+	<!-- x10 launch: A/S spiritshots disabled (reactivate by uncommenting)
+	2513 Spiritshot: A-grade, 2514 Spiritshot: S-grade
+	<item>
+		<ingredient count="120" id="57" />
+		<production count="1" id="2513" />
+	</item>
+	<item>
+		<ingredient count="150" id="57" />
+		<production count="1" id="2514" />
+	</item>
+	-->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="43" id="57" />
+		<!-- Blessed Spiritshot: No Grade -->
+		<production count="1" id="3947" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="45" id="57" />
+		<!-- Blessed Spiritshot: D-Grade -->
+		<production count="1" id="3948" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="90" id="57" />
+		<!-- Blessed Spiritshot: C-Grade -->
+		<production count="1" id="3949" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="245" id="57" />
+		<!-- Blessed Spiritshot: B-Grade -->
+		<production count="1" id="3950" />
+	</item>
+
+	<!-- x10 launch: A/S blessed spiritshots disabled (reactivate by uncommenting)
+	3951 Blessed Spiritshot: A-Grade, 3952 Blessed Spiritshot: S-Grade
+	<item>
+		<ingredient count="290" id="57" />
+		<production count="1" id="3951" />
+	</item>
+	<item>
+		<ingredient count="350" id="57" />
+		<production count="1" id="3952" />
+	</item>
+	-->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="20" id="57" />
+		<!-- Beast Soulshot -->
+		<production count="1" id="6645" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="40" id="57" />
+		<!-- Beast Spiritshot -->
+		<production count="1" id="6646" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="100" id="57" />
+		<!-- Blessed Beast Spiritshot -->
+		<production count="1" id="6647" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="5000" id="57" />
+		<!-- Greater Haste Potion -->
+		<production count="1" id="1374" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="10000" id="57" />
+		<!-- Greater Swift Attack Potion -->
+		<production count="1" id="1375" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="10000" id="57" />
+		<!-- Magic Haste Potion -->
+		<production count="1" id="6035" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1500" id="57" />
+		<!-- Greater Healing Potion -->
+		<production count="1" id="1539" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="3000" id="57" />
+		<!-- Mana Potion -->
+		<production count="1" id="728" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="300" id="57" />
+		<!-- Cursed Bone -->
+		<production count="1" id="2508" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="400" id="57" />
+		<!-- Spirit Ore -->
+		<production count="1" id="3031" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="250" id="57" />
+		<!-- Soul Ore -->
+		<production count="1" id="1785" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="100" id="57" />
+		<!-- Energy Stone -->
+		<production count="1" id="5589" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="30000" id="57" />
+		<!-- Battle Symbol -->
+		<production count="1" id="8875" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="30000" id="57" />
+		<!-- Magic Symbol -->
+		<production count="1" id="8876" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="30000" id="57" />
+		<!-- Einhasad's Holy Water -->
+		<production count="1" id="8874" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="35000" id="57" />
+		<!-- Summoning Crystal -->
+		<production count="1" id="8615" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000" id="57" />
+		<!-- Big White Fat Fish -->
+		<production count="1" id="6482" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000" id="57" />
+		<!-- Big White Nimble Fish -->
+		<production count="1" id="6480" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000" id="57" />
+		<!-- Big White Ugly Fish -->
+		<production count="1" id="6481" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="650" id="57" />
+		<!-- Crystal: D-Grade -->
+		<production count="1" id="1458" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="3000" id="57" />
+		<!-- Crystal: C-Grade -->
+		<production count="1" id="1459" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="9000" id="57" />
+		<!-- Crystal: B-Grade -->
+		<production count="1" id="1460" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1000" id="57" />
+		<!-- Gemstone D -->
+		<production count="1" id="2130" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="3000" id="57" />
+		<!-- Gemstone C -->
+		<production count="1" id="2131" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="10000" id="57" />
+		<!-- Gemstone B -->
+		<production count="1" id="2132" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="5000000" id="57" />
+		<!-- Blue Soul Crystal - Stage 10 -->
+		<production count="1" id="4661" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="5000000" id="57" />
+		<!-- Green Soul Crystal - Stage 10 -->
+		<production count="1" id="4650" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="5000000" id="57" />
+		<!-- Red Soul Crystal - Stage 10 -->
+		<production count="1" id="4639" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="50000000" id="57" />
+		<!-- Dualsword Craft Stamp -->
+		<production count="1" id="5126" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="2000" id="57" />
+		<!-- Scroll of Resurrection -->
+		<production count="1" id="737" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="400" id="57" />
+		<!-- Scroll of Escape -->
+		<production count="1" id="736" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="500" id="57" />
+		<!-- Scroll of Escape: Clan Hall -->
+		<production count="1" id="1829" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="500" id="57" />
+		<!-- Scroll of Escape: Castle -->
+		<production count="1" id="1830" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="2000" id="57" />
+		<!-- Scroll: Recovery (No Grade) -->
+		<production count="1" id="8594" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4800" id="57" />
+		<!-- Scroll: Recovery (Grade D) -->
+		<production count="1" id="8595" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="14000" id="57" />
+		<!-- Scroll: Recovery (Grade C) -->
+		<production count="1" id="8596" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="28000" id="57" />
+		<!-- Scroll: Recovery (Grade B) -->
+		<production count="1" id="8597" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="48000" id="57" />
+		<!-- Scroll: Recovery (Grade A) -->
+		<production count="1" id="8598" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="100000" id="57" />
+		<!-- Scroll: Recovery (Grade S) -->
+		<production count="1" id="8599" />
+	</item>
+</list>

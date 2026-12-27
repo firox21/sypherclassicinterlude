@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- B-GRADE WEAPONS — buy price = 2× matching C-grade shop tier (50007); rounded up so buy > NPC sell -->
+
+	<!-- 4,620,000 — 2× C dagger tier (2,310,000) -->
+	<item>
+		<ingredient count="4620000" id="57" />
+		<production count="1" id="4777" />
+	</item>
+	<item>
+		<ingredient count="4620000" id="57" />
+		<production count="1" id="4778" />
+	</item>
+	<item>
+		<ingredient count="4620000" id="57" />
+		<production count="1" id="4779" />
+	</item>
+	<item>
+		<ingredient count="4620000" id="57" />
+		<production count="1" id="4786" />
+	</item>
+	<item>
+		<ingredient count="4620000" id="57" />
+		<production count="1" id="4787" />
+	</item>
+	<item>
+		<ingredient count="4620000" id="57" />
+		<production count="1" id="4788" />
+	</item>
+
+	<!-- 9,760,000 — 2× C Stormbringer dual (4,880,000) -->
+	<item>
+		<ingredient count="9760000" id="57" />
+		<production count="1" id="2593" />
+	</item>
+	<item>
+		<ingredient count="9760000" id="57" />
+		<production count="1" id="2594" />
+	</item>
+	<item>
+		<ingredient count="9760000" id="57" />
+		<production count="1" id="2595" />
+	</item>
+	<item>
+		<ingredient count="9760000" id="57" />
+		<production count="1" id="2596" />
+	</item>
+	<item>
+		<ingredient count="9760000" id="57" />
+		<production count="1" id="2597" />
+	</item>
+
+	<!-- 8,600,000 — 2× C Akat bow (4,300,000) -->
+	<item>
+		<ingredient count="8600000" id="57" />
+		<production count="1" id="4825" />
+	</item>
+	<item>
+		<ingredient count="8600000" id="57" />
+		<production count="1" id="4826" />
+	</item>
+	<item>
+		<ingredient count="8600000" id="57" />
+		<production count="1" id="4827" />
+	</item>
+
+	<!-- 9,000,000 — 2× C standard weapon tier (4,500,000) -->
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4714" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4715" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4716" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4723" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4724" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4725" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4747" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4748" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4749" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4801" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4802" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4803" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4855" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4856" />
+	</item>
+	<item>
+		<ingredient count="9000000" id="57" />
+		<production count="1" id="4857" />
+	</item>
+
+	<!-- 12,400,000 — 2× C upper tier (6,200,000 Samurai / Demon Staff / Raid etc.) -->
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4717" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4718" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4719" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4750" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4751" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4752" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4753" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4754" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4755" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4780" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4781" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4782" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4804" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4805" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4806" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4828" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4829" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4830" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4858" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4859" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4860" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4900" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4901" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="4902" />
+	</item>
+	<item>
+		<ingredient count="12400000" id="57" />
+		<production count="1" id="2598" />
+	</item>
+
+</list>

@@ -1,0 +1,88 @@
+%defaultSize%
+<title>Emerge Manager - Services</title><body>
+<center>
+
+%header%
+
+<br>
+
+<br>
+
+<table width=250 cellpadding=2 cellspacing=0>
+	<tr>
+		<td align=center><font color="LEVEL">Warehouse</font></td>
+	</tr>
+</table>
+
+<table width=250 cellpadding=2 cellspacing=2>
+	<tr>
+		<td width=125 align=center><button value="Deposit (Private)" action="bypass -h npc_%objectId%_DepositP" width=126 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+		<td width=125 align=center><button value="Withdraw (Private)" action="bypass -h npc_%objectId%_WithdrawP" width=126 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+	</tr>
+		<tr>
+			<td width=125 align=center><button value="Deposit (Clan)" action="bypass -h npc_%objectId%_DepositC" width=126 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+			<td width=125 align=center><button value="Withdraw (Clan)" action="bypass -h npc_%objectId%_WithdrawC" width=126 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+		</tr>
+</table>
+<br>
+<table width=250 cellpadding=2 cellspacing=0>
+	<tr>
+		<td align=center><font color="LEVEL">Put and Remove dyes</font></td>
+	</tr>
+</table>
+
+<table width=250 cellpadding=2 cellspacing=2>
+	<tr>
+		<td width=125 align=center><button value="Draw symbol" action="bypass -h Quest SymbolMaker Draw" width=126 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+		<td width=125 align=center><button value="Delete" action="bypass -h Quest SymbolMaker Remove" width=126 height=24 back="L2UI_Emerge.Button_DF_red_Down" fore="L2UI_Emerge.Button_DF_red"></td>
+	</tr>
+</table>
+<br>
+<table width=250 cellpadding=2 cellspacing=0>
+	<tr>
+		<td align=center><font color="LEVEL">Augmentation</font></td>
+	</tr>
+</table>
+
+<table width=250 cellpadding=2 cellspacing=2>
+	<tr>
+		<td width=125 align=center><button value="Augment" action="bypass -h npc_%objectId%_Augment 1" width=126 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+		<td width=125 align=center><button value="Remove" action="bypass -h npc_%objectId%_Augment 2" width=126 height=24 back="L2UI_Emerge.Button_DF_red_Down" fore="L2UI_Emerge.Button_DF_red"></td>
+	</tr>
+</table>
+
+<br>
+<table width=250 cellpadding=2 cellspacing=0>
+	<tr>
+		<td align=center><font color="LEVEL">Subclass</font></td>
+	</tr>
+</table>
+
+<table width=250 cellpadding=2 cellspacing=2>
+	<tr>
+		<td align=center><button value="Add Subclass" action="bypass -h npc_%objectId%_managerSubclass add" width=185 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+	</tr>
+	<tr>
+		<td align=center><button value="Change Subclass" action="bypass -h npc_%objectId%_managerSubclass change" width=185 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+	</tr>
+	<tr>
+		<td align=center><button value="Expand Subclass Slots" action="bypass -h npc_%objectId%_managerSubclass modify" width=185 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+	</tr>
+</table>
+<br>
+<table width=250 cellpadding=2 cellspacing=0>
+	<!--
+<tr>
+		<td align=center><font color="LEVEL">Private Stores</font></td>
+	</tr>
+</table>
+
+<table width=250 cellpadding=2 cellspacing=2>
+	<tr>
+		<td align=center><button value="Advanced Find Store" action="bypass -h Quest Manager find_store" width=185 height=24 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df"></td>
+	</tr>
+-->
+</table>
+
+</center>
+</body></html>

@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!-- Premium Store -->
+
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+
+<!-- VIP Scroll -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="29505" count="1"/>
+</item>
+
+<!-- VIP Scroll 7 Days-->
+<item>
+    <ingredient id="6673" count="3"/>
+    <production id="29506" count="1"/>
+</item>
+
+<!-- Nobless Scroll -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="90727" count="1"/>
+</item>
+
+<!-- Subclass -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="90730" count="1"/>
+</item>
+
+<!-- Third Class Scroll -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="90728" count="1"/>
+</item>
+
+<!-- Change Sex -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="90729" count="1"/>
+</item>
+
+<!-- Divine Inspiration Modern Language-->
+<item>
+    <ingredient id="6673" count="1"/>
+    <production id="8618" count="1"/>
+</item>
+
+<!-- Divine Inspiration Original Language-->
+<item>
+    <ingredient id="6673" count="2"/>
+    <production id="8619" count="1"/>
+</item>
+
+<!-- Divine Inspiration Manuscript-->
+<item>
+    <ingredient id="6673" count="3"/>
+    <production id="8620" count="1"/>
+</item>
+
+<!-- Divine Inspiration Original Version-->
+<item>
+    <ingredient id="6673" count="4"/>
+    <production id="8621" count="1"/>
+</item>
+
+<!-- Malaria Item -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="90731" count="1"/>
+</item>
+
+<!-- Flu Item -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="90732" count="1"/>
+</item>
+
+<!-- Nephilim Lord Shield -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="5799" count="1"/>
+</item>
+
+<!-- Warlord Zombie Shield -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="6721" count="1"/>
+</item>
+
+<!-- Weapon Restoration Stone -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="22414" count="1"/>
+</item>
+
+<!-- Armor Restoration Stone -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="22694" count="1"/>
+</item>
+
+
+
+</list>

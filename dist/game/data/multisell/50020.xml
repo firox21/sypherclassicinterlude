@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- ========================================================= -->
+	<!-- Shadow D-grade weapons — cost: 1x Shadow Weapon Exchange Coupon (D-grade) id 8869 -->
+	<!-- ========================================================= -->
+
+	<!-- Two-handed Sword (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8821" />
+	</item>
+	<!-- Crimson Sword (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8822" />
+	</item>
+	<!-- Spiked Club (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8823" />
+	</item>
+	<!-- Staff of Magic (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8824" />
+	</item>
+	<!-- Kukuri (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8825" />
+	</item>
+	<!-- Dagger of Mana (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8826" />
+	</item>
+	<!-- Triple-edged Jamadhr (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8827" />
+	</item>
+	<!-- Gastraphetes (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8828" />
+	</item>
+	<!-- War Hammer (D-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8869" />
+		<production count="1" id="8829" />
+	</item>
+
+	<!-- ========================================================= -->
+	<!-- Shadow C-grade weapons — cost: 1x Shadow Weapon Exchange Coupon (C-grade) id 8870 -->
+	<!-- ========================================================= -->
+
+	<!-- Sword of Revolution (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8837" />
+	</item>
+	<!-- Knuckle Duster (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8838" />
+	</item>
+	<!-- Dwarven War Hammer (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8836" />
+	</item>
+	<!-- Elemental Bow (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8835" />
+	</item>
+	<!-- Soulfire Dirk (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8834" />
+	</item>
+	<!-- Stiletto (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8833" />
+	</item>
+	<!-- Cursed Staff (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8832" />
+	</item>
+	<!-- Katana (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8830" />
+	</item>
+	<!-- Bec de Corbin (C-grade shadow) -->
+	<item>
+		<ingredient count="1" id="8870" />
+		<production count="1" id="8831" />
+	</item>
+
+</list>

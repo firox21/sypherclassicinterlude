@@ -1,0 +1,8 @@
+package org.emrgcore.gameserver.enums;
+
+public enum SkillConditionAffectType
+{
+	BOTH,
+	CASTER,
+	TARGET
+}

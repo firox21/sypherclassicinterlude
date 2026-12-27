@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!-- Event Shop -->
+
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+
+  <!-- dualsword craft stamb -->
+  <item>
+    <ingredient id="6673" count="50"/>
+    <production id="5126" count="1"/>
+  </item>
+  
+  <!-- Top - Ls lv.80 -->
+  <item>
+    <ingredient id="6673" count="20"/>
+    <production id="9576" count="1"/>
+  </item>
+  
+  <!-- High - Ls lv.80 -->
+  <item>
+    <ingredient id="6673" count="15"/>
+    <production id="9575" count="1"/>
+  </item>
+
+  <!-- EWA -->
+  <item>
+    <ingredient id="6673" count="10"/>
+    <production id="729" count="1"/>
+  </item>
+  
+  <!-- EAA -->
+  <item>
+    <ingredient id="6673" count="5"/>
+    <production id="730" count="1"/>
+  </item>
+  
+  <!-- EWS -->
+  <item>
+    <ingredient id="6673" count="20"/>
+    <production id="959" count="1"/>
+  </item>
+  
+  <!-- EAS -->
+  <item>
+    <ingredient id="6673" count="15"/>
+    <production id="960" count="1"/>
+  </item>
+  
+  <!-- Blessed scroll of escape -->
+  <item>
+    <ingredient id="6673" count="1"/>
+    <production id="1538" count="1"/>
+  </item>
+  
+  <!-- Blessed scroll of ressurection -->
+  <item>
+    <ingredient id="6673" count="1"/>
+    <production id="3936" count="1"/>
+  </item>
+  
+    <!-- Secret book of giants -->
+  <item>
+    <ingredient id="6673" count="20"/>
+    <production id="6622" count="1"/>
+  </item>
+  
+  <!-- Red soul crystal 12 -->
+  <item>
+    <ingredient id="6673" count="150"/>
+    <production id="5580" count="1"/>
+  </item>
+  
+  <!-- Green soul crystal 12 -->
+  <item>
+    <ingredient id="6673" count="150"/>
+    <production id="5581" count="1"/>
+  </item>
+  
+  <!-- Blue soul crystal 12 -->
+  <item>
+    <ingredient id="6673" count="150"/>
+    <production id="5582" count="1"/>
+  </item>
+  
+  <!-- Red soul crystal 13 -->
+  <item>
+    <ingredient id="6673" count="250"/>
+    <production id="5908" count="1"/>
+  </item>
+  
+  <!-- Green soul crystal 13 -->
+  <item>
+    <ingredient id="6673" count="250"/>
+    <production id="5911" count="1"/>
+  </item>
+  
+  <!-- Blue soul crystal 13 -->
+  <item>
+    <ingredient id="6673" count="250"/>
+    <production id="5914" count="1"/>
+  </item>
+
+</list>

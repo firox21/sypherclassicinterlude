@@ -1,0 +1,133 @@
+package quests.Q00329_CuriosityOfADwarf;
+
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import org.emrgcore.Config;
+import org.emrgcore.gameserver.model.actor.Npc;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.holders.ItemHolder;
+import org.emrgcore.gameserver.model.quest.Quest;
+import org.emrgcore.gameserver.model.quest.QuestState;
+import org.emrgcore.gameserver.model.quest.State;
+import org.emrgcore.gameserver.util.Util;
+
+/**
+ * Curiosity Of A Dwarf (329)
+ */
+public class Q00329_CuriosityOfADwarf extends Quest
+{
+	// NPC
+	private static final int TRADER_ROLENTO = 30437;
+	// Items
+	private static final int GOLEM_HEARTSTONE = 1346;
+	private static final int BROKEN_HEARTSTONE = 1365;
+	// Misc
+	private static final int MIN_LEVEL = 33;
+	// Monsters
+	private static final Map<Integer, List<ItemHolder>> MONSTER_DROPS = new HashMap<>();
+	static
+	{
+		MONSTER_DROPS.put(20083, Arrays.asList(new ItemHolder(GOLEM_HEARTSTONE, 3), new ItemHolder(BROKEN_HEARTSTONE, 54))); // Granitic Golem
+		MONSTER_DROPS.put(20085, Arrays.asList(new ItemHolder(GOLEM_HEARTSTONE, 3), new ItemHolder(BROKEN_HEARTSTONE, 58))); // Puncher
+	}
+	
+	public Q00329_CuriosityOfADwarf()
+	{
+		super(329);
+		addStartNpc(TRADER_ROLENTO);
+		addTalkId(TRADER_ROLENTO);
+		addKillId(MONSTER_DROPS.keySet());
+		registerQuestItems(GOLEM_HEARTSTONE, BROKEN_HEARTSTONE);
+		addCondMaxLevel(38, getNoQuestMsg(null));
+	}
+	
+	@Override
+	public String onEvent(String event, Npc npc, Player player)
+	{
+		final QuestState qs = getQuestState(player, false);
+		String htmltext = null;
+		if (qs == null)
+		{
+			return htmltext;
+		}
+		
+		switch (event)
+		{
+			case "30437-03.htm":
+			{
+				if (qs.isCreated())
+				{
+					qs.startQuest();
+					htmltext = event;
+				}
+				break;
+			}
+			case "30437-06.html":
+			{
+				qs.exitQuest(true, true);
+				htmltext = event;
+				break;
+			}
+			case "30437-07.html":
+			{
+				htmltext = event;
+				break;
+			}
+		}
+		return htmltext;
+	}
+	
+	@Override
+	public String onKill(Npc npc, Player killer, boolean isSummon)
+	{
+		final QuestState qs = getQuestState(killer, false);
+		if ((qs != null) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, killer, true))
+		{
+			final int rnd = getRandom(100);
+			for (ItemHolder drop : MONSTER_DROPS.get(npc.getId()))
+			{
+				if (rnd < drop.getCount())
+				{
+					giveItemRandomly(killer, npc, drop.getId(), 1, 0, 1, true);
+					break;
+				}
+			}
+		}
+		return super.onKill(npc, killer, isSummon);
+	}
+	
+	@Override
+	public String onTalk(Npc npc, Player player)
+	{
+		final QuestState qs = getQuestState(player, true);
+		String htmltext = getNoQuestMsg(player);
+		switch (qs.getState())
+		{
+			case State.CREATED:
+			{
+				htmltext = player.getLevel() >= MIN_LEVEL ? "30437-02.htm" : "30437-01.htm";
+				break;
+			}
+			case State.STARTED:
+			{
+				if (hasAtLeastOneQuestItem(player, getRegisteredItemIds()))
+				{
+					final long broken = getQuestItemsCount(player, BROKEN_HEARTSTONE);
+					final long golem = getQuestItemsCount(player, GOLEM_HEARTSTONE);
+					giveAdena(player, ((broken * 5) + (golem * 40) + ((broken + golem) >= 700 ? 700 : 1000)), true);
+					takeItems(player, -1, getRegisteredItemIds());
+					htmltext = "30437-05.html";
+				}
+				else
+				{
+					htmltext = "30437-04.html";
+				}
+				break;
+			}
+		}
+		return htmltext;
+	}
+}

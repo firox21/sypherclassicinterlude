@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/MammonGiranSpawns.xsd">
+	<spawn npcId="31113">
+		<loc x="83695" y="148183" z="-3400" heading="32767" />
+	</spawn>
+	<spawn npcId="31126">
+		<loc x="83688" y="149055" z="-3400" heading="32767" />
+	</spawn>
+</list>

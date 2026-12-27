@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- B-GRADE JEWELRY — 2× C Blessed ring/earring/necklace (50009); mid/top tiers scaled -->
+
+	<!-- 2× Blessed C entry tier -->
+	<item>
+		<ingredient count="564000" id="57" />
+		<production count="1" id="887" />
+	</item>
+	<item>
+		<ingredient count="564000" id="57" />
+		<production count="1" id="900" />
+	</item>
+	<item>
+		<ingredient count="564000" id="57" />
+		<production count="1" id="904" />
+	</item>
+	<item>
+		<ingredient count="564000" id="57" />
+		<production count="1" id="905" />
+	</item>
+	<item>
+		<ingredient count="858000" id="57" />
+		<production count="1" id="856" />
+	</item>
+	<item>
+		<ingredient count="858000" id="57" />
+		<production count="1" id="859" />
+	</item>
+	<item>
+		<ingredient count="858000" id="57" />
+		<production count="1" id="863" />
+	</item>
+	<item>
+		<ingredient count="858000" id="57" />
+		<production count="1" id="869" />
+	</item>
+	<item>
+		<ingredient count="1172000" id="57" />
+		<production count="1" id="918" />
+	</item>
+	<item>
+		<ingredient count="1172000" id="57" />
+		<production count="1" id="921" />
+	</item>
+	<item>
+		<ingredient count="1172000" id="57" />
+		<production count="1" id="925" />
+	</item>
+	<item>
+		<ingredient count="1172000" id="57" />
+		<production count="1" id="927" />
+	</item>
+	<item>
+		<ingredient count="1172000" id="57" />
+		<production count="1" id="931" />
+	</item>
+	<item>
+		<ingredient count="1172000" id="57" />
+		<production count="1" id="935" />
+	</item>
+	<item>
+		<ingredient count="1172000" id="57" />
+		<production count="1" id="936" />
+	</item>
+
+	<!-- Mid B — 2× single Blessed + margin -->
+	<item>
+		<ingredient count="600000" id="57" />
+		<production count="1" id="901" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<production count="1" id="891" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<production count="1" id="892" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<production count="1" id="894" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<production count="1" id="896" />
+	</item>
+	<item>
+		<ingredient count="1800000" id="57" />
+		<production count="1" id="860" />
+	</item>
+	<item>
+		<ingredient count="1800000" id="57" />
+		<production count="1" id="861" />
+	</item>
+	<item>
+		<ingredient count="1800000" id="57" />
+		<production count="1" id="864" />
+	</item>
+	<item>
+		<ingredient count="1800000" id="57" />
+		<production count="1" id="870" />
+	</item>
+	<item>
+		<ingredient count="1800000" id="57" />
+		<production count="1" id="867" />
+	</item>
+	<item>
+		<ingredient count="2400000" id="57" />
+		<production count="1" id="922" />
+	</item>
+	<item>
+		<ingredient count="2400000" id="57" />
+		<production count="1" id="923" />
+	</item>
+	<item>
+		<ingredient count="2400000" id="57" />
+		<production count="1" id="926" />
+	</item>
+	<item>
+		<ingredient count="2400000" id="57" />
+		<production count="1" id="929" />
+	</item>
+	<item>
+		<ingredient count="2400000" id="57" />
+		<production count="1" id="932" />
+	</item>
+
+	<!-- Top B Black Ore style — 2× + headroom -->
+	<item>
+		<ingredient count="1300000" id="57" />
+		<production count="1" id="895" />
+	</item>
+	<item>
+		<ingredient count="1300000" id="57" />
+		<production count="1" id="897" />
+	</item>
+	<item>
+		<ingredient count="1300000" id="57" />
+		<production count="1" id="898" />
+	</item>
+
+</list>

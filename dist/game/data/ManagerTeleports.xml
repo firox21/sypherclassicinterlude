@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/ManagerTeleports.xsd">
+	<!-- Giran Areas -->
+	<teleport id="1" name="Giran" x="82698" y="148638" z="-3473" priceId="57" price="0" />
+	<teleport id="2" name="Giran Harbor" x="47938" y="186864" z="-3420" priceId="57" price="0" />
+	<teleport id="3" name="Hardin's Academy" x="105918" y="109759" z="-3170" priceId="57" price="0" />
+	<teleport id="4" name="Devil's Isle" x="43408" y="206881" z="-3752" priceId="57" price="0" />
+	<teleport id="5" name="Breka's Stronghold" x="85546" y="131328" z="-3672" priceId="57" price="0" />
+	<teleport id="6" name="Death Pass" x="70040" y="126760" z="-3808" priceId="57" price="0" />
+	<teleport id="7" name="Dragon Valley" x="122808" y="110888" z="-3728" priceId="57" price="0" />
+	<teleport id="8" name="Dragon Valley Cave" x="131557" y="114509" z="-3712" priceId="57" price="0" />
+
+	<!-- Aden Areas -->
+	<teleport id="9" name="Aden" x="146331" y="25762" z="-2018" priceId="57" price="0" />
+	<teleport id="10" name="Anghel Waterfall" x="166182" y="91560" z="-3168" priceId="57" price="0" />
+	<teleport id="11" name="The Blazing Swamp" x="155310" y="-16339" z="-3320" priceId="57" price="0" />
+	<teleport id="12" name="Ancient Battleground" x="106517" y="-2871" z="-3454" priceId="57" price="0" />
+	<teleport id="13" name="Cemetery" x="167047" y="20304" z="-3328" priceId="57" price="0" />
+	<teleport id="14" name="The Forbidden Gateway" x="188611" y="20588" z="-3696" priceId="57" price="0" />
+	<teleport id="15" name="The Forest Of Mirrors" x="142065" y="81300" z="-3000" priceId="57" price="0" />
+	<teleport id="16" name="The Giants Cave" x="181737" y="46469" z="-4276" priceId="57" price="0" />
+	<teleport id="17" name="Tower Of Insolence" x="114689" y="11028" z="-5120" priceId="57" price="0" />
+
+	<!-- Dion Areas -->
+	<teleport id="18" name="Dion" x="18744" y="145383" z="-3128" priceId="57" price="0" />
+	<teleport id="19" name="Cruma Marshlands" x="5106" y="126916" z="-3664" priceId="57" price="0" />
+	<teleport id="20" name="Fortress of Resistance" x="47361" y="111263" z="-2112" priceId="57" price="0" />
+	<teleport id="21" name="Tanor Canyon" x="58316" y="163851" z="-2816" priceId="57" price="0" />
+	<teleport id="22" name="Dion Hills" x="29928" y="151415" z="2392" priceId="57" price="0" />
+	<teleport id="23" name="Execution Grounds" x="45010" y="148000" z="-3694" priceId="57" price="0" />
+	<teleport id="24" name="Bee Hive" x="32787" y="185012" z="-3400" priceId="57" price="0" />
+	<teleport id="25" name="Cruma Tower Entrance" x="17192" y="114178" z="-3439" priceId="57" price="0" />
+
+	<!-- Dwarven Village Areas -->
+	<teleport id="26" name="Dwarven Village" x="115518" y="-178510" z="-936" priceId="57" price="0" />
+	<teleport id="27" name="Mithril Mines" x="171946" y="-173352" z="3440" priceId="57" price="0" />
+	<teleport id="28" name="Abandoned Coal Mines" x="139714" y="-177456" z="-1536" priceId="57" price="0" />
+	<teleport id="29" name="Eastern Mining Zone" x="175836" y="-205837" z="-3384" priceId="57" price="0" />
+	<teleport id="30" name="Western Mining Zone" x="128527" y="-204036" z="-3408" priceId="57" price="0" />
+
+	<!-- Elven Areas -->
+	<teleport id="31" name="Elven Village" x="45452" y="48511" z="-3056" priceId="57" price="0" />
+	<teleport id="32" name="Elven Forest" x="21362" y="51122" z="-3688" priceId="57" price="0" />
+	<teleport id="33" name="Elven Fortress" x="29294" y="74968" z="-3776" priceId="57" price="0" />
+	<teleport id="34" name="Neutral Zone" x="-10612" y="75881" z="-3592" priceId="57" price="0" />
+
+	<!-- Floran Areas -->
+	<teleport id="35" name="Floran" x="17166" y="170151" z="-3504" priceId="57" price="0" />
+
+	<!-- Gludin Areas -->
+	<teleport id="36" name="Gludin" x="-83087" y="150810" z="-3120" priceId="57" price="0" />
+	<teleport id="37" name="Gludin Harbor" x="-91101" y="150344" z="-3624" priceId="57" price="0" />
+	<teleport id="38" name="Fellmere Lake" x="-58197" y="128003" z="-2989" priceId="57" price="0" />
+	<teleport id="39" name="Abandoned Camp" x="-49853" y="147089" z="-2784" priceId="57" price="0" />
+	<teleport id="40" name="Orc Barracks" x="-89763" y="105359" z="-3576" priceId="57" price="0" />
+	<teleport id="41" name="Forgotten Temple" x="-53001" y="191425" z="-3568" priceId="57" price="0" />
+
+	<!-- Gludio Areas -->
+	<teleport id="42" name="Gludio" x="-14200" y="123509" z="-3120" priceId="57" price="0" />
+	<teleport id="43" name="Ruins of Agony" x="-42628" y="119766" z="-3528" priceId="57" price="0" />
+	<teleport id="44" name="Ruins of Despair" x="-19120" y="136816" z="-3762" priceId="57" price="0" />
+	<teleport id="45" name="Windawood Manor" x="-28327" y="155125" z="-3496" priceId="57" price="0" />
+	<teleport id="46" name="The Ant Nest" x="-9959" y="176184" z="-4160" priceId="57" price="0" />
+
+	<!-- Goddard Areas -->
+	<teleport id="47" name="Goddard" x="147704" y="-56504" z="-2784" priceId="57" price="0" />
+	<teleport id="48" name="Varka Silenos Strong." x="125749" y="-40878" z="-3744" priceId="57" price="0" />
+	<teleport id="49" name="Ketra Orc Outpost" x="146988" y="-67144" z="-3648" priceId="57" price="0" />
+	<teleport id="50" name="Hot Springs" x="144872" y="-113448" z="-2576" priceId="57" price="0" />
+	<teleport id="51" name="Wall of Argos" x="165084" y="-47855" z="-3568" priceId="57" price="0" />
+	<teleport id="52" name="Monastery of Silence" x="106418" y="-87813" z="-2928" priceId="57" price="0" />
+
+	<!-- Heine Areas -->
+	<teleport id="53" name="Heine" x="111400" y="218968" z="-3536" priceId="57" price="0" />
+	<teleport id="54" name="Field of Silence" x="91088" y="182384" z="-3192" priceId="57" price="0" />
+	<teleport id="55" name="Field of Whispers" x="74592" y="207656" z="-3032" priceId="57" price="0" />
+	<teleport id="56" name="Alligator Island" x="115583" y="192261" z="-3488" priceId="57" price="0" />
+	<teleport id="57" name="Garden of Eva" x="84413" y="234334" z="-3656" priceId="57" price="0" />
+
+	<!-- Hunter Areas -->
+	<teleport id="58" name="Hunter" x="116623" y="76224" z="-2736" priceId="57" price="0" />
+	<teleport id="59" name="Hardins Private Academy" x="105853" y="109769" z="-3200" priceId="57" price="0" />
+	<teleport id="60" name="South Enchanted Valley" x="124957" y="62019" z="-3952" priceId="57" price="0" />
+	<teleport id="61" name="North Enchanted Valley" x="114681" y="48255" z="-4576" priceId="57" price="0" />
+	<teleport id="62" name="Forest of Mirrors" x="142065" y="81300" z="-3000" priceId="57" price="0" />
+
+	<!-- Orc Village Areas -->
+	<teleport id="63" name="Orc Village" x="-44152" y="-113624" z="-240" priceId="57" price="0" />
+	<teleport id="64" name="Immortal Plateau South" x="-16464" y="-88444" z="-2775" priceId="57" price="0" />
+	<teleport id="65" name="Immortal Plateau North" x="-9284" y="-134199" z="-2190" priceId="57" price="0" />
+	<teleport id="66" name="Cave of Trials" x="9340" y="-112509" z="-2536" priceId="57" price="0" />
+	<teleport id="67" name="Frozen Waterfall" x="8652" y="-139941" z="-1144" priceId="57" price="0" />
+
+	<!-- Oren Areas -->
+	<teleport id="68" name="Oren" x="82318" y="55146" z="-1520" priceId="57" price="0" />
+	<teleport id="69" name="Ivory Tower" x="85391" y="16228" z="-3640" priceId="57" price="0" />
+	<teleport id="70" name="Outlaw Forest" x="91539" y="-12204" z="-2440" priceId="57" price="0" />
+	<teleport id="71" name="Sea Of Spores" x="64328" y="26803" z="-3768" priceId="57" price="0" />
+	<teleport id="72" name="Plains of Lizardmen" x="87252" y="85514" z="-3103" priceId="57" price="0" />
+	<teleport id="73" name="Skyshadow Meadow" x="84517" y="62538" z="-3480" priceId="57" price="0" />
+
+	<!-- Rune Areas -->
+	<teleport id="74" name="Rune" x="43819" y="-47982" z="-800" priceId="57" price="0" />
+	<teleport id="75" name="Beast Farm" x="43129" y="-87973" z="-2886" priceId="57" price="0" />
+	<teleport id="76" name="Forest of the Dead" x="52107" y="-54328" z="-3158" priceId="57" price="0" />
+	<teleport id="77" name="Valley of Saints" x="65797" y="-71510" z="-3744" priceId="57" price="0" />
+	<teleport id="78" name="Swamp of Screams" x="69340" y="-50203" z="-3314" priceId="57" price="0" />
+	<teleport id="79" name="Monastery of Silence" x="106418" y="-87813" z="-2928" priceId="57" price="0" />
+	<teleport id="80" name="Primeval Isle" x="10468" y="-24569" z="-3650" priceId="57" price="0" />
+	<teleport id="81" name="Pagan's Temple" x="36603" y="-51202" z="712" priceId="57" price="0" />
+
+	<!-- Schuttgart Areas -->
+	<teleport id="82" name="Schuttgart" x="87320" y="-142008" z="-1344" priceId="57" price="0" />
+	<teleport id="83" name="Den of Evil" x="68693" y="-110438" z="-1946" priceId="57" price="0" />
+	<teleport id="84" name="Frozen Labyrinth" x="113903" y="-108752" z="-884" priceId="57" price="0" />
+	<teleport id="85" name="Crypts of Disgrace" x="47692" y="-115745" z="-3744" priceId="57" price="0" />
+	<teleport id="86" name="Plunderous Plains" x="111965" y="-154172" z="-1528" priceId="57" price="0" />
+	<teleport id="87" name="Pavel Ruins" x="92285" y="-123434" z="-4263" priceId="57" price="0" />
+
+	<!-- Talking Island Areas -->
+	<teleport id="88" name="Talking Island Village" x="-83800" y="243544" z="-3728" priceId="57" price="0" />
+	<teleport id="89" name="Elven Ruins" x="-112367" y="234703" z="-3688" priceId="57" price="0" />
+	<teleport id="90" name="Singing Waterfall" x="-111661" y="244328" z="-3456" priceId="57" price="0" />
+	<teleport id="91" name="Western Territory" x="-106718" y="214675" z="-3424" priceId="57" price="0" />
+	<teleport id="92" name="Obelisk Of Victory" x="-99576" y="237544" z="-3568" priceId="57" price="0" />
+	
+	<!-- Epic Boss Areas -->
+	<teleport id="93" name="Queen Ant" x="-10007" y="176102" z="-4160" priceId="57" price="0" />
+	<teleport id="94" name="Core" x="17703" y="119469" z="-9064" priceId="57" price="0" />
+	<teleport id="95" name="Orfen" x="61795" y="24823" z="-3808" priceId="57" price="0" />
+	<teleport id="96" name="Zaken" x="58095" y="209928" z="-2464" priceId="57" price="0" />
+	<teleport id="97" name="Baium" x="113028" y="15895" z="7992" priceId="57" price="0" />
+	<teleport id="98" name="Antharas" x="150352" y="117308" z="-3696" priceId="57" price="0" />
+	<teleport id="99" name="Valakas" x="184591" y="-117192" z="-3336" priceId="57" price="0" />
+	<teleport id="100" name="Frintezza" x="187060" y="-75539" z="-2832" priceId="57" price="0" />
+	
+	<!-- Catacombs & Necropolises -->
+	<teleport id="101" name="Heretic Catacomb" x="42599" y="143969" z="-5376" priceId="57" price="0" />
+	<teleport id="102" name="Catacomb of the Branded" x="45610" y="170374" z="-4976" priceId="57" price="0" />
+	<teleport id="103" name="Catacomb of the Apostate" x="77253" y="78365" z="-5120" priceId="57" price="0" />
+	<teleport id="104" name="Catacomb of the Witch" x="139943" y="79732" z="-5424" priceId="57" price="0" />
+	<teleport id="105" name="Catacomb of Dark Omens" x="-20095" y="13546" z="-4896" priceId="57" price="0" />
+	<teleport id="106" name="Catacomb of the Forbidden Path" x="113250" y="84556" z="-6536" priceId="57" price="0" />
+	<teleport id="107" name="Necropolis of Sacrifice" x="-41573" y="208913" z="-5080" priceId="57" price="0" />
+	<teleport id="108" name="Pilgrim's Necropolis" x="45273" y="124621" z="-5408" priceId="57" price="0" />
+	<teleport id="109" name="Necropolis of Worship" x="110678" y="174005" z="-5432" priceId="57" price="0" />
+	<teleport id="110" name="Patriot's Necropolis" x="-22265" y="77402" z="-5168" priceId="57" price="0" />
+	<teleport id="111" name="Necropolis of Devotion" x="-52773" y="79181" z="-4736" priceId="57" price="0" />
+	<teleport id="112" name="Necropolis of Martyrdom" x="117698" y="132848" z="-4824" priceId="57" price="0" />
+	<teleport id="113" name="Saint's Necropolis" x="82535" y="209289" z="-5440" priceId="57" price="0" />
+	<teleport id="114" name="Disciples Necropolis" x="171784" y="-17538" z="-4896" priceId="57" price="0" />
+
+	<!-- Dark Elven Areas (Jasmine teleporter / village spawns) -->
+	<teleport id="115" name="Dark Elven Village" x="10643" y="17034" z="-4592" priceId="57" price="0" />
+	<teleport id="116" name="Dark Forest" x="-22224" y="14168" z="-3232" priceId="57" price="0" />
+	<teleport id="117" name="Swampland" x="-21966" y="40544" z="-3192" priceId="57" price="0" />
+	<teleport id="118" name="Spider Nest" x="-61095" y="75104" z="-3352" priceId="57" price="0" />
+	<teleport id="119" name="Neutral Zone" x="-10612" y="75881" z="-3592" priceId="57" price="0" />
+</list>

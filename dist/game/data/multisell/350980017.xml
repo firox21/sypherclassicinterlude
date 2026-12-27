@@ -1,0 +1,247 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!-- Skin Store -->
+
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+
+<!-- Antharas -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="26359" count="1"/>
+</item>
+
+<!-- Valakas -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="26360" count="1"/>
+</item>
+
+<!-- Lindvior -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="26361" count="1"/>
+</item>  
+
+<!-- Automatic Haloween Weapon-->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="26253" count="1"/>
+</item>  
+
+<!-- Automatic Emerald Weapon -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23530" count="1"/>
+</item> 
+
+<!-- Automatic Japanese Weapon -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23531" count="1"/>
+</item> 
+
+<!-- Weapon Appearance Stone -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23352" count="1"/>
+</item>
+
+<!-- Armor Appearance Stone -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23361" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37067" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37068" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37069" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37070" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37071" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37072" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37073" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37074" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37075" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37077" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37078" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37079" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37080" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37081" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37082" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37083" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37085" count="1"/>
+</item>
+
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="37086" count="1"/>
+</item>
+
+<!-- Samurai -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23880" count="1"/>
+</item>
+
+<!-- Anakim -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23882" count="1"/>
+</item>
+
+<!-- Santa -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23487" count="1"/>
+</item>
+
+<!-- Halloween -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="26273" count="1"/>
+</item>
+
+<!-- Ninja -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="46271" count="1"/>
+</item>
+
+<!-- Valkyrie -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="48028" count="1"/>
+</item>
+
+<!-- Chevalier -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="48025" count="1"/>
+</item> 
+
+<!-- Alluring -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23234" count="1"/>
+</item>  
+
+<!-- Seductive -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23235" count="1"/>
+</item>   
+
+<!-- Maid -->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="23513" count="1"/>
+</item>  
+
+<!-- Dark Assasin-->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="24134" count="1"/>
+</item>  
+
+<!-- Baseball-->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="26332" count="1"/>
+</item>  
+
+<!-- School A-->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="26334" count="1"/>
+</item>  
+
+<!-- School B-->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="26336" count="1"/>
+</item>  
+
+<!-- Red Nobless-->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="47363" count="1"/>
+</item>  
+
+<!-- Dark Assasin-->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="24134" count="1"/>
+</item> 
+
+<!-- White Assasin-->
+<item>
+    <ingredient id="6673" count="10"/>
+    <production id="46605" count="1"/>
+</item> 
+
+</list>

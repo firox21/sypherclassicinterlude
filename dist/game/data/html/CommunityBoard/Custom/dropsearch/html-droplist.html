@@ -1,0 +1,23 @@
+<html>
+  <title>Droplist: %npcname%</title>
+  <table width=292 height=358 background="L2UI_CT1.Windows.Windows_DF_TooltipBG">
+    <tr>
+      <td align=center>		
+        <table width=200 cellspacing="0" cellpadding="0" background=l2ui_ct1.Windows_DF_Message_Bg>
+          <tr>
+            <td width=200 align=center><button value="Drop" action="bypass -h _bbssearchtool;showdroplist;%npcid%" width=144 height=25 back="L2UI_CT1.Tab_DF_Tab_Artifact_Selected" fore="L2UI_CT1.Tab_DF_Tab_Button_Unselected"></td>
+            <td width=200 align=center><button value="Spoil" action="bypass -h _bbssearchtool;showspoillist;%npcid%" width=144 height=25 back="L2UI_CT1.Tab_DF_Tab_Artifact_Selected" fore="L2UI_CT1.Tab_DF_Tab_Button_Unselected"></td>
+          </tr>
+        </table>
+        <table width=250 height=285 cellpadding=0 cellspacing=0 >
+          <tr>
+            <td>%droplist%</td>
+          </tr>
+        </table>
+        <table width=280>
+          <tr>%pages%</tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</html>

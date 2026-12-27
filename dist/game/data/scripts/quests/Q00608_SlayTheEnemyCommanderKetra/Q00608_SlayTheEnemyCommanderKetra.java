@@ -1,0 +1,114 @@
+package quests.Q00608_SlayTheEnemyCommanderKetra;
+
+import org.emrgcore.Config;
+import org.emrgcore.gameserver.model.actor.Npc;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.quest.Quest;
+import org.emrgcore.gameserver.model.quest.QuestState;
+import org.emrgcore.gameserver.model.quest.State;
+import org.emrgcore.gameserver.util.Util;
+
+/**
+ * Slay the Enemy Commander! (Ketra) (608)
+ */
+public class Q00608_SlayTheEnemyCommanderKetra extends Quest
+{
+	// NPC
+	private static final int KADUN = 31370;
+	// Monster
+	private static final int MOS = 25312;
+	// Items
+	private static final int MOS_HEAD = 7236;
+	private static final int WISDOM_TOTEM = 7220;
+	private static final int KETRA_ALLIANCE_FOUR = 7214;
+	// Misc
+	private static final int MIN_LEVEL = 75;
+	
+	public Q00608_SlayTheEnemyCommanderKetra()
+	{
+		super(608);
+		addStartNpc(KADUN);
+		addTalkId(KADUN);
+		addKillId(MOS);
+		registerQuestItems(MOS_HEAD);
+	}
+	
+	@Override
+	public void actionForEachPlayer(Player player, Npc npc, boolean isSummon)
+	{
+		final QuestState qs = getQuestState(player, false);
+		if ((qs != null) && qs.isCond(1) && Util.checkIfInRange(Config.ALT_PARTY_RANGE, npc, player, false))
+		{
+			giveItems(player, MOS_HEAD, 1);
+			qs.setCond(2, true);
+		}
+	}
+	
+	@Override
+	public String onEvent(String event, Npc npc, Player player)
+	{
+		final QuestState qs = getQuestState(player, false);
+		if (qs == null)
+		{
+			return null;
+		}
+		
+		String htmltext = event;
+		switch (event)
+		{
+			case "31370-04.htm":
+			{
+				qs.startQuest();
+				break;
+			}
+			case "31370-07.html":
+			{
+				if (hasQuestItems(player, MOS_HEAD) && qs.isCond(2))
+				{
+					giveItems(player, WISDOM_TOTEM, 1);
+					addExpAndSp(player, 10000, 0);
+					qs.exitQuest(true, true);
+				}
+				else
+				{
+					htmltext = getNoQuestMsg(player);
+				}
+				break;
+			}
+			default:
+			{
+				htmltext = null;
+				break;
+			}
+		}
+		return htmltext;
+	}
+	
+	@Override
+	public String onKill(Npc npc, Player killer, boolean isSummon)
+	{
+		executeForEachPlayer(killer, npc, isSummon, true, false);
+		return super.onKill(npc, killer, isSummon);
+	}
+	
+	@Override
+	public String onTalk(Npc npc, Player player)
+	{
+		final QuestState qs = getQuestState(player, true);
+		String htmltext = getNoQuestMsg(player);
+		switch (qs.getState())
+		{
+			case State.CREATED:
+			{
+				htmltext = (player.getLevel() >= MIN_LEVEL) ? (hasQuestItems(player, KETRA_ALLIANCE_FOUR)) ? "31370-01.htm" : "31370-02.htm" : "31370-03.htm";
+				break;
+			}
+			case State.STARTED:
+			{
+				htmltext = (qs.isCond(2) && hasQuestItems(player, MOS_HEAD)) ? "31370-05.html" : "31370-06.html";
+				break;
+			}
+		}
+		return htmltext;
+	}
+}

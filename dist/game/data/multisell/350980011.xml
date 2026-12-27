@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!-- Mounts -->
+
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+
+  <!-- Strider of wind -->
+  <item>
+    <ingredient id="6673" count="10"/>
+    <production id="4422" count="1"/>
+  </item>
+  
+   <!-- Guardian Strider -->
+  <item>
+    <ingredient id="6673" count="10"/>
+    <production id="14819" count="1"/>
+  </item> 
+
+  <!-- Gold Maned Lion -->
+  <item>
+    <ingredient id="6673" count="10"/>
+    <production id="20502" count="1"/>
+  </item>
+    
+  <!-- Black Bear -->
+  <item>
+    <ingredient id="6673" count="10"/>
+    <production id="22364" count="1"/>
+  </item>
+  
+  <!-- Tame Princess Ant -->
+  <item>
+    <ingredient id="6673" count="20"/>
+    <production id="22356" count="1"/>
+  </item>  
+
+</list>

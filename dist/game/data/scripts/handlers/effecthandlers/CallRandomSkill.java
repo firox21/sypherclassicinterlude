@@ -1,0 +1,42 @@
+package handlers.effecthandlers;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.emrgcore.commons.util.Rnd;
+import org.emrgcore.gameserver.model.StatSet;
+import org.emrgcore.gameserver.model.actor.Creature;
+import org.emrgcore.gameserver.model.effects.AbstractEffect;
+import org.emrgcore.gameserver.model.holders.SkillHolder;
+import org.emrgcore.gameserver.model.item.instance.Item;
+import org.emrgcore.gameserver.model.skill.Skill;
+import org.emrgcore.gameserver.model.skill.SkillCaster;
+
+public class CallRandomSkill extends AbstractEffect
+{
+	private final List<SkillHolder> _skills = new ArrayList<>();
+	
+	public CallRandomSkill(StatSet params)
+	{
+		final String skills = params.getString("skills", null);
+		if (skills != null)
+		{
+			for (String skill : skills.split(";"))
+			{
+				_skills.add(new SkillHolder(Integer.parseInt(skill.split(",")[0]), Integer.parseInt(skill.split(",")[1])));
+			}
+		}
+	}
+	
+	@Override
+	public boolean isInstant()
+	{
+		return true;
+	}
+	
+	@Override
+	public void instant(Creature effector, Creature effected, Skill skill, Item item)
+	{
+		SkillCaster.triggerCast(effector, effected, _skills.get(Rnd.get(_skills.size())).getSkill());
+	}
+}

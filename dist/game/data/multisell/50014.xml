@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- ========================================================= -->
+	<!-- C-GRADE JEWELERY -->
+	<!-- ========================================================= -->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="1" id="4665" />
+		<!--Red Pipette Knife -->
+		<production count="1" id="4673" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="11520000" id="57" />
+		<!-- Alliance Manifesto -->
+		<production count="1" id="3874" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="58600000" id="57" />
+		<!-- Seal of Aspiration -->
+		<production count="1" id="3870" />
+	</item>
+</list>

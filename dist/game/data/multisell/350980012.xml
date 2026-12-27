@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!-- Accessories -->
+
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+
+<!-- Santa's Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="7836" count="1"/>
+</item>
+
+<!-- Santa's Antlers -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="8936" count="1"/>
+</item>
+
+<!-- Kat the cat hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20031" count="1"/>
+</item>
+
+<!-- Feline Queen hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20499" count="1"/>
+</item>
+
+<!-- Brown Bear Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="21433" count="1"/>
+</item>
+
+<!-- Skull hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20032" count="1"/>
+</item>
+
+<!-- Feline King Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20500" count="1"/>
+</item>
+
+<!-- Kai the Cat Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20501" count="1"/>
+</item>
+
+<!-- First Mate Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="8919" count="1"/>
+</item>
+
+<!-- Straw Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="10248" count="1"/>
+</item>
+
+<!-- Uniform Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20020" count="1"/>
+</item>
+
+<!-- Assassin's Bamboo Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20021" count="1"/>
+</item>
+
+<!-- Napoleon Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20322" count="1"/>
+</item>
+
+<!-- Laborer Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20401" count="1"/>
+</item>
+
+<!-- Watermelon Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20634" count="1"/>
+</item>
+
+<!-- Valkyrie Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20666" count="1"/>
+</item>
+
+<!-- Tiger Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20668" count="1"/>
+</item>
+
+<!-- Baby Panda Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20672" count="1"/>
+</item>
+
+<!-- Bamboo Panda Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20674" count="1"/>
+</item>
+
+<!-- Sexy Panda Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20676" count="1"/>
+</item>
+
+<!-- Gatekeeper Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20678" count="1"/>
+</item>
+
+<!-- Rocket Gun Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20789" count="1"/>
+</item>
+
+<!-- Flavorful Cheese Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="20792" count="1"/>
+</item>
+
+<!-- Top Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="23482" count="1"/>
+</item>
+
+<!-- Halloween Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="13489" count="1"/>
+</item>
+
+<!-- Refined Pirate Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="13496" count="1"/>
+</item>
+
+<!-- Refined Chiken Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="13497" count="1"/>
+</item>
+
+<!-- Refined Wizard Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="13498" count="1"/>
+</item>
+
+<!-- Zorro Hat -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="45464" count="1"/>
+</item>
+
+  
+
+</list>

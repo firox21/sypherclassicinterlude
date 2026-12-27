@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- C-GRADE WEAPONS -->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Homunkulus's Sword - Acumen -->
+		<production count="1" id="6313"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Homunkulus's Sword - Conversion -->
+		<production count="1" id="6314"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Homunkulus's Sword - Magic Paralyze -->
+		<production count="1" id="6315"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Sword of Delusion - Focus -->
+		<production count="1" id="4699"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Sword of Delusion - Health -->
+		<production count="1" id="4700"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Sword of Delusion - Rsk. Haste -->
+		<production count="1" id="4701"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6200000" id="57"/>
+		<!-- Samurai Longsword - Focus -->
+		<production count="1" id="4708"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6200000" id="57"/>
+		<!-- Samurai Longsword - Critical Damage -->
+		<production count="1" id="4709"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6200000" id="57"/>
+		<!-- Samurai Longsword - Haste -->
+		<production count="1" id="4710"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Pa'agrian Sword - Focus -->
+		<production count="1" id="8102"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Pa'agrian Sword - Health -->
+		<production count="1" id="8103"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4500000" id="57"/>
+		<!-- Pa'agrian Sword - Critical Drain -->
+		<production count="1" id="8104"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6250000" id="57"/>
+		<!-- Berserker Blade - Focus -->
+		<production count="1" id="6347"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6250000" id="57"/>
+		<!-- Berserker Blade - Critical Damage -->
+		<production count="1" id="6348"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6250000" id="57"/>
+		<!-- Berserker Blade - Haste -->
+		<production count="1" id="6349"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="2310000" id="57"/>
+		<!-- Cursed Dagger - Rsk. Haste -->
+		<production count="1" id="4761"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="2310000" id="57"/>
+		<!-- Cursed Dagger - Critical Poison -->
+		<production count="1" id="4760"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="2310000" id="57"/>
+		<!-- Cursed Dagger - Critical Bleed -->
+		<production count="1" id="4759"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6300000" id="57"/>
+		<!-- Crystal Dagger - Critical Damage -->
+		<production count="1" id="6358"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6300000" id="57"/>
+		<!-- Crystal Dagger - Critical Poison -->
+		<production count="1" id="4775"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6300000" id="57"/>
+		<!-- Crystal Dagger - Critical Bleed -->
+		<production count="1" id="4774"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57"/>
+		<!-- Akat Long Bow - Guidance -->
+		<production count="1" id="4819"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57"/>
+		<!-- Akat Long Bow - Evasion -->
+		<production count="1" id="4820"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57"/>
+		<!-- Akat Long Bow - Miser -->
+		<production count="1" id="4821"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4400000" id="57"/>
+		<!-- War Axe - Haste -->
+		<production count="1" id="4743"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4400000" id="57"/>
+		<!-- War Axe - Health -->
+		<production count="1" id="4742"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4400000" id="57"/>
+		<!-- War Axe - Anger -->
+		<production count="1" id="4741"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6150000" id="57"/>
+		<!-- Yaksa Mace - Rsk. Focus -->
+		<production count="1" id="4746"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6150000" id="57"/>
+		<!-- Yaksa Mace - Health -->
+		<production count="1" id="4745"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6150000" id="57"/>
+		<!-- Yaksa Mace - Anger -->
+		<production count="1" id="4744"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6300000" id="57"/>
+		<!-- Dwarven Hammer - Critical Bleed -->
+		<production count="1" id="8122"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6300000" id="57"/>
+		<!-- Dwarven Hammer - Anger -->
+		<production count="1" id="8121"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6300000" id="57"/>
+		<!-- Dwarven Hammer - Health -->
+		<production count="1" id="8120"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6200000" id="57"/>
+		<!-- Demon's Staff - Magic Chaos -->
+		<production count="1" id="4896"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6200000" id="57"/>
+		<!-- Demon's Staff - Magic Weakness -->
+		<production count="1" id="4895"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6200000" id="57"/>
+		<!-- Demon's Staff - Magic Poison -->
+		<production count="1" id="4894"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4350000" id="57"/>
+		<!-- Fisted Blade - Rsk. Haste -->
+		<production count="1" id="4793"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4350000" id="57"/>
+		<!-- Fisted Blade - Haste -->
+		<production count="1" id="4794"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4350000" id="57"/>
+		<!-- Fisted Blade - Rsk. Evasion -->
+		<production count="1" id="4792"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6230000" id="57"/>
+		<!-- Great Pata - Rsk. Haste -->
+		<production count="1" id="4797"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6230000" id="57"/>
+		<!-- Great Pata - Critical Poison -->
+		<production count="1" id="4796"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6230000" id="57"/>
+		<!-- Great Pata - Critical Drain -->
+		<production count="1" id="4795"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4350000" id="57"/>
+		<!-- Poleaxe - Critical Stun -->
+		<production count="1" id="7719"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4350000" id="57"/>
+		<!-- Poleaxe - Towering Blow -->
+		<production count="1" id="7720"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4350000" id="57"/>
+		<!-- Poleaxe - Wide Blow -->
+		<production count="1" id="7721"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6220000" id="57"/>
+		<!-- Orcish Poleaxe - Wide Blow -->
+		<production count="1" id="4854"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6220000" id="57"/>
+		<!-- Orcish Poleaxe - Towering Blow -->
+		<production count="1" id="4853"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6220000" id="57"/>
+		<!-- Orcish Poleaxe - Critical Stun -->
+		<production count="1" id="4852"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="2950000" id="57"/>
+		<!-- Sword of Revolution*Sword of Revolution -->
+		<production count="1" id="2558"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="4880000" id="57"/>
+		<!-- Stormbringer*Stormbringer -->
+		<production count="1" id="2561"/>
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="6150000" id="57"/>
+		<!-- Raid Sword*Raid Sword -->
+		<production count="1" id="2599"/>
+	</item>
+
+</list>

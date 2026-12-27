@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/AttendanceRewards.xsd">
+	<!-- Day 1 -->
+	<item id="5591" count="100" /> <!-- Small CP Potion (CP Potion) -->
+	<!-- Day 2 -->
+	<item id="1538" count="10" /> <!-- Blessed Scroll of Escape -->
+	<!-- Day 3 -->
+	<item id="728" count="50" /> <!-- Mana Potion -->
+	<!-- Day 4 -->
+	<item id="737" count="10" /> <!-- Scroll of Resurrection -->
+	<!-- Day 5 -->
+	<item id="5592" count="100" /> <!-- Greater CP Potion -->
+	<!-- Day 6 -->
+	<item id="1540" count="50" /> <!-- Quick Healing Potion -->
+	<!-- Day 7 -->
+	<item id="5591" count="200" /> <!-- Small CP Potion (CP Potion) -->
+	<!-- Day 8 -->
+	<item id="6036" count="20" /> <!-- Greater Magic Haste Potion -->
+	<!-- Day 9 -->
+	<item id="1538" count="20" /> <!-- Blessed Scroll of Escape -->
+	<!-- Day 10 -->
+	<item id="947" count="1" /> <!-- Scroll: Enchant Weapon (B-grade) -->
+	<!-- Day 11 -->
+	<item id="728" count="100" /> <!-- Mana Potion -->
+	<!-- Day 12 -->
+	<item id="5592" count="150" /> <!-- Greater CP Potion -->
+	<!-- Day 13 -->
+	<item id="8634" count="20" /> <!-- Elixir CP (Elixir of CP, No-grade) -->
+	<!-- Day 14 - Milestone -->
+	<item id="6571" count="1" /> <!-- Blessed Scroll: Enchant Weapon (B-grade) -->
+	<!-- Day 15 -->
+	<item id="1539" count="200" /> <!-- Greater Healing Potion -->
+	<!-- Day 16 -->
+	<item id="730" count="1" /> <!-- Scroll: Enchant Armor (A-grade) -->
+	<!-- Day 17 -->
+	<item id="5591" count="300" /> <!-- Small CP Potion (CP Potion) -->
+	<!-- Day 18 -->
+	<item id="8622" count="20" /> <!-- Elixir HP (Elixir of Life, No-grade) -->
+	<!-- Day 19 -->
+	<item id="1538" count="30" /> <!-- Blessed Scroll of Escape -->
+	<!-- Day 20 -->
+	<item id="8628" count="20" /> <!-- Elixir MP (Elixir of Mental Strength, No-grade) -->
+	<!-- Day 21 - Milestone -->
+	<item id="6569" count="1" /> <!-- Blessed Scroll: Enchant Weapon (A-grade) -->
+	<!-- Day 22 -->
+	<item id="5592" count="250" /> <!-- Greater CP Potion -->
+	<!-- Day 23 -->
+	<item id="737" count="30" /> <!-- Scroll of Resurrection -->
+	<!-- Day 24 -->
+	<item id="1374" count="30" /> <!-- Greater Haste Potion -->
+	<!-- Day 25 -->
+	<item id="728" count="150" /> <!-- Mana Potion -->
+	<!-- Day 26 -->
+	<item id="5592" count="300" /> <!-- Greater CP Potion -->
+	<!-- Day 27 -->
+	<item id="8628" count="30" /> <!-- Elixir MP (Elixir of Mental Strength, No-grade) -->
+	<!-- Day 28 - Milestone -->
+	<item id="6577" count="1" /> <!-- Blessed Scroll: Enchant Weapon (S-grade) -->
+</list>

@@ -1,0 +1,105 @@
+package handlers.admincommandhandlers;
+
+import org.emrgcore.gameserver.data.xml.AdminData;
+import org.emrgcore.gameserver.enums.ChatType;
+import org.emrgcore.gameserver.handler.IAdminCommandHandler;
+import org.emrgcore.gameserver.model.World;
+import org.emrgcore.gameserver.model.WorldObject;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.network.SystemMessageId;
+import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
+
+/**
+ * This class handles following admin commands: - gmchat text = sends text to all online GM's - gmchat_menu text = same as gmchat, displays the admin panel after chat
+ */
+public class AdminGmChat implements IAdminCommandHandler
+{
+	private static final String[] ADMIN_COMMANDS =
+	{
+		"admin_gmchat",
+		"admin_snoop",
+		"admin_gmchat_menu"
+	};
+	
+	@Override
+	public boolean useAdminCommand(String command, Player activeChar)
+	{
+		if (command.startsWith("admin_gmchat"))
+		{
+			handleGmChat(command, activeChar);
+		}
+		else if (command.startsWith("admin_snoop"))
+		{
+			snoop(command, activeChar);
+		}
+		if (command.startsWith("admin_gmchat_menu"))
+		{
+			AdminHtml.showAdminHtml(activeChar, "gm_menu.htm");
+		}
+		return true;
+	}
+	
+	/**
+	 * @param command
+	 * @param activeChar
+	 */
+	private void snoop(String command, Player activeChar)
+	{
+		WorldObject target = null;
+		if (command.length() > 12)
+		{
+			target = World.getInstance().getPlayer(command.substring(12));
+		}
+		if (target == null)
+		{
+			target = activeChar.getTarget();
+		}
+		
+		if (target == null)
+		{
+			activeChar.sendPacket(SystemMessageId.SELECT_TARGET);
+			return;
+		}
+		if (!target.isPlayer())
+		{
+			activeChar.sendPacket(SystemMessageId.INVALID_TARGET);
+			return;
+		}
+		final Player player = target.asPlayer();
+		player.addSnooper(activeChar);
+		activeChar.addSnooped(player);
+	}
+	
+	@Override
+	public String[] getAdminCommandList()
+	{
+		return ADMIN_COMMANDS;
+	}
+	
+	/**
+	 * @param command
+	 * @param activeChar
+	 */
+	private void handleGmChat(String command, Player activeChar)
+	{
+		try
+		{
+			int offset = 0;
+			String text;
+			if (command.startsWith("admin_gmchat_menu"))
+			{
+				offset = 18;
+			}
+			else
+			{
+				offset = 13;
+			}
+			text = command.substring(offset);
+			AdminData.getInstance().broadcastToGMs(new CreatureSay(null, ChatType.ALLIANCE, activeChar.getName(), text));
+		}
+		catch (StringIndexOutOfBoundsException e)
+		{
+			// Who cares?
+		}
+	}
+}

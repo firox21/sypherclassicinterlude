@@ -1,0 +1,142 @@
+package quests.Q00688_DefeatTheElrokianRaiders;
+
+import org.emrgcore.Config;
+import org.emrgcore.gameserver.enums.QuestSound;
+import org.emrgcore.gameserver.model.actor.Npc;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.quest.Quest;
+import org.emrgcore.gameserver.model.quest.QuestState;
+import org.emrgcore.gameserver.model.quest.State;
+
+/**
+ * Defeat the Elrokian Raiders! (688)
+ */
+public class Q00688_DefeatTheElrokianRaiders extends Quest
+{
+	// NPCs
+	private static final int ELROKI = 22214;
+	private static final int DINN = 32105;
+	// Item
+	private static final int DINOSAUR_FANG_NECKLACE = 8785;
+	// Misc
+	private static final int MIN_LEVEL = 75;
+	private static final int DROP_RATE = 448;
+	
+	public Q00688_DefeatTheElrokianRaiders()
+	{
+		super(688);
+		addStartNpc(DINN);
+		addTalkId(DINN);
+		addKillId(ELROKI);
+		registerQuestItems(DINOSAUR_FANG_NECKLACE);
+	}
+	
+	@Override
+	public String onEvent(String event, Npc npc, Player player)
+	{
+		final QuestState qs = getQuestState(player, false);
+		if (qs == null)
+		{
+			return null;
+		}
+		
+		String htmltext = null;
+		switch (event)
+		{
+			case "32105-02.htm":
+			case "32105-10.html":
+			{
+				htmltext = event;
+				break;
+			}
+			case "32105-03.html":
+			{
+				qs.startQuest();
+				htmltext = event;
+				break;
+			}
+			case "32105-06.html":
+			{
+				if (hasQuestItems(player, DINOSAUR_FANG_NECKLACE))
+				{
+					giveAdena(player, 3000 * getQuestItemsCount(player, DINOSAUR_FANG_NECKLACE), true);
+					takeItems(player, DINOSAUR_FANG_NECKLACE, -1);
+					htmltext = event;
+				}
+				break;
+			}
+			case "donation":
+			{
+				if (getQuestItemsCount(player, DINOSAUR_FANG_NECKLACE) < 100)
+				{
+					htmltext = "32105-07.html";
+				}
+				else
+				{
+					if (getRandom(1000) < 500)
+					{
+						giveAdena(player, 450000, true);
+						htmltext = "32105-08.html";
+					}
+					else
+					{
+						giveAdena(player, 150000, true);
+						htmltext = "32105-09.html";
+					}
+					takeItems(player, DINOSAUR_FANG_NECKLACE, 100);
+				}
+				break;
+			}
+			case "32105-11.html":
+			{
+				if (hasQuestItems(player, DINOSAUR_FANG_NECKLACE))
+				{
+					giveAdena(player, 3000 * getQuestItemsCount(player, DINOSAUR_FANG_NECKLACE), true);
+				}
+				qs.exitQuest(true, true);
+				htmltext = event;
+				break;
+			}
+		}
+		return htmltext;
+	}
+	
+	@Override
+	public String onKill(Npc npc, Player player, boolean isSummon)
+	{
+		final Player partyMember = getRandomPartyMember(player, 1);
+		if (partyMember == null)
+		{
+			return super.onKill(npc, player, isSummon);
+		}
+		
+		final float chance = DROP_RATE * Config.RATE_QUEST_DROP;
+		if (getRandom(1000) < chance)
+		{
+			rewardItems(partyMember, DINOSAUR_FANG_NECKLACE, 1);
+			playSound(partyMember, QuestSound.ITEMSOUND_QUEST_ITEMGET);
+		}
+		return super.onKill(npc, player, isSummon);
+	}
+	
+	@Override
+	public String onTalk(Npc npc, Player player)
+	{
+		final QuestState qs = getQuestState(player, true);
+		String htmltext = getNoQuestMsg(player);
+		switch (qs.getState())
+		{
+			case State.CREATED:
+			{
+				htmltext = (player.getLevel() >= MIN_LEVEL) ? "32105-01.htm" : "32105-04.html";
+				break;
+			}
+			case State.STARTED:
+			{
+				htmltext = hasQuestItems(player, DINOSAUR_FANG_NECKLACE) ? "32105-05.html" : "32105-12.html";
+				break;
+			}
+		}
+		return htmltext;
+	}
+}

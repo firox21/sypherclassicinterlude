@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- Beta: S-grade jewelry (Adena) — Tateossian -->
+
+	<item>
+		<ingredient count="8900000" id="57" />
+		<production count="1" id="858" />
+	</item>
+	<item>
+		<ingredient count="6000000" id="57" />
+		<production count="1" id="889" />
+	</item>
+	<item>
+		<ingredient count="14000000" id="57" />
+		<production count="1" id="920" />
+	</item>
+</list>

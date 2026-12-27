@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/zones.xsd">
+	<!-- Custom No Store Zones (NO_STORE) -->
+	<!-- Giran: created/maintained via Zone Builder -->
+	<zone name="Giran 1" type="NoStoreZone" shape="Cuboid" minZ="-3400" maxZ="-3550">
+		<node X="81446" Y="143530" />
+		<node X="81635" Y="147720" />
+	</zone>
+	<zone name="Giran 2" type="NoStoreZone" shape="Cuboid" minZ="-3350" maxZ="-3450">
+		<node X="83790" Y="143495" />
+		<node X="84000" Y="147230" />
+	</zone>
+	<zone name="Giran 3" type="NoStoreZone" shape="Cuboid" minZ="-3650" maxZ="-3400">
+		<node X="77080" Y="148525" />
+		<node X="81780" Y="148720" />
+	</zone>
+	<zone name="Giran 4" type="NoStoreZone" shape="Cuboid" minZ="-3550" maxZ="-3400">
+		<node X="81435" Y="149530" />
+		<node X="81640" Y="152920" />
+	</zone>
+	<zone name="Giran 5" type="NoStoreZone" shape="Cuboid" minZ="-3500" maxZ="-3400">
+		<node X="80930" Y="147680" />
+		<node X="82940" Y="147875" />
+	</zone>
+	<zone name="Giran 6" type="NoStoreZone" shape="Cuboid" minZ="-3500" maxZ="-3400">
+		<node X="80930" Y="147680" />
+		<node X="81115" Y="149540" />
+	</zone>
+	<zone name="Giran 7" type="NoStoreZone" shape="Cuboid" minZ="-3500" maxZ="-3400">
+		<node X="80925" Y="149340" />
+		<node X="82940" Y="149535" />
+	</zone>
+	<zone name="Giran Town Hall" type="NoStoreZone" shape="Cuboid" minZ="-3500" maxZ="-3350">
+		<node X="82735" Y="147000" />
+		<node X="84320" Y="149780" />
+	</zone>
+</list>

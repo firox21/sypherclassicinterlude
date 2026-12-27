@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
+	<item id="55000" name="Vote Coin" type="EtcItem">
+		<set name="icon" val="icon.etc_pi_gift_box_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="12" />
+		<set name="vipTimeUnit" val="HOURS" />
+	</item>
+	<item id="55001" name="Third Class Change" type="EtcItem">
+		<set name="icon" val="BranchIcon.icon.etc_g_bm_buff_scroll_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="ThirdClassChangeItem" />
+	</item>
+	<item id="55002" name="Change Sex" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i08" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55003" name="200 Recommendations" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i08" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55004" name="Change Alliance Name" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i08" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55005" name="Change Clan Name" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i08" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55006" name="Change Pet Name" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i08" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55007" name="Change Character Name" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i08" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55008" name="Sub Class Quest" type="EtcItem">
+		<set name="icon" val="BranchIcon.icon.etc_g_bm_buff_scroll_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55009" name="Noblesse Quest" type="EtcItem">
+		<set name="icon" val="BranchIcon.icon.etc_g_bm_buff_scroll_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55010" name="Remove PK Scroll" type="EtcItem">
+		<set name="icon" val="BranchIcon.icon.etc_g_bm_buff_scroll_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55011" name="Sub to Main Class Change" type="EtcItem">
+		<set name="icon" val="BranchIcon.icon.etc_g_bm_buff_scroll_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+	<item id="55012" name="Change Clan Leader" type="EtcItem">
+		<set name="icon" val="icon.event_mahum_memo" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="false" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="CustomServiceItem" />
+	</item>
+</list>

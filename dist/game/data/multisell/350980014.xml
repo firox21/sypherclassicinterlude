@@ -1,0 +1,545 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!-- Agathions -->
+
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+
+<!-- Ball trapping gnosian (male) -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="17203" count="1"/>
+</item>
+
+<!-- Ball trapping Orodriel (female) -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="17204" count="1"/>
+</item>
+
+<!-- Penalty kick -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="17205" count="1"/>
+</item>
+
+<!-- Antharas -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="17269" count="1"/>
+</item>
+
+<!-- Nrvit's messenger kanna -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="17270" count="1"/>
+</item>
+
+<!-- Guardian of dawn kallesin -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="17271" count="1"/>
+</item>
+
+<!-- Majo -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20006" count="1"/>
+</item>
+
+<!-- Gold Majo -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20007" count="1"/>
+</item>
+
+<!-- Black Majo -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20008" count="1"/>
+</item>
+
+<!-- Plaipitak -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20012" count="1"/>
+</item>
+
+<!-- Baby Panda -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20063" count="1"/>
+</item>
+
+<!-- Bambo Panda -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20064" count="1"/>
+</item>
+
+<!-- Sexy Panda -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20065" count="1"/>
+</item>
+
+<!-- White Maneki Neko -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20221" count="1"/>
+</item>
+
+<!-- Black Maneki Neko -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20222" count="1"/>
+</item>
+
+<!-- Brown Maneki Neko -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20223" count="1"/>
+</item>
+
+<!-- One-eyed Bat Drove -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20230" count="1"/>
+</item>
+
+<!-- Pegasus -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20236" count="1"/>
+</item>
+
+<!-- Bugbear -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20252" count="1"/>
+</item>
+
+<!-- Love Agathion -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20253" count="1"/>
+</item>
+
+<!-- Red Sumo Wrestler -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20297" count="1"/>
+</item>
+
+<!-- Blue Sumo Wrestler -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20299" count="1"/>
+</item>
+
+<!-- Great Sumo match -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20301" count="1"/>
+</item>
+
+<!-- Button-eyed Bear Doll -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20303" count="1"/>
+</item>
+
+<!-- God of Fortune -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20307" count="1"/>
+</item>
+
+<!-- Dryad -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20309" count="1"/>
+</item>
+
+<!-- Wonboso -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20310" count="1"/>
+</item>
+
+<!-- Daewoonso -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20312" count="1"/>
+</item>
+
+<!-- Pomona -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20495" count="1"/>
+</item>
+
+<!-- Weaver -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20591" count="1"/>
+</item>
+
+<!-- Lucky Girl -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20654" count="1"/>
+</item>
+
+<!-- Lucky Boy -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20656" count="1"/>
+</item>
+
+<!-- Dancing Lucky kid -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20658" count="1"/>
+</item>
+
+<!-- Monkey King -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20660" count="1"/>
+</item>
+
+<!-- Uthanka -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20662" count="1"/>
+</item>
+
+<!-- Bonus B -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20664" count="1"/>
+</item>
+
+<!-- Zombie -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20726" count="1"/>
+</item>
+
+<!-- Bluebird -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20732" count="1"/>
+</item>
+
+<!-- Hatbird -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20733" count="1"/>
+</item>
+
+<!-- Opera -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20779" count="1"/>
+</item>
+
+<!-- Nepal Snow -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20782" count="1"/>
+</item>
+
+<!-- Round Ball Snow -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20783" count="1"/>
+</item>
+
+<!-- Ladder Snow -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20784" count="1"/>
+</item>
+
+<!-- Guangong -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20968" count="1"/>
+</item>
+
+<!-- Babayaga -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20970" count="1"/>
+</item>
+
+<!-- Ganny Tiger -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21047" count="1"/>
+</item>
+
+<!-- Flower Fairy Spirit -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21048" count="1"/>
+</item>
+
+<!-- Cheerleader Orodriel -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21050" count="1"/>
+</item>
+
+<!-- Cheerleader Lanya -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21052" count="1"/>
+</item>
+
+<!-- Cheerleader Naonin -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21054" count="1"/>
+</item>
+
+<!-- Cheerleader Mortia -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21056" count="1"/>
+</item>
+
+<!-- Cheerleader Kaurin -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21058" count="1"/>
+</item>
+
+<!-- Cheerleader Meruril -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21060" count="1"/>
+</item>
+
+<!-- Handy -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21062" count="1"/>
+</item>
+
+<!-- Sing&Dance -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21152" count="1"/>
+</item>
+
+<!-- Miss Chipao -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="20781" count="1"/>
+</item>
+
+<!-- Zaken's Spirit Swords -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21165" count="1"/>
+</item>
+
+<!-- Griffin -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21335" count="1"/>
+</item>
+
+<!-- Cow -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21347" count="1"/>
+</item>
+
+<!-- Makeshift Bat -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="21359" count="1"/>
+</item>
+
+<!-- Lantern -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="22200" count="1"/>
+</item>
+
+<!-- Juju -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="22287" count="1"/>
+</item>
+
+<!-- Blessed Virgo -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38161" count="1"/>
+</item>
+
+<!-- Blessed Capricorn -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38449" count="1"/>
+</item>
+
+<!-- Blessed Libra -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38454" count="1"/>
+</item>
+
+<!-- Blessed Aries -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38459" count="1"/>
+</item>
+
+<!-- Blessed Taurus -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38464" count="1"/>
+</item>
+
+<!-- Blessed Leo -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38469" count="1"/>
+</item>
+
+<!-- Blessed Gemini -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38474" count="1"/>
+</item>
+
+<!-- Blessed Scorpio -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38479" count="1"/>
+</item>
+
+<!-- Blessed Aquarius -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38484" count="1"/>
+</item>
+
+<!-- Blessed Pisces -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38489" count="1"/>
+</item>
+
+<!-- Blessed Sagittarius -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38494" count="1"/>
+</item>
+
+<!-- Blessed Cancer -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="38499" count="1"/>
+</item>
+
+<!-- Anakim holy barrier -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="46185" count="1"/>
+</item>
+
+<!-- Rudolph -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="10606" count="1"/>
+</item>
+
+<!-- Little Devil -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="10326" count="1"/>
+</item>
+
+<!-- Monkey -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="10659" count="1"/>
+</item>
+
+<!-- Little Angel -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="12779" count="1"/>
+</item>
+
+<!-- Angry Devil -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="13024" count="1"/>
+</item>
+
+<!-- Shiny -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="13025" count="1"/>
+</item>
+
+<!-- Sobbing -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="13026" count="1"/>
+</item>
+
+<!-- Rainbow -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="13543" count="1"/>
+</item>
+
+<!-- Teddy -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="13544" count="1"/>
+</item>
+
+<!-- Teddy Girl -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="13545" count="1"/>
+</item>
+
+<!-- Knight -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="13756" count="1"/>
+</item>
+
+<!-- Collection -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="14027" count="1"/>
+</item>
+
+<!-- Neolithica -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="14675" count="1"/>
+</item>
+
+<!-- Valakas -->
+<item>
+    <ingredient id="6673" count="5"/>
+    <production id="22394" count="1"/>
+</item>
+
+
+
+  
+
+</list>

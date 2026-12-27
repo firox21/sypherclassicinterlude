@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- ========================================================= -->
+	<!-- C-GRADE JEWELERY -->
+	<!-- ========================================================= -->
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="100" id="6012" />
+		<ingredient count="100" id="6015" />
+		<!-- Hellfire Oil -->
+		<production count="1" id="6033" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="500" id="6013" />
+		<!-- Lunargent -->
+		<production count="5" id="6029" />
+	</item>
+
+	<item>
+		<!-- Adena -->
+		<ingredient count="100" id="6013" />
+		<!-- Pure Silver -->
+		<production count="1" id="6320" />
+	</item>
+</list>

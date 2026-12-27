@@ -1,0 +1,214 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!-- Cloaks -->
+
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+
+<!-- Knight Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="13687" count="1"/>
+</item>
+
+<!-- Dark Paladin Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="21583" count="1"/>
+</item>
+
+<!-- Blood Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="21587" count="1"/>
+</item>
+
+<!-- White Paladin Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="21588" count="1"/>
+</item>
+
+<!-- Pirate Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="21716" count="1"/>
+</item>
+
+<!-- Ice Queen Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="21717" count="1"/>
+</item>
+
+<!-- Halloween Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="22390" count="1"/>
+</item>
+
+<!-- Royal Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="22480" count="1"/>
+</item>
+
+<!-- Commemorative Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="23447" count="1"/>
+</item>
+
+<!-- Polish Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="23636" count="1"/>
+</item>
+
+<!-- Light Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="26249" count="1"/>
+</item>
+
+<!-- Dark Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="26250" count="1"/>
+</item>
+
+<!-- Light Rare Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="34925" count="1"/>
+</item>
+
+<!-- Dark Rare Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="34926" count="1"/>
+</item>
+
+<!-- Radian Light Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="34996" count="1"/>
+</item>
+
+<!-- Radiant Dark Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="34997" count="1"/>
+</item>
+
+<!-- Exalted Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="37763" count="1"/>
+</item>
+
+<!-- Blue Dynasty Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="46602" count="1"/>
+</item>
+
+<!-- Elmoreden Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="28585" count="1"/>
+</item>
+
+<!-- Aden Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="28586" count="1"/>
+</item>
+
+<!-- Elmore Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="28587" count="1"/>
+</item>
+
+<!-- Feiros Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="28588" count="1"/>
+</item>
+
+<!-- Aden Legendary Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="28590" count="1"/>
+</item>
+
+<!-- Elmore Legendary Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="28591" count="1"/>
+</item>
+
+<!-- Feiros Legendary Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="28592" count="1"/>
+</item>
+
+<!-- Visitors Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="47157" count="1"/>
+</item>
+
+<!-- Trackers Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="47156" count="1"/>
+</item>
+
+<!-- Guardian Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="47155" count="1"/>
+</item>
+
+<!-- Royal Guard Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="47154" count="1"/>
+</item>
+
+<!-- Aeore Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="46403" count="1"/>
+</item>
+
+<!-- Blackbird Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="47153" count="1"/>
+</item>
+
+<!-- Clan Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="36053" count="1"/>
+</item>
+
+<!-- Glorios Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="30373" count="1"/>
+</item>
+
+<!-- Elmoreden Legendary Cloak -->
+<item>
+  <ingredient id="6673" count="5"/>
+  <production id="21721" count="1"/>
+</item>
+
+
+  
+
+</list>

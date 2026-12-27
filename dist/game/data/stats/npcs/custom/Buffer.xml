@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/npcs.xsd">
+	<!-- Custom buffer: script data/scripts/custom/Buffer, pages data/html/CommunityBoard/Custom/aurelia, look in data/FakePlayerVisualData.xml -->
+	<npc id="50100" level="80" type="Folk" name="Aurelia" title="Buffer">
+		<race>ELF</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="10">
+			<vitals hp="5000" hpRegen="7.5" mp="5000" mpRegen="2.7" />
+			<attack physical="688" magical="470" random="30" critical="4" accuracy="5" attackSpeed="253" type="BLUNT" range="40" distance="80" width="120" />
+			<defence physical="295" magical="216" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+		</stats>
+		<status fakePlayer="true" fakePlayerTalkable="false" randomAnimation="false" randomWalk="false" canMove="false" undying="true" attackable="false" />
+		<collision>
+			<radius normal="7.5" />
+			<height normal="23" />
+		</collision>
+	</npc>
+</list>

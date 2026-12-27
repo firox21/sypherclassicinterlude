@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+
+	<!-- Region 17_22 -->
+	<spawn name="17_22">
+		<group>
+			<npc id="55555" x="-80821" y="149704" z="-3040" heading="22953" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="-83129" y="150926" z="-3120" heading="63303" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 17_25 -->
+	<spawn name="17_25">
+		<group>
+			<npc id="55555" x="-84457" y="243159" z="-3728" heading="24698" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="-84072" y="244562" z="-3728" heading="39059" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 18_14 -->
+	<spawn name="18_14">
+		<group>
+			<npc id="55555" x="-44606" y="-113604" z="-192" heading="1221" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="-45269" y="-112568" z="-240" heading="155" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 19_21 -->
+	<spawn name="19_21">
+		<group>
+			<npc id="55555" x="-12798" y="122814" z="-3112" heading="49151" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="-13833" y="122051" z="-2984" heading="17329" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 20_17 -->
+	<spawn name="20_17">
+		<group>
+			<npc id="55555" x="10469" y="-25037" z="-3680" heading="16636" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="11862" y="-23796" z="-3640" heading="36991" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 20_18 -->
+	<spawn name="20_18">
+		<group>
+			<npc id="55555" x="12125" y="16738" z="-4584" heading="63547" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="9714" y="15501" z="-4568" heading="9995" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 20_22 -->
+	<spawn name="20_22">
+		<group>
+			<npc id="55555" x="15569" y="142895" z="-2696" heading="12469" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="18002" y="145342" z="-3048" heading="8688" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 20_23 -->
+	<spawn name="20_23">
+		<group>
+			<npc id="55555" x="17645" y="170203" z="-3504" heading="54441" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 21_19 -->
+	<spawn name="21_19">
+		<group>
+			<npc id="55555" x="45417" y="48967" z="-3056" heading="49981" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="46875" y="51518" z="-2976" heading="47052" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 21_16 -->
+	<spawn name="21_16">
+		<group>
+			<npc id="55555" x="43754" y="-47677" z="-792" heading="50281" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="43496" y="-48424" z="-792" heading="11675" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="38205" y="-48379" z="896" heading="2699" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 22_13 -->
+	<spawn name="22_13">
+		<group>
+			<npc id="55555" x="87344" y="-142587" z="-1336" heading="47355" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="87004" y="-143420" z="-1288" heading="13028" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 22_19 -->
+	<spawn name="22_19">
+		<group>
+			<npc id="55555" x="82956" y="53115" z="-1488" heading="23997" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="82681" y="54142" z="-1488" heading="49552" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 22_22 -->
+	<spawn name="22_22">
+		<group>
+			<npc id="55555" x="83692" y="148382" z="-3400" heading="33861" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="83692" y="148863" z="-3400" heading="27931" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="83451" y="147906" z="-3400" heading="16383" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 23_12 -->
+	<spawn name="23_12">
+		<group>
+			<npc id="55555" x="115068" y="-178232" z="-880" heading="64735" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 23_20 -->
+	<spawn name="23_20">
+		<group>
+			<npc id="55555" x="117089" y="76974" z="-2696" heading="40794" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 23_24 -->
+	<spawn name="23_24">
+		<group>
+			<npc id="55555" x="111338" y="219413" z="-3544" heading="49477" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="110267" y="220175" z="-3600" heading="64496" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 24_16 -->
+	<spawn name="24_16">
+		<group>
+			<npc id="55555" x="148046" y="-55272" z="-2728" heading="43325" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="147713" y="-56161" z="-2776" heading="17529" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+	<!-- Region 24_18 -->
+	<spawn name="24_18">
+		<group>
+			<npc id="55555" x="147205" y="25587" z="-2008" heading="17538" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="147717" y="25590" z="-2008" heading="17055" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+			<npc id="55555" x="146737" y="25867" z="-2008" respawnTime="60sec" /> <!-- Martin - Emerge Manager -->
+		</group>
+	</spawn>
+
+</list>

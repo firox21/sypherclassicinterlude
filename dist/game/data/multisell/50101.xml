@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<npcs>
+		<npc>55555</npc>
+	</npcs>
+
+	<!-- Beta: A-grade weapons (Adena) -->
+
+	<item>
+		<ingredient count="11000000" id="57" />
+		<production count="1" id="5600" />
+	</item>
+	<item>
+		<ingredient count="11000000" id="57" />
+		<production count="1" id="5601" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<production count="1" id="5608" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<production count="1" id="5609" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<production count="1" id="5610" />
+	</item>
+
+	<!-- Soul Separator (dagger) -->
+	<item>
+		<ingredient count="16000000" id="57" />
+		<production count="1" id="236" />
+	</item>
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5617" />
+	</item>
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5618" />
+	</item>
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5619" />
+	</item>
+
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5632" />
+	</item>
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5633" />
+	</item>
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5634" />
+	</item>
+
+	<item>
+		<ingredient count="14000000" id="57" />
+		<production count="1" id="5635" />
+	</item>
+	<item>
+		<ingredient count="14000000" id="57" />
+		<production count="1" id="5636" />
+	</item>
+	<item>
+		<ingredient count="14000000" id="57" />
+		<production count="1" id="5637" />
+	</item>
+
+	<item>
+		<ingredient count="14000000" id="57" />
+		<production count="1" id="5638" />
+	</item>
+	<item>
+		<ingredient count="14000000" id="57" />
+		<production count="1" id="5639" />
+	</item>
+	<item>
+		<ingredient count="14000000" id="57" />
+		<production count="1" id="5640" />
+	</item>
+
+	<item>
+		<ingredient count="19000000" id="57" />
+		<production count="1" id="5641" />
+	</item>
+	<item>
+		<ingredient count="19000000" id="57" />
+		<production count="1" id="5643" />
+	</item>
+
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5644" />
+	</item>
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5645" />
+	</item>
+	<item>
+		<ingredient count="17000000" id="57" />
+		<production count="1" id="5646" />
+	</item>
+
+	<item>
+		<ingredient count="22000000" id="57" />
+		<production count="1" id="5233" />
+	</item>
+</list>

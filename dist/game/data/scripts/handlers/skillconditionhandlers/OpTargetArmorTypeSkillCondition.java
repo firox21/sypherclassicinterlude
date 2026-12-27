@@ -1,0 +1,97 @@
+package handlers.skillconditionhandlers;
+
+import java.util.EnumSet;
+import java.util.List;
+import java.util.Set;
+
+import org.emrgcore.gameserver.model.StatSet;
+import org.emrgcore.gameserver.model.WorldObject;
+import org.emrgcore.gameserver.model.actor.Creature;
+import org.emrgcore.gameserver.model.item.ItemTemplate;
+import org.emrgcore.gameserver.model.item.instance.Item;
+import org.emrgcore.gameserver.model.item.type.ArmorType;
+import org.emrgcore.gameserver.model.item.type.ItemType;
+import org.emrgcore.gameserver.model.itemcontainer.Inventory;
+import org.emrgcore.gameserver.model.skill.ISkillCondition;
+import org.emrgcore.gameserver.model.skill.Skill;
+
+public class OpTargetArmorTypeSkillCondition implements ISkillCondition
+{
+	private final Set<ArmorType> _armorTypes = EnumSet.noneOf(ArmorType.class);
+	
+	public OpTargetArmorTypeSkillCondition(StatSet params)
+	{
+		final List<String> armorTypes = params.getList("armorType", String.class);
+		if (armorTypes != null)
+		{
+			for (String type : armorTypes)
+			{
+				_armorTypes.add(ArmorType.valueOf(type));
+			}
+		}
+	}
+	
+	@Override
+	public boolean canUse(Creature caster, Skill skill, WorldObject target)
+	{
+		if ((target == null) || !target.isCreature())
+		{
+			return false;
+		}
+		
+		final Creature targetCreature = target.asCreature();
+		final Inventory inv = targetCreature.getInventory();
+		
+		// Get the chest armor.
+		final Item chest = inv.getPaperdollItem(Inventory.PAPERDOLL_CHEST);
+		if (chest == null)
+		{
+			return false;
+		}
+		
+		// Get the chest item type.
+		final ItemType chestType = chest.getTemplate().getItemType();
+		
+		// Get the chest body part.
+		final long chestBodyPart = chest.getTemplate().getBodyPart();
+		
+		// Get the legs armor.
+		final Item legs = inv.getPaperdollItem(Inventory.PAPERDOLL_LEGS);
+		
+		// Get the legs item type.
+		ItemType legsType = null;
+		if (legs != null)
+		{
+			legsType = legs.getTemplate().getItemType();
+		}
+		
+		for (ArmorType armorType : _armorTypes)
+		{
+			// If chest armor is different from the condition one continue.
+			if (chestType != armorType)
+			{
+				continue;
+			}
+			
+			// Return true if chest armor is a full armor.
+			if (chestBodyPart == ItemTemplate.SLOT_FULL_ARMOR)
+			{
+				return true;
+			}
+			
+			// Check legs armor.
+			if (legs == null)
+			{
+				continue;
+			}
+			
+			// Return true if legs armor matches too.
+			if (legsType == armorType)
+			{
+				return true;
+			}
+		}
+		
+		return false;
+	}
+}

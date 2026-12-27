@@ -1,0 +1,82 @@
+package ai.others.OlyBuffer;
+
+import org.emrgcore.Config;
+import org.emrgcore.gameserver.model.actor.Npc;
+import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.holders.SkillHolder;
+import org.emrgcore.gameserver.model.skill.Skill;
+import org.emrgcore.gameserver.network.serverpackets.MagicSkillUse;
+
+import ai.AbstractNpcAI;
+
+/**
+ * Olympiad Buffer AI.
+ */
+public class OlyBuffer extends AbstractNpcAI
+{
+	// NPC
+	private static final int OLYMPIAD_BUFFER = 36402;
+	// Skills
+	private static final SkillHolder[] ALLOWED_BUFFS =
+	{
+		new SkillHolder(1086, 1), // Haste - Atk. Spd. +15%.
+		new SkillHolder(1085, 1), // Acumen - Casting Spd. +15%
+		new SkillHolder(1204, 1), // Wind Walk - Speed +20.
+		new SkillHolder(1068, 1), // Might - P. Atk. +8%.
+		new SkillHolder(1040, 1), // Shield - P. Def. +8%.
+		new SkillHolder(1036, 1), // Magic Barrier - M. Def. +23%.
+		new SkillHolder(1045, 1), // Blessed Body - Max HP +10%.
+		new SkillHolder(1048, 1), // Blessed Soul - Max MP +10%.
+		new SkillHolder(1062, 1), // Berserker Spirit - P. Def. -5%, M. Def. -10%, P. Evasion -2, P. Atk. +5%, M. Atk. +10%, Atk. Spd. +5%, Casting Spd. +5% and Speed +5.
+	};
+	
+	private OlyBuffer()
+	{
+		if (Config.OLYMPIAD_ENABLED)
+		{
+			addStartNpc(OLYMPIAD_BUFFER);
+			addFirstTalkId(OLYMPIAD_BUFFER);
+			addTalkId(OLYMPIAD_BUFFER);
+		}
+	}
+	
+	@Override
+	public String onFirstTalk(Npc npc, Player player)
+	{
+		String htmltext = null;
+		if (npc.getScriptValue() < 5)
+		{
+			htmltext = "OlyBuffer-index.html";
+		}
+		return htmltext;
+	}
+	
+	@Override
+	public String onEvent(String event, Npc npc, Player player)
+	{
+		String htmltext = null;
+		if (event.startsWith("giveBuff;") && (npc.getScriptValue() < 5))
+		{
+			final int buffId = Integer.parseInt(event.replace("giveBuff;", ""));
+			if (ALLOWED_BUFFS[buffId] != null)
+			{
+				npc.setScriptValue(npc.getScriptValue() + 1);
+				final Skill skill = ALLOWED_BUFFS[buffId].getSkill();
+				player.sendPacket(new MagicSkillUse(npc, player, skill.getDisplayId(), skill.getLevel(), 0, 0));
+				skill.applyEffects(npc, player);
+				htmltext = "OlyBuffer-afterBuff.html";
+			}
+			if (npc.getScriptValue() >= 5)
+			{
+				htmltext = "OlyBuffer-noMore.html";
+				getTimers().addTimer("DELETE_ME", 5000, evnt -> npc.deleteMe());
+			}
+		}
+		return htmltext;
+	}
+	
+	public static void main(String[] args)
+	{
+		new OlyBuffer();
+	}
+}

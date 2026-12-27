@@ -1,0 +1,21 @@
+package handlers.effecthandlers;
+
+import org.emrgcore.gameserver.model.StatSet;
+import org.emrgcore.gameserver.model.effects.AbstractEffect;
+import org.emrgcore.gameserver.model.effects.EffectFlag;
+
+/**
+ * Effect that blocks all incoming debuffs.
+ */
+public class DebuffBlock extends AbstractEffect
+{
+	public DebuffBlock(StatSet params)
+	{
+	}
+	
+	@Override
+	public long getEffectFlags()
+	{
+		return EffectFlag.DEBUFF_BLOCK.getMask();
+	}
+}

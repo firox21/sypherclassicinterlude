@@ -1,0 +1,81 @@
+package ai.others.Spawns;
+
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
+
+import org.emrgcore.gameserver.model.events.EventType;
+import org.emrgcore.gameserver.model.events.ListenerRegisterType;
+import org.emrgcore.gameserver.model.events.annotations.RegisterEvent;
+import org.emrgcore.gameserver.model.events.annotations.RegisterType;
+import org.emrgcore.gameserver.model.events.impl.OnDayNightChange;
+import org.emrgcore.gameserver.model.spawns.SpawnTemplate;
+import org.emrgcore.gameserver.taskmanager.GameTimeTaskManager;
+
+import ai.AbstractNpcAI;
+
+public class DayNightSpawns extends AbstractNpcAI
+{
+	private static final String NIGHT_GROUP_NAME = "nightTime";
+	private static final String DAY_GROUP_NAME = "dayTime";
+	private final Set<SpawnTemplate> _templates = ConcurrentHashMap.newKeySet();
+	
+	private DayNightSpawns()
+	{
+	}
+	
+	@Override
+	public void onSpawnActivate(SpawnTemplate template)
+	{
+		if (_templates.add(template))
+		{
+			manageSpawns(template, GameTimeTaskManager.getInstance().isNight());
+		}
+	}
+	
+	@Override
+	public void onSpawnDeactivate(SpawnTemplate template)
+	{
+		_templates.remove(template);
+	}
+	
+	@RegisterEvent(EventType.ON_DAY_NIGHT_CHANGE)
+	@RegisterType(ListenerRegisterType.GLOBAL)
+	public void onDayNightChange(OnDayNightChange event)
+	{
+		_templates.forEach(template -> manageSpawns(template, event.isNight()));
+	}
+	
+	private void manageSpawns(SpawnTemplate template, boolean isNight)
+	{
+		template.getGroups().forEach(group ->
+		{
+			if (NIGHT_GROUP_NAME.equalsIgnoreCase(group.getName()))
+			{
+				if (!isNight)
+				{
+					group.despawnAll();
+				}
+				else
+				{
+					group.spawnAll();
+				}
+			}
+			else if (DAY_GROUP_NAME.equalsIgnoreCase(group.getName()))
+			{
+				if (isNight)
+				{
+					group.despawnAll();
+				}
+				else
+				{
+					group.spawnAll();
+				}
+			}
+		});
+	}
+	
+	public static void main(String[] args)
+	{
+		new DayNightSpawns();
+	}
+}
