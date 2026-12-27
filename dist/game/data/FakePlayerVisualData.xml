@@ -6,6 +6,6 @@ int weaponEnchantLevel, int armorEnchantLevel, boolean fishing, int baitLocation
 int recommends, int nobleLevel, boolean hero, int clanId, int pledgeStatus -->
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/FakePlayerVisualData.xsd">
 	<fakePlayer npcId="80000" classId="107" hair="1" hairColor="0" face="0" equipRHand="5706" equipHead="2419" equipGloves="5774" equipChest="2383" equipFeet="5786" />
-	<!-- Aurelia, custom buffer (data/scripts/custom/Buffer): Infinity Scepter +16, Majestic Robe set, Wings of Destiny Circlet, Cloak of Light, hero glow -->
+	<!-- Christina, custom buffer (data/scripts/custom/Buffer): Infinity Scepter +16, Majestic Robe set, Wings of Destiny Circlet, Cloak of Light, hero glow -->
 	<fakePlayer npcId="50100" classId="30" hair="3" hairColor="0" face="0" nameColor="65535" titleColor="16776960" equipRHand="6616" equipGloves="5776" equipChest="2409" equipFeet="5788" equipCloak="28590" equipHair="6842" weaponEnchantLevel="16" hero="true" nobleLevel="1" />
 </list>

@@ -1,5 +1,6 @@
 package org.emrgcore.gameserver.network.serverpackets;
 
+import org.emrgcore.Config;
 import org.emrgcore.commons.network.WritableBuffer;
 import org.emrgcore.gameserver.network.GameClient;
 import org.emrgcore.gameserver.network.ServerPackets;
@@ -27,7 +28,10 @@ public class ShortBuffStatusUpdate extends ServerPacket
 		ServerPackets.SHORT_BUFF_STATUS_UPDATE.writeId(this, buffer);
 		buffer.writeInt(_skillId);
 		buffer.writeShort(_skillLevel);
-		buffer.writeShort(_skillSubLevel);
+		if (Config.ABNORMAL_SEND_SUB_LEVEL)
+		{
+			buffer.writeShort(_skillSubLevel);
+		}
 		buffer.writeInt(_duration);
 	}
 }

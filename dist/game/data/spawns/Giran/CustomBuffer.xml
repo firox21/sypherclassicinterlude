@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
-	<!-- Aurelia, the custom buffer, next to the Giran gatekeeper -->
+	<!-- Christina, the custom buffer, next to the Giran gatekeeper -->
 	<spawn name="CustomBuffer">
 		<npc id="50100" x="83310" y="147940" z="-3400" heading="16384" respawnTime="60sec" />
 	</spawn>

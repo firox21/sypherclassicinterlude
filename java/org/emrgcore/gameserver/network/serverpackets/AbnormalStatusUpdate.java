@@ -3,6 +3,7 @@ package org.emrgcore.gameserver.network.serverpackets;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.emrgcore.Config;
 import org.emrgcore.commons.network.WritableBuffer;
 import org.emrgcore.gameserver.model.skill.BuffInfo;
 import org.emrgcore.gameserver.network.GameClient;
@@ -24,17 +25,19 @@ public class AbnormalStatusUpdate extends ServerPacket
 	public void writeImpl(GameClient client, WritableBuffer buffer)
 	{
 		ServerPackets.ABNORMAL_STATUS_UPDATE.writeId(this, buffer);
-		buffer.writeShort(_effects.size());
-		for (BuffInfo info : _effects)
+		// Count only what is written: a buff can stop being in use before the packet is sent.
+		final List<BuffInfo> effects = _effects.stream().filter(info -> (info != null) && info.isInUse()).toList();
+		buffer.writeShort(effects.size());
+		for (BuffInfo info : effects)
 		{
-			if ((info != null) && info.isInUse())
+			buffer.writeInt(info.getSkill().getDisplayId());
+			buffer.writeShort(info.getSkill().getDisplayLevel());
+			if (Config.ABNORMAL_SEND_SUB_LEVEL)
 			{
-				buffer.writeInt(info.getSkill().getDisplayId());
-				buffer.writeShort(info.getSkill().getDisplayLevel());
 				buffer.writeShort(info.getSkill().getSubLevel());
-				buffer.writeInt(info.getSkill().getAbnormalType().getClientId());
-				writeOptionalInt(info.getSkill().isAura() || info.getSkill().isToggle() ? -1 : info.getTime(), buffer);
 			}
+			buffer.writeInt(info.getSkill().getAbnormalType().getClientId());
+			writeOptionalInt(info.getSkill().isAura() || info.getSkill().isToggle() ? -1 : info.getTime(), buffer);
 		}
 	}
 }

@@ -177,6 +177,7 @@ public class Config
 	public static byte BUFFS_MAX_AMOUNT;
 	public static byte TRIGGERED_BUFFS_MAX_AMOUNT;
 	public static byte DANCES_MAX_AMOUNT;
+	public static boolean ABNORMAL_SEND_SUB_LEVEL;
 	public static boolean DANCE_CANCEL_BUFF;
 	public static boolean DANCE_CONSUME_ADDITIONAL_MP;
 	public static boolean ALT_STORE_DANCES;
@@ -1918,6 +1919,7 @@ public class Config
 			BUFFS_MAX_AMOUNT = characterConfig.getByte("MaxBuffAmount", (byte) 20);
 			TRIGGERED_BUFFS_MAX_AMOUNT = characterConfig.getByte("MaxTriggeredBuffAmount", (byte) 12);
 			DANCES_MAX_AMOUNT = characterConfig.getByte("MaxDanceAmount", (byte) 12);
+			ABNORMAL_SEND_SUB_LEVEL = characterConfig.getBoolean("AbnormalSendSubLevel", false);
 			DANCE_CANCEL_BUFF = characterConfig.getBoolean("DanceCancelBuff", false);
 			DANCE_CONSUME_ADDITIONAL_MP = characterConfig.getBoolean("DanceConsumeAdditionalMP", true);
 			ALT_STORE_DANCES = characterConfig.getBoolean("AltStoreDances", false);

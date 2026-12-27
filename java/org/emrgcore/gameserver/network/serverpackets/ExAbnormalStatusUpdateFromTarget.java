@@ -31,7 +31,7 @@ public class ExAbnormalStatusUpdateFromTarget extends ServerPacket
 	{
 		ServerPackets.EX_ABNORMAL_STATUS_UPDATE_FROM_TARGET.writeId(this, buffer);
 		buffer.writeInt(_creature.getObjectId());
-		buffer.writeShort(_effects.size());
+		buffer.writeShort(0); // The entries below are switched off, so none are counted.
 		// for (BuffInfo info : _effects)
 		// {
 		// buffer.writeInt(info.getSkill().getDisplayId());

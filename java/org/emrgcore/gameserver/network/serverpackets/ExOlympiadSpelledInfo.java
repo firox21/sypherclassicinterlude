@@ -3,6 +3,7 @@ package org.emrgcore.gameserver.network.serverpackets;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.emrgcore.Config;
 import org.emrgcore.commons.network.WritableBuffer;
 import org.emrgcore.gameserver.model.actor.Player;
 import org.emrgcore.gameserver.model.skill.BuffInfo;
@@ -36,25 +37,33 @@ public class ExOlympiadSpelledInfo extends ServerPacket
 	{
 		ServerPackets.EX_OLYMPIAD_SPELLED_INFO.writeId(this, buffer);
 		buffer.writeInt(_playerId);
-		buffer.writeInt(_effects.size() + _effects2.size());
-		for (BuffInfo info : _effects)
+		final List<BuffInfo> effects = _effects.stream().filter(info -> (info != null) && info.isInUse()).toList();
+		final List<Skill> effects2 = _effects2.stream().filter(skill -> skill != null).toList();
+		buffer.writeInt(effects.size() + effects2.size());
+		for (BuffInfo info : effects)
 		{
-			if ((info != null) && info.isInUse())
+			if (info != null)
 			{
 				buffer.writeInt(info.getSkill().getDisplayId());
 				buffer.writeShort(info.getSkill().getDisplayLevel());
-				buffer.writeShort(0); // Sub level
+				if (Config.ABNORMAL_SEND_SUB_LEVEL)
+				{
+					buffer.writeShort(0); // Sub level
+				}
 				buffer.writeInt(info.getSkill().getAbnormalType().getClientId());
 				writeOptionalInt(info.getSkill().isAura() ? -1 : info.getTime(), buffer);
 			}
 		}
-		for (Skill skill : _effects2)
+		for (Skill skill : effects2)
 		{
 			if (skill != null)
 			{
 				buffer.writeInt(skill.getDisplayId());
 				buffer.writeShort(skill.getDisplayLevel());
-				buffer.writeShort(0); // Sub level
+				if (Config.ABNORMAL_SEND_SUB_LEVEL)
+				{
+					buffer.writeShort(0); // Sub level
+				}
 				buffer.writeInt(skill.getAbnormalType().getClientId());
 				buffer.writeShort(-1);
 			}

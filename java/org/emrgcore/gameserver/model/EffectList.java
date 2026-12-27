@@ -48,6 +48,9 @@ import org.emrgcore.gameserver.network.serverpackets.ShortBuffStatusUpdate;
  */
 public class EffectList
 {
+	/** Buffs and songs/dances are limited apart, read by the Christina buffer (data/scripts/custom/Buffer). */
+	public static final boolean SEPARATE_BUFF_LIMITS = true;
+	
 	private static final Logger LOGGER = Logger.getLogger(EffectList.class.getName());
 	/** Queue containing all effects from buffs for this effect list. */
 	private final Queue<BuffInfo> _actives = new ConcurrentLinkedQueue<>();
@@ -666,11 +669,8 @@ public class EffectList
 				}
 				case DANCE:
 				{
-					if (_danceCount.get() >= Config.DANCES_MAX_AMOUNT)
-					{
-						return true;
-					}
-					if ((getBuffCount() + _danceCount.get()) >= _owner.getStat().getMaxBuffCount())
+					// Songs and dances have their own slots (MaxDanceAmount); the count already holds the effect being added.
+					if (_danceCount.get() > Config.DANCES_MAX_AMOUNT)
 					{
 						return true;
 					}
@@ -678,7 +678,8 @@ public class EffectList
 				}
 				case BUFF:
 				{
-					if ((getBuffCount() + _danceCount.get()) >= _owner.getStat().getMaxBuffCount())
+					// Buffs have their own slots (MaxBuffAmount), songs and dances do not take them.
+					if (getBuffCount() > _owner.getStat().getMaxBuffCount())
 					{
 						return true;
 					}
