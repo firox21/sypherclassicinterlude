@@ -481,7 +481,6 @@
 		<set name="icon" val="icon.cloak_noblesse2_i00" />
 		<set name="default_action" val="EQUIP" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
@@ -500,7 +499,6 @@
 		<set name="icon" val="BranchSys3.icon1.g_pl_cape" />
 		<set name="default_action" val="EQUIP" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />

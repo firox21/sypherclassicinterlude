@@ -433,8 +433,8 @@
 				<group chance="100">
 					<item id="8619" min="1" max="1" chance="75" /> 
 				</group>
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists><skillList>
@@ -1136,8 +1136,8 @@
 					<item id="8166" min="2" max="2" chance="25.5559" /> 
 					<item id="8176" min="7" max="7" chance="25.5559" /> 
 				</group>
-				<group chance="50">
-					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists><skillList>
@@ -1208,8 +1208,8 @@
 					<item id="6578" min="1" max="1" chance="12.3531" /> 
 					<item id="3936" min="1" max="3" chance="69.4861" /> 
 				</group>
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists><skillList>
@@ -1828,8 +1828,8 @@
 					<item id="8169" min="1" max="3" chance="50" /> 
 					<item id="8176" min="4" max="8" chance="50" /> 
 				</group>
-				<group chance="50">
-					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists><skillList>
@@ -1967,8 +1967,8 @@
 					<item id="960" min="1" max="1" chance="98.3606" /> 
 					<item id="6577" min="1" max="1" chance="1.63944" /> 
 				</group>
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists><skillList>
@@ -2825,8 +2825,8 @@
 				<group chance="100">
 					<item id="8619" min="1" max="1" chance="75" /> 
 				</group>
-				<group chance="50">
-					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists><skillList>
@@ -4116,8 +4116,8 @@
 				<group chance="100">
 					<item id="8619" min="1" max="1" chance="75" /> 
 				</group>
-				<group chance="50">
-					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists><skillList>
@@ -4187,8 +4187,8 @@
 				<group chance="100">
 					<item id="8619" min="1" max="1" chance="75" /> 
 				</group>
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists><skillList>

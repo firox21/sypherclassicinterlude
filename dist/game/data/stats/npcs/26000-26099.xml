@@ -77,8 +77,8 @@
 				<item id="37981" min="1" max="1" chance="2.246" /> 
 				<item id="37991" min="1" max="1" chance="2.229" /> 
 				<item id="37982" min="1" max="1" chance="2.209" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -164,8 +164,8 @@
 				<item id="37988" min="1" max="1" chance="2.255" /> 
 				<item id="37991" min="1" max="1" chance="2.245" /> 
 				<item id="37984" min="1" max="1" chance="2.2285" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -250,8 +250,8 @@
 				<item id="37987" min="1" max="1" chance="2.214" /> 
 				<item id="37982" min="1" max="1" chance="2.207" /> 
 				<item id="37986" min="1" max="1" chance="2.203" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -337,8 +337,8 @@
 				<item id="37982" min="1" max="1" chance="2.211" /> 
 				<item id="37985" min="1" max="1" chance="2.209" /> 
 				<item id="37984" min="1" max="1" chance="2.2055" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -424,8 +424,8 @@
 				<item id="37983" min="1" max="1" chance="2.272" /> 
 				<item id="37989" min="1" max="1" chance="2.268" /> 
 				<item id="37986" min="1" max="1" chance="2.225" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -511,8 +511,8 @@
 				<item id="37982" min="1" max="1" chance="2.219" /> 
 				<item id="37981" min="1" max="1" chance="2.217" /> 
 				<item id="37985" min="1" max="1" chance="2.205" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -747,8 +747,8 @@
 				<item id="37959" min="1" max="1" chance="3.596" /> 
 				<item id="37956" min="1" max="1" chance="3.592" /> 
 				<item id="37958" min="1" max="1" chance="3.581" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -836,8 +836,8 @@
 				<item id="37951" min="1" max="1" chance="3.59" /> 
 				<item id="37955" min="1" max="1" chance="3.583" /> 
 				<item id="37960" min="1" max="1" chance="3.571" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -925,8 +925,8 @@
 				<item id="37960" min="1" max="1" chance="3.602" /> 
 				<item id="37952" min="1" max="1" chance="3.577" /> 
 				<item id="37951" min="1" max="1" chance="3.571" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1015,8 +1015,8 @@
 				<item id="37950" min="1" max="1" chance="3.627" /> 
 				<item id="37957" min="1" max="1" chance="3.613" /> 
 				<item id="37959" min="1" max="1" chance="3.581" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1104,8 +1104,8 @@
 				<item id="37950" min="1" max="1" chance="3.591" /> 
 				<item id="37952" min="1" max="1" chance="3.585" /> 
 				<item id="37959" min="1" max="1" chance="3.575" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1195,8 +1195,8 @@
 				<item id="37951" min="1" max="1" chance="3.606" /> 
 				<item id="37953" min="1" max="1" chance="3.586" /> 
 				<item id="37950" min="1" max="1" chance="3.573" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1424,8 +1424,8 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1512,8 +1512,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1599,8 +1599,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1687,8 +1687,8 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1774,8 +1774,8 @@
 				<item id="38033" min="1" max="1" chance="0.3" /> 
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38019" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -1861,8 +1861,8 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2080,8 +2080,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2159,8 +2159,8 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2238,8 +2238,8 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2317,8 +2317,8 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2396,8 +2396,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2474,8 +2474,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2702,8 +2702,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2792,8 +2792,8 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2883,8 +2883,8 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -2973,8 +2973,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -3064,8 +3064,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -3154,8 +3154,8 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -3378,8 +3378,8 @@
 				<item id="37983" min="1" max="1" chance="2.682" /> 
 				<item id="37986" min="1" max="1" chance="2.662" /> 
 				<item id="37985" min="1" max="1" chance="2.659" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -3459,8 +3459,8 @@
 				<item id="37987" min="1" max="1" chance="2.688" /> 
 				<item id="37990" min="1" max="1" chance="2.683" /> 
 				<item id="37988" min="1" max="1" chance="2.681" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -3540,8 +3540,8 @@
 				<item id="37987" min="1" max="1" chance="2.683" /> 
 				<item id="37982" min="1" max="1" chance="2.682" /> 
 				<item id="37983" min="1" max="1" chance="2.675" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -3621,8 +3621,8 @@
 				<item id="37988" min="1" max="1" chance="2.677" /> 
 				<item id="37984" min="1" max="1" chance="2.669" /> 
 				<item id="37983" min="1" max="1" chance="2.658" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -3702,8 +3702,8 @@
 				<item id="37988" min="1" max="1" chance="2.716" /> 
 				<item id="37989" min="1" max="1" chance="2.704" /> 
 				<item id="37990" min="1" max="1" chance="2.702" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -3784,8 +3784,8 @@
 				<item id="37984" min="1" max="1" chance="2.672" /> 
 				<item id="37987" min="1" max="1" chance="2.67" /> 
 				<item id="37981" min="1" max="1" chance="2.657" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4015,8 +4015,8 @@
 				<item id="37984" min="1" max="1" chance="2.667" /> 
 				<item id="37981" min="1" max="1" chance="2.665" /> 
 				<item id="37986" min="1" max="1" chance="2.662" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4101,8 +4101,8 @@
 				<item id="37987" min="1" max="1" chance="2.711" /> 
 				<item id="37991" min="1" max="1" chance="2.702" /> 
 				<item id="37985" min="1" max="1" chance="2.67" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4188,8 +4188,8 @@
 				<item id="37987" min="1" max="1" chance="2.707" /> 
 				<item id="37982" min="1" max="1" chance="2.697" /> 
 				<item id="37981" min="1" max="1" chance="2.693" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4275,8 +4275,8 @@
 				<item id="37982" min="1" max="1" chance="2.684" /> 
 				<item id="37987" min="1" max="1" chance="2.674" /> 
 				<item id="37984" min="1" max="1" chance="2.673" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4362,8 +4362,8 @@
 				<item id="37990" min="1" max="1" chance="2.692" /> 
 				<item id="37982" min="1" max="1" chance="2.683" /> 
 				<item id="37983" min="1" max="1" chance="2.679" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4449,8 +4449,8 @@
 				<item id="37984" min="1" max="1" chance="2.682" /> 
 				<item id="37991" min="1" max="1" chance="2.681" /> 
 				<item id="37983" min="1" max="1" chance="2.667" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4686,8 +4686,8 @@
 				<item id="37953" min="1" max="1" chance="3.579" /> 
 				<item id="37954" min="1" max="1" chance="3.575" /> 
 				<item id="37952" min="1" max="1" chance="3.568" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4776,8 +4776,8 @@
 				<item id="37955" min="1" max="1" chance="3.608" /> 
 				<item id="37960" min="1" max="1" chance="3.585" /> 
 				<item id="37956" min="1" max="1" chance="3.569" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4865,8 +4865,8 @@
 				<item id="37956" min="1" max="1" chance="3.582" /> 
 				<item id="37957" min="1" max="1" chance="3.573" /> 
 				<item id="37952" min="1" max="1" chance="3.572" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -4955,8 +4955,8 @@
 				<item id="37951" min="1" max="1" chance="3.58" /> 
 				<item id="37955" min="1" max="1" chance="3.58" /> 
 				<item id="37958" min="1" max="1" chance="3.575" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -5044,8 +5044,8 @@
 				<item id="37956" min="1" max="1" chance="3.587" /> 
 				<item id="37957" min="1" max="1" chance="3.576" /> 
 				<item id="37960" min="1" max="1" chance="3.571" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
@@ -5134,8 +5134,8 @@
 				<item id="37956" min="1" max="1" chance="3.607" /> 
 				<item id="37960" min="1" max="1" chance="3.598" /> 
 				<item id="37954" min="1" max="1" chance="3.596" /> 
-				<group chance="50">
-					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
 				</group>
 			</drop>
 		</dropLists>
