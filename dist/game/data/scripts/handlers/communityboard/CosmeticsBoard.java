@@ -44,7 +44,6 @@ public class CosmeticsBoard implements IParseBoardHandler {
 
 	private static final int PAGE_SIZE = 10;
 	private static final int TRY_SECONDS = 5;
-	private static final int PRIMESHOP_CAT_SKINS_AND_MOUNTS = 14;
 	private static final Map<Integer, PreviewSession> PREVIEWS = new ConcurrentHashMap<>();
 	private static final class PreviewSession {
 		private final CosmeticTryType _type;
@@ -71,22 +70,16 @@ public class CosmeticsBoard implements IParseBoardHandler {
 	private static final String BROWN_BACK = "L2UI_Emerge.html.SimpleBtnBrown_Down";
 
 	private enum CosmeticTryType {
-		ACCESSORY(11, "Accessories"),
-		CLOAK(12, "Cloaks"),
-		AGATHION(13, "Agathions"),
-		SKIN(PRIMESHOP_CAT_SKINS_AND_MOUNTS, "Skins"),
-		MOUNTS(PRIMESHOP_CAT_SKINS_AND_MOUNTS, "Mounts");
+		ACCESSORY("Accessories"),
+		CLOAK("Cloaks"),
+		AGATHION("Agathions"),
+		SKIN("Skins"),
+		MOUNTS("Mounts");
 
-		private final int _cat;
 		private final String _label;
 
-		private CosmeticTryType(final int cat, final String label) {
-			_cat = cat;
+		private CosmeticTryType(final String label) {
 			_label = label;
-		}
-
-		public final int getCatgory() {
-			return _cat;
 		}
 
 		public final String getLabel() {
@@ -318,7 +311,9 @@ public class CosmeticsBoard implements IParseBoardHandler {
 		sb.append("<tr><td height=8></td></tr>");
 		sb.append("<tr>");
 		for (final CosmeticTryType t : CosmeticTryType.values()) {
-			sb.append(tabButton(t, type));
+			// A kind of cosmetic that the shop does not sell gets no tab.
+			if ((t == type) || !getGroupsForType(t).isEmpty())
+				sb.append(tabButton(t, type));
 		}
 		sb.append("</tr>");
 		sb.append("</table>");
@@ -404,19 +399,24 @@ public class CosmeticsBoard implements IParseBoardHandler {
 			out.add(g);
 		}
 		if ((type == CosmeticTryType.MOUNTS) && out.isEmpty()) {
-			PacketLogger.warning(CosmeticsBoard.class.getSimpleName() + ": No mount cosmetics found in PrimeShop category " + PRIMESHOP_CAT_SKINS_AND_MOUNTS + ". Check mount bracelet items and riding transform skills.");
+			PacketLogger.warning(CosmeticsBoard.class.getSimpleName() + ": No mount cosmetics found in PrimeShop. Check mount bracelet items and riding transform skills.");
 		}
 		Collections.sort(out, Comparator.comparingInt(PrimeShopGroup::getBrId));
 		return out;
 	}
 
 	private static boolean matchesCosmeticTryType(final CosmeticTryType type, final PrimeShopGroup group) {
-		if (group.getCat() != PRIMESHOP_CAT_SKINS_AND_MOUNTS)
-			return group.getCat() == type.getCatgory();
+		// Goes by the kind of item, so products can move between the tabs of the shop.
+		final ItemTemplate tpl = ItemData.getInstance().getTemplate(group.getItems().getFirst().getId());
+		if (tpl == null)
+			return false;
+		final long bodyPart = tpl.getBodyPart();
 		return switch (type) {
+			case ACCESSORY -> (bodyPart == ItemTemplate.SLOT_HAIR) || (bodyPart == ItemTemplate.SLOT_HAIR2) || (bodyPart == ItemTemplate.SLOT_HAIRALL);
+			case CLOAK -> bodyPart == ItemTemplate.SLOT_BACK;
+			case AGATHION -> (bodyPart == ItemTemplate.SLOT_L_BRACELET) && !isMountItemTemplate(tpl);
 			case SKIN -> isSkinBroochItem(group);
 			case MOUNTS -> isMountItemGroup(group);
-			default -> group.getCat() == type.getCatgory();
 		};
 	}
 

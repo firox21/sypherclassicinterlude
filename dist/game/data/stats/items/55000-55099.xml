@@ -171,4 +171,155 @@
 		<set name="is_premium" val="true" />
 		<set name="handler" val="CustomServiceItem" />
 	</item>
+	<item id="55013" name="VIP Scroll - 1 Day" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_vip_potion_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="1" />
+		<set name="vipTimeUnit" val="DAYS" />
+	</item>
+	<item id="55014" name="VIP Scroll - 3 Days" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_vip_potion_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="3" />
+		<set name="vipTimeUnit" val="DAYS" />
+	</item>
+	<item id="55015" name="VIP Scroll - 1 Week" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_vip_potion_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="7" />
+		<set name="vipTimeUnit" val="DAYS" />
+	</item>
+	<item id="55016" name="VIP Scroll - 1 Month" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_vip_potion_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="30" />
+		<set name="vipTimeUnit" val="DAYS" />
+	</item>
+	<!-- Sypher Shop versions of stackable items that players also get elsewhere. Same effect, but they stay with the buyer. -->
+	<item id="55017" name="Mana Potion (Shop)" type="EtcItem">
+		<set name="icon" val="icon.etc_reagent_blue_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="etcitem_type" val="POTION" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="weight" val="180" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+		<set name="is_event_restricted" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<cond addName="1" msgId="113">
+			<player flyMounted="false" />
+		</cond>
+		<skills>
+			<skill id="26030" level="1" /> 
+		</skills>
+	</item>
+	<item id="55018" name="Major Healing Potion (Shop)" type="EtcItem">
+		<set name="icon" val="icon.etc_reagent_white_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="etcitem_type" val="POTION" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="weight" val="5" />
+		<set name="reuse_delay" val="10000" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<set name="is_event_restricted" val="true" />
+		<cond addName="1" msgId="113">
+			<player flyMounted="false" />
+		</cond>
+		<skills>
+			<skill id="2037" level="1" /> 
+		</skills>
+	</item>
+	<item id="55019" name="Greater CP Potion (Shop)" type="EtcItem">
+		<set name="icon" val="icon.etc_cp_potion_i01" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="etcitem_type" val="POTION" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="weight" val="100" />
+		<set name="reuse_delay" val="500" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<set name="is_event_restricted" val="true" />
+		<skills>
+			<skill id="2166" level="2" /> 
+		</skills>
+	</item>
+	<item id="55020" name="Top-grade Life Stone - Lv. 76 (Shop)" type="EtcItem">
+		<set name="icon" val="icon.etc_mineral_unique_i03" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="weight" val="2" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="AutoAugmentStone" />
+		<cond msgId="113" addName="1">
+			<player level="76" />
+		</cond>
+	</item>
+	<item id="55021" name="High-grade Life Stone - Lv. 76 (Shop)" type="EtcItem">
+		<set name="icon" val="icon.etc_mineral_rare_i03" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="weight" val="2" />
+		<set name="handler" val="AutoAugmentStone" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<cond msgId="113" addName="1">
+			<player level="76" />
+		</cond>
+	</item>
 </list>

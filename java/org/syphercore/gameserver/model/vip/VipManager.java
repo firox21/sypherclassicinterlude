@@ -257,7 +257,7 @@ public class VipManager
 		player.sendPacket(new ExBRNewIconCashBtnWnd((byte) 0));
 	}
 
-	private void removeAllVipSkills(Player player)
+	public void removeAllVipSkills(Player player)
 	{
 		for (byte tier = 1; tier <= VIP_MAX_TIER; tier++)
 		{

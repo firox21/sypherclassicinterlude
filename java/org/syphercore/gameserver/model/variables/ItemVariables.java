@@ -32,6 +32,10 @@ public class ItemVariables extends AbstractVariables
 	 * Used for starter pack items so shop-bought items remain unaffected.
 	 */
 	public static final String STARTER_NO_SELL = "starterNoSell";
+	/**
+	 * When {@code true}, the item was bought in the Sypher Shop and stays with its owner: no trade, drop, sale or freight.
+	 */
+	public static final String SHOP_BOUND = "shopBound";
 	
 	public ItemVariables(int objectId)
 	{

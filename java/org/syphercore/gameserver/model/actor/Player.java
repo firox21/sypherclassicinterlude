@@ -12498,6 +12498,7 @@ public class Player extends Playable {
 			}
 			else {
 				getVariables().set(PlayerVariables.VIP_EXPIRATION, 0L);
+				VipManager.getInstance().removeAllVipSkills(this);
 			}
 		}
 		getVariables().storeMe();

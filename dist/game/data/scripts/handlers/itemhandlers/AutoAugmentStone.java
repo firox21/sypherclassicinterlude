@@ -34,12 +34,12 @@ public class AutoAugmentStone extends AbstractNpcAI implements IItemHandler {
 			player.sendPacket(ActionFailed.STATIC_PACKET);
 			return false;
 		}
+		player.getQuickVariables().set(QUICK_VAR_WAPON, wapon);
+		player.getQuickVariables().set(QUICK_VAR_STONE, item);
 		if (wapon.isAugmented()) {
 			final ConfirmDlg dlg = new ConfirmDlg("Are you sure you want to remove the existing augmentation from your weapon? This will consume the Life Stone, the Adena required to remove it and the required gems.");
 			dlg.addTime(10_000);
 			player.sendPacket(dlg);
-			player.getQuickVariables().set(QUICK_VAR_WAPON, wapon);
-			player.getQuickVariables().set(QUICK_VAR_STONE, item);
 			player.addAction(PlayerAction.AUTO_AUGMENT);
 			player.sendPacket(ActionFailed.STATIC_PACKET);
 			return false;

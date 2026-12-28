@@ -2081,6 +2081,110 @@
 				</optionCategory>
 			</optionGroup>
 		</variation>
+		<variation mineralId="55021">
+			<optionGroup weaponType="warrior" order="0">
+				<optionCategory chance="100.0">
+					<optionRange from="2640" to="2729" chance="1.1" /> <!-- P. Def. + 31.7. -> Evasion + 1.46. / Critical + 14.3. -->
+					<option id="2730" chance="1.0" /> <!-- Accuracy + 1.46. / Critical + 14.3. -->
+				</optionCategory>
+			</optionGroup>
+			<optionGroup weaponType="warrior" order="1">
+				<optionCategory chance="55.0">
+					<optionRange from="8100" to="8111" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
+					<option id="8112" chance="7.72" /> <!-- Critical + 15.14. -->
+				</optionCategory>
+				<optionCategory chance="35.0">
+					<optionRange from="9010" to="9025" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 11.61. -->
+					<option id="9026" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 49.14. -->
+				</optionCategory>
+				<optionCategory chance="7.0">
+					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
+					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
+				</optionCategory>
+				<optionCategory chance="3.0">
+					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
+					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
+				</optionCategory>
+			</optionGroup>
+			<optionGroup weaponType="mage" order="0">
+				<optionCategory chance="100.0">
+					<optionRange from="6280" to="6369" chance="1.1" /> <!-- P. Def. + 31.7. -> Evasion + 1.46. / Critical + 14.3. -->
+					<option id="6370" chance="1.0" /> <!-- Accuracy + 1.46. / Critical + 14.3. -->
+				</optionCategory>
+			</optionGroup>
+			<optionGroup weaponType="mage" order="1">
+				<optionCategory chance="55.0">
+					<optionRange from="11740" to="11751" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
+					<option id="11752" chance="7.72" /> <!-- Critical + 15.14. -->
+				</optionCategory>
+				<optionCategory chance="35.0">
+					<optionRange from="12650" to="12665" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 26.32. -->
+					<option id="12666" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 33.45. -->
+				</optionCategory>
+				<optionCategory chance="7.0">
+					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
+					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
+				</optionCategory>
+				<optionCategory chance="3.0">
+					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
+					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
+				</optionCategory>
+			</optionGroup>
+		</variation>
+		<variation mineralId="55020">
+			<optionGroup weaponType="warrior" order="0">
+				<optionCategory chance="100.0">
+					<optionRange from="3550" to="3551" chance="1.05" /> <!-- P. Def. + 38.26. -> M. Def. + 30.8. -->
+					<option id="3552" chance="1.3" /> <!-- Max HP + 155.68 -->
+					<optionRange from="3553" to="3640" chance="1.05" /> <!-- Max MP + 50.79. -> Accuracy + 1.59. / Critical + 15.55. -->
+					<optionRange from="16377" to="16380" chance="1.05" /> <!-- STR +1 -> MEN +1 -->
+				</optionCategory>
+			</optionGroup>
+			<optionGroup weaponType="warrior" order="1">
+				<optionCategory chance="55.0">
+					<optionRange from="8100" to="8111" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
+					<option id="8112" chance="7.72" /> <!-- Critical + 15.14. -->
+				</optionCategory>
+				<optionCategory chance="35.0">
+					<optionRange from="9010" to="9025" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 11.61. -->
+					<option id="9026" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 49.14. -->
+				</optionCategory>
+				<optionCategory chance="7.0">
+					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
+					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
+				</optionCategory>
+				<optionCategory chance="3.0">
+					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
+					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
+				</optionCategory>
+			</optionGroup>
+			<optionGroup weaponType="mage" order="0">
+				<optionCategory chance="100.0">
+					<optionRange from="7190" to="7191" chance="1.05" /> <!-- P. Def. + 38.26. -> M. Def. + 30.8. -->
+					<option id="7192" chance="1.3" /> <!-- Max HP + 96.95 -->
+					<optionRange from="7193" to="7280" chance="1.05" /> <!-- Max MP + 115.15. -> Accuracy + 1.59. / Critical + 15.55. -->
+					<optionRange from="16377" to="16380" chance="1.05" /> <!-- STR +1 -> MEN +1 -->
+				</optionCategory>
+			</optionGroup>
+			<optionGroup weaponType="mage" order="1">
+				<optionCategory chance="55.0">
+					<optionRange from="11740" to="11751" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
+					<option id="11752" chance="7.72" /> <!-- Critical + 15.14. -->
+				</optionCategory>
+				<optionCategory chance="35.0">
+					<optionRange from="12650" to="12665" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 26.32. -->
+					<option id="12666" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 33.45. -->
+				</optionCategory>
+				<optionCategory chance="7.0">
+					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
+					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
+				</optionCategory>
+				<optionCategory chance="3.0">
+					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
+					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
+				</optionCategory>
+			</optionGroup>
+		</variation>
 	</variations>
 	<itemGroups>
 		<!-- [c_46] -->
@@ -13131,6 +13235,7 @@
 		<!-- Gemstone (D-grade) -->
 		<fee itemGroup="1" itemId="2130" itemCount="20" cancelFee="95000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13144,6 +13249,7 @@
 		<!-- Gemstone (D-grade) -->
 		<fee itemGroup="2" itemId="2130" itemCount="20" cancelFee="115000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13157,6 +13263,7 @@
 		<!-- Gemstone (D-grade) -->
 		<fee itemGroup="3" itemId="2130" itemCount="20" cancelFee="150000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13170,6 +13277,7 @@
 		<!-- Gemstone (D-grade) -->
 		<fee itemGroup="4" itemId="2130" itemCount="20" cancelFee="210000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13183,6 +13291,7 @@
 		<!-- Gemstone (D-grade) -->
 		<fee itemGroup="5" itemId="2130" itemCount="30" cancelFee="240000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13196,6 +13305,7 @@
 		<!-- Gemstone (D-grade) -->
 		<fee itemGroup="6" itemId="2130" itemCount="30" cancelFee="270000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13209,6 +13319,7 @@
 		<!-- Gemstone (C-grade) -->
 		<fee itemGroup="7" itemId="2131" itemCount="20" cancelFee="330000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13222,6 +13333,7 @@
 		<!-- Gemstone (C-grade) -->
 		<fee itemGroup="8" itemId="2131" itemCount="20" cancelFee="390000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13235,6 +13347,7 @@
 		<!-- Gemstone (C-grade) -->
 		<fee itemGroup="9" itemId="2131" itemCount="20" cancelFee="420000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13248,6 +13361,7 @@
 		<!-- Gemstone (C-grade) -->
 		<fee itemGroup="10" itemId="2131" itemCount="25" cancelFee="480000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13261,6 +13375,7 @@
 		<!-- Gemstone (B-grade) -->
 		<fee itemGroup="11" itemId="2132" itemCount="36" cancelFee="920000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13274,6 +13389,7 @@
 		<!-- Gemstone (B-grade) -->
 		<fee itemGroup="12" itemId="2132" itemCount="48" cancelFee="1400000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13287,6 +13403,7 @@
 		<!-- Gemstone (B-grade) -->
 		<fee itemGroup="13" itemId="2132" itemCount="58" cancelFee="2800000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13300,6 +13417,7 @@
 		<!-- Gemstone (B-grade) -->
 		<fee itemGroup="14" itemId="2132" itemCount="58" cancelFee="3200000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13313,6 +13431,7 @@
 		<!-- Gemstone (A-grade) -->
 		<fee itemGroup="15" itemId="2133" itemCount="13" cancelFee="1560000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13326,6 +13445,7 @@
 		<!-- Gemstone (A-grade) -->
 		<fee itemGroup="16" itemId="2133" itemCount="45" cancelFee="5400000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
@@ -13339,6 +13459,7 @@
 		<!-- Gemstone (A-grade) -->
 		<fee itemGroup="17" itemId="2133" itemCount="118" cancelFee="14160000">
 			<mineralRange from="8723" to="8762" /> <!-- From Life Stone - Lv. 46 to Top-grade Life Stone - Lv. 76 -->
+			<mineralRange from="55020" to="55021" /> <!-- Life Stones - Lv. 76 (Shop) -->
 			<mineralRange from="9573" to="9576" /> <!-- From Life Stone - Lv. 80 to Top-grade Life Stone - Lv. 80 -->
 			<mineralRange from="10483" to="10486" /> <!-- From Life Stone - Lv. 82 to Top-grade Life Stone - Lv. 82 -->
 			<mineralRange from="14166" to="14169" /> <!-- From Life Stone - Lv. 84 to Top-grade Life Stone - Lv. 84 -->
