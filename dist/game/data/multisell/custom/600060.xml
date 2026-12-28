@@ -232,4 +232,12 @@
 		<ingredient count="20000" id="57" /> <!-- Adena -->
 		<production count="1" id="728" /> <!-- Mana Potion -->
 	</item>
+	<item>
+		<ingredient count="100000000" id="57" /> <!-- Adena -->
+		<production count="1" id="21580" /> <!-- Sypher Shirt -->
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" /> <!-- Adena -->
+		<production count="1" id="21582" /> <!-- Blessed Scroll: Enchant Sypher Shirt -->
+	</item>
 </list>
