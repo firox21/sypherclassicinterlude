@@ -483,7 +483,10 @@ public class DropSearchBoard implements IParseBoardHandler {
 			}
 
 			rateAmount *= dropAmountBonus;
-			rateChance *= dropRateBonus;
+			if (dropHolder.itemId == Inventory.ADENA_ID)
+				rateAmount *= player.getStat().getMul(Stat.BONUS_DROP_ADENA, 1);
+			else
+				rateChance *= dropRateBonus;
 		}
 
 		dropHolder.chanceMultiplier = rateChance;

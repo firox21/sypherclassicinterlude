@@ -855,8 +855,11 @@ public class NpcTemplate extends CreatureTemplate implements IIdentifiable
 							}
 						}
 						
-						// bonus drop rate effect
-						rateChance *= player.getStat().getMul(Stat.BONUS_DROP_RATE, 1);
+						// bonus drop rate effect, Adena has its own bonus (BONUS_DROP_ADENA)
+						if (itemId != Inventory.ADENA_ID)
+						{
+							rateChance *= player.getStat().getMul(Stat.BONUS_DROP_RATE, 1);
+						}
 					}
 					
 					// only use total chance on x1, custom rates break this logic because total chance is more than 100%
@@ -1298,8 +1301,11 @@ public class NpcTemplate extends CreatureTemplate implements IIdentifiable
 						}
 					}
 					
-					// bonus drop rate effect
-					rateChance *= player.getStat().getMul(Stat.BONUS_DROP_RATE, 1);
+					// bonus drop rate effect, Adena has its own bonus (BONUS_DROP_ADENA)
+					if (itemId != Inventory.ADENA_ID)
+					{
+						rateChance *= player.getStat().getMul(Stat.BONUS_DROP_RATE, 1);
+					}
 				}
 				
 				// calculate if item will drop
