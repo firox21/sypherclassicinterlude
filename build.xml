@@ -92,7 +92,7 @@
 			<manifest>
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
-				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
+				<attribute name="Implementation-URL" value="https://l2sypher.com/" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
 				<attribute name="Main-Class" value="org.syphercore.loginserver.LoginServer" />
 			</manifest>
@@ -111,7 +111,7 @@
 			<manifest>
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
-				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
+				<attribute name="Implementation-URL" value="https://l2sypher.com/" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
 				<attribute name="Main-Class" value="org.syphercore.gameserver.GameServer" />
 			</manifest>
@@ -128,7 +128,7 @@
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
-				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
+				<attribute name="Implementation-URL" value="https://l2sypher.com/" />
 				<attribute name="Main-Class" value="org.syphercore.tools.dbinstaller.LauncherGS" />
 			</manifest>
 		</jar>
@@ -144,7 +144,7 @@
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
-				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
+				<attribute name="Implementation-URL" value="https://l2sypher.com/" />
 				<attribute name="Main-Class" value="org.syphercore.tools.dbinstaller.LauncherLS" />
 			</manifest>
 		</jar>
@@ -162,7 +162,7 @@
 			<manifest>
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
-				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
+				<attribute name="Implementation-URL" value="https://l2sypher.com/" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
 				<attribute name="Main-Class" value="org.syphercore.tools.dashboard.ControlCenterApplication" />
 			</manifest>

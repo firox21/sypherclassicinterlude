@@ -18,7 +18,7 @@ import javax.swing.WindowConstants;
 public class frmAbout
 {
 	private JFrame frmAbout;
-	private static final String URL = "https://www.syphercore.org/";
+	private static final String URL = "https://l2sypher.com/";
 	final URI uri;
 	
 	public frmAbout()
