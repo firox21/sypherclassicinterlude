@@ -380,7 +380,7 @@
 	</item>
 	<item id="8327" name="Steel Sword Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Steel Swords. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_d_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -391,7 +391,7 @@
 	</item>
 	<item id="8328" name="Titan Sword Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Lesser Giant's Swords. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_d_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -402,7 +402,7 @@
 	</item>
 	<item id="8329" name="Pa'agrian Sword Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Pa'agrian Swords. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -413,7 +413,7 @@
 	</item>
 	<item id="8330" name="Guardian's Sword Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Guardian's Swords. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -424,7 +424,7 @@
 	</item>
 	<item id="8331" name="Infernal Master Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make an Infernal Master. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -435,7 +435,7 @@
 	</item>
 	<item id="8332" name="Priest Sword Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Priest Swords. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_d_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -446,7 +446,7 @@
 	</item>
 	<item id="8333" name="Sword of Magic Fog Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Swords of Magic Fog. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_d_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -457,7 +457,7 @@
 	</item>
 	<item id="8334" name="Mysterious Sword Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Mysterious Swords. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -468,7 +468,7 @@
 	</item>
 	<item id="8335" name="Ecliptic Sword Blade" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Swords of Eclipse. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -479,7 +479,7 @@
 	</item>
 	<item id="8336" name="Blade of the Wizard's Tear" type="EtcItem">
 		<!-- Vital material used by Dwarves to make a Wizard's Tear. Available at any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -490,7 +490,7 @@
 	</item>
 	<item id="8337" name="Priest Mace Head" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Priest Maces. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_d_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -501,7 +501,7 @@
 	</item>
 	<item id="8338" name="Axe of Eclipse Head" type="EtcItem">
 		<!-- Vital material used by Dwarves to make an Ecliptic Axe. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -512,7 +512,7 @@
 	</item>
 	<item id="8339" name="Spell Breaker Head" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Spell Breakers. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -523,7 +523,7 @@
 	</item>
 	<item id="8340" name="Bones Head of Kaim Vanul" type="EtcItem">
 		<!-- Vital material used by Dwarves to make the weapon known as Kaim Vanul's Bones. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -534,7 +534,7 @@
 	</item>
 	<item id="8341" name="Spiritual Eye Piece" type="EtcItem">
 		<!-- Vital material used by Dwarves to make the Spiritual Eye. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -545,7 +545,7 @@
 	</item>
 	<item id="8342" name="Flaming Dragon Skull Piece" type="EtcItem">
 		<!-- Vital material used by Dwarves to make a Flaming Dragon Skull. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -556,7 +556,7 @@
 	</item>
 	<item id="8343" name="Titan Hammer Piece" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Lesser Giant's Hammers. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_d_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -567,7 +567,7 @@
 	</item>
 	<item id="8344" name="Dwarven Hammer Piece" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Dwarven Hammers. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -578,7 +578,7 @@
 	</item>
 	<item id="8345" name="Karik Horn Piece" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Karik Horns. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -589,7 +589,7 @@
 	</item>
 	<item id="8346" name="Hammer Piece of Destroyer" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Destroyer Hammer. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -600,7 +600,7 @@
 	</item>
 	<item id="8347" name="Ice Storm Hammer Head" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Ice Storm Hammers. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -611,7 +611,7 @@
 	</item>
 	<item id="8348" name="Star Buster Head" type="EtcItem">
 		<!-- Vital material used by Dwarves to make Star Busters. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -622,7 +622,7 @@
 	</item>
 	<item id="8349" name="Doom Crusher Head" type="EtcItem">
 		<!-- Vital material used by Dwarves to make a Red Doom Crusher. Available at any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -657,7 +657,7 @@
 	</item>
 	<item id="8351" name="Black Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_gludio_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_gludio_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -668,7 +668,7 @@
 	</item>
 	<item id="8352" name="Red Colored Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_dion_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_dion_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -679,7 +679,7 @@
 	</item>
 	<item id="8353" name="Green Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_giran_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_giran_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -690,7 +690,7 @@
 	</item>
 	<item id="8354" name="Yellow Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_oren_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_oren_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -701,7 +701,7 @@
 	</item>
 	<item id="8355" name="Blue Colored Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_aden_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_aden_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -712,7 +712,7 @@
 	</item>
 	<item id="8356" name="White Colored Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_innadrile_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_innadrile_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -723,7 +723,7 @@
 	</item>
 	<item id="8357" name="Orange Colored Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_godad_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_godad_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -734,7 +734,7 @@
 	</item>
 	<item id="8358" name="Purple Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_rune_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_rune_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -745,7 +745,7 @@
 	</item>
 	<item id="8359" name="Jade Colored Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_schuttgart_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_schuttgart_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -922,7 +922,7 @@
 	</item>
 	<item id="8373" name="Party Hat Fabric" type="EtcItem">
 		<!-- Key material to make a Party Hat. Available at any shop. -->
-		<set name="icon" val="icon.etc_leather_yellow_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_yellow_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -933,7 +933,7 @@
 	</item>
 	<item id="8374" name="Feathered Hat Fabric" type="EtcItem">
 		<!-- Key material to make a Chapeau. Available at any shop. -->
-		<set name="icon" val="icon.etc_leather_yellow_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_yellow_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -944,7 +944,7 @@
 	</item>
 	<item id="8375" name="Artisan's Goggle Fabric" type="EtcItem">
 		<!-- Used to make Artisan's Goggles, it can also be sold at any regular store. -->
-		<set name="icon" val="icon.etc_leather_yellow_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_yellow_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -955,7 +955,7 @@
 	</item>
 	<item id="8376" name="Red Horn of Victory Fragment" type="EtcItem">
 		<!-- The main ingredient that is needed to make a horn of a red devil. It can be sold to a regular store. -->
-		<set name="icon" val="icon.etc_broken_crystal_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_broken_crystal_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -966,7 +966,7 @@
 	</item>
 	<item id="8377" name="Little Angel Wings Piece" type="EtcItem">
 		<!-- Used by Dwarves to make a Little Angel Wing, it can also be sold at any regular store. -->
-		<set name="icon" val="icon.etc_broken_crystal_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_broken_crystal_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -977,7 +977,7 @@
 	</item>
 	<item id="8378" name="Fairy Antennae Piece" type="EtcItem">
 		<!-- Used by Dwarves to make Fairy Antennae, it can also be sold at any regular store. -->
-		<set name="icon" val="icon.etc_broken_crystal_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_broken_crystal_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

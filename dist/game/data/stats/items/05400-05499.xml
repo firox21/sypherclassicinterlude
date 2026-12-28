@@ -1300,7 +1300,7 @@
 	</item>
 	<item id="5478" name="Sealed Dark Crystal Leather Armor Pattern" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Sealed Dark Crystal Leather Armor. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1311,7 +1311,7 @@
 	</item>
 	<item id="5479" name="Sealed Tallum Leather Armor Pattern" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Sealed Tallum Leather Armor. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1322,7 +1322,7 @@
 	</item>
 	<item id="5480" name="Sealed Leather Armor of Nightmare Fabric" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Leather Armor of Nightmare. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1333,7 +1333,7 @@
 	</item>
 	<item id="5481" name="Sealed Majestic Leather Armor Fabric" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Majestic Leather Armor. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1344,7 +1344,7 @@
 	</item>
 	<item id="5482" name="Sealed Dark Crystal Legging Design" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Dark Crystal Leggings. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1355,7 +1355,7 @@
 	</item>
 	<item id="5483" name="Phoenix Earring Gemstone" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Phoenix Earring. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_gem_blue_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_gem_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1366,7 +1366,7 @@
 	</item>
 	<item id="5484" name="Majestic Earring Gemstone" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make an Inferno Earring. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_gem_blue_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_gem_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1377,7 +1377,7 @@
 	</item>
 	<item id="5485" name="Sealed Tallum Tunic Texture" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Sealed Tallum Tunic. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_leather_yellow_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_leather_yellow_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1388,7 +1388,7 @@
 	</item>
 	<item id="5486" name="Sealed Dark Crystal Robe Fabric" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Sealed Dark Crystal Robe. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1399,7 +1399,7 @@
 	</item>
 	<item id="5487" name="Sealed Robe of Nightmare Fabric" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Sealed Robe of Nightmare. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1410,7 +1410,7 @@
 	</item>
 	<item id="5488" name="Sealed Majestic Robe Fabric" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Majestic Robe. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1421,7 +1421,7 @@
 	</item>
 	<item id="5489" name="Sealed Tallum Stocking Fabric" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Tallum Stockings. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1432,7 +1432,7 @@
 	</item>
 	<item id="5490" name="Phoenix Necklace Beads" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Phoenix Armor. It can be sold at a regular store. -->
-		<set name="icon" val="BranchSys2.icon.etc_phoenixnecklace_beads_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_phoenixnecklace_beads_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1443,7 +1443,7 @@
 	</item>
 	<item id="5491" name="Majestic Necklace Beads" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make an Inferno Necklace. It can be sold at a regular store. -->
-		<set name="icon" val="BranchSys2.icon.etc_majesticnecklace_beads_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_majesticnecklace_beads_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1454,7 +1454,7 @@
 	</item>
 	<item id="5492" name="Phoenix Ring Gemstone" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Phoenix Ring. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_gem_blue_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_gem_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1465,7 +1465,7 @@
 	</item>
 	<item id="5493" name="Majestic Ring Gemstone" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make an Inferno Ring. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_gem_blue_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_gem_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1476,7 +1476,7 @@
 	</item>
 	<item id="5494" name="Sealed Dark Crystal Shield Fragment" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Sealed Dark Crystal Shield. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_jewel_box_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_jewel_box_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1487,7 +1487,7 @@
 	</item>
 	<item id="5495" name="Sealed Shield of Nightmare Fragment" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a Sealed Shield of Nightmare. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_jewel_box_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_jewel_box_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1498,7 +1498,7 @@
 	</item>
 	<item id="5496" name="Sealed Dark Crystal Boot Lining" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Dark Crystal Boots. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_black_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_piece_of_cloth_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1509,7 +1509,7 @@
 	</item>
 	<item id="5497" name="Sealed Tallum Boot Lining" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Tallum Boots. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_black_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_piece_of_cloth_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1520,7 +1520,7 @@
 	</item>
 	<item id="5498" name="Sealed Boots of Underworld Lining" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Boots of Underworld. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_black_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_piece_of_cloth_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1531,7 +1531,7 @@
 	</item>
 	<item id="5499" name="Sealed Gust Boot Lining" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make Sealed Gust Boots. It can be sold at a regular store. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_black_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_piece_of_cloth_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

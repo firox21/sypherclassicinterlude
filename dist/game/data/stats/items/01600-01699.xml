@@ -878,7 +878,7 @@
 	</item>
 	<item id="1674" name="Twig of Treant" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -889,7 +889,7 @@
 	</item>
 	<item id="1675" name="Beast Blood" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_reagent_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_reagent_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -900,7 +900,7 @@
 	</item>
 	<item id="1676" name="Beast Bone" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_piece_bone_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_bone_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -911,7 +911,7 @@
 	</item>
 	<item id="1677" name="Hot Oil" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_oil_pot_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_oil_pot_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -922,7 +922,7 @@
 	</item>
 	<item id="1678" name="(Not in Use) Thread" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_skein_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_skein_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -933,7 +933,7 @@
 	</item>
 	<item id="1679" name="Bronze" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_lump_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_lump_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -944,7 +944,7 @@
 	</item>
 	<item id="1680" name="Fur" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_leather_brown_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -955,7 +955,7 @@
 	</item>
 	<item id="1681" name="Elf Stone" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_crystal_ball_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_crystal_ball_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -966,7 +966,7 @@
 	</item>
 	<item id="1682" name="Tear of Holy Spirit" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_lesser_potion_clear_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_lesser_potion_clear_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -977,7 +977,7 @@
 	</item>
 	<item id="1683" name="Mithril" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_squares_silver_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_squares_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -988,7 +988,7 @@
 	</item>
 	<item id="1684" name="Durable Stem" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_herb_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_herb_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -999,7 +999,7 @@
 	</item>
 	<item id="1685" name="Wooden Frame" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_squares_wood_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_squares_wood_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1010,7 +1010,7 @@
 	</item>
 	<item id="1686" name="Bark of Treant" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1021,7 +1021,7 @@
 	</item>
 	<item id="1687" name="(Not in Use) Coarse Bone Powder" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_powder_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_powder_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1032,7 +1032,7 @@
 	</item>
 	<item id="1688" name="Refined Steel" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_plate_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1043,7 +1043,7 @@
 	</item>
 	<item id="1689" name="(Not in Use) Leather" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_leather_brown_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1054,7 +1054,7 @@
 	</item>
 	<item id="1690" name="Bowstring" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_skein_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_skein_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1065,7 +1065,7 @@
 	</item>
 	<item id="1691" name="Steel Frame" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1076,7 +1076,7 @@
 	</item>
 	<item id="1692" name="(Not in Use) Cord" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_skein_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_skein_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1087,7 +1087,7 @@
 	</item>
 	<item id="1693" name="Refined Bronze" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_plate_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1098,7 +1098,7 @@
 	</item>
 	<item id="1694" name="Treant Potion" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_potion_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_potion_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1109,7 +1109,7 @@
 	</item>
 	<item id="1695" name="Spell Paper" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_piece_of_paper_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_paper_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1120,7 +1120,7 @@
 	</item>
 	<item id="1696" name="Flaming Oil" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_oil_pot_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_oil_pot_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1131,7 +1131,7 @@
 	</item>
 	<item id="1697" name="Magic Powder" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_powder_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_powder_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1142,7 +1142,7 @@
 	</item>
 	<item id="1698" name="Refined Mithril" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_plate_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1153,7 +1153,7 @@
 	</item>
 	<item id="1699" name="Fortified Steel" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_squares_silver_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_squares_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

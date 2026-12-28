@@ -2,7 +2,7 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
 	<item id="1700" name="(Not in Use) Oriharukon" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_wood_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_squares_wood_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -13,7 +13,7 @@
 	</item>
 	<item id="1701" name="Spell Solution" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_potion_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_potion_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -24,7 +24,7 @@
 	</item>
 	<item id="1702" name="Metal Frame" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -35,7 +35,7 @@
 	</item>
 	<item id="1703" name="Steel of The Highest Grade" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -46,7 +46,7 @@
 	</item>
 	<item id="1704" name="Stone of Anguish" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bead_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bead_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -57,7 +57,7 @@
 	</item>
 	<item id="1705" name="Sprig of Wisdom" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leaf_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leaf_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -68,7 +68,7 @@
 	</item>
 	<item id="1706" name="Blue Diamond Fragment" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_crystal_ball_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_crystal_ball_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -79,7 +79,7 @@
 	</item>
 	<item id="1707" name="Saint's Molar" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_molar_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_molar_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -90,7 +90,7 @@
 	</item>
 	<item id="1708" name="Smoky Quartz" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bead_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bead_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -101,7 +101,7 @@
 	</item>
 	<item id="1709" name="Blood of Manticore" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_reagent_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_reagent_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -112,7 +112,7 @@
 	</item>
 	<item id="1710" name="Tiger's Eye Crystal" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_crystal_ball_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_crystal_ball_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -123,7 +123,7 @@
 	</item>
 	<item id="1711" name="Claw of Leopard" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_claw_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_claw_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -134,7 +134,7 @@
 	</item>
 	<item id="1712" name="Leather Shoes Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -145,7 +145,7 @@
 	</item>
 	<item id="1713" name="Leather Tunic Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -156,7 +156,7 @@
 	</item>
 	<item id="1714" name="Leather Stocking Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -167,7 +167,7 @@
 	</item>
 	<item id="1715" name="Leather Helmet Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -178,7 +178,7 @@
 	</item>
 	<item id="1716" name="Leather Gloves Texture" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -189,7 +189,7 @@
 	</item>
 	<item id="1717" name="Leather Gloves Lining" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -200,7 +200,7 @@
 	</item>
 	<item id="1718" name="Black Bone Fragment" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_bone_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_bone_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -211,7 +211,7 @@
 	</item>
 	<item id="1719" name="Hard Leather Shirt Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -222,7 +222,7 @@
 	</item>
 	<item id="1720" name="Blue-Black Bone Fragment" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_bone_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_bone_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -233,7 +233,7 @@
 	</item>
 	<item id="1721" name="Hard Leather Gaiter Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -244,7 +244,7 @@
 	</item>
 	<item id="1722" name="Boots Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_brown_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -255,7 +255,7 @@
 	</item>
 	<item id="1723" name="Leather Boots Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -266,7 +266,7 @@
 	</item>
 	<item id="1724" name="Skull Fragment" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_skull_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_skull_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -277,7 +277,7 @@
 	</item>
 	<item id="1725" name="Dark Stockings Material" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -288,7 +288,7 @@
 	</item>
 	<item id="1726" name="Crafted Leather Gloves Lining" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -299,7 +299,7 @@
 	</item>
 	<item id="1727" name="Crafted Leather Gloves Texture" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -310,7 +310,7 @@
 	</item>
 	<item id="1728" name="Steel Scale" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_glay_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_glay_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -321,7 +321,7 @@
 	</item>
 	<item id="1729" name="Pure White Cloth" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -332,7 +332,7 @@
 	</item>
 	<item id="1730" name="Purifying Potion" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_potion_clear_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_potion_clear_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -343,7 +343,7 @@
 	</item>
 	<item id="1731" name="Steel Scale Gaiters" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -354,7 +354,7 @@
 	</item>
 	<item id="1732" name="Leather Fittings" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -365,7 +365,7 @@
 	</item>
 	<item id="1733" name="Large Sheet Iron" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -376,7 +376,7 @@
 	</item>
 	<item id="1734" name="Small Leather Fittings" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_brown_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -387,7 +387,7 @@
 	</item>
 	<item id="1735" name="Small Sheet Iron" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_glay_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_glay_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -398,7 +398,7 @@
 	</item>
 	<item id="1736" name="Iron Boot Binding" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -409,7 +409,7 @@
 	</item>
 	<item id="1737" name="Iron Boots Frame" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -420,7 +420,7 @@
 	</item>
 	<item id="1738" name="Wide Blade" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -431,7 +431,7 @@
 	</item>
 	<item id="1739" name="Broadsword Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -442,7 +442,7 @@
 	</item>
 	<item id="1740" name="Crafted Willow Branch" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_branch_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -453,7 +453,7 @@
 	</item>
 	<item id="1741" name="Stave" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -464,7 +464,7 @@
 	</item>
 	<item id="1742" name="Red Cedar Branch" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -475,7 +475,7 @@
 	</item>
 	<item id="1743" name="Dirk Blade" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -486,7 +486,7 @@
 	</item>
 	<item id="1744" name="Dirk Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -497,7 +497,7 @@
 	</item>
 	<item id="1745" name="Brandish Blade" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -508,7 +508,7 @@
 	</item>
 	<item id="1746" name="Short Spear Blade" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -519,7 +519,7 @@
 	</item>
 	<item id="1747" name="Shining Blade" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -530,7 +530,7 @@
 	</item>
 	<item id="1748" name="Sword of Reflection Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -541,7 +541,7 @@
 	</item>
 	<item id="1749" name="Branch of the Mother Tree" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_branch_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -552,7 +552,7 @@
 	</item>
 	<item id="1750" name="Dark Forest Leaf" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_herb_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_herb_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -563,7 +563,7 @@
 	</item>
 	<item id="1751" name="Lump of Iron" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bead_silver_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bead_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -574,7 +574,7 @@
 	</item>
 	<item id="1752" name="Piece of Sword Breaker" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bark_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bark_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -585,7 +585,7 @@
 	</item>
 	<item id="1753" name="Sword Breaker Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -596,7 +596,7 @@
 	</item>
 	<item id="1754" name="Steel Bow Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -607,7 +607,7 @@
 	</item>
 	<item id="1755" name="Metal Slave" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -618,7 +618,7 @@
 	</item>
 	<item id="1756" name="Spirit of the Saber Smith" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_skull_black_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_skull_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -629,7 +629,7 @@
 	</item>
 	<item id="1757" name="Saber Blade" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -640,7 +640,7 @@
 	</item>
 	<item id="1758" name="Saber Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -651,7 +651,7 @@
 	</item>
 	<item id="1759" name="Blood of Assassin" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_reagent_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_reagent_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -662,7 +662,7 @@
 	</item>
 	<item id="1760" name="Assassin Blade" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -673,7 +673,7 @@
 	</item>
 	<item id="1761" name="Assassin Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -684,7 +684,7 @@
 	</item>
 	<item id="1762" name="Piece of Trident" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bark_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bark_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -695,7 +695,7 @@
 	</item>
 	<item id="1763" name="Ruby Fragment" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_powder_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_powder_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -706,7 +706,7 @@
 	</item>
 	<item id="1764" name="Deep Sea Water" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_potion_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_potion_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -717,7 +717,7 @@
 	</item>
 	<item id="1765" name="Spinebone Fragment" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_bone_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_bone_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -728,7 +728,7 @@
 	</item>
 	<item id="1766" name="Spinebone Pattern" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -739,7 +739,7 @@
 	</item>
 	<item id="1767" name="Piece of Mace of Judgment" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bark_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bark_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -750,7 +750,7 @@
 	</item>
 	<item id="1768" name="Pattern of Judgment" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -761,7 +761,7 @@
 	</item>
 	<item id="1769" name="Piece of Conjuror's Staff" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bark_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bark_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -772,7 +772,7 @@
 	</item>
 	<item id="1770" name="Magic Flute" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_flute_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_flute_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -783,7 +783,7 @@
 	</item>
 	<item id="1771" name="Elven Stave" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_branch_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -794,7 +794,7 @@
 	</item>
 	<item id="1772" name="Leaf of the Mother Tree" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_herb_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_herb_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -805,7 +805,7 @@
 	</item>
 	<item id="1773" name="Piece of Dwarven Trident" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bark_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bark_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -816,7 +816,7 @@
 	</item>
 	<item id="1774" name="Piece of Two-handed Sword" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -827,7 +827,7 @@
 	</item>
 	<item id="1775" name="Two-handed Sword Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -838,7 +838,7 @@
 	</item>
 	<item id="1776" name="Piece of Spiked Club" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bark_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bark_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -849,7 +849,7 @@
 	</item>
 	<item id="1777" name="Steel Piece of Club" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_glay_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_glay_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -860,7 +860,7 @@
 	</item>
 	<item id="1778" name="Shilen Bone" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_bone_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_bone_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -871,7 +871,7 @@
 	</item>
 	<item id="1779" name="Shilen Mane" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mane_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mane_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -882,7 +882,7 @@
 	</item>
 	<item id="1780" name="Purity Bronze" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_plate_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -893,7 +893,7 @@
 	</item>
 	<item id="1781" name="Gastraphetes Stave" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.weapon_short_bow_i00" />
+		<set name="icon" val="SypherIcons.mat_weapon_short_bow_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -904,7 +904,7 @@
 	</item>
 	<item id="1782" name="Gastraphetes Addendum" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_orcish_talisman_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_orcish_talisman_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -915,7 +915,7 @@
 	</item>
 	<item id="1783" name="Blood of Fiend" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_reagent_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_reagent_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -926,7 +926,7 @@
 	</item>
 	<item id="1784" name="Cursed Leather" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -937,7 +937,7 @@
 	</item>
 	<item id="1785" name="Soul Ore" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_crystal_white_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_crystal_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

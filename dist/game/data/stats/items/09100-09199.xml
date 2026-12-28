@@ -1113,7 +1113,7 @@
 	</item>
 	<item id="9168" name="Philosopher's Stone Ore" type="EtcItem">
 		<!-- Material used to create a colored Philosopher's Stone. -->
-		<set name="icon" val="icon.etc_stone_piece_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_stone_piece_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1123,7 +1123,7 @@
 	</item>
 	<item id="9169" name="Philosopher's Stone Conversion Formula" type="EtcItem">
 		<!-- Material used to create a colored Philosopher's Stone. -->
-		<set name="icon" val="icon.etc_trans_form_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_trans_form_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1133,7 +1133,7 @@
 	</item>
 	<item id="9170" name="Magic Reagents" type="EtcItem">
 		<!-- Material used to create a colored Philosopher's Stone. -->
-		<set name="icon" val="icon.etc_madicine_bottle_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_madicine_bottle_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

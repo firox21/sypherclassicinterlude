@@ -806,7 +806,7 @@
 	</item>
 	<item id="8553" name="Red Mask of Victory, Fabric" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_piece_of_cloth_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="PAPER" />
