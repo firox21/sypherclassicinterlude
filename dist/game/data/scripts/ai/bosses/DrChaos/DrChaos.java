@@ -3,13 +3,13 @@ package ai.bosses.DrChaos;
 import org.syphercore.commons.util.Rnd;
 import org.syphercore.gameserver.ai.CtrlIntention;
 import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.instancemanager.GlobalVariablesManager;
 import org.syphercore.gameserver.instancemanager.GrandBossManager;
 import org.syphercore.gameserver.model.Location;
 import org.syphercore.gameserver.model.StatSet;
 import org.syphercore.gameserver.model.World;
 import org.syphercore.gameserver.model.actor.Npc;
 import org.syphercore.gameserver.model.actor.Player;
-import org.syphercore.gameserver.model.actor.instance.GrandBoss;
 import org.syphercore.gameserver.network.serverpackets.PlaySound;
 import org.syphercore.gameserver.network.serverpackets.SocialAction;
 import org.syphercore.gameserver.network.serverpackets.SpecialCamera;
@@ -31,6 +31,8 @@ public class DrChaos extends AbstractNpcAI
 	private static final int DOCTOR_CHAOS = 32033;
 	private static final int CHAOS_GOLEM = 25512;
 	
+	private static final String RESPAWN_VAR = "DrChaosRespawn";
+	
 	private static final byte NORMAL = 0; // Dr. Chaos is in NPC form.
 	private static final byte CRAZY = 1; // Dr. Chaos entered on golem form.
 	private static final byte DEAD = 2; // Dr. Chaos has been killed and has not yet spawned.
@@ -45,47 +47,16 @@ public class DrChaos extends AbstractNpcAI
 		addKillId(CHAOS_GOLEM); // Message + despawn.
 		addAttackId(CHAOS_GOLEM); // Random messages when he attacks.
 		
-		final StatSet info = GrandBossManager.getInstance().getStatSet(CHAOS_GOLEM);
-		final int status = GrandBossManager.getInstance().getStatus(CHAOS_GOLEM);
-		
-		// Load the reset date and time for Dr. Chaos from DB.
-		if (status == DEAD)
+		// Dr. Chaos has been killed: he comes back when his respawn time is over, also when that happened while the server was offline.
+		final long remain = GlobalVariablesManager.getInstance().getLong(RESPAWN_VAR, 0) - System.currentTimeMillis();
+		if ((GrandBossManager.getInstance().getStatus(CHAOS_GOLEM) == DEAD) && (remain > 0))
 		{
-			final long temp = (info.getLong("respawn_time") - System.currentTimeMillis());
-			if (temp > 0)
-			{
-				startQuestTimer("reset_drchaos", temp, null, null, false);
-			}
-			else
-			{
-				// The time has already expired while the server was offline. Delete the saved time and
-				// immediately spawn Dr. Chaos. Also the state need to be changed for NORMAL
-				addSpawn(DOCTOR_CHAOS, 96320, -110912, -3328, 8191, false, 0, false);
-				GrandBossManager.getInstance().setStatus(CHAOS_GOLEM, NORMAL);
-			}
+			startQuestTimer("reset_drchaos", remain, null, null, false);
 		}
-		// Spawn the war golem.
-		else if (status == CRAZY)
-		{
-			final int loc_x = info.getInt("loc_x");
-			final int loc_y = info.getInt("loc_y");
-			final int loc_z = info.getInt("loc_z");
-			final int heading = info.getInt("heading");
-			final int hp = info.getInt("currentHP");
-			final int mp = info.getInt("currentMP");
-			final GrandBoss golem = (GrandBoss) addSpawn(CHAOS_GOLEM, loc_x, loc_y, loc_z, heading, false, 0, false);
-			GrandBossManager.getInstance().addBoss(golem);
-			
-			golem.setCurrentHpMp(hp, mp);
-			golem.setRunning();
-			
-			// start monitoring Dr. Chaos's inactivity
-			_lastAttackVsGolem = System.currentTimeMillis();
-			startQuestTimer("golem_despawn", 60000, golem, null, true);
-		}
-		// Spawn the regular NPC.
+		// Spawn the regular NPC. A golem fight that was cut by a restart starts over.
 		else
 		{
+			GrandBossManager.getInstance().setStatus(CHAOS_GOLEM, NORMAL);
 			addSpawn(DOCTOR_CHAOS, 96320, -110912, -3328, 8191, false, 0, false);
 		}
 	}
@@ -136,8 +107,7 @@ public class DrChaos extends AbstractNpcAI
 		{
 			// Delete Dr. Chaos && spawn the war golem.
 			npc.deleteMe();
-			final GrandBoss golem = (GrandBoss) addSpawn(CHAOS_GOLEM, 96080, -110822, -3343, 0, false, 0, false);
-			GrandBossManager.getInstance().addBoss(golem);
+			final Npc golem = addSpawn(CHAOS_GOLEM, 96080, -110822, -3343, 0, false, 0, false);
 			
 			// The "npc" variable attribution is now for the golem.
 			golem.broadcastPacket(new SpecialCamera(golem, 30, 200, 20, 6000, 700, 8000, 0, 0, 0, 0, 0));
@@ -230,6 +200,7 @@ public class DrChaos extends AbstractNpcAI
 		startQuestTimer("reset_drchaos", respawnTime, null, null, false);
 		
 		// also save the respawn time so that the info is maintained past reboots
+		GlobalVariablesManager.getInstance().set(RESPAWN_VAR, System.currentTimeMillis() + respawnTime);
 		final StatSet info = GrandBossManager.getInstance().getStatSet(CHAOS_GOLEM);
 		info.set("respawn_time", System.currentTimeMillis() + respawnTime);
 		GrandBossManager.getInstance().setStatSet(CHAOS_GOLEM, info);
@@ -239,6 +210,8 @@ public class DrChaos extends AbstractNpcAI
 	@Override
 	public String onAttack(Npc npc, Player victim, int damage, boolean isPet)
 	{
+		_lastAttackVsGolem = System.currentTimeMillis();
+		
 		final int chance = Rnd.get(300);
 		
 		// Choose a message from 3 choices (1/100)
