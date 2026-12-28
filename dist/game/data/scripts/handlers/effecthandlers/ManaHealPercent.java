@@ -42,7 +42,7 @@ public class ManaHealPercent extends AbstractEffect
 	@Override
 	public void instant(Creature effector, Creature effected, Skill skill, Item item)
 	{
-		if ((effected == null) || effected.isDead() || effected.isDoor() || effected.isMpBlocked())
+		if ((effected == null) || effected.isDead() || effected.isDoor() || effected.isMpBlocked(item))
 		{
 			return;
 		}

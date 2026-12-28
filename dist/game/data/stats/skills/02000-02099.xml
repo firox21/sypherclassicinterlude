@@ -561,14 +561,11 @@
 		</effects>
 	</skill>
 	<skill id="2037" toLevel="1" name="Major Healing Potion">
-		<!-- Greatly increases HP recovery bonus. Effect 3. -->
+		<!-- Restores 1000 HP at once. -->
 		<icon>icon.etc_reagent_white_i00</icon>
-		<abnormalLevel>3</abnormalLevel>
-		<abnormalTime>15</abnormalTime>
-		<abnormalType>HP_RECOVER</abnormalType>
 		<isMagic>2</isMagic> <!-- Static Skill -->
 		<magicLevel>1</magicLevel>
-		<operateType>A2</operateType>
+		<operateType>A1</operateType>
 		<reuseDelay>10000</reuseDelay>
 		<basicProperty>NONE</basicProperty>
 		<magicCriticalRate>5</magicCriticalRate>
@@ -576,9 +573,9 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="HealOverTime">
-				<power>50</power>
-				<ticks>3</ticks>
+			<effect name="Hp">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
