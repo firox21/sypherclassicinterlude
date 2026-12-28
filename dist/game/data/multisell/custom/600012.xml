@@ -1,82 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<!-- Community Board shop: Exchange Scrolls. The list in the game has the same order as here. To change a price or a fee, change the count of item 57 (Adena). -->
+<!-- No <npcs> list here: with one, only GMs could open it from the board. -->
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
 	<item>
-		<!-- Adena -->
-		<ingredient count="500" id="57" />
-		<!-- Scroll of Escape -->
-		<production count="1" id="736" />
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="959" /> <!-- Scroll: Enchant Weapon (S-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="2500" id="57" />
-		<!-- Scroll of Resurrection -->
-		<production count="1" id="737" />
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="960" /> <!-- Scroll: Enchant Armor (S-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Blessed Scroll of Resurrection -->
-		<production count="1" id="3936" />
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="729" /> <!-- Scroll: Enchant Weapon (A-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Weapon (A-grade) -->
-		<production count="1" id="729" />
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="730" /> <!-- Scroll: Enchant Armor (A-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Armor (A-grade) -->
-		<production count="1" id="730" />
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="947" /> <!-- Scroll: Enchant Weapon (B-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Weapon (B-grade) -->
-		<production count="1" id="947" />
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="948" /> <!-- Scroll: Enchant Armor (B-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Armor (B-grade) -->
-		<production count="1" id="948" />
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="951" /> <!-- Scroll: Enchant Weapon (C-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Weapon (C-grade) -->
-		<production count="1" id="951" />
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="952" /> <!-- Scroll: Enchant Armor (C-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Armor (C-grade) -->
-		<production count="1" id="952" />
+		<ingredient count="10" id="959" /> <!-- Scroll: Enchant Weapon (S-grade) -->
+		<ingredient count="40000000" id="57" /> <!-- Adena -->
+		<production count="1" id="6577" /> <!-- Blessed Scroll: Enchant Weapon (S-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Armor (D-grade) -->
-		<production count="1" id="956" />
+		<ingredient count="10" id="960" /> <!-- Scroll: Enchant Armor (S-grade) -->
+		<ingredient count="6000000" id="57" /> <!-- Adena -->
+		<production count="1" id="6578" /> <!-- Blessed Scroll: Enchant Armor (S-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Weapon (D-grade) -->
-		<production count="1" id="955" />
+		<ingredient count="10" id="729" /> <!-- Scroll: Enchant Weapon (A-grade) -->
+		<ingredient count="20000000" id="57" /> <!-- Adena -->
+		<production count="1" id="6569" /> <!-- Blessed Scroll: Enchant Weapon (A-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Armor (S-grade) -->
-		<production count="1" id="960" />
+		<ingredient count="10" id="730" /> <!-- Scroll: Enchant Armor (A-grade) -->
+		<ingredient count="2400000" id="57" /> <!-- Adena -->
+		<production count="1" id="6570" /> <!-- Blessed Scroll: Enchant Armor (A-grade) -->
 	</item>
 	<item>
-		<!-- Adena -->
-		<ingredient count="10000000" id="57" />
-		<!-- Scroll: Enchant Weapon (S-grade) -->
-		<production count="1" id="959" />
+		<ingredient count="10" id="947" /> <!-- Scroll: Enchant Weapon (B-grade) -->
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="6571" /> <!-- Blessed Scroll: Enchant Weapon (B-grade) -->
+	</item>
+	<item>
+		<ingredient count="10" id="948" /> <!-- Scroll: Enchant Armor (B-grade) -->
+		<ingredient count="1000000" id="57" /> <!-- Adena -->
+		<production count="1" id="6572" /> <!-- Blessed Scroll: Enchant Armor (B-grade) -->
+	</item>
+	<item>
+		<ingredient count="10" id="951" /> <!-- Scroll: Enchant Weapon (C-grade) -->
+		<ingredient count="4000000" id="57" /> <!-- Adena -->
+		<production count="1" id="6573" /> <!-- Blessed Scroll: Enchant Weapon (C-grade) -->
+	</item>
+	<item>
+		<ingredient count="10" id="952" /> <!-- Scroll: Enchant Armor (C-grade) -->
+		<ingredient count="450000" id="57" /> <!-- Adena -->
+		<production count="1" id="6574" /> <!-- Blessed Scroll: Enchant Armor (C-grade) -->
+	</item>
+	<item>
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="955" /> <!-- Scroll: Enchant Weapon (D-grade) -->
+	</item>
+	<item>
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="956" /> <!-- Scroll: Enchant Armor (D-grade) -->
+	</item>
+	<item>
+		<ingredient count="10" id="955" /> <!-- Scroll: Enchant Weapon (D-grade) -->
+		<ingredient count="1200000" id="57" /> <!-- Adena -->
+		<production count="1" id="6575" /> <!-- Blessed Scroll: Enchant Weapon (D-grade) -->
+	</item>
+	<item>
+		<ingredient count="10" id="956" /> <!-- Scroll: Enchant Armor (D-grade) -->
+		<ingredient count="130000" id="57" /> <!-- Adena -->
+		<production count="1" id="6576" /> <!-- Blessed Scroll: Enchant Armor (D-grade) -->
+	</item>
+	<item>
+		<ingredient count="500" id="57" /> <!-- Adena -->
+		<production count="1" id="736" /> <!-- Scroll of Escape -->
+	</item>
+	<item>
+		<ingredient count="2500" id="57" /> <!-- Adena -->
+		<production count="1" id="737" /> <!-- Scroll of Resurrection -->
+	</item>
+	<item>
+		<ingredient count="10000000" id="57" /> <!-- Adena -->
+		<production count="1" id="3936" /> <!-- Blessed Scroll of Resurrection -->
 	</item>
 </list>

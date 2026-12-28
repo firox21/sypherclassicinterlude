@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<!-- Closed: the GM-Shop sells only D, C and B grade weapons, armor and jewels. The <npcs> list keeps players out. -->
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc>
+	</npcs>
 	<item>
 		<!-- Adena -->
 		<ingredient count="4440000" id="57" />

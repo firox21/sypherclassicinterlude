@@ -11,6 +11,11 @@
 		<!-- Imperial Crusader Breastplate -->
 		<production count="1" id="6373" />
 	</item>
+	<item> <!-- Masterwork: Sealed Imperial Crusader Breastplate to Imperial Crusader Breastplate -->
+		<ingredient count="1" id="11504" />
+		<ingredient count="1072500" id="5575" />
+		<production count="1" id="11510" />
+	</item>
 	<item>
 		<!-- Sealed Imperial Crusader Gaiters -->
 		<ingredient count="1" id="6675" />
@@ -18,6 +23,11 @@
 		<ingredient count="672000" id="5575" />
 		<!-- Imperial Crusader Gaiters -->
 		<production count="1" id="6374" />
+	</item>
+	<item> <!-- Masterwork: Sealed Imperial Crusader Gaiters to Imperial Crusader Gaiters -->
+		<ingredient count="1" id="11499" />
+		<ingredient count="672000" id="5575" />
+		<production count="1" id="11505" />
 	</item>
 	<item>
 		<!-- Sealed Imperial Crusader Gauntlet -->
@@ -27,6 +37,11 @@
 		<!-- Imperial Crusader Gauntlets -->
 		<production count="1" id="6375" />
 	</item>
+	<item> <!-- Masterwork: Sealed Imperial Crusader Gauntlets to Imperial Crusader Gauntlets -->
+		<ingredient count="1" id="11500" />
+		<ingredient count="268500" id="5575" />
+		<production count="1" id="11506" />
+	</item>
 	<item>
 		<!-- Sealed Imperial Crusader Boots -->
 		<ingredient count="1" id="6677" />
@@ -34,6 +49,11 @@
 		<ingredient count="268500" id="5575" />
 		<!-- Imperial Crusader Boots -->
 		<production count="1" id="6376" />
+	</item>
+	<item> <!-- Masterwork: Sealed Imperial Crusader Boots to Imperial Crusader Boots -->
+		<ingredient count="1" id="11501" />
+		<ingredient count="268500" id="5575" />
+		<production count="1" id="11507" />
 	</item>
 	<item>
 		<!-- Sealed Imperial Crusader Shield -->
@@ -43,6 +63,11 @@
 		<!-- Imperial Crusader Shield -->
 		<production count="1" id="6377" />
 	</item>
+	<item> <!-- Masterwork: Sealed Imperial Crusader Shield to Imperial Crusader Shield -->
+		<ingredient count="1" id="11502" />
+		<ingredient count="282000" id="5575" />
+		<production count="1" id="11508" />
+	</item>
 	<item>
 		<!-- Sealed Imperial Crusader Helmet -->
 		<ingredient count="1" id="6679" />
@@ -50,6 +75,11 @@
 		<ingredient count="402750" id="5575" />
 		<!-- Imperial Crusader Helmet -->
 		<production count="1" id="6378" />
+	</item>
+	<item> <!-- Masterwork: Sealed Imperial Crusader Helmet to Imperial Crusader Helmet -->
+		<ingredient count="1" id="11503" />
+		<ingredient count="402750" id="5575" />
+		<production count="1" id="11509" />
 	</item>
 	<item>
 		<!-- Sealed Draconic Leather Armor -->
@@ -59,6 +89,11 @@
 		<!-- Draconic Leather Armor -->
 		<production count="1" id="6379" />
 	</item>
+	<item> <!-- Masterwork: Sealed Draconic Leather Armor to Draconic Leather Armor -->
+		<ingredient count="1" id="11493" />
+		<ingredient count="1305000" id="5575" />
+		<production count="1" id="11485" />
+	</item>
 	<item>
 		<!-- Sealed Draconic Leather Glove -->
 		<ingredient count="1" id="6681" />
@@ -66,6 +101,11 @@
 		<ingredient count="268500" id="5575" />
 		<!-- Draconic Leather Gloves -->
 		<production count="1" id="6380" />
+	</item>
+	<item> <!-- Masterwork: Sealed Draconic Leather Gloves to Draconic Leather Gloves -->
+		<ingredient count="1" id="11491" />
+		<ingredient count="268500" id="5575" />
+		<production count="1" id="11483" />
 	</item>
 	<item>
 		<!-- Sealed Draconic Leather Boots -->
@@ -75,6 +115,11 @@
 		<!-- Draconic Leather Boots -->
 		<production count="1" id="6381" />
 	</item>
+	<item> <!-- Masterwork: Sealed Draconic Leather Boots to Draconic Leather Boots -->
+		<ingredient count="1" id="11492" />
+		<ingredient count="268500" id="5575" />
+		<production count="1" id="11484" />
+	</item>
 	<item>
 		<!-- Sealed Draconic Leather Helmet -->
 		<ingredient count="1" id="6683" />
@@ -82,6 +127,11 @@
 		<ingredient count="402750" id="5575" />
 		<!-- Draconic Leather Helmet -->
 		<production count="1" id="6382" />
+	</item>
+	<item> <!-- Masterwork: Sealed Draconic Leather Helmet to Draconic Leather Helmet -->
+		<ingredient count="1" id="11494" />
+		<ingredient count="402750" id="5575" />
+		<production count="1" id="11486" />
 	</item>
 	<item>
 		<!-- Sealed Major Arcana Robe -->
@@ -91,6 +141,11 @@
 		<!-- Major Arcana Robe -->
 		<production count="1" id="6383" />
 	</item>
+	<item> <!-- Masterwork: Sealed Major Arcana Robe to Major Arcana Robe -->
+		<ingredient count="1" id="11496" />
+		<ingredient count="1305000" id="5575" />
+		<production count="1" id="11488" />
+	</item>
 	<item>
 		<!-- Sealed Major Arcana Glove -->
 		<ingredient count="1" id="6685" />
@@ -98,6 +153,11 @@
 		<ingredient count="268500" id="5575" />
 		<!-- Major Arcana Gloves -->
 		<production count="1" id="6384" />
+	</item>
+	<item> <!-- Masterwork: Sealed Major Arcana Gloves to Major Arcana Gloves -->
+		<ingredient count="1" id="11495" />
+		<ingredient count="268500" id="5575" />
+		<production count="1" id="11487" />
 	</item>
 	<item>
 		<!-- Sealed Major Arcana Boots -->
@@ -107,6 +167,11 @@
 		<!-- Major Arcana Boots -->
 		<production count="1" id="6385" />
 	</item>
+	<item> <!-- Masterwork: Sealed Major Arcana Boots to Major Arcana Boots -->
+		<ingredient count="1" id="11497" />
+		<ingredient count="268500" id="5575" />
+		<production count="1" id="11489" />
+	</item>
 	<item>
 		<!-- Sealed Major Arcana Circlet -->
 		<ingredient count="1" id="6687" />
@@ -114,5 +179,10 @@
 		<ingredient count="402750" id="5575" />
 		<!-- Major Arcana Circlet -->
 		<production count="1" id="6386" />
+	</item>
+	<item> <!-- Masterwork: Sealed Major Arcana Circlet to Major Arcana Circlet -->
+		<ingredient count="1" id="11498" />
+		<ingredient count="402750" id="5575" />
+		<production count="1" id="11490" />
 	</item>
 </list>

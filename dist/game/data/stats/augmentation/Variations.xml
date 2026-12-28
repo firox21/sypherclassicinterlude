@@ -10,19 +10,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="7281" to="7292" chance="7.69" /> <!-- P. Def. + 10.3. -> Accuracy + 1.04. -->
 					<option id="7293" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8191" to="8206" chance="5.88" /> <!-- P. Def. + 13.91. -> P. Def. + 7.21. / Max MP + 7.97. -->
 					<option id="8207" chance="5.92" /> <!-- P. Def. + 7.21. / Max CP + 35.58. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="14578" to="14683" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14684" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="14685" to="14737" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14738" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -34,19 +34,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="10921" to="10932" chance="7.69" /> <!-- P. Def. + 10.3. -> Accuracy + 1.04. -->
 					<option id="10933" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="11831" to="11846" chance="5.88" /> <!-- P. Def. + 13.91. -> P. Def. + 7.21. / Max MP + 17.89. -->
 					<option id="11847" chance="5.92" /> <!-- P. Def. + 7.21. / Max CP + 25.02. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="14578" to="14683" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14684" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="14685" to="14737" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14738" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -61,19 +61,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="7372" to="7383" chance="7.69" /> <!-- P. Def. + 10.74. -> Accuracy + 1.04. -->
 					<option id="7384" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8282" to="8297" chance="5.88" /> <!-- P. Def. + 14.69. -> P. Def. + 7.35. / Max MP + 9. -->
 					<option id="8298" chance="5.92" /> <!-- P. Def. + 7.35. / Max CP + 39.75. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="14756" to="14861" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14862" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="14863" to="14915" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14916" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -85,19 +85,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11012" to="11023" chance="7.69" /> <!-- P. Def. + 10.74. -> Accuracy + 1.04. -->
 					<option id="11024" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="11922" to="11937" chance="5.88" /> <!-- P. Def. + 14.69. -> P. Def. + 7.35. / Max MP + 20.48. -->
 					<option id="11938" chance="5.92" /> <!-- P. Def. + 7.35. / Max CP + 27.79. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="14756" to="14861" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14862" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="14863" to="14915" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14916" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -112,19 +112,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="7463" to="7474" chance="7.69" /> <!-- P. Def. + 11.14. -> Accuracy + 1.04. -->
 					<option id="7475" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8373" to="8388" chance="5.88" /> <!-- P. Def. + 14.86. -> P. Def. + 7.43. / Max MP + 9.28. -->
 					<option id="8389" chance="5.92" /> <!-- P. Def. + 7.43. / Max CP + 40.65. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="14934" to="15039" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15040" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15041" to="15093" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="15094" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -136,19 +136,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11103" to="11114" chance="7.69" /> <!-- P. Def. + 11.14. -> Accuracy + 1.04. -->
 					<option id="11115" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="12013" to="12028" chance="5.88" /> <!-- P. Def. + 14.86. -> P. Def. + 7.43. / Max MP + 20.95. -->
 					<option id="12029" chance="5.92" /> <!-- P. Def. + 7.43. / Max CP + 28.28. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="14934" to="15039" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15040" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15041" to="15093" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="15094" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -163,19 +163,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="7554" to="7565" chance="7.69" /> <!-- P. Def. + 11.46. -> Accuracy + 1.04. -->
 					<option id="7566" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8464" to="8479" chance="5.88" /> <!-- P. Def. + 15.5. -> P. Def. + 8.09. / Max MP + 9.42. -->
 					<option id="8480" chance="5.92" /> <!-- P. Def. + 8.09. / Max CP + 40.96. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15112" to="15217" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15218" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15219" to="15271" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15272" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -187,19 +187,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11194" to="11205" chance="7.69" /> <!-- P. Def. + 11.46. -> Accuracy + 1.04. -->
 					<option id="11206" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="12104" to="12119" chance="5.88" /> <!-- P. Def. + 15.5. -> P. Def. + 8.09. / Max MP + 21.14. -->
 					<option id="12120" chance="5.92" /> <!-- P. Def. + 8.09. / Max CP + 28.36. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15112" to="15217" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15218" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15219" to="15271" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15272" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -214,19 +214,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="7645" to="7656" chance="7.69" /> <!-- P. Def. + 12.46. -> Accuracy + 1.16. -->
 					<option id="7657" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8555" to="8570" chance="5.88" /> <!-- P. Def. + 16.13. -> P. Def. + 8.06. / Max MP + 10.34. -->
 					<option id="8571" chance="5.92" /> <!-- P. Def. + 8.06. / Max CP + 44.72. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15290" to="15395" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15396" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15397" to="15449" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15450" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -238,19 +238,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11285" to="11296" chance="7.69" /> <!-- P. Def. + 12.46. -> Accuracy + 1.16. -->
 					<option id="11297" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="12195" to="12210" chance="5.88" /> <!-- P. Def. + 16.13. -> P. Def. + 8.06. / Max MP + 23.56. -->
 					<option id="12211" chance="5.92" /> <!-- P. Def. + 8.06. / Max CP + 30.86. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15290" to="15395" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15396" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15397" to="15449" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15450" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -265,19 +265,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="7736" to="7747" chance="7.69" /> <!-- P. Def. + 12.64. -> Accuracy + 1.16. -->
 					<option id="7748" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8646" to="8661" chance="5.88" /> <!-- P. Def. + 16.59. -> P. Def. + 8.69. / Max MP + 10.26. -->
 					<option id="8662" chance="5.92" /> <!-- P. Def. + 8.69. / Max CP + 44.16. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15468" to="15573" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15574" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15575" to="15627" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15628" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -289,19 +289,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11376" to="11387" chance="7.69" /> <!-- P. Def. + 12.64. -> Accuracy + 1.16. -->
 					<option id="11388" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="12286" to="12301" chance="5.88" /> <!-- P. Def. + 16.59. -> P. Def. + 8.69. / Max MP + 23.38. -->
 					<option id="12302" chance="5.92" /> <!-- P. Def. + 8.69. / Max CP + 30.37. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15468" to="15573" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15574" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15575" to="15627" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15628" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -316,19 +316,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="7827" to="7838" chance="7.69" /> <!-- P. Def. + 12.84. -> Accuracy + 1.16. -->
 					<option id="7839" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8737" to="8752" chance="5.88" /> <!-- P. Def. + 16.26. -> P. Def. + 8.56. / Max MP + 10.03. -->
 					<option id="8753" chance="5.92" /> <!-- P. Def. + 8.56. / Max CP + 42.96. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15646" to="15751" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15752" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15753" to="15805" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15806" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -340,19 +340,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11467" to="11478" chance="7.69" /> <!-- P. Def. + 12.84. -> Accuracy + 1.16. -->
 					<option id="11479" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="12377" to="12392" chance="5.88" /> <!-- P. Def. + 16.26. -> P. Def. + 8.56. / Max MP + 22.73. -->
 					<option id="12393" chance="5.92" /> <!-- P. Def. + 8.56. / Max CP + 29.47. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15646" to="15751" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15752" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15753" to="15805" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15806" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -367,19 +367,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="7918" to="7929" chance="7.69" /> <!-- P. Def. + 12.73. -> Accuracy + 1.28. -->
 					<option id="7930" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8828" to="8843" chance="5.88" /> <!-- P. Def. + 16.36. -> P. Def. + 8.18. / Max MP + 10.83. -->
 					<option id="8844" chance="5.92" /> <!-- P. Def. + 8.18. / Max CP + 46.24. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15824" to="15929" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15930" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15931" to="15983" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15984" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -391,19 +391,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11558" to="11569" chance="7.69" /> <!-- P. Def. + 12.73. -> Accuracy + 1.28. -->
 					<option id="11570" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="12468" to="12483" chance="5.88" /> <!-- P. Def. + 16.36. -> P. Def. + 8.18. / Max MP + 24.44. -->
 					<option id="12484" chance="5.92" /> <!-- P. Def. + 8.18. / Max CP + 31.63. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="15824" to="15929" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15930" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="15931" to="15983" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15984" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -418,19 +418,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="8009" to="8020" chance="7.69" /> <!-- P. Def. + 12.81. -> Accuracy + 1.28. -->
 					<option id="8021" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="8919" to="8934" chance="5.88" /> <!-- P. Def. + 16.75. -> P. Def. + 8.87. / Max MP + 10.36. -->
 					<option id="8935" chance="5.92" /> <!-- P. Def. + 8.87. / Max CP + 44.07. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="16002" to="16107" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16108" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="16109" to="16161" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16162" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -442,19 +442,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11649" to="11660" chance="7.69" /> <!-- P. Def. + 12.81. -> Accuracy + 1.28. -->
 					<option id="11661" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="12559" to="12574" chance="5.88" /> <!-- P. Def. + 16.75. -> P. Def. + 8.87. / Max MP + 23.28. -->
 					<option id="12575" chance="5.92" /> <!-- P. Def. + 8.87. / Max CP + 30.08. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="16002" to="16107" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16108" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="16109" to="16161" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16162" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -469,19 +469,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="8100" to="8111" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
 					<option id="8112" chance="7.72" /> <!-- Critical + 15.14. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="9010" to="9025" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 11.61. -->
 					<option id="9026" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 49.14. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -493,19 +493,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="60.5">
 					<optionRange from="11740" to="11751" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
 					<option id="11752" chance="7.72" /> <!-- Critical + 15.14. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="38.5">
 					<optionRange from="12650" to="12665" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 26.32. -->
 					<option id="12666" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 33.45. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="0.7">
 					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.3">
 					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -520,19 +520,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="7281" to="7292" chance="7.69" /> <!-- P. Def. + 10.3. -> Accuracy + 1.04. -->
 					<option id="7293" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8191" to="8206" chance="5.88" /> <!-- P. Def. + 13.91. -> P. Def. + 7.21. / Max MP + 7.97. -->
 					<option id="8207" chance="5.92" /> <!-- P. Def. + 7.21. / Max CP + 35.58. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="14578" to="14683" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14684" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="14685" to="14737" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14738" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -544,19 +544,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="10921" to="10932" chance="7.69" /> <!-- P. Def. + 10.3. -> Accuracy + 1.04. -->
 					<option id="10933" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="11831" to="11846" chance="5.88" /> <!-- P. Def. + 13.91. -> P. Def. + 7.21. / Max MP + 17.89. -->
 					<option id="11847" chance="5.92" /> <!-- P. Def. + 7.21. / Max CP + 25.02. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="14578" to="14683" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14684" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="14685" to="14737" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14738" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -571,19 +571,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="7372" to="7383" chance="7.69" /> <!-- P. Def. + 10.74. -> Accuracy + 1.04. -->
 					<option id="7384" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8282" to="8297" chance="5.88" /> <!-- P. Def. + 14.69. -> P. Def. + 7.35. / Max MP + 9. -->
 					<option id="8298" chance="5.92" /> <!-- P. Def. + 7.35. / Max CP + 39.75. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="14756" to="14861" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14862" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="14863" to="14915" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14916" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -595,19 +595,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11012" to="11023" chance="7.69" /> <!-- P. Def. + 10.74. -> Accuracy + 1.04. -->
 					<option id="11024" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="11922" to="11937" chance="5.88" /> <!-- P. Def. + 14.69. -> P. Def. + 7.35. / Max MP + 20.48. -->
 					<option id="11938" chance="5.92" /> <!-- P. Def. + 7.35. / Max CP + 27.79. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="14756" to="14861" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14862" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="14863" to="14915" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14916" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -622,19 +622,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="7463" to="7474" chance="7.69" /> <!-- P. Def. + 11.14. -> Accuracy + 1.04. -->
 					<option id="7475" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8373" to="8388" chance="5.88" /> <!-- P. Def. + 14.86. -> P. Def. + 7.43. / Max MP + 9.28. -->
 					<option id="8389" chance="5.92" /> <!-- P. Def. + 7.43. / Max CP + 40.65. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="14934" to="15039" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15040" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15041" to="15093" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="15094" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -646,19 +646,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11103" to="11114" chance="7.69" /> <!-- P. Def. + 11.14. -> Accuracy + 1.04. -->
 					<option id="11115" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="12013" to="12028" chance="5.88" /> <!-- P. Def. + 14.86. -> P. Def. + 7.43. / Max MP + 20.95. -->
 					<option id="12029" chance="5.92" /> <!-- P. Def. + 7.43. / Max CP + 28.28. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="14934" to="15039" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15040" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15041" to="15093" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="15094" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -673,19 +673,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="7554" to="7565" chance="7.69" /> <!-- P. Def. + 11.46. -> Accuracy + 1.04. -->
 					<option id="7566" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8464" to="8479" chance="5.88" /> <!-- P. Def. + 15.5. -> P. Def. + 8.09. / Max MP + 9.42. -->
 					<option id="8480" chance="5.92" /> <!-- P. Def. + 8.09. / Max CP + 40.96. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15112" to="15217" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15218" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15219" to="15271" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15272" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -697,19 +697,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11194" to="11205" chance="7.69" /> <!-- P. Def. + 11.46. -> Accuracy + 1.04. -->
 					<option id="11206" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="12104" to="12119" chance="5.88" /> <!-- P. Def. + 15.5. -> P. Def. + 8.09. / Max MP + 21.14. -->
 					<option id="12120" chance="5.92" /> <!-- P. Def. + 8.09. / Max CP + 28.36. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15112" to="15217" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15218" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15219" to="15271" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15272" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -724,19 +724,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="7645" to="7656" chance="7.69" /> <!-- P. Def. + 12.46. -> Accuracy + 1.16. -->
 					<option id="7657" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8555" to="8570" chance="5.88" /> <!-- P. Def. + 16.13. -> P. Def. + 8.06. / Max MP + 10.34. -->
 					<option id="8571" chance="5.92" /> <!-- P. Def. + 8.06. / Max CP + 44.72. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15290" to="15395" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15396" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15397" to="15449" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15450" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -748,19 +748,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11285" to="11296" chance="7.69" /> <!-- P. Def. + 12.46. -> Accuracy + 1.16. -->
 					<option id="11297" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="12195" to="12210" chance="5.88" /> <!-- P. Def. + 16.13. -> P. Def. + 8.06. / Max MP + 23.56. -->
 					<option id="12211" chance="5.92" /> <!-- P. Def. + 8.06. / Max CP + 30.86. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15290" to="15395" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15396" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15397" to="15449" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15450" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -775,19 +775,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="7736" to="7747" chance="7.69" /> <!-- P. Def. + 12.64. -> Accuracy + 1.16. -->
 					<option id="7748" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8646" to="8661" chance="5.88" /> <!-- P. Def. + 16.59. -> P. Def. + 8.69. / Max MP + 10.26. -->
 					<option id="8662" chance="5.92" /> <!-- P. Def. + 8.69. / Max CP + 44.16. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15468" to="15573" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15574" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15575" to="15627" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15628" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -799,19 +799,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11376" to="11387" chance="7.69" /> <!-- P. Def. + 12.64. -> Accuracy + 1.16. -->
 					<option id="11388" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="12286" to="12301" chance="5.88" /> <!-- P. Def. + 16.59. -> P. Def. + 8.69. / Max MP + 23.38. -->
 					<option id="12302" chance="5.92" /> <!-- P. Def. + 8.69. / Max CP + 30.37. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15468" to="15573" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15574" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15575" to="15627" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15628" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -826,19 +826,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="7827" to="7838" chance="7.69" /> <!-- P. Def. + 12.84. -> Accuracy + 1.16. -->
 					<option id="7839" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8737" to="8752" chance="5.88" /> <!-- P. Def. + 16.26. -> P. Def. + 8.56. / Max MP + 10.03. -->
 					<option id="8753" chance="5.92" /> <!-- P. Def. + 8.56. / Max CP + 42.96. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15646" to="15751" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15752" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15753" to="15805" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15806" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -850,19 +850,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11467" to="11478" chance="7.69" /> <!-- P. Def. + 12.84. -> Accuracy + 1.16. -->
 					<option id="11479" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="12377" to="12392" chance="5.88" /> <!-- P. Def. + 16.26. -> P. Def. + 8.56. / Max MP + 22.73. -->
 					<option id="12393" chance="5.92" /> <!-- P. Def. + 8.56. / Max CP + 29.47. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15646" to="15751" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15752" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15753" to="15805" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15806" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -877,19 +877,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="7918" to="7929" chance="7.69" /> <!-- P. Def. + 12.73. -> Accuracy + 1.28. -->
 					<option id="7930" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8828" to="8843" chance="5.88" /> <!-- P. Def. + 16.36. -> P. Def. + 8.18. / Max MP + 10.83. -->
 					<option id="8844" chance="5.92" /> <!-- P. Def. + 8.18. / Max CP + 46.24. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15824" to="15929" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15930" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15931" to="15983" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15984" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -901,19 +901,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11558" to="11569" chance="7.69" /> <!-- P. Def. + 12.73. -> Accuracy + 1.28. -->
 					<option id="11570" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="12468" to="12483" chance="5.88" /> <!-- P. Def. + 16.36. -> P. Def. + 8.18. / Max MP + 24.44. -->
 					<option id="12484" chance="5.92" /> <!-- P. Def. + 8.18. / Max CP + 31.63. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="15824" to="15929" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15930" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="15931" to="15983" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15984" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -928,19 +928,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="8009" to="8020" chance="7.69" /> <!-- P. Def. + 12.81. -> Accuracy + 1.28. -->
 					<option id="8021" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="8919" to="8934" chance="5.88" /> <!-- P. Def. + 16.75. -> P. Def. + 8.87. / Max MP + 10.36. -->
 					<option id="8935" chance="5.92" /> <!-- P. Def. + 8.87. / Max CP + 44.07. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="16002" to="16107" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16108" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="16109" to="16161" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16162" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -952,19 +952,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11649" to="11660" chance="7.69" /> <!-- P. Def. + 12.81. -> Accuracy + 1.28. -->
 					<option id="11661" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="12559" to="12574" chance="5.88" /> <!-- P. Def. + 16.75. -> P. Def. + 8.87. / Max MP + 23.28. -->
 					<option id="12575" chance="5.92" /> <!-- P. Def. + 8.87. / Max CP + 30.08. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="16002" to="16107" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16108" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="16109" to="16161" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16162" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -979,19 +979,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="8100" to="8111" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
 					<option id="8112" chance="7.72" /> <!-- Critical + 15.14. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="9010" to="9025" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 11.61. -->
 					<option id="9026" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 49.14. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1003,19 +1003,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="59.6">
 					<optionRange from="11740" to="11751" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
 					<option id="11752" chance="7.72" /> <!-- Critical + 15.14. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="37.9">
 					<optionRange from="12650" to="12665" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 26.32. -->
 					<option id="12666" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 33.45. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="1.75">
 					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="0.75">
 					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1030,19 +1030,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="7281" to="7292" chance="7.69" /> <!-- P. Def. + 10.3. -> Accuracy + 1.04. -->
 					<option id="7293" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8191" to="8206" chance="5.88" /> <!-- P. Def. + 13.91. -> P. Def. + 7.21. / Max MP + 7.97. -->
 					<option id="8207" chance="5.92" /> <!-- P. Def. + 7.21. / Max CP + 35.58. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="14578" to="14683" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14684" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="14685" to="14737" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14738" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -1054,19 +1054,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="10921" to="10932" chance="7.69" /> <!-- P. Def. + 10.3. -> Accuracy + 1.04. -->
 					<option id="10933" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="11831" to="11846" chance="5.88" /> <!-- P. Def. + 13.91. -> P. Def. + 7.21. / Max MP + 17.89. -->
 					<option id="11847" chance="5.92" /> <!-- P. Def. + 7.21. / Max CP + 25.02. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="14578" to="14683" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14684" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="14685" to="14737" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14738" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -1081,19 +1081,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="7372" to="7383" chance="7.69" /> <!-- P. Def. + 10.74. -> Accuracy + 1.04. -->
 					<option id="7384" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8282" to="8297" chance="5.88" /> <!-- P. Def. + 14.69. -> P. Def. + 7.35. / Max MP + 9. -->
 					<option id="8298" chance="5.92" /> <!-- P. Def. + 7.35. / Max CP + 39.75. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="14756" to="14861" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14862" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="14863" to="14915" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14916" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -1105,19 +1105,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11012" to="11023" chance="7.69" /> <!-- P. Def. + 10.74. -> Accuracy + 1.04. -->
 					<option id="11024" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="11922" to="11937" chance="5.88" /> <!-- P. Def. + 14.69. -> P. Def. + 7.35. / Max MP + 20.48. -->
 					<option id="11938" chance="5.92" /> <!-- P. Def. + 7.35. / Max CP + 27.79. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="14756" to="14861" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="14862" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="14863" to="14915" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="14916" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -1132,19 +1132,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="7463" to="7474" chance="7.69" /> <!-- P. Def. + 11.14. -> Accuracy + 1.04. -->
 					<option id="7475" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8373" to="8388" chance="5.88" /> <!-- P. Def. + 14.86. -> P. Def. + 7.43. / Max MP + 9.28. -->
 					<option id="8389" chance="5.92" /> <!-- P. Def. + 7.43. / Max CP + 40.65. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="14934" to="15039" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15040" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15041" to="15093" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="15094" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -1156,19 +1156,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11103" to="11114" chance="7.69" /> <!-- P. Def. + 11.14. -> Accuracy + 1.04. -->
 					<option id="11115" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12013" to="12028" chance="5.88" /> <!-- P. Def. + 14.86. -> P. Def. + 7.43. / Max MP + 20.95. -->
 					<option id="12029" chance="5.92" /> <!-- P. Def. + 7.43. / Max CP + 28.28. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="14934" to="15039" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15040" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15041" to="15093" chance="1.85" /> <!-- Active: Temporarily increases Critical Rate. -> Passive: Increases MP recovery amount of the recharge. -->
 					<option id="15094" chance="1.95" /> <!-- Passive: Increases MP recovery amount of the recharge. -->
 				</optionCategory>
@@ -1183,19 +1183,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="7554" to="7565" chance="7.69" /> <!-- P. Def. + 11.46. -> Accuracy + 1.04. -->
 					<option id="7566" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8464" to="8479" chance="5.88" /> <!-- P. Def. + 15.5. -> P. Def. + 8.09. / Max MP + 9.42. -->
 					<option id="8480" chance="5.92" /> <!-- P. Def. + 8.09. / Max CP + 40.96. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15112" to="15217" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15218" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15219" to="15271" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15272" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1207,19 +1207,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11194" to="11205" chance="7.69" /> <!-- P. Def. + 11.46. -> Accuracy + 1.04. -->
 					<option id="11206" chance="7.72" /> <!-- Critical + 11.22. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12104" to="12119" chance="5.88" /> <!-- P. Def. + 15.5. -> P. Def. + 8.09. / Max MP + 21.14. -->
 					<option id="12120" chance="5.92" /> <!-- P. Def. + 8.09. / Max CP + 28.36. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15112" to="15217" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15218" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15219" to="15271" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15272" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1234,19 +1234,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="7645" to="7656" chance="7.69" /> <!-- P. Def. + 12.46. -> Accuracy + 1.16. -->
 					<option id="7657" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8555" to="8570" chance="5.88" /> <!-- P. Def. + 16.13. -> P. Def. + 8.06. / Max MP + 10.34. -->
 					<option id="8571" chance="5.92" /> <!-- P. Def. + 8.06. / Max CP + 44.72. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15290" to="15395" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15396" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15397" to="15449" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15450" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1258,19 +1258,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11285" to="11296" chance="7.69" /> <!-- P. Def. + 12.46. -> Accuracy + 1.16. -->
 					<option id="11297" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12195" to="12210" chance="5.88" /> <!-- P. Def. + 16.13. -> P. Def. + 8.06. / Max MP + 23.56. -->
 					<option id="12211" chance="5.92" /> <!-- P. Def. + 8.06. / Max CP + 30.86. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15290" to="15395" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15396" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15397" to="15449" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15450" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1285,19 +1285,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="7736" to="7747" chance="7.69" /> <!-- P. Def. + 12.64. -> Accuracy + 1.16. -->
 					<option id="7748" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8646" to="8661" chance="5.88" /> <!-- P. Def. + 16.59. -> P. Def. + 8.69. / Max MP + 10.26. -->
 					<option id="8662" chance="5.92" /> <!-- P. Def. + 8.69. / Max CP + 44.16. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15468" to="15573" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15574" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15575" to="15627" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15628" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1309,19 +1309,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11376" to="11387" chance="7.69" /> <!-- P. Def. + 12.64. -> Accuracy + 1.16. -->
 					<option id="11388" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12286" to="12301" chance="5.88" /> <!-- P. Def. + 16.59. -> P. Def. + 8.69. / Max MP + 23.38. -->
 					<option id="12302" chance="5.92" /> <!-- P. Def. + 8.69. / Max CP + 30.37. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15468" to="15573" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15574" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15575" to="15627" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15628" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1336,19 +1336,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="7827" to="7838" chance="7.69" /> <!-- P. Def. + 12.84. -> Accuracy + 1.16. -->
 					<option id="7839" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8737" to="8752" chance="5.88" /> <!-- P. Def. + 16.26. -> P. Def. + 8.56. / Max MP + 10.03. -->
 					<option id="8753" chance="5.92" /> <!-- P. Def. + 8.56. / Max CP + 42.96. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15646" to="15751" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15752" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15753" to="15805" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15806" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1360,19 +1360,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11467" to="11478" chance="7.69" /> <!-- P. Def. + 12.84. -> Accuracy + 1.16. -->
 					<option id="11479" chance="7.72" /> <!-- Critical + 12.53. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12377" to="12392" chance="5.88" /> <!-- P. Def. + 16.26. -> P. Def. + 8.56. / Max MP + 22.73. -->
 					<option id="12393" chance="5.92" /> <!-- P. Def. + 8.56. / Max CP + 29.47. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15646" to="15751" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15752" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15753" to="15805" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15806" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1387,19 +1387,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="7918" to="7929" chance="7.69" /> <!-- P. Def. + 12.73. -> Accuracy + 1.28. -->
 					<option id="7930" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8828" to="8843" chance="5.88" /> <!-- P. Def. + 16.36. -> P. Def. + 8.18. / Max MP + 10.83. -->
 					<option id="8844" chance="5.92" /> <!-- P. Def. + 8.18. / Max CP + 46.24. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15824" to="15929" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15930" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15931" to="15983" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15984" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1411,19 +1411,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11558" to="11569" chance="7.69" /> <!-- P. Def. + 12.73. -> Accuracy + 1.28. -->
 					<option id="11570" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12468" to="12483" chance="5.88" /> <!-- P. Def. + 16.36. -> P. Def. + 8.18. / Max MP + 24.44. -->
 					<option id="12484" chance="5.92" /> <!-- P. Def. + 8.18. / Max CP + 31.63. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="15824" to="15929" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="15930" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="15931" to="15983" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="15984" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1438,19 +1438,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="8009" to="8020" chance="7.69" /> <!-- P. Def. + 12.81. -> Accuracy + 1.28. -->
 					<option id="8021" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="8919" to="8934" chance="5.88" /> <!-- P. Def. + 16.75. -> P. Def. + 8.87. / Max MP + 10.36. -->
 					<option id="8935" chance="5.92" /> <!-- P. Def. + 8.87. / Max CP + 44.07. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="16002" to="16107" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16108" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="16109" to="16161" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16162" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1462,19 +1462,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11649" to="11660" chance="7.69" /> <!-- P. Def. + 12.81. -> Accuracy + 1.28. -->
 					<option id="11661" chance="7.72" /> <!-- Critical + 13.83. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12559" to="12574" chance="5.88" /> <!-- P. Def. + 16.75. -> P. Def. + 8.87. / Max MP + 23.28. -->
 					<option id="12575" chance="5.92" /> <!-- P. Def. + 8.87. / Max CP + 30.08. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="16002" to="16107" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16108" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="16109" to="16161" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16162" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1489,19 +1489,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="8100" to="8111" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
 					<option id="8112" chance="7.72" /> <!-- Critical + 15.14. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="9010" to="9025" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 11.61. -->
 					<option id="9026" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 49.14. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -1513,19 +1513,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11740" to="11751" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
 					<option id="11752" chance="7.72" /> <!-- Critical + 15.14. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12650" to="12665" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 26.32. -->
 					<option id="12666" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 33.45. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -2089,19 +2089,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="warrior" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="8100" to="8111" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
 					<option id="8112" chance="7.72" /> <!-- Critical + 15.14. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="9010" to="9025" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 11.61. -->
 					<option id="9026" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 49.14. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>
@@ -2113,19 +2113,19 @@
 				</optionCategory>
 			</optionGroup>
 			<optionGroup weaponType="mage" order="1">
-				<optionCategory chance="55.0">
+				<optionCategory chance="58.05">
 					<optionRange from="11740" to="11751" chance="7.69" /> <!-- P. Def. + 14.21. -> Accuracy + 1.4. -->
 					<option id="11752" chance="7.72" /> <!-- Critical + 15.14. -->
 				</optionCategory>
-				<optionCategory chance="35.0">
+				<optionCategory chance="36.95">
 					<optionRange from="12650" to="12665" chance="5.88" /> <!-- P. Def. + 17.49. -> P. Def. + 8.74. / Max MP + 26.32. -->
 					<option id="12666" chance="5.92" /> <!-- P. Def. + 8.74. / Max CP + 33.45. -->
 				</optionCategory>
-				<optionCategory chance="7.0">
+				<optionCategory chance="3.5">
 					<optionRange from="16180" to="16285" chance="0.93" /> <!-- Active: Has a chance of decreasing the target's Atk. Spd. -> Passive: Increases PvP P. Atk. -->
 					<option id="16286" chance="1.42" /> <!-- Passive: Doubles the weight limit. -->
 				</optionCategory>
-				<optionCategory chance="3.0">
+				<optionCategory chance="1.5">
 					<optionRange from="16287" to="16339" chance="1.85" /> <!-- Active: Temporarily decreases cooldown for all skills. -> Passive: Decreases MP consumption for song/dance skills. -->
 					<option id="16340" chance="1.95" /> <!-- Passive: Decreases MP Consumption for magic skills. -->
 				</optionCategory>

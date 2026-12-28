@@ -92,6 +92,7 @@
 	<set id="6" minimumPieces="5">
 		<requiredItems>
 			<item id="357" /> <!-- Zubei's Breastplate -->
+			<item id="11364" /> <!-- Zubei's Breastplate -->
 			<item id="383" /> <!-- Zubei's Gaiters -->
 			<item id="11355" /> <!-- Zubei's Gaiters -->
 			<item id="31063" /> <!-- Bound Zubei's Gaiters -->
@@ -114,6 +115,7 @@
 	<set id="7" minimumPieces="5">
 		<requiredItems>
 			<item id="358" /> <!-- Blue Wolf Breastplate -->
+			<item id="11405" /> <!-- Blue Wolf Breastplate -->
 			<item id="2380" /> <!-- Blue Wolf Gaiters -->
 			<item id="11394" /> <!-- Blue Wolf Gaiters -->
 			<item id="30565" /> <!-- Bound Blue Wolf Gaiters -->
@@ -141,6 +143,7 @@
 	<set id="8" minimumPieces="5">
 		<requiredItems>
 			<item id="365" /> <!-- Dark Crystal Breastplate -->
+			<item id="11418" /> <!-- Dark Crystal Breastplate -->
 			<item id="388" /> <!-- Dark Crystal Gaiters -->
 			<item id="11407" /> <!-- Dark Crystal Gaiters -->
 			<item id="31473" /> <!-- Bound Dark Crystal Gaiters -->
@@ -173,6 +176,7 @@
 	<set id="9" minimumPieces="4">
 		<requiredItems>
 			<item id="374" /> <!-- Armor of Nightmare -->
+			<item id="11471" /> <!-- Armor of Nightmare -->
 			<item id="2418" /> <!-- Helm of Nightmare -->
 			<item id="11481" /> <!-- Helm of Nightmare -->
 			<item id="30891" /> <!-- Bound Helm of Nightmare -->
@@ -360,6 +364,7 @@
 	<set id="22" minimumPieces="5">
 		<requiredItems>
 			<item id="2376" /> <!-- Avadon Breastplate -->
+			<item id="11376" /> <!-- Avadon Breastplate -->
 			<item id="2379" /> <!-- Avadon Gaiters -->
 			<item id="11375" /> <!-- Avadon Gaiters -->
 			<item id="30944" /> <!-- Bound Avadon Gaiters -->
@@ -388,6 +393,7 @@
 	<set id="23" minimumPieces="4">
 		<requiredItems>
 			<item id="2381" /> <!-- Doom Plate Armor -->
+			<item id="11386" /> <!-- Doom Plate Armor -->
 			<item id="2417" /> <!-- Doom Helmet -->
 			<item id="11387" /> <!-- Doom Helmet -->
 			<item id="31416" /> <!-- Bound Doom Helmet -->
@@ -417,6 +423,7 @@
 	<set id="24" minimumPieces="4">
 		<requiredItems>
 			<item id="2382" /> <!-- Tallum Plate Armor -->
+			<item id="11445" /> <!-- Tallum Plate Armor -->
 			<item id="547" /> <!-- Tallum Helmet -->
 			<item id="11446" /> <!-- Tallum Helmet -->
 			<item id="30607" /> <!-- Bound Tallum Helmet -->
@@ -440,6 +447,7 @@
 	<set id="25" minimumPieces="4">
 		<requiredItems>
 			<item id="2383" /> <!-- Majestic Plate Armor -->
+			<item id="11457" /> <!-- Majestic Plate Armor -->
 			<item id="2419" /> <!-- Majestic Circlet -->
 			<item id="11456" /> <!-- Majestic Circlet -->
 			<item id="31314" /> <!-- Bound Majestic Circlet -->
@@ -463,6 +471,7 @@
 	<set id="26" minimumPieces="5">
 		<requiredItems>
 			<item id="2384" /> <!-- Zubei's Leather Shirt -->
+			<item id="11354" /> <!-- Zubei's Leather Shirt -->
 			<item id="2388" /> <!-- Zubei's Leather Gaiters -->
 			<item id="11353" /> <!-- Zubei's Leather Gaiters -->
 			<item id="31065" /> <!-- Bound Zubei's Leather Gaiters -->
@@ -485,6 +494,7 @@
 	<set id="27" minimumPieces="5">
 		<requiredItems>
 			<item id="2385" /> <!-- Dark Crystal Leather Armor -->
+			<item id="11411" /> <!-- Dark Crystal Leather Armor -->
 			<item id="2389" /> <!-- Dark Crystal Leggings -->
 			<item id="11419" /> <!-- Dark Crystal Leggings -->
 			<item id="31354" /> <!-- Bound Dark Crystal Leggings -->
@@ -511,6 +521,7 @@
 	<set id="28" minimumPieces="4">
 		<requiredItems>
 			<item id="2390" /> <!-- Avadon Leather Armor -->
+			<item id="11368" /> <!-- Avadon Leather Armor -->
 			<item id="2415" /> <!-- Avadon Circlet -->
 			<item id="12980" /> <!-- Avadon Circlet -->
 			<item id="30946" /> <!-- Bound Avadon Circlet -->
@@ -530,6 +541,7 @@
 	<set id="29" minimumPieces="4">
 		<requiredItems>
 			<item id="2391" /> <!-- Blue Wolf Leather Armor -->
+			<item id="11395" /> <!-- Blue Wolf Leather Armor -->
 			<item id="2416" /> <!-- Blue Wolf Helmet -->
 			<item id="12984" /> <!-- Blue Wolf Helmet -->
 			<item id="30556" /> <!-- Bound Blue Wolf Helmet -->
@@ -554,6 +566,7 @@
 	<set id="30" minimumPieces="4">
 		<requiredItems>
 			<item id="2392" /> <!-- Leather Armor of Doom -->
+			<item id="11388" /> <!-- Leather Armor of Doom -->
 			<item id="2417" /> <!-- Doom Helmet -->
 			<item id="12982" /> <!-- Doom Helmet -->
 			<item id="31416" /> <!-- Bound Doom Helmet -->
@@ -578,6 +591,7 @@
 	<set id="31" minimumPieces="4">
 		<requiredItems>
 			<item id="2393" /> <!-- Tallum Leather Armor -->
+			<item id="11440" /> <!-- Tallum Leather Armor -->
 			<item id="547" /> <!-- Tallum Helmet -->
 			<item id="12988" /> <!-- Tallum Helmet -->
 			<item id="30607" /> <!-- Bound Tallum Helmet -->
@@ -601,6 +615,7 @@
 	<set id="32" minimumPieces="4">
 		<requiredItems>
 			<item id="2394" /> <!-- Leather Armor of Nightmare -->
+			<item id="11475" /> <!-- Leather Armor of Nightmare -->
 			<item id="2418" /> <!-- Helm of Nightmare -->
 			<item id="12992" /> <!-- Helm of Nightmare -->
 			<item id="30891" /> <!-- Bound Helm of Nightmare -->
@@ -624,6 +639,7 @@
 	<set id="33" minimumPieces="4">
 		<requiredItems>
 			<item id="2395" /> <!-- Majestic Leather Armor -->
+			<item id="11451" /> <!-- Majestic Leather Armor -->
 			<item id="2419" /> <!-- Majestic Circlet -->
 			<item id="12990" /> <!-- Majestic Circlet -->
 			<item id="31314" /> <!-- Bound Majestic Circlet -->
@@ -647,6 +663,7 @@
 	<set id="34" minimumPieces="5">
 		<requiredItems>
 			<item id="2397" /> <!-- Tunic of Zubei -->
+			<item id="11377" /> <!-- Tunic of Zubei -->
 			<item id="2402" /> <!-- Stockings of Zubei -->
 			<item id="11378" /> <!-- Stockings of Zubei -->
 			<item id="30443" /> <!-- Bound Stockings of Zubei -->
@@ -669,6 +686,7 @@
 	<set id="35" minimumPieces="5">
 		<requiredItems>
 			<item id="2398" /> <!-- Blue Wolf Tunic -->
+			<item id="11402" /> <!-- Blue Wolf Tunic -->
 			<item id="2403" /> <!-- Blue Wolf Stockings -->
 			<item id="11404" /> <!-- Blue Wolf Stockings -->
 			<item id="30555" /> <!-- Bound Blue Wolf Stockings -->
@@ -696,6 +714,7 @@
 	<set id="36" minimumPieces="5">
 		<requiredItems>
 			<item id="2399" /> <!-- Tunic of Doom -->
+			<item id="11393" /> <!-- Tunic of Doom -->
 			<item id="2404" /> <!-- Stockings of Doom -->
 			<item id="11406" /> <!-- Stockings of Doom -->
 			<item id="30444" /> <!-- Bound Stockings of Doom -->
@@ -723,6 +742,7 @@
 	<set id="37" minimumPieces="5">
 		<requiredItems>
 			<item id="2400" /> <!-- Tallum Tunic -->
+			<item id="11444" /> <!-- Tallum Tunic -->
 			<item id="2405" /> <!-- Tallum Stockings -->
 			<item id="11447" /> <!-- Tallum Stockings -->
 			<item id="30606" /> <!-- Bound Tallum Stockings -->
@@ -749,6 +769,7 @@
 	<set id="38" minimumPieces="4">
 		<requiredItems>
 			<item id="2406" /> <!-- Avadon Robe -->
+			<item id="11369" /> <!-- Avadon Robe -->
 			<item id="2415" /> <!-- Avadon Circlet -->
 			<item id="12981" /> <!-- Avadon Circlet -->
 			<item id="30946" /> <!-- Bound Avadon Circlet -->
@@ -768,6 +789,7 @@
 	<set id="39" minimumPieces="4">
 		<requiredItems>
 			<item id="2407" /> <!-- Dark Crystal Robe -->
+			<item id="11412" /> <!-- Dark Crystal Robe -->
 			<item id="512" /> <!-- Dark Crystal Helmet -->
 			<item id="12987" /> <!-- Dark Crystal Helmet -->
 			<item id="31463" /> <!-- Bound Dark Crystal Helmet -->
@@ -791,6 +813,7 @@
 	<set id="40" minimumPieces="4">
 		<requiredItems>
 			<item id="2408" /> <!-- Robe of Nightmare -->
+			<item id="11476" /> <!-- Robe of Nightmare -->
 			<item id="2418" /> <!-- Helm of Nightmare -->
 			<item id="12993" /> <!-- Helm of Nightmare -->
 			<item id="30891" /> <!-- Bound Helm of Nightmare -->
@@ -814,6 +837,7 @@
 	<set id="41" minimumPieces="4">
 		<requiredItems>
 			<item id="2409" /> <!-- Majestic Robe -->
+			<item id="11452" /> <!-- Majestic Robe -->
 			<item id="2419" /> <!-- Majestic Circlet -->
 			<item id="12991" /> <!-- Majestic Circlet -->
 			<item id="31314" /> <!-- Bound Majestic Circlet -->
@@ -837,6 +861,7 @@
 	<set id="42" minimumPieces="5">
 		<requiredItems>
 			<item id="6373" /> <!-- Imperial Crusader Breastplate -->
+			<item id="11510" /> <!-- Imperial Crusader Breastplate -->
 			<item id="6374" /> <!-- Imperial Crusader Gaiters -->
 			<item id="11505" /> <!-- Imperial Crusader Gaiters -->
 			<item id="30762" /> <!-- Bound Imperial Crusader Gaiters -->
@@ -869,6 +894,7 @@
 	<set id="43" minimumPieces="4">
 		<requiredItems>
 			<item id="6379" /> <!-- Draconic Leather Armor -->
+			<item id="11485" /> <!-- Draconic Leather Armor -->
 			<item id="6382" /> <!-- Draconic Leather Helmet -->
 			<item id="11486" /> <!-- Draconic Leather Helmet -->
 			<item id="31411" /> <!-- Bound Draconic Leather Helmet -->
@@ -893,6 +919,7 @@
 	<set id="44" minimumPieces="4">
 		<requiredItems>
 			<item id="6383" /> <!-- Major Arcana Robe -->
+			<item id="11488" /> <!-- Major Arcana Robe -->
 			<item id="6386" /> <!-- Major Arcana Circlet -->
 			<item id="11490" /> <!-- Major Arcana Circlet -->
 			<item id="31296" /> <!-- Bound Major Arcana Circlet -->

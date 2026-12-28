@@ -11,6 +11,11 @@
 		<!-- Phoenix Necklace -->
 		<production count="1" id="933" />
 	</item>
+	<item> <!-- Masterwork: Sealed Phoenix Necklace to Phoenix Necklace -->
+		<ingredient count="1" id="11581" />
+		<ingredient count="855525" id="5575" />
+		<production count="1" id="11584" />
+	</item>
 	<item>
 		<!-- Sealed Phoenix Earring -->
 		<ingredient count="1" id="6324" />
@@ -18,6 +23,11 @@
 		<ingredient count="641644" id="5575" />
 		<!-- Phoenix Earring -->
 		<production count="1" id="871" />
+	</item>
+	<item> <!-- Masterwork: Sealed Phoenix Earring to Phoenix Earring -->
+		<ingredient count="1" id="11583" />
+		<ingredient count="641644" id="5575" />
+		<production count="1" id="11586" />
 	</item>
 	<item>
 		<!-- Sealed Phoenix Ring -->
@@ -27,6 +37,11 @@
 		<!-- Phoenix Ring -->
 		<production count="1" id="902" />
 	</item>
+	<item> <!-- Masterwork: Sealed Phoenix Ring to Phoenix Ring -->
+		<ingredient count="1" id="11582" />
+		<ingredient count="427763" id="5575" />
+		<production count="1" id="11585" />
+	</item>
 	<item>
 		<!-- Sealed Majestic Necklace -->
 		<ingredient count="1" id="6326" />
@@ -34,6 +49,11 @@
 		<ingredient count="853669" id="5575" />
 		<!-- Majestic Necklace -->
 		<production count="1" id="924" />
+	</item>
+	<item> <!-- Masterwork: Sealed Majestic Necklace to Majestic Necklace -->
+		<ingredient count="1" id="11590" />
+		<ingredient count="853669" id="5575" />
+		<production count="1" id="11587" />
 	</item>
 	<item>
 		<!-- Sealed Majestic Earring -->
@@ -43,6 +63,11 @@
 		<!-- Majestic Earring -->
 		<production count="1" id="862" />
 	</item>
+	<item> <!-- Masterwork: Sealed Majestic Earring to Majestic Earring -->
+		<ingredient count="1" id="11592" />
+		<ingredient count="640251" id="5575" />
+		<production count="1" id="11589" />
+	</item>
 	<item>
 		<!-- Sealed Majestic Ring -->
 		<ingredient count="1" id="6328" />
@@ -50,5 +75,10 @@
 		<ingredient count="426834" id="5575" />
 		<!-- Majestic Ring -->
 		<production count="1" id="893" />
+	</item>
+	<item> <!-- Masterwork: Sealed Majestic Ring to Majestic Ring -->
+		<ingredient count="1" id="11591" />
+		<ingredient count="426834" id="5575" />
+		<production count="1" id="11588" />
 	</item>
 </list>

@@ -11,14 +11,29 @@
 		<ingredient id="5575" count="975255" /> <!-- Ancient Adena -->
 		<production id="920" count="1" /> <!-- Tateossian Necklace -->
 	</item>
+	<item> <!-- Masterwork: Sealed Tateossian Necklace to Tateossian Necklace -->
+		<ingredient id="11593" count="1" />
+		<ingredient id="5575" count="975255" />
+		<production id="11596" count="1" />
+	</item>
 	<item>
 		<ingredient id="6724" count="1" /> <!-- Sealed Tateossian Earring -->
 		<ingredient id="5575" count="731441" /> <!-- Ancient Adena -->
 		<production id="858" count="1" /> <!-- Tateossian Earring -->
 	</item>
+	<item> <!-- Masterwork: Sealed Tateossian Earring to Tateossian Earring -->
+		<ingredient id="11595" count="1" />
+		<ingredient id="5575" count="731441" />
+		<production id="11598" count="1" />
+	</item>
 	<item>
 		<ingredient id="6725" count="1" /> <!-- Sealed Tateossian Ring -->
 		<ingredient id="5575" count="487627" /> <!-- Ancient Adena -->
 		<production id="889" count="1" /> <!-- Tateossian Ring -->
+	</item>
+	<item> <!-- Masterwork: Sealed Tateossian Ring to Tateossian Ring -->
+		<ingredient id="11594" count="1" />
+		<ingredient id="5575" count="487627" />
+		<production id="11597" count="1" />
 	</item>
 </list>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="94300" id="57" />
+		<!-- Elven Earring -->
+		<production count="1" id="850" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="62300" id="57" />
+		<!-- Elven Ring -->
+		<production count="1" id="881" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="125000" id="57" />
+		<!-- Elven Necklace -->
+		<production count="1" id="913" />
+	</item>
+</list>
