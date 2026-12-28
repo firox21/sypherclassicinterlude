@@ -1245,8 +1245,8 @@
 		<set name="immediate_effect" val="true" />
 		<set name="is_stackable" val="true" />
 	</item>
-	<item id="21580" name="Power Shirt" type="Armor">
-		<!-- Special shirt that was handcrafted by the best weavers of Aden. Can be enchanted up to +10 with Power Shirt exclusive enchant scrolls. Each enchant level bestows the shirt with special additional bonuses. -->
+	<item id="21580" name="Sypher Shirt" type="Armor">
+		<!-- Can be enchanted up to +10 with Blessed Scroll: Enchant Sypher Shirt. Grants additional bonuses when it is enchanted to +4 or above. -->
 		<set name="icon" val="BranchSys2.icon.7anni_shirt_i00" />
 		<set name="default_action" val="EQUIP" />
 		<set name="bodypart" val="underwear" />
@@ -1278,8 +1278,8 @@
 			<skill id="22247" level="1" /> <!-- Scroll: Enchant Power Shirt -->
 		</skills>
 	</item>
-	<item id="21582" name="Blessed Scroll: Enchant Power Shirt" type="EtcItem">
-		<!-- Enchant scroll exclusive to Power Shirts. Increases the Power Shirt P. Def. and M. Def. by 1. Starting from +4, P. Def. +3. Can be safely enchanted up to +3 and can be enchanted up to a max of +10. Basic stats (CON, MEN, STR, INT, DEX, WIT) are gradually increased with each enchant level starting from +4. At +5, +7, +8, and +9, additional bonuses are also applied. If enchanting fails, the enchant value will be reset to 0. -->
+	<item id="21582" name="Blessed Scroll: Enchant Sypher Shirt" type="EtcItem">
+		<!-- Enchant scroll exclusive to the Sypher Shirt. If enchanting fails, the shirt is kept and its enchant value becomes 0. Chances: up to +3 100%, +4 75%, +5 66%, +6 50%, +7 33%, +8 25%, +9 15%, +10 8%. -->
 		<set name="icon" val="BranchSys2.icon.etc_scroll_of_enchant_shirt_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="BLESS_ENCHT_AM" />

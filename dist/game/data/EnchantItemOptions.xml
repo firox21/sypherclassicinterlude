@@ -1195,18 +1195,18 @@
 		<options level="49" option1="24853" />
 		<options level="50" option1="24854" />
 	</item>
-	<item id="21580"> <!-- Power Shirt -->
-		<options level="0" option1="24965" />
-		<options level="1" option1="24966" />
-		<options level="2" option1="24967" />
-		<options level="3" option1="24968" />
-		<options level="4" option1="24969" option2="24975" />
-		<options level="5" option1="24970" option2="24976" />
-		<options level="6" option1="24971" option2="24977" />
-		<options level="7" option1="24972" option2="24978" option3="24982" />
-		<options level="8" option1="24973" option2="24979" option3="24982" />
-		<options level="9" option1="24974" option2="24980" option3="24983" />
-		<options level="10" option1="24984" option2="24985" option3="24983" />
+	<item id="21580"> <!-- Sypher Shirt -->
+		<options level="0" option1="30259" />
+		<options level="1" option1="30260" />
+		<options level="2" option1="30261" />
+		<options level="3" option1="30262" />
+		<options level="4" option1="30263" option2="30264" />
+		<options level="5" option1="30265" option2="30266" />
+		<options level="6" option1="30267" option2="30268" />
+		<options level="7" option1="30269" option2="30270" />
+		<options level="8" option1="30271" option2="30272" />
+		<options level="9" option1="30273" option2="30274" />
+		<options level="10" option1="30275" option2="30276" />
 	</item>
 	<item id="37718"> <!-- Shiny Elemental Shirt -->
 		<options level="0" option1="30299" />
