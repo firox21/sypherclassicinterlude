@@ -1,30 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
-	<npcs>
-		<npc>-1</npc> <!-- CB -->
-	</npcs>
 	<item>
 		<!-- Adena -->
 		<ingredient count="10000000" id="57" />
-		<!-- Proof of Blood -->
+		<!-- Blood Mark -->
 		<production count="1" id="1419" />
 	</item>
 	<item>
 		<!-- Adena -->
 		<ingredient count="20000000" id="57" />
-		<!-- Proof of Alliance -->
+		<!-- Alliance Manifesto -->
 		<production count="1" id="3874" />
 	</item>
 	<item>
 		<!-- Adena -->
 		<ingredient count="40000000" id="57" />
-		<!-- Proof of Aspiration -->
+		<!-- Seal of Aspiration -->
 		<production count="1" id="3870" />
 	</item>
 	<item>
 		<!-- Adena -->
 		<ingredient count="1" id="57" />
-		<!-- Blood-stained Cloth -->
+		<!-- Blooded Fabric -->
 		<production count="1" id="4295" />
 	</item>
 	<item>
@@ -36,73 +34,25 @@
 	<item>
 		<!-- Adena -->
 		<ingredient count="8000000" id="57" />
-		<!-- Room of Splendor Key -->
+		<!-- Key of Splendor Room -->
 		<production count="1" id="8056" />
 	</item>
 	<item>
 		<!-- Adena -->
 		<ingredient count="10000" id="57" />
-		<!-- Corroded Mark of Fishing -->
+		<!-- Corroded of Catching Fish -->
 		<production count="1" id="7609" />
 	</item>
 	<item>
 		<!-- Adena -->
-		<ingredient count="50000" id="57" />
-		<!-- Goblet of Alectia -->
-		<production count="1" id="7256" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="50000" id="57" />
-		<!-- Goblet of Tishas -->
-		<production count="1" id="7257" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="50000" id="57" />
-		<!-- Goblet of Mekara -->
-		<production count="1" id="7258" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="50000" id="57" />
-		<!-- Goblet of Morigul -->
-		<production count="1" id="7259" />
-	</item>
-	<item>
-		<!-- Adena -->
 		<ingredient count="100000" id="57" />
-		<!-- Scroll: Remove Frintezza's Magic Force Field -->
+		<!-- Frintezza's Magic Force Field Removal Scroll -->
 		<production count="1" id="8073" />
 	</item>
 	<item>
 		<!-- Adena -->
 		<ingredient count="100000" id="57" />
-		<!-- Mark of Ketra's Alliance (Lv. 5) -->
-		<production count="1" id="7215" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="100000" id="57" />
-		<!-- Mark of Varka's Alliance (Lv. 5) -->
-		<production count="1" id="7225" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="100000" id="57" />
-		<!-- Red Totem -->
-		<production count="1" id="7243" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="100000" id="57" />
-		<!-- Totem of Valor -->
-		<production count="1" id="7219" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="100000" id="57" />
-		<!-- Vacualite Floating Stone -->
+		<!-- Floating Stone -->
 		<production count="1" id="7267" />
 	</item>
 	<item>
@@ -110,11 +60,5 @@
 		<ingredient count="100000" id="57" />
 		<!-- Key of Darkness -->
 		<production count="1" id="8275" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="100000" id="57" />
-		<!-- Room of Splendor Key -->
-		<production count="1" id="8056" />
 	</item>
 </list>

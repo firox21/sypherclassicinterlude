@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="2870000" id="57" />
+		<!-- Spirit Sword -->
+		<production count="1" id="131" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2540000" id="57" />
+		<!-- Ultimate Sword -->
+		<production count="1" id="132" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2870000" id="57" />
+		<!-- Raid Sword -->
+		<production count="1" id="133" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Sword of Nightmare -->
+		<production count="1" id="134" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6130000" id="57" />
+		<!-- Samurai Long Sword -->
+		<production count="1" id="135" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Sword of Whispering Death -->
+		<production count="1" id="145" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="17629000" id="57" />
+		<!-- Mysterious Sword -->
+		<production count="1" id="7887" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4713500" id="57" />
+		<!-- Ecliptic Sword -->
+		<production count="1" id="7888" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Battle Axe -->
+		<production count="1" id="160" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Silver Axe -->
+		<production count="1" id="161" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- War Axe -->
+		<production count="1" id="162" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Skull Graver -->
+		<production count="1" id="173" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2870000" id="57" />
+		<!-- Dwarven War Hammer -->
+		<production count="1" id="2502" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6130000" id="57" />
+		<!-- Yaksa Mace -->
+		<production count="1" id="2503" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Nirvana Axe -->
+		<production count="1" id="174" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Stick of Faith -->
+		<production count="1" id="193" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Stick of Eternity -->
+		<production count="1" id="196" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Club of Nature -->
+		<production count="1" id="201" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Mace of Underworld -->
+		<production count="1" id="202" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Cursed Dagger -->
+		<production count="1" id="226" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2870000" id="57" />
+		<!-- Stiletto -->
+		<production count="1" id="227" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6130000" id="57" />
+		<!-- Crystal Dagger -->
+		<production count="1" id="228" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Needle Wolverine -->
+		<production count="1" id="230" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Grace Dagger -->
+		<production count="1" id="231" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Dark Elven Dagger -->
+		<production count="1" id="232" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Dark Screamer -->
+		<production count="1" id="233" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2870000" id="57" />
+		<!-- Soulfire Dirk -->
+		<production count="1" id="242" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Orcish Glaive -->
+		<production count="1" id="298" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="942700" id="57" />
+		<!-- Orcish Poleaxe -->
+		<production count="1" id="299" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4780000" id="57" />
+		<!-- scorpion -->
+		<production count="1" id="301" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Body Slasher -->
+		<production count="1" id="302" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4780000" id="57" />
+		<!-- Widow Maker -->
+		<production count="1" id="303" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Chakram -->
+		<production count="1" id="263" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Fisted Blade -->
+		<production count="1" id="265" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6130000" id="57" />
+		<!-- Great Pata -->
+		<production count="1" id="266" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2870000" id="57" />
+		<!-- Knuckle Duster -->
+		<production count="1" id="4233" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2290000" id="57" />
+		<!-- Crystallized Ice Bow -->
+		<production count="1" id="281" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2870000" id="57" />
+		<!-- Elemental Bow -->
+		<production count="1" id="282" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4300000" id="57" />
+		<!-- Akat Longbow -->
+		<production count="1" id="283" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2870000" id="57" />
+		<!-- Noble Elven Bow -->
+		<production count="1" id="285" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6130000" id="57" />
+		<!-- Eminence Bow -->
+		<production count="1" id="286" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6130000" id="57" />
+		<!-- Spirit Sword*Spirit Sword -->
+		<production count="1" id="2591" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6130000" id="57" />
+		<!-- Spirit Sword*Raid Sword -->
+		<production count="1" id="2592" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6130000" id="57" />
+		<!-- Raid Sword*Raid Sword -->
+		<production count="1" id="2599" />
+	</item>
+</list>

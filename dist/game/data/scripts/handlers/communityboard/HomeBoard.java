@@ -6,6 +6,8 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Date;
 import java.util.List;
+import java.util.Locale;
+import java.util.Map;
 import java.util.Objects;
 import java.util.concurrent.TimeUnit;
 import java.util.function.BiPredicate;
@@ -25,11 +27,14 @@ import org.syphercore.gameserver.handler.CommunityBoardHandler;
 import org.syphercore.gameserver.handler.IParseBoardHandler;
 import org.syphercore.gameserver.instancemanager.PcCafePointsManager;
 import org.syphercore.gameserver.instancemanager.PremiumManager;
+import org.syphercore.gameserver.instancemanager.SiegeManager;
 import org.syphercore.gameserver.instancemanager.VoteManager;
+import org.syphercore.gameserver.model.Location;
 import org.syphercore.gameserver.model.actor.Creature;
 import org.syphercore.gameserver.model.actor.Player;
 import org.syphercore.gameserver.model.actor.instance.Pet;
 import org.syphercore.gameserver.model.item.ItemTemplate;
+import org.syphercore.gameserver.model.siege.Siege;
 import org.syphercore.gameserver.model.skill.Skill;
 import org.syphercore.gameserver.model.votesystem.RewardVote;
 import org.syphercore.gameserver.model.votesystem.VoteSiteDef;
@@ -37,6 +42,7 @@ import org.syphercore.gameserver.model.zone.ZoneId;
 import org.syphercore.gameserver.network.serverpackets.BuyList;
 import org.syphercore.gameserver.network.serverpackets.ExBuySellList;
 import org.syphercore.gameserver.network.serverpackets.MagicSkillUse;
+import org.syphercore.gameserver.network.serverpackets.ShowBoard;
 import org.syphercore.gameserver.taskmanager.GameTimeTaskManager;
 import org.syphercore.gameserver.instancemanager.QuestManager;
 import org.syphercore.gameserver.model.quest.Event;
@@ -67,6 +73,46 @@ public class HomeBoard implements IParseBoardHandler {
 		"_bbseventreg"
 	};
 
+	/** Never usable in combat, whatever CommunityCombatDisabled says. */
+	private static final List<String> SERVICE_COMMANDS = List.of("_bbsteleport", "_bbsbuff", "_bbsheal", "_bbsdelevel");
+
+	private static final String CUSTOM_PATH = "data/html/CommunityBoard/Custom/";
+	private static final int BUFF_SECONDS = 3600;
+
+	// Buff sets of the buffer page, as skill id and level. Levels are the highest ones the client knows. They must fit MaxBuffAmount and MaxDanceAmount.
+	// Every skill must also be in CommunityAvailableBuffs of CommunityBoard.ini.
+	private static final Map<String, int[][]> BUFF_SETS = Map.of(
+		"knight", new int[][] {
+			// Wind Walk, Haste, Might, Berserker Spirit, Vampiric Rage, Blessed Body, Shield, Magic Barrier, Greater Shield, Chant of Victory
+			{ 1204, 2 }, { 1086, 2 }, { 1068, 3 }, { 1062, 2 }, { 1268, 4 }, { 1045, 6 }, { 1040, 3 }, { 1036, 2 }, { 1389, 3 }, { 1363, 1 },
+			// Advanced Block, Blessed Shield, Mental Shield, Elemental, Arcane and Divine Protection, Unholy and Holy Resistance
+			{ 1304, 3 }, { 1243, 6 }, { 1035, 4 }, { 1352, 1 }, { 1354, 1 }, { 1353, 1 }, { 1393, 3 }, { 1392, 3 },
+			// Songs of Wind, Earth, Warding, Vitality, Renewal and Champion
+			{ 268, 1 }, { 264, 1 }, { 267, 1 }, { 304, 1 }, { 349, 1 }, { 364, 1 },
+			// Dances of Warrior, Fury, Vampire, Aqua Guard and Earth Guard, Song of Storm Guard
+			{ 271, 1 }, { 275, 1 }, { 310, 1 }, { 307, 1 }, { 309, 1 }, { 308, 1 }
+		},
+		"warrior", new int[][] {
+			// Wind Walk, Haste, Might, Focus, Berserker Spirit, Death Whisper, Vampiric Rage, Blessed Body, Shield, Magic Barrier, Greater Might, Chant of Victory
+			{ 1204, 2 }, { 1086, 2 }, { 1068, 3 }, { 1077, 3 }, { 1062, 2 }, { 1242, 3 }, { 1268, 4 }, { 1045, 6 }, { 1040, 3 }, { 1036, 2 }, { 1388, 3 }, { 1363, 1 },
+			// Elemental, Arcane and Divine Protection, Blessing of Queen, Unholy and Holy Resistance
+			{ 1352, 1 }, { 1354, 1 }, { 1353, 1 }, { 4699, 13 }, { 1393, 3 }, { 1392, 3 },
+			// Songs of Wind, Earth, Warding, Vitality, Renewal and Champion
+			{ 268, 1 }, { 264, 1 }, { 267, 1 }, { 304, 1 }, { 349, 1 }, { 364, 1 },
+			// Dances of Warrior, Fury, Vampire, Fire and Aqua Guard, Song of Hunter
+			{ 271, 1 }, { 275, 1 }, { 310, 1 }, { 274, 1 }, { 307, 1 }, { 269, 1 }
+		},
+		"wizard", new int[][] {
+			// Wind Walk, Acumen, Empower, Wild Magic, Berserker Spirit, Mental Shield, Concentration, Clarity, Blessed Body, Shield, Magic Barrier, Greater Shield
+			{ 1204, 2 }, { 1085, 3 }, { 1059, 3 }, { 1303, 2 }, { 1062, 2 }, { 1035, 4 }, { 1078, 6 }, { 1397, 3 }, { 1045, 6 }, { 1040, 3 }, { 1036, 2 }, { 1389, 3 },
+			// Chant of Magnus, Elemental, Arcane and Divine Protection, Gift of Seraphim, Unholy and Holy Resistance
+			{ 1413, 1 }, { 1352, 1 }, { 1354, 1 }, { 1353, 1 }, { 4703, 13 }, { 1393, 3 }, { 1392, 3 },
+			// Songs of Wind, Earth, Warding, Vitality, Renewal and Meditation
+			{ 268, 1 }, { 264, 1 }, { 267, 1 }, { 304, 1 }, { 349, 1 }, { 363, 1 },
+			// Dances of Mystic, Siren, Concentration and Aqua Guard, Songs of Storm Guard and Invocation
+			{ 273, 1 }, { 365, 1 }, { 276, 1 }, { 307, 1 }, { 308, 1 }, { 270, 1 }
+		});
+
 	private static final BiPredicate<String, Player> COMBAT_CHECK = (command, player) -> {
 		boolean commandCheck = false;
 		for (final String c : CUSTOM_COMMANDS) {
@@ -90,7 +136,7 @@ public class HomeBoard implements IParseBoardHandler {
 
 	public @Override final boolean parseCommunityBoardCommand(final String command, final Player player) {
 		// Old custom conditions check move to here
-		if (Config.COMMUNITYBOARD_COMBAT_DISABLED && COMBAT_CHECK.test(command, player)) {
+		if ((Config.COMMUNITYBOARD_COMBAT_DISABLED || SERVICE_COMMANDS.stream().anyMatch(command::startsWith)) && COMBAT_CHECK.test(command, player)) {
 			player.sendMessage("You can't use the Community Board right now.");
 			return false;
 		}
@@ -108,7 +154,7 @@ public class HomeBoard implements IParseBoardHandler {
 		String returnHtml = null;
 		final String customPath = Config.CUSTOM_CB_ENABLED ? "Custom/" : "";
 
-		if ("_bbshome".equals(command) || "_bbstop".equals(command)) {
+		if ("_bbshome".equals(command) || "_bbstop".equals(command) || "_bbstop;home.html".equals(command)) {
 			CommunityBoardHandler.getInstance().addBypass(player, "Home", command);
 			returnHtml = HtmCache.getInstance().getHtm(player, "data/html/CommunityBoard/" + customPath + "home.html");
 			if (returnHtml == null) {
@@ -165,10 +211,13 @@ public class HomeBoard implements IParseBoardHandler {
 			if (command.startsWith("_bbstop;")) {
 				CommunityBoardHandler.getInstance().addBypass(player, "Home", command);
 				final String path = command.replace("_bbstop;", "");
-				if (path.length() > 0 && path.endsWith(".html"))
+				if (path.length() > 0 && path.endsWith(".html") && !path.contains(".."))
 					returnHtml = HtmCache.getInstance().getHtm(player, "data/html/CommunityBoard/" + customPath + path);
 				if ("vote.html".equalsIgnoreCase(path)) {
 					returnHtml = applyVoteReplacements(returnHtml, player);
+				}
+				else if ("premium/main.html".equalsIgnoreCase(path) && !isPremiumSold()) {
+					returnHtml = HtmCache.getInstance().getHtm(player, CUSTOM_PATH + "premium/info.html");
 				}
 			}
 			else if (command.startsWith("_bbsmultisell")) {
@@ -193,44 +242,18 @@ public class HomeBoard implements IParseBoardHandler {
 				player.sendPacket(new BuyList(BuyListData.getInstance().getBuyList(423), player, 0));
 				player.sendPacket(new ExBuySellList(player, false));
 			}
-			else if (command.startsWith("_bbsbuff")) {
-				final String fullBypass = command.replace("_bbsbuff;", "");
-				final String[] buypassOptions = fullBypass.split(";");
-				final int buffCount = buypassOptions.length - 1;
-				final String page = buypassOptions[buffCount];
-				if (player.getInventory().getInventoryItemCount(Config.COMMUNITYBOARD_CURRENCY, -1) < Config.COMMUNITYBOARD_BUFF_PRICE * buffCount) {
-					player.sendMessage("Not enough currency!");
-				}
-				else {
-					player.destroyItemByItemId("CB_Buff", Config.COMMUNITYBOARD_CURRENCY, Config.COMMUNITYBOARD_BUFF_PRICE * buffCount, player, true);
-					final Pet pet = player.getPet();
-					final List<Creature> targets = new ArrayList<>(4);
-					targets.add(player);
-					if (pet != null) {
-						targets.add(pet);
-					}
-
-					player.getServitors().values().forEach(targets::add);
-
-					for (int i = 0; i < buffCount; i++) {
-						final Skill skill = SkillData.getInstance().getSkill(Integer.parseInt(buypassOptions[i].split(",")[0]), Integer.parseInt(buypassOptions[i].split(",")[1]));
-						if (!Config.COMMUNITY_AVAILABLE_BUFFS.contains(skill.getId())) {
-							continue;
-						}
-						for (final Creature target : targets) {
-							if (skill.isSharedWithSummon() || target.isPlayer()) {
-								skill.applyEffects(player, target);
-								if (Config.COMMUNITYBOARD_CAST_ANIMATIONS) {
-									player.sendPacket(new MagicSkillUse(player, target, skill.getId(), skill.getLevel(), skill.getHitTime(), skill.getReuseDelay()));
-									// not recommend broadcast
-									// player.broadcastPacket(new MagicSkillUse(player, target, skill.getId(), skill.getLevel(), skill.getHitTime(), skill.getReuseDelay()));
-								}
-							}
-						}
-					}
-				}
-
-				returnHtml = HtmCache.getInstance().getHtm(player, "data/html/CommunityBoard/Custom/" + page + ".html");
+			else if (command.startsWith("_bbsteleport;")) {
+				teleport(player, command.substring("_bbsteleport;".length()).trim());
+				return false;
+			}
+			else if (command.startsWith("_bbsbuff;")) {
+				final String[] options = command.substring("_bbsbuff;".length()).split(";");
+				buff(player, options[0]);
+				returnHtml = HtmCache.getInstance().getHtm(player, CUSTOM_PATH + "buffer/main.html");
+			}
+			else if (command.startsWith("_bbsheal")) {
+				heal(player);
+				returnHtml = HtmCache.getInstance().getHtm(player, CUSTOM_PATH + "buffer/main.html");
 			}
 			else if (command.equals("_bbsdelevel")) {
 				if (player.getInventory().getInventoryItemCount(Config.COMMUNITYBOARD_CURRENCY, -1) < Config.COMMUNITYBOARD_DELEVEL_PRICE) {
@@ -255,11 +278,11 @@ public class HomeBoard implements IParseBoardHandler {
 				final String fullBypass = command.replace("_bbspremium;", "");
 				final String[] buypassOptions = fullBypass.split(",");
 				final int premiumDays = Integer.parseInt(buypassOptions[0]);
-				if (premiumDays < 1 || premiumDays > 30 || player.getInventory().getInventoryItemCount(Config.COMMUNITY_PREMIUM_COIN_ID, -1) < Config.COMMUNITY_PREMIUM_PRICE_PER_DAY * premiumDays) {
+				if (premiumDays < 1 || premiumDays > 30 || player.getInventory().getInventoryItemCount(Config.COMMUNITY_PREMIUM_COIN_ID, -1) < (long) Config.COMMUNITY_PREMIUM_PRICE_PER_DAY * premiumDays) {
 					player.sendMessage("Not enough currency!");
 				}
 				else {
-					player.destroyItemByItemId("CB_Premium", Config.COMMUNITY_PREMIUM_COIN_ID, Config.COMMUNITY_PREMIUM_PRICE_PER_DAY * premiumDays, player, true);
+					player.destroyItemByItemId("CB_Premium", Config.COMMUNITY_PREMIUM_COIN_ID, (long) Config.COMMUNITY_PREMIUM_PRICE_PER_DAY * premiumDays, player, true);
 					PremiumManager.getInstance().addPremiumTime(player.getAccountName(), premiumDays, TimeUnit.DAYS);
 					player.sendMessage("Your account will now have premium status until " + new SimpleDateFormat("dd.MM.yyyy HH:mm").format(PremiumManager.getInstance().getPremiumExpiration(player.getAccountName()))
 						+ ".");
@@ -272,9 +295,149 @@ public class HomeBoard implements IParseBoardHandler {
 		}
 
 		if (returnHtml != null) {
-			CommunityBoardHandler.separateAndSend(returnHtml, player);
+			CommunityBoardHandler.separateAndSend(applyPageReplacements(returnHtml, player), player);
 		}
 		return false;
+	}
+
+	private static final boolean isPremiumSold() {
+		return Config.PREMIUM_SYSTEM_ENABLED && Config.COMMUNITY_PREMIUM_SYSTEM_ENABLED;
+	}
+
+	/** Fills in what every page may hold: the menu on the left, the prices and the VIP time. */
+	private static final String applyPageReplacements(final String html, final Player player) {
+		String result = html;
+		if (result.contains("%navigation%")) {
+			final String navigation = HtmCache.getInstance().getHtm(player, CUSTOM_PATH + "navigation.html");
+			result = result.replace("%navigation%", navigation == null ? "" : hideDisabledServices(navigation));
+		}
+		if (result.contains("_price%")) {
+			result = result.replace("%delevel_price%", String.format(Locale.ENGLISH, "%,d", Config.COMMUNITYBOARD_DELEVEL_PRICE)).replace("%currency%", getItemName(Config.COMMUNITYBOARD_CURRENCY));
+			result = result.replace("%premium_price%", String.format(Locale.ENGLISH, "%,d", Config.COMMUNITY_PREMIUM_PRICE_PER_DAY)).replace("%premium_currency%", getItemName(Config.COMMUNITY_PREMIUM_COIN_ID));
+		}
+		return result.contains("%vip_expire%") ? applyHomeReplacements(result, player) : result;
+	}
+
+	/** Takes the menu rows of services that are switched off in CommunityBoard.ini out of the menu. */
+	private static final String hideDisabledServices(final String navigation) {
+		String result = navigation;
+		if (!Config.COMMUNITYBOARD_ENABLE_BUFFS) {
+			result = hideRow(result, "buffer/main.html");
+		}
+		if (!Config.COMMUNITYBOARD_ENABLE_MULTISELLS) {
+			result = hideRow(result, "merchant/main.html");
+		}
+		if (!Config.COMMUNITYBOARD_ENABLE_TELEPORTS) {
+			result = hideRow(hideRow(result, "gatekeeper/main.html"), "gatekeeper/boss.html");
+		}
+		if (!Config.COMMUNITYBOARD_ENABLE_DELEVEL) {
+			result = hideRow(result, "delevel/main.html");
+		}
+		return result;
+	}
+
+	private static final String hideRow(final String html, final String page) {
+		final int link = html.indexOf(page);
+		final int start = html.lastIndexOf("<tr>", link);
+		final int end = html.indexOf("</tr>", link);
+		return (link < 0) || (start < 0) || (end < 0) ? html : html.substring(0, start) + html.substring(end + "</tr>".length());
+	}
+
+	private static final String getItemName(final int itemId) {
+		final ItemTemplate template = ItemData.getInstance().getTemplate(itemId);
+		return template == null ? "Item " + itemId : template.getName();
+	}
+
+	private static final boolean pay(final Player player, final String process, final long price) {
+		if (price < 1) {
+			return true;
+		}
+		if (player.getInventory().getInventoryItemCount(Config.COMMUNITYBOARD_CURRENCY, -1) < price) {
+			player.sendMessage("Not enough currency!");
+			return false;
+		}
+		return player.destroyItemByItemId(process, Config.COMMUNITYBOARD_CURRENCY, price, player, true);
+	}
+
+	private static final void teleport(final Player player, final String name) {
+		final Location location = Config.COMMUNITY_AVAILABLE_TELEPORTS.get(name);
+		if (location == null) {
+			player.sendMessage("This destination is not available.");
+			return;
+		}
+		if (player.isJailed() || player.cannotEscape() || player.isCombatFlagEquipped()) {
+			player.sendMessage("You can't teleport right now.");
+			return;
+		}
+		if (!Config.TELEPORT_WHILE_SIEGE_IN_PROGRESS) {
+			final Siege siege = SiegeManager.getInstance().getSiege(location);
+			if ((siege != null) && siege.isInProgress()) {
+				player.sendMessage("You can't teleport to a castle that is under siege.");
+				return;
+			}
+		}
+		if (pay(player, "CB_Teleport", Config.COMMUNITYBOARD_TELEPORT_PRICE)) {
+			player.sendPacket(new ShowBoard()); // Closes the board.
+			player.teleToLocation(location, null);
+		}
+	}
+
+	/** Buffs and heals work in peaceful zones only. */
+	private static final boolean isInTown(final Player player) {
+		if (player.isInsideZone(ZoneId.PEACE)) {
+			return true;
+		}
+		player.sendMessage("This works only in towns and other peaceful zones.");
+		return false;
+	}
+
+	private static final List<Creature> getTargets(final Player player) {
+		final List<Creature> targets = new ArrayList<>(4);
+		targets.add(player);
+		final Pet pet = player.getPet();
+		if (pet != null) {
+			targets.add(pet);
+		}
+		targets.addAll(player.getServitors().values());
+		targets.removeIf(Creature::isDead);
+		return targets;
+	}
+
+	private static final void buff(final Player player, final String setName) {
+		final int[][] buffSet = BUFF_SETS.get(setName);
+		if ((buffSet == null) || !isInTown(player)) {
+			return;
+		}
+		final List<Skill> skills = new ArrayList<>(buffSet.length);
+		for (final int[] buff : buffSet) {
+			final Skill skill = Config.COMMUNITY_AVAILABLE_BUFFS.contains(buff[0]) ? SkillData.getInstance().getSkill(buff[0], buff[1]) : null;
+			if (skill != null) {
+				skills.add(skill);
+			}
+		}
+		if (!pay(player, "CB_Buff", (long) Config.COMMUNITYBOARD_BUFF_PRICE * skills.size())) {
+			return;
+		}
+		for (final Creature target : getTargets(player)) {
+			for (final Skill skill : skills) {
+				if (target.isPlayer() || skill.isSharedWithSummon()) {
+					skill.applyEffects(player, target, false, false, true, BUFF_SECONDS, null);
+					if (Config.COMMUNITYBOARD_CAST_ANIMATIONS) {
+						player.sendPacket(new MagicSkillUse(player, target, skill.getId(), skill.getLevel(), skill.getHitTime(), skill.getReuseDelay()));
+					}
+				}
+			}
+		}
+	}
+
+	private static final void heal(final Player player) {
+		if (!isInTown(player) || !pay(player, "CB_Heal", Config.COMMUNITYBOARD_HEAL_PRICE)) {
+			return;
+		}
+		for (final Creature target : getTargets(player)) {
+			target.setCurrentHpMp(target.getMaxHp(), target.getMaxMp());
+			target.setCurrentCp(target.getMaxCp());
+		}
 	}
 
 	private static final String applyHomeReplacements(final String html, final Player player) {

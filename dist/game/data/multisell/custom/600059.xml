@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="1000" id="57" />
+		<!-- Gemstone (D-grade) -->
+		<production count="1" id="2130" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="3000" id="57" />
+		<!-- Gemstone (C-grade) -->
+		<production count="1" id="2131" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="10000" id="57" />
+		<!-- Gemstone (B-grade) -->
+		<production count="1" id="2132" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="30000" id="57" />
+		<!-- Gemstone (A-grade) -->
+		<production count="1" id="2133" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="100000" id="57" />
+		<!-- Gemstone (S-grade) -->
+		<production count="1" id="2134" />
+	</item>
+</list>

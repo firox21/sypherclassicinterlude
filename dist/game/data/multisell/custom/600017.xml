@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="24000" id="57" />
+		<!-- Life Stone - Lv. 76 -->
+		<production count="1" id="8732" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="100000" id="57" />
+		<!-- Mid-grade Life Stone - Lv. 76 -->
+		<production count="1" id="8742" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="960000" id="57" />
+		<!-- High-grade Life Stone - Lv. 76 -->
+		<production count="1" id="8752" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4800000" id="57" />
+		<!-- Top-grade Life Stone - Lv. 76 -->
+		<production count="1" id="8762" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="1300000" id="57" />
+		<!-- High-grade Life Stone - Lv. 80 -->
+		<production count="1" id="9575" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="5764444" id="57" />
+		<!-- Top-grade Life Stone - Lv. 80 -->
+		<production count="1" id="9576" />
+	</item>
+</list>

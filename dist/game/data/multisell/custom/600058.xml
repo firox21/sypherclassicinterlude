@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="20000" id="57" />
+		<!-- Mana Potion -->
+		<production count="1" id="728" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="20000" id="57" />
+		<!-- Greater Healing Potion -->
+		<production count="1" id="1539" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="20000" id="57" />
+		<!-- Quick Healing Potion -->
+		<production count="1" id="1540" />
+	</item>
+</list>

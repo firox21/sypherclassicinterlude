@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Forgotten Blade -->
+		<production count="1" id="6364" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Basalt Battlehammer -->
+		<production count="1" id="6365" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Imperial Staff -->
+		<production count="1" id="6366" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Angel Slayer -->
+		<production count="1" id="6367" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Shining Bow -->
+		<production count="1" id="6368" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Dragon Hunter Axe -->
+		<production count="1" id="6369" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Saint Spear -->
+		<production count="1" id="6370" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Demon Splinter -->
+		<production count="1" id="6371" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Heaven's Divider -->
+		<production count="1" id="6372" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Arcana Mace -->
+		<production count="1" id="6579" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="48800000" id="57" />
+		<!-- Tallum Blade*Dark Legion's Edge -->
+		<production count="1" id="6580" />
+	</item>
+</list>

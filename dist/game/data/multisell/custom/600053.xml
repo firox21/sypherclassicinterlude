@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000000" id="57" />
+		<!-- Ring of Queen Ant -->
+		<production count="1" id="6660" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000000" id="57" />
+		<!-- Earring of Orfen -->
+		<production count="1" id="6661" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000000" id="57" />
+		<!-- Ring of Core -->
+		<production count="1" id="6662" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000000" id="57" />
+		<!-- Frintezza's Necklace -->
+		<production count="1" id="8191" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000000" id="57" />
+		<!-- Earring of Antharas -->
+		<production count="1" id="6656" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000000" id="57" />
+		<!-- Necklace of Valakas -->
+		<production count="1" id="6657" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000000" id="57" />
+		<!-- Ring of Baium -->
+		<production count="1" id="6658" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="500000000" id="57" />
+		<!-- Zaken's Earring -->
+		<production count="1" id="6659" />
+	</item>
+</list>
