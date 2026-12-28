@@ -47,12 +47,12 @@ public class DropSearchBoard implements IParseBoardHandler {
 		"_bbssearchtool"
 	};
 	private static final String HTML_DIR = "data/html/CommunityBoard/Custom/dropsearch/";
-	private static final String ROW_BG_A = "L2UI_Emerge.html.Bg4";
-	private static final String ROW_BG_B = "L2UI_Emerge.html.Bg3";
-	private static final String GREEN_FORE = "L2UI_Emerge.html.SimpleBtnGreen";
-	private static final String GREEN_BACK = "L2UI_Emerge.html.SimpleBtnGreen_Down";
-	private static final String BROWN_FORE = "L2UI_Emerge.html.SimpleBtnBrown";
-	private static final String BROWN_BACK = "L2UI_Emerge.html.SimpleBtnBrown_Down";
+	private static final String ROW_BG_A = "1B1916";
+	private static final String ROW_BG_B = "2B2620";
+	private static final String GREEN_FORE = "L2UI_CT1.Button_DF_Down";
+	private static final String GREEN_BACK = "L2UI_CT1.Button_DF_Down";
+	private static final String BROWN_FORE = "L2UI_CT1.Button_DF";
+	private static final String BROWN_BACK = "L2UI_CT1.Button_DF_Down";
 
 	/** Same pagination button fragments as RaidBoard (boss HTML dir). */
 	private static final String PAGINATION_HTML_DIR = "data/html/CommunityBoard/Custom/boss/";
@@ -520,7 +520,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 			final NpcTemplate npc = NPCS_CACHE.get(source.npcId());
 			if (npc == null)
 				continue;
-			sb.append(sourceInfoRow(Byte.toString(npc.getLevel()), npc.getName(), "Quest", "1", formatQuestChance(source.chance()), locationButton(npc.getId(), "drops"), "<button value=\"List\" action=\"bypass _bbssearchtool;showdroplist;" + npc.getId() + "\" width=48 height=18 back=\"L2UI_Emerge.html.SimpleBtnBrown_Down\" fore=\"L2UI_Emerge.html.SimpleBtnBrown\">"));
+			sb.append(sourceInfoRow(Byte.toString(npc.getLevel()), npc.getName(), "Quest", "1", formatQuestChance(source.chance()), locationButton(npc.getId(), "drops"), "<button value=\"List\" action=\"bypass _bbssearchtool;showdroplist;" + npc.getId() + "\" width=48 height=18 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\">"));
 		}
 		if (sb.length() > 0)
 			return sb.toString();
@@ -541,7 +541,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 	}
 
 	private static final String sourceInfoRow(final String level, final String source, final String type, final String quantity, final String chance, final String location, final String list) {
-		return "<table width=736 height=24 cellpadding=0 cellspacing=0 background=\"" + ROW_BG_A + "\"><tr><td width=6></td><td align=left width=50><font name=hs9 color=96ff00>" + level + "</font></td><td align=left width=250><font name=hs9 color=fbb655>" + source + "</font></td><td align=left width=64><font name=hs9 color=fbb655>" + type + "</font></td><td align=left width=98><font name=hs9 color=00FF00>" + quantity + "</font></td><td align=left width=94><font name=hs9 color=LEVEL>" + chance + "</font></td><td align=center width=86>" + location + "</td><td align=center width=76>" + list + "</td><td width=12></td></tr></table>";
+		return "<table width=736 height=24 cellpadding=0 cellspacing=0 bgcolor=" + ROW_BG_A + "><tr><td width=6></td><td align=left width=50><font name=hs9 color=96ff00>" + level + "</font></td><td align=left width=250><font name=hs9 color=fbb655>" + source + "</font></td><td align=left width=64><font name=hs9 color=fbb655>" + type + "</font></td><td align=left width=98><font name=hs9 color=00FF00>" + quantity + "</font></td><td align=left width=94><font name=hs9 color=LEVEL>" + chance + "</font></td><td align=center width=86>" + location + "</td><td align=center width=76>" + list + "</td><td width=12></td></tr></table>";
 	}
 
 	private final List<Integer> getSortedNpcIds(final Player player) {
@@ -852,7 +852,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 
 	private static final String buildCategoryTabs(final Category activeCategory) {
 		final StringBuilder sb = new StringBuilder();
-		sb.append("<table width=680 height=30 cellpadding=0 cellspacing=0 background=\"L2UI_Emerge.html.Bg1\">");
+		sb.append("<table width=680 height=30 cellpadding=0 cellspacing=0 background=\"L2UI_CT1.Windows_DF_TooltipBG\">");
 		sb.append("<tr><td height=10></td></tr><tr><td width=7></td>");
 		for (final Category category : Category.values()) {
 			final boolean active = category == activeCategory;
@@ -926,7 +926,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 	private static final String locationButton(final int npcId, final String returnPage) {
 		if (findNpcLocation(npcId) == null)
 			return "<font name=hs9 color=606060>-</font>";
-		return "<button value=\"Location\" action=\"bypass _bbssearchtool;showlocation;" + npcId + ";" + returnPage + "\" width=68 height=18 back=\"L2UI_Emerge.html.SimpleBtnBrown_Down\" fore=\"L2UI_Emerge.html.SimpleBtnBrown\">";
+		return "<button value=\"Location\" action=\"bypass _bbssearchtool;showlocation;" + npcId + ";" + returnPage + "\" width=68 height=18 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\">";
 	}
 
 	private static final Location findNpcLocation(final int npcId) {
@@ -984,7 +984,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 		btnNext = btnNext.replace(RAIDBOSS_PAGINATION_ACTION, actionWithPagePlaceholder);
 		final StringBuilder sb = new StringBuilder();
 		sb.append("<table width=").append(containerWidth).append(" cellpadding=0 cellspacing=0>");
-		sb.append("<tr><td align=center><table width=").append(Math.min(totalPages, 10) * 28).append(">");
+		sb.append("<tr><td align=center><table width=").append(Math.min(totalPages, 10) * 28 + 88).append(">");
 		sb.append("<tr>");
 		if (page > 1)
 			sb.append(btnPrev.replace("%page%", String.valueOf(page - 1)));

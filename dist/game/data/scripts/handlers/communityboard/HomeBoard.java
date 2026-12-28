@@ -328,7 +328,7 @@ public class HomeBoard implements IParseBoardHandler {
 			result = hideRow(result, "merchant/main.html");
 		}
 		if (!Config.COMMUNITYBOARD_ENABLE_TELEPORTS) {
-			result = hideRow(hideRow(result, "gatekeeper/main.html"), "gatekeeper/boss.html");
+			result = hideRow(result, "gatekeeper/main.html");
 		}
 		if (!Config.COMMUNITYBOARD_ENABLE_DELEVEL) {
 			result = hideRow(result, "delevel/main.html");
