@@ -2417,29 +2417,9 @@ public abstract class Creature extends WorldObject implements IDeletable
 		return isInvul() || isAffected(EffectFlag.HP_BLOCK);
 	}
 	
-	/**
-	 * Potions and elixirs also work on invulnerable creatures, such as GMs.
-	 * @param item the item that caused the effect, can be null
-	 * @return {@code true} if the item cannot change the HP, {@code false} otherwise
-	 */
-	public boolean isHpBlocked(Item item)
-	{
-		return (item != null) && (item.isPotion() || item.isElixir()) ? isAffected(EffectFlag.HP_BLOCK) : isHpBlocked();
-	}
-	
 	public boolean isMpBlocked()
 	{
 		return isInvul() || isAffected(EffectFlag.MP_BLOCK);
-	}
-	
-	/**
-	 * Potions and elixirs also work on invulnerable creatures, such as GMs.
-	 * @param item the item that caused the effect, can be null
-	 * @return {@code true} if the item cannot change the MP, {@code false} otherwise
-	 */
-	public boolean isMpBlocked(Item item)
-	{
-		return (item != null) && (item.isPotion() || item.isElixir()) ? isAffected(EffectFlag.MP_BLOCK) : isMpBlocked();
 	}
 	
 	public boolean isBuffBlocked()

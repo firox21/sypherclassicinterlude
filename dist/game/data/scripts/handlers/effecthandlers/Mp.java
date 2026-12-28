@@ -33,7 +33,7 @@ public class Mp extends AbstractEffect
 	@Override
 	public void instant(Creature effector, Creature effected, Skill skill, Item item)
 	{
-		if (effected.isDead() || effected.isDoor() || effected.isMpBlocked(item))
+		if (effected.isDead() || effected.isDoor() || effected.isMpBlocked())
 		{
 			return;
 		}
