@@ -14,6 +14,7 @@ import org.syphercore.gameserver.model.actor.Player;
 import org.syphercore.gameserver.model.events.impl.sieges.OnCastleSiegeFinish;
 import org.syphercore.gameserver.model.events.impl.sieges.OnCastleSiegeStart;
 import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.siege.Castle;
 import org.syphercore.gameserver.model.skill.Skill;
 import org.syphercore.gameserver.model.zone.ZoneId;
 import org.syphercore.gameserver.network.NpcStringId;
@@ -35,6 +36,8 @@ public class Venom extends AbstractNpcAI
 	private static final byte DEAD = 1;
 	
 	private static final int HOURS_BEFORE = 24;
+	private static final long RETURN_DELAY = 3 * 3600000L; // After the siege date, for a siege that never started.
+	private static final String RETURN_VAR = "VenomReturn";
 	
 	private static final Location[] TARGET_TELEPORTS =
 	{
@@ -68,7 +71,6 @@ public class Venom extends AbstractNpcAI
 	private Location _loc;
 	
 	private boolean _aggroMode = false;
-	private boolean _prisonIsOpen = false;
 	
 	// @formatter:off
 	private static final int[] TARGET_TELEPORTS_OFFSET =
@@ -92,12 +94,27 @@ public class Venom extends AbstractNpcAI
 		setCastleSiegeStartId(this::onSiegeStart, CASTLE);
 		setCastleSiegeFinishId(this::onSiegeFinish, CASTLE);
 		
-		final long currentTime = System.currentTimeMillis();
-		final long startSiegeDate = CastleManager.getInstance().getCastleById(CASTLE).getSiegeDate().getTimeInMillis();
-		if ((currentTime > (startSiegeDate - (HOURS_BEFORE * 360000))) && (currentTime < startSiegeDate))
+		final long remain = GlobalVariablesManager.getInstance().getLong(RETURN_VAR, 0) - System.currentTimeMillis();
+		if ((checkStatus() == DEAD) && (remain > 0))
 		{
-			_prisonIsOpen = true;
+			startQuestTimer("venom_return", remain, null, null);
 		}
+		else
+		{
+			updateStatus(ALIVE);
+			addSpawn(VENOM, DUNGEON, false, 0);
+		}
+	}
+	
+	/**
+	 * The prison can be entered during the last day before the siege.
+	 * @return {@code true} if the Dungeon Keeper lets players in
+	 */
+	private boolean isPrisonOpen()
+	{
+		final Castle castle = CastleManager.getInstance().getCastleById(CASTLE);
+		final long remain = castle.getSiegeDate().getTimeInMillis() - System.currentTimeMillis();
+		return !castle.getSiege().isInProgress() && (remain > 0) && (remain < (HOURS_BEFORE * 3600000L));
 	}
 	
 	@Override
@@ -112,7 +129,7 @@ public class Venom extends AbstractNpcAI
 			}
 			case DUNGEON_KEEPER:
 			{
-				if (_prisonIsOpen)
+				if (isPrisonOpen())
 				{
 					talker.teleToLocation(TELEPORT);
 				}
@@ -150,6 +167,16 @@ public class Venom extends AbstractNpcAI
 				}
 				break;
 			}
+			case "venom_return":
+			{
+				// Sieges without attackers never finish, so he comes back by himself.
+				if ((checkStatus() == DEAD) && !CastleManager.getInstance().getCastleById(CASTLE).getSiege().isInProgress())
+				{
+					updateStatus(ALIVE);
+					changeLocation(MoveTo.PRISON);
+				}
+				break;
+			}
 			case "cube_despawn":
 			{
 				if (npc != null)
@@ -180,7 +207,6 @@ public class Venom extends AbstractNpcAI
 	public void onSiegeStart(OnCastleSiegeStart event)
 	{
 		_aggroMode = true;
-		_prisonIsOpen = false;
 		if ((_venom != null) && !_venom.isDead())
 		{
 			_venom.setCurrentHp(_venom.getMaxHp());
@@ -194,15 +220,14 @@ public class Venom extends AbstractNpcAI
 	public void onSiegeFinish(OnCastleSiegeFinish event)
 	{
 		_aggroMode = false;
-		if ((_venom != null) && !_venom.isDead())
-		{
-			changeLocation(MoveTo.PRISON);
-			_venom.disableSkill(VENOM_TELEPORT.getSkill(), -1);
-			_venom.disableSkill(RANGE_TELEPORT.getSkill(), -1);
-		}
-		updateStatus(ALIVE);
 		cancelQuestTimer("tower_check", _venom, null);
 		cancelQuestTimer("raid_check", _venom, null);
+		cancelQuestTimer("venom_return", null, null);
+		// If he was killed, he comes back for the next siege.
+		updateStatus(ALIVE);
+		changeLocation(MoveTo.PRISON);
+		_venom.disableSkill(VENOM_TELEPORT.getSkill(), -1);
+		_venom.disableSkill(RANGE_TELEPORT.getSkill(), -1);
 	}
 	
 	@Override
@@ -266,20 +291,8 @@ public class Venom extends AbstractNpcAI
 				_venom.doRevive();
 				npc.broadcastSay(ChatType.NPC_SHOUT, NpcStringId.WHO_DARES_TO_COVET_THE_THRONE_OF_OUR_CASTLE_LEAVE_IMMEDIATELY_OR_YOU_WILL_PAY_THE_PRICE_OF_YOUR_AUDACITY_WITH_YOUR_VERY_OWN_BLOOD);
 				_venom.asAttackable().setCanReturnToSpawnPoint(false);
-				if (checkStatus() == DEAD)
-				{
-					_venom.deleteMe();
-				}
 				break;
 			}
-		}
-		if (checkStatus() == DEAD)
-		{
-			npc.deleteMe();
-		}
-		else
-		{
-			npc.doRevive();
 		}
 		return super.onSpawn(npc);
 	}
@@ -315,6 +328,9 @@ public class Venom extends AbstractNpcAI
 	public String onKill(Npc npc, Player killer, boolean isSummon)
 	{
 		updateStatus(DEAD);
+		final long returnTime = Math.max(CastleManager.getInstance().getCastleById(CASTLE).getSiegeDate().getTimeInMillis(), System.currentTimeMillis()) + RETURN_DELAY;
+		GlobalVariablesManager.getInstance().set(RETURN_VAR, returnTime);
+		startQuestTimer("venom_return", returnTime - System.currentTimeMillis(), null, null);
 		npc.broadcastSay(ChatType.NPC_SHOUT, NpcStringId.IT_S_NOT_OVER_YET_IT_WON_T_BE_OVER_LIKE_THIS_NEVER);
 		if (!CastleManager.getInstance().getCastleById(CASTLE).getSiege().isInProgress())
 		{
@@ -353,7 +369,7 @@ public class Venom extends AbstractNpcAI
 				break;
 			}
 		}
-		_loc.setLocation(_venom.getLocation());
+		_loc = _venom.getLocation();
 	}
 	
 	private void teleportTarget(Player player)

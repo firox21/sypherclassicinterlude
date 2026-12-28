@@ -8,6 +8,7 @@ import org.syphercore.gameserver.model.events.ListenerRegisterType;
 import org.syphercore.gameserver.model.events.annotations.RegisterEvent;
 import org.syphercore.gameserver.model.events.annotations.RegisterType;
 import org.syphercore.gameserver.model.events.impl.OnDayNightChange;
+import org.syphercore.gameserver.taskmanager.GameTimeTaskManager;
 
 import ai.AbstractNpcAI;
 
@@ -19,6 +20,11 @@ public class EilhalderVonHellmann extends AbstractNpcAI
 	
 	private EilhalderVonHellmann()
 	{
+		// The server can start in the middle of the night.
+		if (GameTimeTaskManager.getInstance().isNight())
+		{
+			_npcInstance = addSpawn(EILHALDER_VON_HELLMANN, SPAWN_LOCATION);
+		}
 	}
 	
 	@Override

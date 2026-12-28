@@ -779,8 +779,8 @@
             heading="0" 
             dbSave="true" 
             dbName="Serpent Demon Bifrons" 
-            respawnTime="2min"  
-            respawnRandom="1min" 
+            respawnTime="18hour"  
+            respawnRandom="30min" 
             
         /> <!-- Serpent Demon Bifrons --><!-- 35h 1440min -->
     </spawn>
@@ -1583,19 +1583,7 @@
         /> <!-- Anakim -->
     </spawn>
 
-    <spawn>
-        <npc 
-            id="25290" 
-            x="186304" 
-            y="-43744" 
-            z="-3193" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Daimon The White-Eyed" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Daimon The White-Eyed -->
-    </spawn>
+    <!-- 25290 is spawned by a script. Daimon: summoned at his altar, quest 604 -->
 
     <spawn>
         <npc 
@@ -1611,19 +1599,7 @@
         /> <!-- Hestia, Guardian Deity Of The Hot Springs -->
     </spawn>
 
-    <spawn>
-        <npc 
-            id="25296" 
-            x="158352" 
-            y="-121088" 
-            z="-2240" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Icicle Emperor Bumbalump" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Icicle Emperor Bumbalump -->
-    </spawn>
+    <!-- 25296 is spawned by a script. Bumbalump: summoned at the Yeti's Table, quest 625 -->
 
     <spawn>
         <npc 
@@ -1653,19 +1629,7 @@
         /> <!-- Ketra's Commander Tayr -->
     </spawn>
 
-    <spawn>
-        <npc 
-            id="25306" 
-            x="142368" 
-            y="-82512" 
-            z="-6487" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Soul Of Fire Nastron" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Soul Of Fire Nastron -->
-    </spawn>
+    <!-- 25306 is spawned by a script. Nastron: summoned at the Ketra totem, quest 616 -->
 
     <spawn>
         <npc 
@@ -1695,19 +1659,7 @@
         /> <!-- Varka's Commander Mos -->
     </spawn>
 
-    <spawn>
-        <npc 
-            id="25316" 
-            x="105452" 
-            y="-36775" 
-            z="-1050" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Soul Of Water Ashutar" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Soul Of Water Ashutar -->
-    </spawn>
+    <!-- 25316 is spawned by a script. Ashutar: summoned at the Varka totem, quest 610 -->
 
     <spawn>
         <npc 
@@ -1737,19 +1689,7 @@
         /> <!-- Flame Of Splendor Barakiel -->
     </spawn>
 
-    <spawn>
-        <npc 
-            id="25328" 
-            x="59331" 
-            y="-42403" 
-            z="-3003" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Eilhalder Von Hellmann" 
-            respawnTime="3hour" 
-            respawnRandom="60min" 
-        /> <!-- Eilhalder Von Hellmann -->
-    </spawn>
+    <!-- 25328 is spawned by a script. Eilhalder: only at night, ai/areas/ForestOfTheDead -->
 
 <!--     <spawn> -->
 <!--         <npc  -->
@@ -1835,61 +1775,13 @@
 <!--         /> Anakazel -->
 <!--     </spawn> -->
 
-    <spawn>
-        <npc 
-            id="25339" 
-            x="0" 
-            y="0" 
-            z="0" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Shadow Of Halisha" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Shadow Of Halisha -->
-    </spawn>
+    <!-- 25339 is spawned by a script. Four Sepulchers -->
 
-    <spawn>
-        <npc 
-            id="25342" 
-            x="0" 
-            y="0" 
-            z="0" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Shadow Of Halisha" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Shadow Of Halisha -->
-    </spawn>
+    <!-- 25342 is spawned by a script. Four Sepulchers -->
 
-    <spawn>
-        <npc 
-            id="25346" 
-            x="0" 
-            y="0" 
-            z="0" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Shadow Of Halisha" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Shadow Of Halisha -->
-    </spawn>
+    <!-- 25346 is spawned by a script. Four Sepulchers -->
 
-    <spawn>
-        <npc 
-            id="25349" 
-            x="0" 
-            y="0" 
-            z="0" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Shadow Of Halisha" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Shadow Of Halisha -->
-    </spawn>
+    <!-- 25349 is spawned by a script. Four Sepulchers -->
 
     <spawn>
         <npc 
@@ -2885,19 +2777,7 @@
 <!--         /> Ice Fairy Sirra -->
 <!--     </spawn> -->
 
-    <spawn>
-        <npc 
-            id="29060" 
-            x="106000" 
-            y="-128000" 
-            z="-3000" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Captain Of The Ice Queen's Royal Guard" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Captain Of The Ice Queen's Royal Guard -->
-    </spawn>
+    <!-- 29060 is spawned by a script. Ice Queen's Castle, ai/bosses/IceFairySirra -->
 
     <spawn>
         <npc 
@@ -2913,19 +2793,7 @@
         /> <!-- High Priestess van Halter -->
     </spawn>
 
-    <spawn>
-        <npc 
-            id="29065" 
-            x="26528" 
-            y="-8244" 
-            z="-2007" 
-            heading="0" 
-            dbSave="true" 
-            dbName="Sailren" 
-            respawnTime="18hour" 
-            respawnRandom="30min" 
-        /> <!-- Sailren -->
-    </spawn>
+    <!-- 29065 is spawned by a script. Sailren: summoned at the Shilen statue, ai/bosses/Sailren -->
 
     <spawn>
         <npc 

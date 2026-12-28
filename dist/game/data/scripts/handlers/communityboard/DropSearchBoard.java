@@ -83,8 +83,8 @@ public class DropSearchBoard implements IParseBoardHandler {
 	private static final int MAX_INTERLUDE_NPC_LEVEL = 87;
 	/** Items above this id are listed when a monster of this world drops them, like the Cloak Fragment. */
 	private static final int MAX_INTERLUDE_ITEM_ID = 9999;
-	/** Raid bosses without a spawn entry that scripts do spawn: Chaos Golem, Benom and Anakazel (Dimensional Rift). */
-	private static final Set<Integer> SCRIPT_RAID_BOSSES = Set.of(25512, 29054, 25333, 25334, 25335, 25336, 25337, 25338);
+	/** Raid bosses without a spawn entry that scripts do spawn: Chaos Golem, Benom, Anakazel (Dimensional Rift), Daimon, Bumbalump, Nastron, Ashutar, Eilhalder, Sirra, her Captain and Sailren. */
+	private static final Set<Integer> SCRIPT_RAID_BOSSES = Set.of(25512, 29054, 25333, 25334, 25335, 25336, 25337, 25338, 25290, 25296, 25306, 25316, 25328, 29056, 29060, 29065);
 	private static final int[] QUEST_CATEGORY_ITEM_IDS = {
 		1248, 3447, 3852, 3858, 3874, 4295, 4673, 5011, 6007, 6008, 6009, 6010, 6013, 6017, 6018, 6020, 6029, 6031, 6033, 7080, 7081, 7186, 7187, 7211, 7212, 7213, 7214, 7215, 7216, 7217, 7218, 7219, 7220, 7221, 7222, 7223, 7224, 7225, 7226, 7227, 7228, 7229, 7230, 7233, 7234, 7248, 9910, 9911
 	};
