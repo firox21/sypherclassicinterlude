@@ -861,7 +861,7 @@
 	</item>
 	<item id="5577" name="Red Soul Crystal - Stage 11" type="EtcItem">
 		
-		<set name="icon" val="SypherIcons.soul_crystal_red_11" />
+		<set name="icon" val="icon.etc_soul_stone_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -876,7 +876,7 @@
 	</item>
 	<item id="5578" name="Green Soul Crystal - Stage 11" type="EtcItem">
 		
-		<set name="icon" val="SypherIcons.soul_crystal_green_11" />
+		<set name="icon" val="icon.etc_soul_stone_i02" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -891,7 +891,7 @@
 	</item>
 	<item id="5579" name="Blue Soul Crystal - Stage 11" type="EtcItem">
 		
-		<set name="icon" val="SypherIcons.soul_crystal_blue_11" />
+		<set name="icon" val="icon.etc_soul_stone_i01" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -906,7 +906,7 @@
 	</item>
 	<item id="5580" name="Red Soul Crystal - Stage 12" type="EtcItem">
 		
-		<set name="icon" val="SypherIcons.soul_crystal_red_12" />
+		<set name="icon" val="icon.etc_soul_stone_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -921,7 +921,7 @@
 	</item>
 	<item id="5581" name="Green Soul Crystal - Stage 12" type="EtcItem">
 		
-		<set name="icon" val="SypherIcons.soul_crystal_green_12" />
+		<set name="icon" val="icon.etc_soul_stone_i02" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -936,7 +936,7 @@
 	</item>
 	<item id="5582" name="Blue Soul Crystal - Stage 12" type="EtcItem">
 		
-		<set name="icon" val="SypherIcons.soul_crystal_blue_12" />
+		<set name="icon" val="icon.etc_soul_stone_i01" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />

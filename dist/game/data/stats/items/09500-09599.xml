@@ -1029,7 +1029,7 @@
 	</item>
 	<item id="9570" name="Red Soul Crystal - Stage 14" type="EtcItem">
 		<!-- Red crystal containing the light of absorbed souls. stage 14. Special abilities can be applied to the weapon when absorbing certain amount of souls. Every time it is used, it consumes 26 of MP. A crystal of this level is said to absorb crystals on its own, so it doesn't seem like you need to use it directly on the monsters. -->
-		<set name="icon" val="SypherIcons.soul_crystal_red_14" />
+		<set name="icon" val="icon.etc_soul_stone_i00" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -1044,7 +1044,7 @@
 	</item>
 	<item id="9571" name="Blue Soul Crystal - Stage 14" type="EtcItem">
 		<!-- Blue crystal containing the light of absorbed souls. stage 14. Special abilities can be applied to the weapon when absorbing certain amount of souls. Every time it is used, it consumes 26 of MP. A crystal of this level is said to absorb crystals on its own, so it doesn't seem like you need to use it directly on the monsters. -->
-		<set name="icon" val="SypherIcons.soul_crystal_blue_14" />
+		<set name="icon" val="icon.etc_soul_stone_i01" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -1059,7 +1059,7 @@
 	</item>
 	<item id="9572" name="Green Soul Crystal - Stage 14" type="EtcItem">
 		<!-- Green crystal containing the light of absorbed souls. stage 14. Special abilities can be applied to the weapon when absorbing certain amount of souls. Every time it is used, it consumes 26 of MP. A crystal of this level is said to absorb crystals on its own, so it doesn't seem like you need to use it directly on the monsters. -->
-		<set name="icon" val="SypherIcons.soul_crystal_green_14" />
+		<set name="icon" val="icon.etc_soul_stone_i02" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
