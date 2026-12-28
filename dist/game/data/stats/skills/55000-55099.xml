@@ -2,27 +2,27 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	
 	<skill id="55024" toLevel="1" name="VIP Level 1">
-		<!-- The right to VIP 1st level chest. XP/SP gain +3%, item drop rate +3%. -->
+		<!-- The right to VIP 1st level chest. XP/SP x2, Adena, drop chance and spoil chance x1.2. -->
 		<icon>BranchIcon.Icon.g_skill_vip1</icon>
 		<operateType>P</operateType>
 		<hitTime>500</hitTime>
 		<effects>
 			<effect name="ExpModify">
-				<amount>50</amount>
+				<amount>100</amount>
 			</effect>
 			<effect name="SpModify">
-				<amount>50</amount>
+				<amount>100</amount>
 			</effect>
 			<effect name="BonusDropRate">
-				<amount>50</amount>
+				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="BonusDropAdena">
-				<amount>50</amount>
+				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="BonusSpoilRate">
-				<amount>50</amount>
+				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
