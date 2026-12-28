@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="5196000" id="57" />
+		<!-- Zubei's Breastplate -->
+		<production count="1" id="357" />
+		<!-- Zubei's Gaiters -->
+		<production count="1" id="383" />
+		<!-- Zubei's Gauntlets -->
+		<production count="1" id="5710" />
+		<!-- Zubei's Boots -->
+		<production count="1" id="5726" />
+		<!-- Zubei's Helmet -->
+		<production count="1" id="503" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4349000" id="57" />
+		<!-- Zubei's Leather Shirt -->
+		<production count="1" id="2384" />
+		<!-- Zubei's Leather Gaiters -->
+		<production count="1" id="2388" />
+		<!-- Zubei's Gauntlets -->
+		<production count="1" id="5711" />
+		<!-- Zubei's Boots -->
+		<production count="1" id="5727" />
+		<!-- Zubei's Helmet -->
+		<production count="1" id="503" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4349000" id="57" />
+		<!-- Tunic of Zubei -->
+		<production count="1" id="2397" />
+		<!-- Stockings of Zubei -->
+		<production count="1" id="2402" />
+		<!-- Zubei's Gauntlets -->
+		<production count="1" id="5712" />
+		<!-- Zubei's Boots -->
+		<production count="1" id="5728" />
+		<!-- Zubei's Helmet -->
+		<production count="1" id="503" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="5196000" id="57" />
+		<!-- Avadon Breastplate -->
+		<production count="1" id="2376" />
+		<!-- Avadon Gaiters -->
+		<production count="1" id="2379" />
+		<!-- Avadon Gloves -->
+		<production count="1" id="5714" />
+		<!-- Avadon Boots -->
+		<production count="1" id="5730" />
+		<!-- Avadon Circlet -->
+		<production count="1" id="2415" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4096000" id="57" />
+		<!-- Avadon Leather Armor -->
+		<production count="1" id="2390" />
+		<!-- Avadon Gloves -->
+		<production count="1" id="5715" />
+		<!-- Avadon Boots -->
+		<production count="1" id="5731" />
+		<!-- Avadon Circlet -->
+		<production count="1" id="2415" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="4096000" id="57" />
+		<!-- Avadon Robe -->
+		<production count="1" id="2406" />
+		<!-- Avadon Gloves -->
+		<production count="1" id="5716" />
+		<!-- Avadon Boots -->
+		<production count="1" id="5732" />
+		<!-- Avadon Circlet -->
+		<production count="1" id="2415" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8048000" id="57" />
+		<!-- Blue Wolf Breastplate -->
+		<production count="1" id="358" />
+		<!-- Blue Wolf Gaiters -->
+		<production count="1" id="2380" />
+		<!-- Blue Wolf Gloves -->
+		<production count="1" id="5718" />
+		<!-- Blue Wolf Boots -->
+		<production count="1" id="5734" />
+		<!-- Blue Wolf Helmet -->
+		<production count="1" id="2416" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6348000" id="57" />
+		<!-- Blue Wolf Leather Armor -->
+		<production count="1" id="2391" />
+		<!-- Blue Wolf Gloves -->
+		<production count="1" id="5719" />
+		<!-- Blue Wolf Boots -->
+		<production count="1" id="5735" />
+		<!-- Blue Wolf Helmet -->
+		<production count="1" id="2416" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6738000" id="57" />
+		<!-- Blue Wolf Tunic -->
+		<production count="1" id="2398" />
+		<!-- Blue Wolf Stockings -->
+		<production count="1" id="2403" />
+		<!-- Blue Wolf Gloves -->
+		<production count="1" id="5720" />
+		<!-- Blue Wolf Boots -->
+		<production count="1" id="5736" />
+		<!-- Blue Wolf Helmet -->
+		<production count="1" id="2416" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6847760" id="57" />
+		<!-- Doom Plate Armor -->
+		<production count="1" id="2381" />
+		<!-- Doom Gloves -->
+		<production count="1" id="5722" />
+		<!-- Doom Boots -->
+		<production count="1" id="5738" />
+		<!-- Doom Helmet -->
+		<production count="1" id="2417" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="3421400" id="57" />
+		<!-- Leather Armor of Doom -->
+		<production count="1" id="2392" />
+		<!-- Doom Gloves -->
+		<production count="1" id="5723" />
+		<!-- Doom Boots -->
+		<production count="1" id="5739" />
+		<!-- Doom Helmet -->
+		<production count="1" id="2417" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6738000" id="57" />
+		<!-- Tunic of Doom -->
+		<production count="1" id="2399" />
+		<!-- Stockings of Doom -->
+		<production count="1" id="2404" />
+		<!-- Doom Gloves -->
+		<production count="1" id="5724" />
+		<!-- Doom Boots -->
+		<production count="1" id="5740" />
+		<!-- Doom Helmet -->
+		<production count="1" id="2417" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="845000" id="57" />
+		<!-- Doom Shield -->
+		<production count="1" id="110" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="545000" id="57" />
+		<!-- Avadon Shield -->
+		<production count="1" id="673" />
+	</item>
+</list>

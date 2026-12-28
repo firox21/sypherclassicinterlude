@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="2590000" id="57" />
+		<!-- Majestic Earring -->
+		<production count="1" id="862" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="1730000" id="57" />
+		<!-- Majestic Ring -->
+		<production count="1" id="893" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="3450000" id="57" />
+		<!-- Majestic Necklace -->
+		<production count="1" id="924" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="924000" id="57" />
+		<!-- Earring of Holy Spirit -->
+		<production count="1" id="870" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="616000" id="57" />
+		<!-- Ring of Holy Spirit -->
+		<production count="1" id="901" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="1230000" id="57" />
+		<!-- Necklace of Holy Spirit -->
+		<production count="1" id="932" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="565000" id="57" />
+		<!-- Necklace of Seal -->
+		<production count="1" id="119" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="295000" id="57" />
+		<!-- Earring of Binding -->
+		<production count="1" id="854" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="282000" id="57" />
+		<!-- Ring of Binding -->
+		<production count="1" id="886" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="94300" id="57" />
+		<!-- Elven Earring -->
+		<production count="1" id="850" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="62300" id="57" />
+		<!-- Elven Ring -->
+		<production count="1" id="881" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="125000" id="57" />
+		<!-- Elven Necklace -->
+		<production count="1" id="913" />
+	</item>
+</list>

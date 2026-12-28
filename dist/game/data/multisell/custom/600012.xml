@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
-	<npcs>
-		<npc>-1</npc> <!-- CB -->
-	</npcs>
 	<item>
 		<!-- Adena -->
 		<ingredient count="500" id="57" />

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="747400" id="57" />
+		<!-- Brigandine Tunic -->
+		<production count="1" id="352" />
+		<!-- Brigandine Gaiters -->
+		<production count="1" id="2378" />
+		<!-- Brigandine Helmet -->
+		<production count="1" id="2411" />
+		<!-- Brigandine Boots -->
+		<production count="1" id="2425" />
+		<!-- Brigandine Gauntlets -->
+		<production count="1" id="2449" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="305820" id="57" />
+		<!-- Reinforced Leather Shirt -->
+		<production count="1" id="394" />
+		<!-- Reinforced Leather Gaiters -->
+		<production count="1" id="416" />
+		<!-- Reinforced Leather Boots -->
+		<production count="1" id="2422" />
+		<!-- Reinforced Leather Gloves -->
+		<production count="1" id="2446" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="513400" id="57" />
+		<!-- Mithril Tunic -->
+		<production count="1" id="437" />
+		<!-- Mithril Stockings -->
+		<production count="1" id="470" />
+		<!-- Elven Mithril Gloves -->
+		<production count="1" id="2450" />
+		<!-- Elven Mithril Boots -->
+		<production count="1" id="2426" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="78400" id="57" />
+		<!-- Brigandine Shield -->
+		<production count="1" id="2493" />
+	</item>
+</list>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Great Sword -->
+		<production count="1" id="78" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="13100000" id="57" />
+		<!-- Sword of Damascus -->
+		<production count="1" id="79" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Heavy War Axe -->
+		<production count="1" id="91" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Sprite's Staff -->
+		<production count="1" id="92" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="13100000" id="57" />
+		<!-- Lance -->
+		<production count="1" id="97" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Sword of Valhalla -->
+		<production count="1" id="148" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="13100000" id="57" />
+		<!-- Deadman's Glory -->
+		<production count="1" id="171" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="13100000" id="57" />
+		<!-- Art of Battle Axe -->
+		<production count="1" id="175" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Kris -->
+		<production count="1" id="229" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="13100000" id="57" />
+		<!-- Demon's Sword -->
+		<production count="1" id="234" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Hell Knife -->
+		<production count="1" id="243" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Arthro Nail -->
+		<production count="1" id="267" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="13100000" id="57" />
+		<!-- Bellion Cestus -->
+		<production count="1" id="268" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Dark Elven Longbow -->
+		<production count="1" id="284" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="13100000" id="57" />
+		<!-- Bow of Peril -->
+		<production count="1" id="287" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="8680000" id="57" />
+		<!-- Great Axe -->
+		<production count="1" id="300" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="10091400" id="57" />
+		<!-- Guardian's Sword -->
+		<production count="1" id="7883" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="10091400" id="57" />
+		<!-- Wizard's Tear -->
+		<production count="1" id="7889" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6680500" id="57" />
+		<!-- Spell Breaker -->
+		<production count="1" id="7892" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="10091400" id="57" />
+		<!-- Kaim Vanul's Bones -->
+		<production count="1" id="7893" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="6680500" id="57" />
+		<!-- Ice Storm Hammer -->
+		<production count="1" id="7900" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="10091400" id="57" />
+		<!-- Star Buster -->
+		<production count="1" id="7901" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="13100000" id="57" />
+		<!-- Samurai Long Sword*Samurai Long Sword -->
+		<production count="1" id="2626" />
+	</item>
+</list>

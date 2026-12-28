@@ -52,6 +52,11 @@ public class RankingBoard implements IParseBoardHandler {
 	private static final String RANK_ROW_BG_A = "L2UI_Emerge.Bg4";
 	private static final String RANK_ROW_BG_B = "L2UI_Emerge.Bg3";
 
+	// The Rankings tab: the best players in PvP and in PK on one page.
+	private static final int TOP_COUNT = 15;
+	private static final String TOP_ROW_BG_A = "1B1916";
+	private static final String TOP_ROW_BG_B = "2B2620";
+
 	private enum RankType {
 		PVP("pvp", "rank_pvp.html", "rank_pvp_template.html", "%pvpCount%"),
 		PK("pk", "rank_pk.html", "rank_pk_template.html", "%pkCount%"),
@@ -110,7 +115,7 @@ public class RankingBoard implements IParseBoardHandler {
 	private final String populateHeader(final Player player, String header) {
 		final String stored = player.getQuickVariables().getString(QUICK_VAR_RANK);
 		final String currentPage = stored != null ? stored : "pvp";
-		header = applyRankingTab(header, currentPage, "pvp", "bypass -h _bbsrank", "%pvp_action%", "%pvp_fore%", "%pvp_back%");
+		header = applyRankingTab(header, currentPage, "pvp", "bypass -h _bbsrank_pvp", "%pvp_action%", "%pvp_fore%", "%pvp_back%");
 		header = applyRankingTab(header, currentPage, "pk", "bypass -h _bbsrank_pk", "%pk_action%", "%pk_fore%", "%pk_back%");
 		header = applyRankingTab(header, currentPage, "level", "bypass -h _bbsrank_level", "%level_action%", "%level_fore%", "%level_back%");
 		header = applyRankingTab(header, currentPage, "clans", "bypass -h _bbsrank_clans", "%clans_action%", "%clans_fore%", "%clans_back%");
@@ -131,6 +136,10 @@ public class RankingBoard implements IParseBoardHandler {
 	public @Override final boolean parseCommunityBoardCommand(final String command, final Player player) {
 		if (!command.startsWith(COMMANDS[0]))
 			return true;
+		if (command.trim().equals(COMMANDS[0])) {
+			showTopPlayers(player);
+			return true;
+		}
 		if (command.startsWith("_bbsrank_olympiad_class")) {
 			if (!Config.ENABLE_OLYMPIAD_RANKING) {
 				player.sendMessage("Olympiad ranking is currently disabled.");
@@ -262,6 +271,31 @@ public class RankingBoard implements IParseBoardHandler {
 			case "_bbsrank_titles" -> "titles";
 			default -> "pvp";
 		};
+	}
+
+	private static final void showTopPlayers(final Player player) {
+		final String html = HtmCache.getInstance().getHtm(player, HTML_DIR + "top_players.html");
+		final String row = HtmCache.getInstance().getHtm(player, HTML_DIR + "top_players_row.html");
+		final List<RankerTemplate> pvp = Config.ENABLE_PVP_RANKING ? PvPRankingManager.getInstance().getTopRankers(TOP_COUNT) : List.of();
+		final List<RankerTemplate> pk = Config.ENABLE_PK_RANKING ? PKRankingManager.getInstance().getTopRankers(TOP_COUNT) : List.of();
+		CommunityBoardHandler.separateAndSend(html.replace("%pvp_rows%", buildTopRows(row, pvp)).replace("%pk_rows%", buildTopRows(row, pk)), player);
+	}
+
+	/** Always {@link #TOP_COUNT} rows. Players without a single kill are not listed. */
+	private static final String buildTopRows(final String template, final List<RankerTemplate> rankers) {
+		final StringBuilder rows = new StringBuilder();
+		for (int i = 0; i < TOP_COUNT; i++) {
+			final RankerTemplate ranker = (i < rankers.size()) && (rankers.get(i).getValueCount() > 0) ? rankers.get(i) : null;
+			final String color = switch (i) {
+				case 0 -> "FFD700";
+				case 1 -> "C0C0C0";
+				case 2 -> "CD7F32";
+				default -> "B09979";
+			};
+			rows.append(template.replace("%row_bg%", i % 2 == 0 ? TOP_ROW_BG_A : TOP_ROW_BG_B).replace("%color%", color).replace("%rank%", String.valueOf(i + 1)).replace("%count%", ranker == null ? "-"
+				: String.valueOf(ranker.getValueCount())).replace("%clan%", ranker == null ? "-" : ranker.getClanName()).replace("%name%", ranker == null ? "-" : ranker.getName()));
+		}
+		return rows.toString();
 	}
 
 	private void showRanking(final Player player, final int page, final RankType type) {

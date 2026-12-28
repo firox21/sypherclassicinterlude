@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="1262000" id="57" />
+		<!-- Chain Mail Shirt -->
+		<production count="1" id="354" />
+		<!-- Chain Gaiters -->
+		<production count="1" id="381" />
+		<!-- Chain Hood -->
+		<production count="1" id="2413" />
+		<!-- Chain Boots -->
+		<production count="1" id="2429" />
+		<!-- Chain Gloves -->
+		<production count="1" id="2453" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="5271000" id="57" />
+		<!-- Full Plate Armor -->
+		<production count="1" id="356" />
+		<!-- Full Plate Helmet -->
+		<production count="1" id="2414" />
+		<!-- Full Plate Boots -->
+		<production count="1" id="2438" />
+		<!-- Full Plate Gauntlets -->
+		<production count="1" id="2462" />
+		<!-- Full Plate Shield -->
+		<production count="1" id="2497" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="761420" id="57" />
+		<!-- Mithril Shirt -->
+		<production count="1" id="397" />
+		<!-- Tempered Mithril Gaiters -->
+		<production count="1" id="2387" />
+		<!-- Reinforced Mithril Gloves -->
+		<production count="1" id="2452" />
+		<!-- Reinforced Mithril Boots -->
+		<production count="1" id="62" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="1658320" id="57" />
+		<!-- Theca Leather Armor -->
+		<production count="1" id="400" />
+		<!-- Theca Leather Gaiters -->
+		<production count="1" id="420" />
+		<!-- Theca Leather Boots -->
+		<production count="1" id="2436" />
+		<!-- Theca Leather Gloves -->
+		<production count="1" id="2460" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="868000" id="57" />
+		<!-- Karmian Tunic -->
+		<production count="1" id="439" />
+		<!-- Karmian Stockings -->
+		<production count="1" id="471" />
+		<!-- Karmian Boots -->
+		<production count="1" id="2430" />
+		<!-- Karmian Gloves -->
+		<production count="1" id="2454" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="1686000" id="57" />
+		<!-- Demon's Tunic -->
+		<production count="1" id="441" />
+		<!-- Demon's Stockings -->
+		<production count="1" id="472" />
+		<!-- Demon's Boots -->
+		<production count="1" id="2435" />
+		<!-- Demon's Gloves -->
+		<production count="1" id="2459" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="133000" id="57" />
+		<!-- Chain Shield -->
+		<production count="1" id="2495" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="375000" id="57" />
+		<!-- Full Plate Shield -->
+		<production count="1" id="2497" />
+	</item>
+</list>

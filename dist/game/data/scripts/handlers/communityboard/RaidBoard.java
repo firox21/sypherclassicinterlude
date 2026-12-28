@@ -21,7 +21,6 @@ import org.syphercore.gameserver.model.actor.Attackable;
 import org.syphercore.gameserver.model.actor.Npc;
 import org.syphercore.gameserver.model.actor.Player;
 import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
-import org.syphercore.gameserver.network.serverpackets.ShowMiniMap;
 import org.syphercore.gameserver.util.Broadcast;
 
 /**
@@ -38,7 +37,7 @@ public class RaidBoard implements IParseBoardHandler {
 	private static final String QUICK_VAR_SORT_TYPE = "@raid_sort_type";
 	private static final String QUICK_VAR_SORT_DIR = "@raid_sort_dir";
 
-	private static final int PER_PAGE = 20;
+	private static final int PER_PAGE = 17;
 
 	private static final int TAB_EPICS = 90;
 	private static final int TAB_SUBCLASS_NOBLESSE = 91;
@@ -47,13 +46,13 @@ public class RaidBoard implements IParseBoardHandler {
 		20, 30, 40, 50, 60, 70, 80, 90, TAB_SUBCLASS_NOBLESSE, TAB_SPECIAL
 	};
 
-	private static final String GREEN_FORE = "L2UI_Emerge.html.SimpleBtnGreen";
-	private static final String GREEN_BACK = "L2UI_Emerge.html.SimpleBtnGreen_Down";
-	private static final String BROWN_FORE = "L2UI_Emerge.html.SimpleBtnBrown";
-	private static final String BROWN_BACK = "L2UI_Emerge.html.SimpleBtnBrown_Down";
+	private static final String GREEN_FORE = "L2UI_CT1.Button_DF_Down";
+	private static final String GREEN_BACK = "L2UI_CT1.Button_DF_Down";
+	private static final String BROWN_FORE = "L2UI_CT1.Button_DF";
+	private static final String BROWN_BACK = "L2UI_CT1.Button_DF_Down";
 
-	private static final String ROW_BG_A = "L2UI_Emerge.html.Bg4";
-	private static final String ROW_BG_B = "L2UI_Emerge.html.Bg3";
+	private static final String ROW_BG_A = "1B1916";
+	private static final String ROW_BG_B = "2B2620";
 
 	private enum SortType {
 		LEVEL("Lvl.", "lvl"),
@@ -102,11 +101,6 @@ public class RaidBoard implements IParseBoardHandler {
 	public @Override final boolean parseCommunityBoardCommand(final String command, final Player player) {
 		if (!command.startsWith(COMMANDS[0]))
 			return true;
-
-		if (command.startsWith("_bbsboss_radar")) {
-			handleRadar(command, player);
-			return true;
-		}
 
 		final String trimmed = command.trim();
 		int tab;
@@ -162,13 +156,9 @@ public class RaidBoard implements IParseBoardHandler {
 		return true;
 	}
 
-	private static final String radarButton(final int npcId) {
-		return "<button action=\"bypass -h _bbsboss_radar;" + npcId + "\" value=\"Radar\" width=60 height=18 fore=\"L2UI_Emerge.html.SimpleBtnBrown\" back=\"L2UI_Emerge.html.SimpleBtnBrown_Down\">";
-	}
-
 	private static final int defaultTab(final Player player) {
 		final int level = player.getLevel();
-		return level >= 80 ? 80 : (level / 10) * 10;
+		return Math.clamp((level / 10) * 10, 20, 80);
 	}
 
 	private static final int parseTabId(final String s) {
@@ -322,12 +312,12 @@ public class RaidBoard implements IParseBoardHandler {
 				}
 			}
 		}
-		return template.replace("%row_bg%", rowBg).replace("%level%", String.valueOf(npc.getLevel())).replace("%name_color%", nameColor).replace("%name%", npc.getName()).replace("%status_color%", statusColor).replace("%status%", statusText).replace("%respawn%", respawnText).replace("%radar%", radarButton(npcId));
+		return template.replace("%row_bg%", rowBg).replace("%level%", String.valueOf(npc.getLevel())).replace("%name_color%", nameColor).replace("%name%", npc.getName()).replace("%status_color%", statusColor).replace("%status%", statusText).replace("%respawn%", respawnText);
 	}
 
 	private static final String buildEmptyRow(final String template, final String rowBg) {
 		final String neutral = "a7a7a7";
-		return template.replace("%row_bg%", rowBg).replace("%level%", "\u00A0").replace("%name_color%", neutral).replace("%name%", "\u00A0").replace("%status_color%", neutral).replace("%status%", "\u00A0").replace("%respawn%", "\u00A0").replace("%radar%", "");
+		return template.replace("%row_bg%", rowBg).replace("%level%", "\u00A0").replace("%name_color%", neutral).replace("%name%", "\u00A0").replace("%status_color%", neutral).replace("%status%", "\u00A0").replace("%respawn%", "\u00A0");
 	}
 
 	private static final int getStatusRank(final NpcTemplate npc, final boolean isGrand) {
@@ -427,23 +417,6 @@ public class RaidBoard implements IParseBoardHandler {
 		return html;
 	}
 
-	private static void handleRadar(final String command, final Player player) {
-		final int semi = command.indexOf(';');
-		if (semi < 0)
-			return;
-		try {
-			final int npcId = Integer.parseInt(command.substring(semi + 1).trim());
-			final Npc inst = DBSpawnManager.getInstance().getNpcs().get(npcId);
-			if (inst != null && !inst.isDead()) {
-				player.sendPacket(new ShowMiniMap(1665));
-				player.getRadar().addMarker(inst.getX(), inst.getY(), inst.getZ());
-				return;
-			}
-			player.sendMessage("This boss is not currently active.");
-		} catch (final NumberFormatException ignored) {
-		}
-	}
-
 	private static final String buildPagination(final int page, final int totalPages) {
 		if (totalPages <= 1)
 			return "";
@@ -453,7 +426,7 @@ public class RaidBoard implements IParseBoardHandler {
 		final String btnNext = HtmCache.getInstance().getHtm(null, HTML_DIR + "pagination_button_next.html");
 		final StringBuilder sb = new StringBuilder();
 		sb.append("<table width=776 cellpadding=0 cellspacing=0>");
-		sb.append("<tr><td align=center><table width=").append(Math.min(totalPages, 10) * 28).append(">");
+		sb.append("<tr><td align=center><table width=").append(Math.min(totalPages, 10) * 28 + 88).append(">");
 		sb.append("<tr>");
 		if (page > 1)
 			sb.append(btnPrev.replace("%page%", String.valueOf(page - 1)));

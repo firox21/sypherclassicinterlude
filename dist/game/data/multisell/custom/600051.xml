@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Community Board shop. No <npcs> list here: with one, only GMs could open it from the board. -->
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<item>
+		<!-- Adena -->
+		<ingredient count="4440000" id="57" />
+		<!-- Tateossian Earring -->
+		<production count="1" id="858" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="2960000" id="57" />
+		<!-- Tateossian Ring -->
+		<production count="1" id="889" />
+	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="5920000" id="57" />
+		<!-- Tateossian Necklace -->
+		<production count="1" id="920" />
+	</item>
+</list>
