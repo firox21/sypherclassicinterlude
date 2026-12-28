@@ -829,141 +829,153 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 	</item>
-	<item id="28585" name="Elmoreden Cloak" type="Armor">
-		<!-- Cloak with the crest of the ancient Elmoreden Empire. Can be enchanted up to +10 with the Scroll: Enchant Cloak, and different effects are applied depending on the level. Use Spirit Stone - Ancient Empire at +10 to bestow an additional effect. -->
+	<item id="28585" name="Warden's Cloak" type="Armor">
+		<!-- STR/DEX/CON/INT/WIT/MEN +1, PvP Attack +5%, PvP Defense +5%, Max HP +300, Max CP +300, P. Def. +5%, M. Def. +5%, Speed +5. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_elmoreden_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="S" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55809" level="1" /> <!-- Warden's Cloak -->
+		</skills>
 	</item>
-	<item id="28586" name="Aden Cloak" type="Armor">
-		<!-- Cloak with the crest of the ancient Aden Empire. Can be enchanted up to +10 with the Scroll: Enchant Cloak, and different effects are applied depending on the level. Use Spirit Stone - Ancient Empire at +10 to bestow an additional effect. -->
+	<item id="28586" name="Arcanist's Cloak" type="Armor">
+		<!-- STR/DEX/CON/INT/WIT/MEN +1, PvP Attack +5%, PvP Defense +5%, Max HP +300, Max CP +300, M. Atk. +10%, Casting Spd. +5%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_aden_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="S" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55805" level="1" /> <!-- Arcanist's Cloak -->
+		</skills>
 	</item>
-	<item id="28587" name="Elmore Cloak" type="Armor">
-		<!-- Cloak with the crest of the ancient Elmore Empire. Can be enchanted up to +10 with the Scroll: Enchant Cloak, and different effects are applied depending on the level. Use Spirit Stone - Ancient Empire at +10 to bestow an additional effect. -->
+	<item id="28587" name="Blademaster's Cloak" type="Armor">
+		<!-- STR/DEX/CON/INT/WIT/MEN +1, PvP Attack +5%, PvP Defense +5%, Max HP +300, Max CP +300, P. Atk. +5%, Atk. Spd. +3%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_elmore_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="S" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55807" level="1" /> <!-- Blademaster's Cloak -->
+		</skills>
 	</item>
-	<item id="28588" name="Ferios Cloak" type="Armor">
-		<!-- Cloak with the crest of the ancient Ferios Empire. Can be enchanted up to +10 with the Scroll: Enchant Cloak, and different effects are applied depending on the level. Use Spirit Stone - Ancient Empire at +10 to bestow an additional effect. -->
+	<item id="28588" name="Cleric's Cloak" type="Armor">
+		<!-- STR/DEX/CON/INT/WIT/MEN +1, PvP Attack +5%, PvP Defense +5%, Max HP +300, Max CP +300, P. Def. +5%, M. Def. +5%, Heal amount +5%, Magic skill reuse -5%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_perios_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="S" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55811" level="1" /> <!-- Cleric's Cloak -->
+		</skills>
 	</item>
-	<item id="28589" name="Elmoreden Cloak - Legendary" type="Armor">
-		<!-- Legendary cloak with the crest of the ancient Elmoreden Empire. Can be enchanted up to +20 with the Scroll: Enchant Cloak, and different effects are applied depending on the level. Use Spirit Stone - Ancient Empire at +10 to bestow an additional effect, and use Spirit Stone - Elmoreden at +15 to add a second effect. -->
+	<item id="28589" name="Warden's Cloak" type="Armor">
+		<!-- Masterwork. STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Def. +5%, M. Def. +5%, Speed +8. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_elmoreden_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="S" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55810" level="1" /> <!-- Warden's Cloak -->
+			<skill id="55824" level="1" /> <!-- Warden's Fate -->
+		</skills>
 	</item>
-	<item id="28590" name="Aden Cloak - Legendary" type="Armor">
-		<!-- Legendary cloak with the crest of the ancient Aden Empire. Can be enchanted up to +20 with the Scroll: Enchant Cloak, and different effects are applied depending on the level. Use Spirit Stone - Ancient Empire at +10 to bestow an additional effect, and use Spirit Stone - Aden at +15 to add a second effect. -->
+	<item id="28590" name="Arcanist's Cloak" type="Armor">
+		<!-- Masterwork. STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, M. Atk. +10%, Casting Spd. +5%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_aden_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="S" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55806" level="1" /> <!-- Arcanist's Cloak -->
+			<skill id="55822" level="1" /> <!-- Arcanist's Fate -->
+		</skills>
 	</item>
-	<item id="28591" name="Elmore Cloak - Legendary" type="Armor">
-		<!-- Legendary cloak with the crest of the ancient Elmore Empire. Can be enchanted up to +20 with the Scroll: Enchant Cloak, and different effects are applied depending on the level. Use Spirit Stone - Ancient Empire at +10 to bestow an additional effect, and use Spirit Stone - Elmore at +15 to add a second effect. -->
+	<item id="28591" name="Blademaster's Cloak" type="Armor">
+		<!-- Masterwork. STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Atk. +5%, Atk. Spd. +3%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_elmore_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="S" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55808" level="1" /> <!-- Blademaster's Cloak -->
+			<skill id="55823" level="1" /> <!-- Blademaster's Fate -->
+		</skills>
 	</item>
-	<item id="28592" name="Ferios Cloak - Legendary" type="Armor">
-		<!-- Legendary cloak with the crest of the ancient Ferios Empire. Can be enchanted up to +20 with the Scroll: Enchant Cloak, and different effects are applied depending on the level. +10Use Spirit Stone - Ancient Empire at +10 to bestow an additional effect, and use Spirit Stone - Ferios at +15 to add a second effect. -->
+	<item id="28592" name="Cleric's Cloak" type="Armor">
+		<!-- Masterwork. STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Def. +5%, M. Def. +5%, Heal amount +5%, Magic skill reuse -5%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_perios_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="S" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55812" level="1" /> <!-- Cleric's Cloak -->
+			<skill id="55825" level="1" /> <!-- Cleric's Fate -->
+		</skills>
 	</item>
 	<item id="28593" name="Scroll: Enchant Cloak" type="EtcItem">
 		<!-- Enchant scroll for the Ancient Kingdom's Coak. Can be enchanted up to +10. Enchant level goes up by 1 when it succeeds, and if it fails, the item remains and the level goes down by 1. -->

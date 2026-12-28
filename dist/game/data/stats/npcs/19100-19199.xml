@@ -860,6 +860,9 @@
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35453" min="1" max="1" chance="0.3" /> 
 				<item id="35461" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="19126" level="30" type="FriendlyNpc" name="Commando">
@@ -1813,6 +1816,9 @@
 				<item id="39483" min="1" max="1" chance="3.388" /> 
 				<item id="39485" min="1" max="1" chance="3.295" /> 
 				<item id="39484" min="1" max="1" chance="3.274" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -2126,6 +2132,9 @@
 				<item id="17290" min="1" max="1" chance="0.3" /> 
 				<item id="17527" min="1" max="1" chance="28.17" /> 
 				<item id="17526" min="1" max="1" chance="2.314" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="19171" level="85" type="FriendlyNpc" name="Tentacle">

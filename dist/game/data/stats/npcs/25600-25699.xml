@@ -2932,6 +2932,9 @@
 				<item id="6710" min="16" max="48" chance="8.179" /> 
 				<item id="6714" min="22" max="66" chance="5.8" /> 
 				<item id="6578" min="1" max="1" chance="1.123" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -3008,6 +3011,9 @@
 				<item id="6710" min="16" max="48" chance="8.179" /> 
 				<item id="6714" min="22" max="66" chance="5.8" /> 
 				<item id="6578" min="1" max="1" chance="1.123" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25651" level="81" type="RaidBoss" name="Awakened Ancient Prophet" title="Raid Boss">
@@ -3311,6 +3317,9 @@
 		<dropLists>
 			<drop>
 				<item id="36310" min="7" max="14" chance="100" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -3664,6 +3673,9 @@
 		<dropLists>
 			<drop>
 				<item id="36310" min="7" max="14" chance="100" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4135,6 +4147,9 @@
 				<item id="960" min="1" max="1" chance="9.963" /> 
 				<item id="959" min="1" max="1" chance="0.75" /> 
 				<item id="6577" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4308,6 +4323,9 @@
 				<item id="10223" min="1" max="1" chance="0.3" /> 
 				<item id="3936" min="1" max="1" chance="16.7" /> 
 				<item id="6578" min="1" max="1" chance="1.507" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4452,6 +4470,9 @@
 				<item id="960" min="1" max="1" chance="9.302" /> 
 				<item id="959" min="1" max="1" chance="0.75" /> 
 				<item id="6577" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4671,6 +4692,9 @@
 				<item id="960" min="1" max="1" chance="5.47300000000002" /> 
 				<item id="959" min="1" max="1" chance="0.749999999999996" /> 
 				<item id="6577" min="1" max="1" chance="0.0749999999999996" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4740,6 +4764,9 @@
 				<item id="960" min="1" max="1" chance="5.528" /> 
 				<item id="959" min="1" max="1" chance="0.749999999999997" /> 
 				<item id="6577" min="1" max="1" chance="0.0749999999999997" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4809,6 +4836,9 @@
 				<item id="960" min="1" max="1" chance="5.48999999999997" /> 
 				<item id="959" min="1" max="1" chance="0.749999999999996" /> 
 				<item id="6577" min="1" max="1" chance="0.0749999999999996" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4879,6 +4909,9 @@
 				<item id="15341" min="1" max="3" chance="93.934640277295" /> 
 				<item id="959" min="1" max="1" chance="5.3608499206252" /> 
 				<item id="6577" min="1" max="1" chance="0.70450980207971" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4951,6 +4984,9 @@
 				<item id="15341" min="2" max="3" chance="92.884145605187" /> 
 				<item id="959" min="1" max="1" chance="6.1312824513984" /> 
 				<item id="6577" min="1" max="1" chance="0.98457194341498" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -5025,6 +5061,9 @@
 				<item id="17298" min="1" max="1" chance="0.75" /> 
 				<item id="17299" min="1" max="1" chance="0.75" /> 
 				<item id="17526" min="1" max="1" chance="10.7" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25697" level="89" type="RaidBoss" name="Torumba" title="Reptilikon">
@@ -5090,6 +5129,9 @@
 				<item id="17297" min="1" max="1" chance="0.75" /> 
 				<item id="17306" min="1" max="1" chance="0.75" /> 
 				<item id="17526" min="1" max="1" chance="11.41" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25698" level="89" type="RaidBoss" name="Dopagen" title="Kokracon">
@@ -5160,6 +5202,9 @@
 				<item id="17291" min="1" max="1" chance="0.75" /> 
 				<item id="17290" min="1" max="1" chance="0.75" /> 
 				<item id="17526" min="1" max="1" chance="11.05" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25699" level="85" type="RaidBoss" name="Glakias" title="Ice Knight Captain">

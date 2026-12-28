@@ -146,4 +146,29 @@
 		<ingredient id="5575" count="402750" />
 		<production id="11490" count="1" />
 	</item>
+	<item> <!-- Masterwork: Foundation Champion's Cloak to Masterwork Champion's Cloak -->
+		<ingredient id="55042" count="1" />
+		<ingredient id="5575" count="2610000" /> <!-- Ancient Adena -->
+		<production id="55052" count="1" />
+	</item>
+	<item> <!-- Masterwork: Foundation Arcanist's Cloak to Masterwork Arcanist's Cloak -->
+		<ingredient id="55043" count="1" />
+		<ingredient id="5575" count="2610000" /> <!-- Ancient Adena -->
+		<production id="28590" count="1" />
+	</item>
+	<item> <!-- Masterwork: Foundation Blademaster's Cloak to Masterwork Blademaster's Cloak -->
+		<ingredient id="55044" count="1" />
+		<ingredient id="5575" count="2610000" /> <!-- Ancient Adena -->
+		<production id="28591" count="1" />
+	</item>
+	<item> <!-- Masterwork: Foundation Warden's Cloak to Masterwork Warden's Cloak -->
+		<ingredient id="55045" count="1" />
+		<ingredient id="5575" count="2610000" /> <!-- Ancient Adena -->
+		<production id="28589" count="1" />
+	</item>
+	<item> <!-- Masterwork: Foundation Cleric's Cloak to Masterwork Cleric's Cloak -->
+		<ingredient id="55046" count="1" />
+		<ingredient id="5575" count="2610000" /> <!-- Ancient Adena -->
+		<production id="28592" count="1" />
+	</item>
 </list>

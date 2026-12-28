@@ -668,4 +668,9 @@
 		<!-- Apella Gauntlet - Heavy Armor -->
 		<production count="1" id="7862" />
 	</item>
+	<item> <!-- Masterwork: Foundation Golden Cloak to Masterwork Golden Cloak -->
+		<ingredient id="55041" count="1" />
+		<ingredient id="5575" count="1545000" /> <!-- Ancient Adena -->
+		<production id="55051" count="1" />
+	</item>
 </list>

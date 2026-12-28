@@ -9103,4 +9103,82 @@
 		<production id="9176" count="1" />
 		<statUse name="MP" value="50" />
 	</item>
+	<item id="872" recipeId="55031" name="mk_golden_cloak" craftLevel="8" type="dwarven" successRate="60">
+		<ingredient id="55031" count="1" />
+		<ingredient id="4048" count="8" />
+		<ingredient id="55030" count="14" />
+		<ingredient id="2133" count="46" />
+		<ingredient id="1887" count="66" />
+		<ingredient id="1461" count="122" />
+		<ingredient id="1890" count="198" />
+		<ingredient id="4043" count="132" />
+		<production id="37763" count="1" />
+		<productionRare id="55041" count="1" rarity="5" />
+		<statUse name="MP" value="201" />
+	</item>
+	<item id="873" recipeId="55032" name="mk_champion_cloak" craftLevel="9" type="dwarven" successRate="60">
+		<ingredient id="55032" count="1" />
+		<ingredient id="5553" count="6" />
+		<ingredient id="55030" count="17" />
+		<ingredient id="2133" count="28" />
+		<ingredient id="1462" count="150" />
+		<ingredient id="5550" count="460" />
+		<ingredient id="4043" count="168" />
+		<ingredient id="1890" count="456" />
+		<production id="23636" count="1" />
+		<productionRare id="55042" count="1" rarity="5" />
+		<statUse name="MP" value="225" />
+	</item>
+	<item id="874" recipeId="55033" name="mk_arcanist_cloak" craftLevel="9" type="dwarven" successRate="60">
+		<ingredient id="55033" count="1" />
+		<ingredient id="5553" count="12" />
+		<ingredient id="55030" count="34" />
+		<ingredient id="2133" count="56" />
+		<ingredient id="1462" count="300" />
+		<ingredient id="5550" count="850" />
+		<ingredient id="4043" count="422" />
+		<ingredient id="1890" count="926" />
+		<production id="28586" count="1" />
+		<productionRare id="55043" count="1" rarity="5" />
+		<statUse name="MP" value="225" />
+	</item>
+	<item id="875" recipeId="55034" name="mk_blademaster_cloak" craftLevel="9" type="dwarven" successRate="60">
+		<ingredient id="55034" count="1" />
+		<ingredient id="5553" count="12" />
+		<ingredient id="55030" count="34" />
+		<ingredient id="2133" count="56" />
+		<ingredient id="1462" count="300" />
+		<ingredient id="5550" count="850" />
+		<ingredient id="4043" count="422" />
+		<ingredient id="1890" count="926" />
+		<production id="28587" count="1" />
+		<productionRare id="55044" count="1" rarity="5" />
+		<statUse name="MP" value="225" />
+	</item>
+	<item id="876" recipeId="55035" name="mk_warden_cloak" craftLevel="9" type="dwarven" successRate="60">
+		<ingredient id="55035" count="1" />
+		<ingredient id="5553" count="12" />
+		<ingredient id="55030" count="34" />
+		<ingredient id="2133" count="56" />
+		<ingredient id="1462" count="300" />
+		<ingredient id="5550" count="850" />
+		<ingredient id="4043" count="422" />
+		<ingredient id="1890" count="926" />
+		<production id="28585" count="1" />
+		<productionRare id="55045" count="1" rarity="5" />
+		<statUse name="MP" value="225" />
+	</item>
+	<item id="877" recipeId="55036" name="mk_cleric_cloak" craftLevel="9" type="dwarven" successRate="60">
+		<ingredient id="55036" count="1" />
+		<ingredient id="5553" count="12" />
+		<ingredient id="55030" count="34" />
+		<ingredient id="2133" count="56" />
+		<ingredient id="1462" count="300" />
+		<ingredient id="5550" count="850" />
+		<ingredient id="4043" count="422" />
+		<ingredient id="1890" count="926" />
+		<production id="28588" count="1" />
+		<productionRare id="55046" count="1" rarity="5" />
+		<statUse name="MP" value="225" />
+	</item>
 </list>

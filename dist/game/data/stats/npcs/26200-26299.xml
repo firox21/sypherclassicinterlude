@@ -59,6 +59,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26201" level="102" type="RaidBoss" name="Grom" title="Destroyer">
@@ -120,6 +123,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26202" level="102" type="RaidBoss" name="Medvez" title="Executor">
@@ -181,6 +187,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26203" level="102" type="RaidBoss" name="Zigatan" title="Dark Knight">
@@ -242,6 +251,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26204" level="102" type="RaidBoss" name="Hunchback Kwai" title="Berserker">
@@ -303,6 +315,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26205" level="102" type="RaidBoss" name="Cornix" title="Soul Reaper">
@@ -364,6 +379,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26206" level="102" type="RaidBoss" name="Caranix" title="Soul Reaper">
@@ -425,6 +443,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26207" level="102" type="RaidBoss" name="Jonadan" title="Creed Guardian">
@@ -486,6 +507,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26208" level="102" type="RaidBoss" name="Demien" title="Creed Guardian">
@@ -547,6 +571,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26209" level="102" type="RaidBoss" name="Berk" title="High Executor">
@@ -608,6 +635,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26210" level="102" type="RaidBoss" name="Tarku" title="Orc Mercenary">
@@ -669,6 +699,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26211" level="102" type="RaidBoss" name="Tarpin" title="Orc Mercenary">
@@ -730,6 +763,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26212" level="102" type="Monster" name="Embryo Safe Vault" title="Handle with Care">
@@ -871,6 +907,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26215" level="102" type="RaidBoss" name="Crazy Typhoon" title="Kelbim's Old Underling">
@@ -932,6 +971,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26216" level="102" type="RaidBoss" name="Cursed Haren" title="Kelbim's Old Underling">
@@ -993,6 +1035,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26217" level="102" type="RaidBoss" name="Flynt" title="Evil Destructor">
@@ -1054,6 +1099,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26218" level="102" type="RaidBoss" name="Harp" title="Complete Being">
@@ -1091,6 +1139,9 @@
 				<item id="17435" min="1" max="1" chance="100" /> 
 				<item id="19448" min="1" max="1" chance="2.939" /> 
 				<item id="19447" min="1" max="1" chance="1.982" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26219" level="102" type="RaidBoss" name="Maliss" title="Grand Priest of Blood">
@@ -1127,6 +1178,9 @@
 				<item id="17440" min="1" max="1" chance="100" /> 
 				<item id="19448" min="1" max="1" chance="3.006" /> 
 				<item id="19447" min="1" max="1" chance="2.066" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26220" level="102" type="RaidBoss" name="Isadora" title="Great Magus of Greed">
@@ -1188,6 +1242,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26221" level="102" type="RaidBoss" name="Whitra" title="Guardian">
@@ -1249,6 +1306,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26222" level="102" type="RaidBoss" name="Bletra" title="Guardian">
@@ -1310,6 +1370,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26223" level="102" type="RaidBoss" name="Upgraded Siege Tank" title="Test Run">
@@ -1371,6 +1434,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26224" level="102" type="RaidBoss" name="Vegima" title="Dark Shaman">
@@ -1432,6 +1498,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26225" level="102" type="RaidBoss" name="Varonia" title="Soul Reaper">
@@ -1493,6 +1562,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26226" level="102" type="RaidBoss" name="Aronia" title="Soul Reaper">
@@ -1554,6 +1626,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26227" level="102" type="RaidBoss" name="Odd" title="Inquisitor">
@@ -1615,6 +1690,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26228" level="102" type="RaidBoss" name="Even" title="Judge">
@@ -1676,6 +1754,9 @@
 				<item id="35459" min="1" max="1" chance="0.3" /> 
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35456" min="1" max="1" chance="0.3" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26229" level="102" type="RaidBoss" name="Nemertess" title="Incarnation of Revenge">
@@ -1713,6 +1794,9 @@
 				<item id="17446" min="1" max="1" chance="100" /> 
 				<item id="19448" min="1" max="1" chance="3.033" /> 
 				<item id="19447" min="1" max="1" chance="2.064" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26230" level="85" type="Folk" name="Castle Raider">
@@ -1948,6 +2032,9 @@
 				<item id="39483" min="1" max="1" chance="1.701" /> 
 				<item id="39484" min="1" max="1" chance="1.698" /> 
 				<item id="39485" min="1" max="1" chance="1.662" /> 
+				<group chance="41.6667">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment, 50% with VIP -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="26237" level="85" type="Folk" name="Creed Guardian" title="Camille's Immediate">
