@@ -12,11 +12,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5596" count="1" /> <!-- Dasparion's Staff - Mana Up -->
 	</item>
+	<item> <!-- Masterwork: Dasparion's Staff - Hail to Dasparion's Staff - Hail (Mana Up) -->
+		<ingredient id="11017" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11018" count="1" />
+	</item>
 	<item>
 		<ingredient id="212" count="1" /> <!-- Dasparion's Staff -->
 		<ingredient id="5578" count="1" /> <!-- Green Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5597" count="1" /> <!-- Dasparion's Staff - Conversion -->
+	</item>
+	<item> <!-- Masterwork: Dasparion's Staff - Hail to Dasparion's Staff - Hail (Conversion) -->
+		<ingredient id="11017" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11019" count="1" />
 	</item>
 	<item>
 		<ingredient id="212" count="1" /> <!-- Dasparion's Staff -->
@@ -24,11 +36,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5598" count="1" /> <!-- Dasparion's Staff - Acumen -->
 	</item>
+	<item> <!-- Masterwork: Dasparion's Staff - Hail to Dasparion's Staff - Hail (Acumen) -->
+		<ingredient id="11017" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11020" count="1" />
+	</item>
 	<item>
 		<ingredient id="2504" count="1" /> <!-- Meteor Shower -->
 		<ingredient id="5577" count="1" /> <!-- Red Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5599" count="1" /> <!-- Meteor Shower - Focus -->
+	</item>
+	<item> <!-- Masterwork: Meteor Shower - Earth to Meteor Shower - Earth (Focus) -->
+		<ingredient id="11029" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11030" count="1" />
 	</item>
 	<item>
 		<ingredient id="2504" count="1" /> <!-- Meteor Shower -->
@@ -36,11 +60,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5600" count="1" /> <!-- Meteor Shower - Critical Bleed -->
 	</item>
+	<item> <!-- Masterwork: Meteor Shower - Earth to Meteor Shower - Earth (Critical Bleed) -->
+		<ingredient id="11029" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11031" count="1" />
+	</item>
 	<item>
 		<ingredient id="2504" count="1" /> <!-- Meteor Shower -->
 		<ingredient id="5579" count="1" /> <!-- Blue Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5601" count="1" /> <!-- Meteor Shower - Rsk. Haste -->
+	</item>
+	<item> <!-- Masterwork: Meteor Shower - Earth to Meteor Shower - Earth (Rsk. Haste) -->
+		<ingredient id="11029" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11032" count="1" />
 	</item>
 	<item>
 		<ingredient id="164" count="1" /> <!-- Elysian -->
@@ -48,11 +84,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5602" count="1" /> <!-- Elysian - Health -->
 	</item>
+	<item> <!-- Masterwork: Elysian - Great Gale to Elysian - Great Gale (Health) -->
+		<ingredient id="11120" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11121" count="1" />
+	</item>
 	<item>
 		<ingredient id="164" count="1" /> <!-- Elysian -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5603" count="1" /> <!-- Elysian - Anger -->
+	</item>
+	<item> <!-- Masterwork: Elysian - Great Gale to Elysian - Great Gale (Anger) -->
+		<ingredient id="11120" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11122" count="1" />
 	</item>
 	<item>
 		<ingredient id="164" count="1" /> <!-- Elysian -->
@@ -60,11 +108,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5604" count="1" /> <!-- Elysian - Critical Drain -->
 	</item>
+	<item> <!-- Masterwork: Elysian - Great Gale to Elysian - Great Gale (Critical Drain) -->
+		<ingredient id="11120" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11123" count="1" />
+	</item>
 	<item>
 		<ingredient id="213" count="1" /> <!-- Branch of the Mother Tree -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5605" count="1" /> <!-- Branch of Mother Tree - Conversion -->
+	</item>
+	<item> <!-- Masterwork: Branch of the Mother Tree - Nature to Branch of the Mother Tree - Nature (Conversion) -->
+		<ingredient id="11104" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11105" count="1" />
 	</item>
 	<item>
 		<ingredient id="213" count="1" /> <!-- Branch of the Mother Tree -->
@@ -72,11 +132,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5606" count="1" /> <!-- Branch of Mother Tree - Magic Damage -->
 	</item>
+	<item> <!-- Masterwork: Branch of the Mother Tree - Nature to Branch of the Mother Tree - Nature (Magic Damage) -->
+		<ingredient id="11104" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11106" count="1" />
+	</item>
 	<item>
 		<ingredient id="213" count="1" /> <!-- Branch of the Mother Tree -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5607" count="1" /> <!-- Branch of Mother Tree - Acumen -->
+	</item>
+	<item> <!-- Masterwork: Branch of the Mother Tree - Nature to Branch of the Mother Tree - Nature (Acumen) -->
+		<ingredient id="11104" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11107" count="1" />
 	</item>
 	<item>
 		<ingredient id="288" count="1" /> <!-- Carnage Bow -->
@@ -84,11 +156,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5608" count="1" /> <!-- Carnage Bow - Light -->
 	</item>
+	<item> <!-- Masterwork: Carnage Bow - Concentration to Carnage Bow - Concentration (Light Armor) -->
+		<ingredient id="11053" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11054" count="1" />
+	</item>
 	<item>
 		<ingredient id="288" count="1" /> <!-- Carnage Bow -->
 		<ingredient id="5578" count="1" /> <!-- Green Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5609" count="1" /> <!-- Carnage Bow - Critical Bleed -->
+	</item>
+	<item> <!-- Masterwork: Carnage Bow - Concentration to Carnage Bow - Concentration (Critical Bleed) -->
+		<ingredient id="11053" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11055" count="1" />
 	</item>
 	<item>
 		<ingredient id="288" count="1" /> <!-- Carnage Bow -->
@@ -96,11 +180,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5610" count="1" /> <!-- Carnage Bow - Mana Up -->
 	</item>
+	<item> <!-- Masterwork: Carnage Bow - Concentration to Carnage Bow - Concentration (Mana Up) -->
+		<ingredient id="11053" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11056" count="1" />
+	</item>
 	<item>
 		<ingredient id="289" count="1" /> <!-- Soul Bow -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5611" count="1" /> <!-- Soul Bow - Cheap Shot -->
+	</item>
+	<item> <!-- Masterwork: Soul Bow - Clairvoyance to Soul Bow - Clairvoyance (Cheap Shot) -->
+		<ingredient id="11124" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11125" count="1" />
 	</item>
 	<item>
 		<ingredient id="289" count="1" /> <!-- Soul Bow -->
@@ -108,11 +204,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5612" count="1" /> <!-- Soul Bow - Quick Recovery -->
 	</item>
+	<item> <!-- Masterwork: Soul Bow - Clairvoyance to Soul Bow - Clairvoyance (Quick Recovery) -->
+		<ingredient id="11124" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11126" count="1" />
+	</item>
 	<item>
 		<ingredient id="289" count="1" /> <!-- Soul Bow -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5613" count="1" /> <!-- Soul Bow - Critical Poison -->
+	</item>
+	<item> <!-- Masterwork: Soul Bow - Clairvoyance to Soul Bow - Clairvoyance (Critical Poison) -->
+		<ingredient id="11124" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11127" count="1" />
 	</item>
 	<item>
 		<ingredient id="235" count="1" /> <!-- Bloody Orchid -->
@@ -120,11 +228,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5614" count="1" /> <!-- Bloody Orchid - Focus -->
 	</item>
+	<item> <!-- Masterwork: Bloody Orchid - Confusion to Bloody Orchid - Confusion (Focus) -->
+		<ingredient id="11037" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11038" count="1" />
+	</item>
 	<item>
 		<ingredient id="235" count="1" /> <!-- Bloody Orchid -->
 		<ingredient id="5578" count="1" /> <!-- Green Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5615" count="1" /> <!-- Bloody Orchid - Back Blow -->
+	</item>
+	<item> <!-- Masterwork: Bloody Orchid - Confusion to Bloody Orchid - Confusion (Back Blow) -->
+		<ingredient id="11037" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11039" count="1" />
 	</item>
 	<item>
 		<ingredient id="235" count="1" /> <!-- Bloody Orchid -->
@@ -132,11 +252,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5616" count="1" /> <!-- Bloody Orchid - Critical Bleed -->
 	</item>
+	<item> <!-- Masterwork: Bloody Orchid - Confusion to Bloody Orchid - Confusion (Critical Bleed) -->
+		<ingredient id="11037" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11040" count="1" />
+	</item>
 	<item>
 		<ingredient id="236" count="1" /> <!-- Soul Separator -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5617" count="1" /> <!-- Soul Separator - Guidance -->
+	</item>
+	<item> <!-- Masterwork: Soul Separator - On Fire to Soul Separator - On Fire (Guidance) -->
+		<ingredient id="11116" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11117" count="1" />
 	</item>
 	<item>
 		<ingredient id="236" count="1" /> <!-- Soul Separator -->
@@ -144,11 +276,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5618" count="1" /> <!-- Soul Separator - Critical Damage -->
 	</item>
+	<item> <!-- Masterwork: Soul Separator - On Fire to Soul Separator - On Fire (Critical Damage) -->
+		<ingredient id="11116" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11118" count="1" />
+	</item>
 	<item>
 		<ingredient id="236" count="1" /> <!-- Soul Separator -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5619" count="1" /> <!-- Soul Separator - Rsk. Haste -->
+	</item>
+	<item> <!-- Masterwork: Soul Separator - On Fire to Soul Separator - On Fire (Rsk. Haste) -->
+		<ingredient id="11116" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11119" count="1" />
 	</item>
 	<item>
 		<ingredient id="269" count="1" /> <!-- Blood Tornado -->
@@ -156,11 +300,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5620" count="1" /> <!-- Blood Tornado - Haste -->
 	</item>
+	<item> <!-- Masterwork: Blood Tornado - Destruction to Blood Tornado - Destruction (Haste) -->
+		<ingredient id="11033" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11034" count="1" />
+	</item>
 	<item>
 		<ingredient id="269" count="1" /> <!-- Blood Tornado -->
 		<ingredient id="5578" count="1" /> <!-- Green Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5621" count="1" /> <!-- Blood Tornado - Focus -->
+	</item>
+	<item> <!-- Masterwork: Blood Tornado - Destruction to Blood Tornado - Destruction (Focus) -->
+		<ingredient id="11033" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11035" count="1" />
 	</item>
 	<item>
 		<ingredient id="269" count="1" /> <!-- Blood Tornado -->
@@ -168,11 +324,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5622" count="1" /> <!-- Blood Tornado - Anger -->
 	</item>
+	<item> <!-- Masterwork: Blood Tornado - Destruction to Blood Tornado - Destruction (Anger) -->
+		<ingredient id="11033" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11036" count="1" />
+	</item>
 	<item>
 		<ingredient id="270" count="1" /> <!-- Dragon Grinder -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5623" count="1" /> <!-- Dragon Grinder - Rsk. Evasion -->
+	</item>
+	<item> <!-- Masterwork: Dragon Grinder - Earth to Dragon Grinder - Earth (Rsk. Evasion) -->
+		<ingredient id="11092" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11093" count="1" />
 	</item>
 	<item>
 		<ingredient id="270" count="1" /> <!-- Dragon Grinder -->
@@ -180,11 +348,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5624" count="1" /> <!-- Dragon Grinder - Guidance -->
 	</item>
+	<item> <!-- Masterwork: Dragon Grinder - Earth to Dragon Grinder - Earth (Guidance) -->
+		<ingredient id="11092" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11094" count="1" />
+	</item>
 	<item>
 		<ingredient id="270" count="1" /> <!-- Dragon Grinder -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5625" count="1" /> <!-- Dragon Grinder - Health -->
+	</item>
+	<item> <!-- Masterwork: Dragon Grinder - Earth to Dragon Grinder - Earth (Health) -->
+		<ingredient id="11092" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11095" count="1" />
 	</item>
 	<item>
 		<ingredient id="98" count="1" /> <!-- Halberd -->
@@ -192,11 +372,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5626" count="1" /> <!-- Halberd - Haste -->
 	</item>
+	<item> <!-- Masterwork: Halberd - Lightning to Halberd - Lightning (Haste) -->
+		<ingredient id="11070" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11071" count="1" />
+	</item>
 	<item>
 		<ingredient id="98" count="1" /> <!-- Halberd -->
 		<ingredient id="5578" count="1" /> <!-- Green Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5627" count="1" /> <!-- Halberd - Critical Stun -->
+	</item>
+	<item> <!-- Masterwork: Halberd - Lightning to Halberd - Lightning (Critical Stun) -->
+		<ingredient id="11070" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11072" count="1" />
 	</item>
 	<item>
 		<ingredient id="98" count="1" /> <!-- Halberd -->
@@ -204,11 +396,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5628" count="1" /> <!-- Halberd - Wide Blow -->
 	</item>
+	<item> <!-- Masterwork: Halberd - Lightning to Halberd - Lightning (Wide Blow) -->
+		<ingredient id="11070" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11073" count="1" />
+	</item>
 	<item>
 		<ingredient id="305" count="1" /> <!-- Tallum Glaive -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5632" count="1" /> <!-- Tallum Glaive - Guidance -->
+	</item>
+	<item> <!-- Masterwork: Tallum Glaive - On Fire to Tallum Glaive - On Fire (Guidance) -->
+		<ingredient id="11128" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11129" count="1" />
 	</item>
 	<item>
 		<ingredient id="305" count="1" /> <!-- Tallum Glaive -->
@@ -216,11 +420,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5633" count="1" /> <!-- Tallum Glaive - Health -->
 	</item>
+	<item> <!-- Masterwork: Tallum Glaive - On Fire to Tallum Glaive - On Fire (Health) -->
+		<ingredient id="11128" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11130" count="1" />
+	</item>
 	<item>
 		<ingredient id="305" count="1" /> <!-- Tallum Glaive -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5634" count="1" /> <!-- Tallum Glaive - Wide Blow -->
+	</item>
+	<item> <!-- Masterwork: Tallum Glaive - On Fire to Tallum Glaive - On Fire (Wide Blow) -->
+		<ingredient id="11128" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11131" count="1" />
 	</item>
 	<item>
 		<ingredient id="80" count="1" /> <!-- Tallum Blade -->
@@ -228,11 +444,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5635" count="1" /> <!-- Talum Blade - Critical Poison -->
 	</item>
+	<item> <!-- Masterwork: Tallum Blade - Destruction to Tallum Blade - Destruction (Critical Poison) -->
+		<ingredient id="11058" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11059" count="1" />
+	</item>
 	<item>
 		<ingredient id="80" count="1" /> <!-- Tallum Blade -->
 		<ingredient id="5578" count="1" /> <!-- Green Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5636" count="1" /> <!-- Talum Blade - Haste -->
+	</item>
+	<item> <!-- Masterwork: Tallum Blade - Destruction to Tallum Blade - Destruction (Haste) -->
+		<ingredient id="11058" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11060" count="1" />
 	</item>
 	<item>
 		<ingredient id="80" count="1" /> <!-- Tallum Blade -->
@@ -240,11 +468,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5637" count="1" /> <!-- Talum Blade - Anger -->
 	</item>
+	<item> <!-- Masterwork: Tallum Blade - Destruction to Tallum Blade - Destruction (Anger) -->
+		<ingredient id="11058" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11061" count="1" />
+	</item>
 	<item>
 		<ingredient id="150" count="1" /> <!-- Elemental Sword -->
 		<ingredient id="5577" count="1" /> <!-- Red Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5638" count="1" /> <!-- Elemental Sword - Magic Power -->
+	</item>
+	<item> <!-- Masterwork: Elemental Sword - Hail to Elemental Sword - Hail (M. Atk.) -->
+		<ingredient id="11041" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11042" count="1" />
 	</item>
 	<item>
 		<ingredient id="150" count="1" /> <!-- Elemental Sword -->
@@ -252,11 +492,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5639" count="1" /> <!-- Elemental Sword - Magic Paralyze -->
 	</item>
+	<item> <!-- Masterwork: Elemental Sword - Hail to Elemental Sword - Hail (Magic Paralyze) -->
+		<ingredient id="11041" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11043" count="1" />
+	</item>
 	<item>
 		<ingredient id="150" count="1" /> <!-- Elemental Sword -->
 		<ingredient id="5579" count="1" /> <!-- Blue Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="5640" count="1" /> <!-- Elemental Sword - Empower -->
+	</item>
+	<item> <!-- Masterwork: Elemental Sword - Hail to Elemental Sword - Hail (Empower) -->
+		<ingredient id="11041" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11044" count="1" />
 	</item>
 	<item>
 		<ingredient id="151" count="1" /> <!-- Sword of Miracles -->
@@ -264,11 +516,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5641" count="1" /> <!-- Sword of Miracles - Magic Power -->
 	</item>
+	<item> <!-- Masterwork: Sword of Miracles - Holy Spirit to Sword of Miracles - Holy Spirit (M. Atk.) -->
+		<ingredient id="11108" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11109" count="1" />
+	</item>
 	<item>
 		<ingredient id="151" count="1" /> <!-- Sword of Miracles -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5642" count="1" /> <!-- Sword of Miracles - Magic Silence -->
+	</item>
+	<item> <!-- Masterwork: Sword of Miracles - Holy Spirit to Sword of Miracles - Holy Spirit (Magic Silence) -->
+		<ingredient id="11108" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11110" count="1" />
 	</item>
 	<item>
 		<ingredient id="151" count="1" /> <!-- Sword of Miracles -->
@@ -276,11 +540,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5643" count="1" /> <!-- Sword of Miracles - Acumen -->
 	</item>
+	<item> <!-- Masterwork: Sword of Miracles - Holy Spirit to Sword of Miracles - Holy Spirit (Acumen) -->
+		<ingredient id="11108" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11111" count="1" />
+	</item>
 	<item>
 		<ingredient id="81" count="1" /> <!-- Dragon Slayer -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5644" count="1" /> <!-- Dragon Slayer - Health -->
+	</item>
+	<item> <!-- Masterwork: Dragon Slayer - Evil Spirit to Dragon Slayer - Evil Spirit (Health) -->
+		<ingredient id="11096" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11097" count="1" />
 	</item>
 	<item>
 		<ingredient id="81" count="1" /> <!-- Dragon Slayer -->
@@ -288,11 +564,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5645" count="1" /> <!-- Dragon Slayer - Critical Bleed -->
 	</item>
+	<item> <!-- Masterwork: Dragon Slayer - Evil Spirit to Dragon Slayer - Evil Spirit (Critical Bleed) -->
+		<ingredient id="11096" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11098" count="1" />
+	</item>
 	<item>
 		<ingredient id="81" count="1" /> <!-- Dragon Slayer -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5646" count="1" /> <!-- Dragon Slayer - Critical Drain -->
+	</item>
+	<item> <!-- Masterwork: Dragon Slayer - Evil Spirit to Dragon Slayer - Evil Spirit (Critical Drain) -->
+		<ingredient id="11096" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11099" count="1" />
 	</item>
 	<item>
 		<ingredient id="2500" count="1" /> <!-- Dark Legion's Edge -->
@@ -300,11 +588,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5647" count="1" /> <!-- Dark Legion's Edge - Critical Damage -->
 	</item>
+	<item> <!-- Masterwork: Dark Legion's Edge - Thunder to Dark Legion's Edge - Thunder (Critical Damage) -->
+		<ingredient id="11080" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11081" count="1" />
+	</item>
 	<item>
 		<ingredient id="2500" count="1" /> <!-- Dark Legion's Edge -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5648" count="1" /> <!-- Dark Legion's Edge - Health -->
+	</item>
+	<item> <!-- Masterwork: Dark Legion's Edge - Thunder to Dark Legion's Edge - Thunder (Health) -->
+		<ingredient id="11080" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11082" count="1" />
 	</item>
 	<item>
 		<ingredient id="2500" count="1" /> <!-- Dark Legion's Edge -->
@@ -312,11 +612,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="5649" count="1" /> <!-- Dark Legion's Edge - Rsk. Focus -->
 	</item>
+	<item> <!-- Masterwork: Dark Legion's Edge - Thunder to Dark Legion's Edge - Thunder (Rsk. Focus) -->
+		<ingredient id="11080" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11083" count="1" />
+	</item>
 	<item>
 		<ingredient id="7884" count="1" /> <!-- Infernal Master -->
 		<ingredient id="5577" count="1" /> <!-- Red Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8108" count="1" /> <!-- Infernal Master - Haste -->
+	</item>
+	<item> <!-- Masterwork: Infernal Master - Concentration to Infernal Master - Concentration (Haste) -->
+		<ingredient id="11049" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11050" count="1" />
 	</item>
 	<item>
 		<ingredient id="7884" count="1" /> <!-- Infernal Master -->
@@ -324,11 +636,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8109" count="1" /> <!-- Infernal Master - Critical Damage -->
 	</item>
+	<item> <!-- Masterwork: Infernal Master - Concentration to Infernal Master - Concentration (Critical Damage) -->
+		<ingredient id="11049" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11051" count="1" />
+	</item>
 	<item>
 		<ingredient id="7884" count="1" /> <!-- Infernal Master -->
 		<ingredient id="5579" count="1" /> <!-- Blue Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8110" count="1" /> <!-- Infernal Master - Focus -->
+	</item>
+	<item> <!-- Masterwork: Infernal Master - Concentration to Infernal Master - Concentration (Focus) -->
+		<ingredient id="11049" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11052" count="1" />
 	</item>
 	<item>
 		<ingredient id="7899" count="1" /> <!-- Destroyer Hammer -->
@@ -336,11 +660,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8126" count="1" /> <!-- Destroyer Hammer - Health -->
 	</item>
+	<item> <!-- Masterwork: Destroyer Hammer - Lightning to Destroyer Hammer - Lightning (Health) -->
+		<ingredient id="11062" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11063" count="1" />
+	</item>
 	<item>
 		<ingredient id="7899" count="1" /> <!-- Destroyer Hammer -->
 		<ingredient id="5578" count="1" /> <!-- Green Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8127" count="1" /> <!-- Destroyer Hammer - Haste -->
+	</item>
+	<item> <!-- Masterwork: Destroyer Hammer - Lightning to Destroyer Hammer - Lightning (Haste) -->
+		<ingredient id="11062" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11064" count="1" />
 	</item>
 	<item>
 		<ingredient id="7899" count="1" /> <!-- Destroyer Hammer -->
@@ -348,11 +684,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8128" count="1" /> <!-- Destroyer Hammer - Critical Drain -->
 	</item>
+	<item> <!-- Masterwork: Destroyer Hammer - Lightning to Destroyer Hammer - Lightning (Critical Drain) -->
+		<ingredient id="11062" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11065" count="1" />
+	</item>
 	<item>
 		<ingredient id="7902" count="1" /> <!-- Doom Crusher -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="8135" count="1" /> <!-- Doom Crusher - Health -->
+	</item>
+	<item> <!-- Masterwork: Doom Crusher - Thunder to Doom Crusher - Thunder (Health) -->
+		<ingredient id="11088" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11089" count="1" />
 	</item>
 	<item>
 		<ingredient id="7902" count="1" /> <!-- Doom Crusher -->
@@ -360,11 +708,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="8136" count="1" /> <!-- Doom Crusher - Anger -->
 	</item>
+	<item> <!-- Masterwork: Doom Crusher - Thunder to Doom Crusher - Thunder (Anger) -->
+		<ingredient id="11088" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11090" count="1" />
+	</item>
 	<item>
 		<ingredient id="7902" count="1" /> <!-- Doom Crusher -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="8137" count="1" /> <!-- Doom Crusher - Rsk. Haste -->
+	</item>
+	<item> <!-- Masterwork: Doom Crusher - Thunder to Doom Crusher - Thunder (Rsk. Haste) -->
+		<ingredient id="11088" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11091" count="1" />
 	</item>
 	<item>
 		<ingredient id="7894" count="1" /> <!-- Spiritual Eye -->
@@ -372,11 +732,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8147" count="1" /> <!-- Spiritual Eye - Mana Up -->
 	</item>
+	<item> <!-- Masterwork: Spiritual Eye - Hail to Spiritual Eye - Hail (Mana Up) -->
+		<ingredient id="11045" count="1" />
+		<ingredient id="5577" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11046" count="1" />
+	</item>
 	<item>
 		<ingredient id="7894" count="1" /> <!-- Spiritual Eye -->
 		<ingredient id="5578" count="1" /> <!-- Green Soul Crystal - Stage 11 -->
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8148" count="1" /> <!-- Spiritual Eye - Magic Poison -->
+	</item>
+	<item> <!-- Masterwork: Spiritual Eye - Hail to Spiritual Eye - Hail (Magic Poison) -->
+		<ingredient id="11045" count="1" />
+		<ingredient id="5578" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11047" count="1" />
 	</item>
 	<item>
 		<ingredient id="7894" count="1" /> <!-- Spiritual Eye -->
@@ -384,11 +756,23 @@
 		<ingredient id="2133" count="140" /> <!-- Gemstone A -->
 		<production id="8149" count="1" /> <!-- Spiritual Eye - Acumen -->
 	</item>
+	<item> <!-- Masterwork: Spiritual Eye - Hail to Spiritual Eye - Hail (Acumen) -->
+		<ingredient id="11045" count="1" />
+		<ingredient id="5579" count="1" />
+		<ingredient id="2133" count="140" />
+		<production id="11048" count="1" />
+	</item>
 	<item>
 		<ingredient id="7895" count="1" /> <!-- Flaming Dragon Skull -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="8150" count="1" /> <!-- Flaming Dragon Skull - Acumen -->
+	</item>
+	<item> <!-- Masterwork: Flaming Dragon Skull - Wisdom to Flaming Dragon Skull - Wisdom (Acumen) -->
+		<ingredient id="11100" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11101" count="1" />
 	</item>
 	<item>
 		<ingredient id="7895" count="1" /> <!-- Flaming Dragon Skull -->
@@ -396,11 +780,23 @@
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="8151" count="1" /> <!-- Flaming Dragon Skull - Magic Power -->
 	</item>
+	<item> <!-- Masterwork: Flaming Dragon Skull - Wisdom to Flaming Dragon Skull - Wisdom (M. Atk.) -->
+		<ingredient id="11100" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11102" count="1" />
+	</item>
 	<item>
 		<ingredient id="7895" count="1" /> <!-- Flaming Dragon Skull -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="157" /> <!-- Gemstone A -->
 		<production id="8152" count="1" /> <!-- Flaming Dragon Skull - Magic Silence -->
+	</item>
+	<item> <!-- Masterwork: Flaming Dragon Skull - Wisdom to Flaming Dragon Skull - Wisdom (Magic Silence) -->
+		<ingredient id="11100" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="157" />
+		<production id="11103" count="1" />
 	</item>
 	<item>
 		<ingredient id="8678" count="1" /> <!-- Sirra's Blade -->
@@ -408,11 +804,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8788" count="1" /> <!-- Sirra's Blade - Haste -->
 	</item>
+	<item> <!-- Masterwork: Sirra's Blade - Landslide to Sirra's Blade - Landslide (Haste) -->
+		<ingredient id="11169" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11170" count="1" />
+	</item>
 	<item>
 		<ingredient id="8678" count="1" /> <!-- Sirra's Blade -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8789" count="1" /> <!-- Sirra's Blade - Health -->
+	</item>
+	<item> <!-- Masterwork: Sirra's Blade - Landslide to Sirra's Blade - Landslide (Health) -->
+		<ingredient id="11169" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11171" count="1" />
 	</item>
 	<item>
 		<ingredient id="8678" count="1" /> <!-- Sirra's Blade -->
@@ -420,11 +828,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8790" count="1" /> <!-- Sirra's Blade - Critical Poison -->
 	</item>
+	<item> <!-- Masterwork: Sirra's Blade - Landslide to Sirra's Blade - Landslide (Critical Poison) -->
+		<ingredient id="11169" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11172" count="1" />
+	</item>
 	<item>
 		<ingredient id="8679" count="1" /> <!-- Sword of Ipos -->
 		<ingredient id="5582" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8791" count="1" /> <!-- Sword of Ipos - Focus -->
+	</item>
+	<item> <!-- Masterwork: Sword of Ipos - Earth to Sword of Ipos - Earth (Focus) -->
+		<ingredient id="11161" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11162" count="1" />
 	</item>
 	<item>
 		<ingredient id="8679" count="1" /> <!-- Sword of Ipos -->
@@ -432,11 +852,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8792" count="1" /> <!-- Sword of Ipos - Haste -->
 	</item>
+	<item> <!-- Masterwork: Sword of Ipos - Earth to Sword of Ipos - Earth (Haste) -->
+		<ingredient id="11161" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11163" count="1" />
+	</item>
 	<item>
 		<ingredient id="8679" count="1" /> <!-- Sword of Ipos -->
 		<ingredient id="5580" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8793" count="1" /> <!-- Sword of Ipos - Health -->
+	</item>
+	<item> <!-- Masterwork: Sword of Ipos - Earth to Sword of Ipos - Earth (Health) -->
+		<ingredient id="11161" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11164" count="1" />
 	</item>
 	<item>
 		<ingredient id="8680" count="1" /> <!-- Barakiel's Axe -->
@@ -444,11 +876,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8794" count="1" /> <!-- Barakiel's Axe - Health -->
 	</item>
+	<item> <!-- Masterwork: Barakiel's Axe - Mild to Barakiel's Axe - Mild (Health) -->
+		<ingredient id="11141" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11142" count="1" />
+	</item>
 	<item>
 		<ingredient id="8680" count="1" /> <!-- Barakiel's Axe -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8795" count="1" /> <!-- Barakiel's Axe - Haste -->
+	</item>
+	<item> <!-- Masterwork: Barakiel's Axe - Mild to Barakiel's Axe - Mild (Haste) -->
+		<ingredient id="11141" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11143" count="1" />
 	</item>
 	<item>
 		<ingredient id="8680" count="1" /> <!-- Barakiel's Axe -->
@@ -456,11 +900,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8796" count="1" /> <!-- Barakiel's Axe - Focus -->
 	</item>
+	<item> <!-- Masterwork: Barakiel's Axe - Mild to Barakiel's Axe - Mild (Focus) -->
+		<ingredient id="11141" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11144" count="1" />
+	</item>
 	<item>
 		<ingredient id="8681" count="1" /> <!-- Behemoth's Tuning Fork -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8797" count="1" /> <!-- Behemoth's Tuning Fork - Focus -->
+	</item>
+	<item> <!-- Masterwork: Behemoth' Tuning Fork - Destruction to Behemoth' Tuning Fork - Destruction (Focus) -->
+		<ingredient id="11149" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11150" count="1" />
 	</item>
 	<item>
 		<ingredient id="8681" count="1" /> <!-- Behemoth's Tuning Fork -->
@@ -468,11 +924,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8798" count="1" /> <!-- Behemoth's Tuning Fork - Health -->
 	</item>
+	<item> <!-- Masterwork: Behemoth' Tuning Fork - Destruction to Behemoth' Tuning Fork - Destruction (Health) -->
+		<ingredient id="11149" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11151" count="1" />
+	</item>
 	<item>
 		<ingredient id="8681" count="1" /> <!-- Behemoth's Tuning Fork -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8799" count="1" /> <!-- Behemoth's Tuning Fork - Anger -->
+	</item>
+	<item> <!-- Masterwork: Behemoth' Tuning Fork - Destruction to Behemoth' Tuning Fork - Destruction (Anger) -->
+		<ingredient id="11149" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11152" count="1" />
 	</item>
 	<item>
 		<ingredient id="8682" count="1" /> <!-- Naga Storm -->
@@ -480,11 +948,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8800" count="1" /> <!-- Naga Storm - Focus -->
 	</item>
+	<item> <!-- Masterwork: Naga Storm - Molar to Naga Storm - Molar (Focus) -->
+		<ingredient id="11133" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11134" count="1" />
+	</item>
 	<item>
 		<ingredient id="8682" count="1" /> <!-- Naga Storm -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8801" count="1" /> <!-- Naga Storm - Critical Damage -->
+	</item>
+	<item> <!-- Masterwork: Naga Storm - Molar to Naga Storm - Molar (Critical Damage) -->
+		<ingredient id="11133" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11135" count="1" />
 	</item>
 	<item>
 		<ingredient id="8682" count="1" /> <!-- Naga Storm -->
@@ -492,11 +972,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8802" count="1" /> <!-- Naga Storm - Back Blow -->
 	</item>
+	<item> <!-- Masterwork: Naga Storm - Molar to Naga Storm - Molar (Back Blow) -->
+		<ingredient id="11133" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11136" count="1" />
+	</item>
 	<item>
 		<ingredient id="8683" count="1" /> <!-- Tiphon's Spear -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8803" count="1" /> <!-- Tiphon's Spear - Critical Stun -->
+	</item>
+	<item> <!-- Masterwork: Tiphon's Spear - Landslide to Tiphon's Spear - Landslide (Critical Stun) -->
+		<ingredient id="11177" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11178" count="1" />
 	</item>
 	<item>
 		<ingredient id="8683" count="1" /> <!-- Tiphon's Spear -->
@@ -504,11 +996,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8804" count="1" /> <!-- Tiphon's Spear - Towering Blow -->
 	</item>
+	<item> <!-- Masterwork: Tiphon's Spear - Landslide to Tiphon's Spear - Landslide (Long Blow) -->
+		<ingredient id="11177" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11179" count="1" />
+	</item>
 	<item>
 		<ingredient id="8683" count="1" /> <!-- Tiphon's Spear -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8805" count="1" /> <!-- Tiphon's Spear - Wild Blow -->
+	</item>
+	<item> <!-- Masterwork: Tiphon's Spear - Landslide to Tiphon's Spear - Landslide (Wild Blow) -->
+		<ingredient id="11177" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11180" count="1" />
 	</item>
 	<item>
 		<ingredient id="8684" count="1" /> <!-- Shyeed's Bow -->
@@ -516,11 +1020,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8806" count="1" /> <!-- Shyeed's Bow - Cheap Shot -->
 	</item>
+	<item> <!-- Masterwork: Shyeed's Bow - Concentration to Shyeed's Bow - Concentration (Cheap Shot) -->
+		<ingredient id="11157" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11158" count="1" />
+	</item>
 	<item>
 		<ingredient id="8684" count="1" /> <!-- Shyeed's Bow -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8807" count="1" /> <!-- Shyeed's Bow - Focus -->
+	</item>
+	<item> <!-- Masterwork: Shyeed's Bow - Concentration to Shyeed's Bow - Concentration (Focus) -->
+		<ingredient id="11157" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11159" count="1" />
 	</item>
 	<item>
 		<ingredient id="8684" count="1" /> <!-- Shyeed's Bow -->
@@ -528,11 +1044,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8808" count="1" /> <!-- Shyeed's Bow - Quick Recovery -->
 	</item>
+	<item> <!-- Masterwork: Shyeed's Bow - Concentration to Shyeed's Bow - Concentration (Quick Recovery) -->
+		<ingredient id="11157" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11160" count="1" />
+	</item>
 	<item>
 		<ingredient id="8685" count="1" /> <!-- Sobekk's Hurricane -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8809" count="1" /> <!-- Sobekk's Hurricane - Rsk. Haste -->
+	</item>
+	<item> <!-- Masterwork: Sobekk's Hurricane - Landslide to Sobekk's Hurricane - Landslide (Rsk. Haste) -->
+		<ingredient id="11165" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11166" count="1" />
 	</item>
 	<item>
 		<ingredient id="8685" count="1" /> <!-- Sobekk's Hurricane -->
@@ -540,11 +1068,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8810" count="1" /> <!-- Sobekk's Hurricane - Haste -->
 	</item>
+	<item> <!-- Masterwork: Sobekk's Hurricane - Landslide to Sobekk's Hurricane - Landslide (Haste) -->
+		<ingredient id="11165" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11167" count="1" />
+	</item>
 	<item>
 		<ingredient id="8685" count="1" /> <!-- Sobekk's Hurricane -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8811" count="1" /> <!-- Sobekk's Hurricane - Critical Drain -->
+	</item>
+	<item> <!-- Masterwork: Sobekk's Hurricane - Landslide to Sobekk's Hurricane - Landslide (Critical Drain) -->
+		<ingredient id="11165" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11168" count="1" />
 	</item>
 	<item>
 		<ingredient id="8686" count="1" /> <!-- Themis' Tongue -->
@@ -552,11 +1092,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8812" count="1" /> <!-- Themis' Tongue - Mana Up -->
 	</item>
+	<item> <!-- Masterwork: Themis' Tongue - Cleverness to Themis' Tongue - Cleverness (Mana Up) -->
+		<ingredient id="11182" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11183" count="1" />
+	</item>
 	<item>
 		<ingredient id="8686" count="1" /> <!-- Themis' Tongue -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8813" count="1" /> <!-- Themis' Tongue - Magic Mental Shield -->
+	</item>
+	<item> <!-- Masterwork: Themis' Tongue - Cleverness to Themis' Tongue - Cleverness (Magic Mental Shield) -->
+		<ingredient id="11182" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11184" count="1" />
 	</item>
 	<item>
 		<ingredient id="8686" count="1" /> <!-- Themis' Tongue -->
@@ -564,11 +1116,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8814" count="1" /> <!-- Themis' Tongue - Magic Focus -->
 	</item>
+	<item> <!-- Masterwork: Themis' Tongue - Cleverness to Themis' Tongue - Cleverness (Magic Focus) -->
+		<ingredient id="11182" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11185" count="1" />
+	</item>
 	<item>
 		<ingredient id="8687" count="1" /> <!-- Cabrio's Hand -->
 		<ingredient id="5580" count="1" /> <!-- Red Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8815" count="1" /> <!-- Cabrio's Hand - Conversion -->
+	</item>
+	<item> <!-- Masterwork: Cabrio's Hand - Cleverness to Cabrio's Hand - Cleverness (Conversion) -->
+		<ingredient id="11186" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11187" count="1" />
 	</item>
 	<item>
 		<ingredient id="8687" count="1" /> <!-- Cabrio's Hand -->
@@ -576,11 +1140,23 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8816" count="1" /> <!-- Cabrio's Hand - Mana Up -->
 	</item>
+	<item> <!-- Masterwork: Cabrio's Hand - Cleverness to Cabrio's Hand - Cleverness (Mana Up) -->
+		<ingredient id="11186" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11188" count="1" />
+	</item>
 	<item>
 		<ingredient id="8687" count="1" /> <!-- Cabrio's Hand -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8817" count="1" /> <!-- Cabrio's Hand - Magic Silence -->
+	</item>
+	<item> <!-- Masterwork: Cabrio's Hand - Cleverness to Cabrio's Hand - Cleverness (Magic Silence) -->
+		<ingredient id="11186" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11189" count="1" />
 	</item>
 	<item>
 		<ingredient id="8688" count="1" /> <!-- Daimon Crystal -->
@@ -588,16 +1164,34 @@
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8818" count="1" /> <!-- Daimon Crystal - Mana Up -->
 	</item>
+	<item> <!-- Masterwork: Daimon Crystal - Wisdom to Daimon Crystal - Wisdom (Mana Up) -->
+		<ingredient id="11137" count="1" />
+		<ingredient id="5580" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11138" count="1" />
+	</item>
 	<item>
 		<ingredient id="8688" count="1" /> <!-- Daimon Crystal -->
 		<ingredient id="5581" count="1" /> <!-- Green Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8819" count="1" /> <!-- Daimon Crystal - Acumen -->
 	</item>
+	<item> <!-- Masterwork: Daimon Crystal - Wisdom to Daimon Crystal - Wisdom (Acumen) -->
+		<ingredient id="11137" count="1" />
+		<ingredient id="5581" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11139" count="1" />
+	</item>
 	<item>
 		<ingredient id="8688" count="1" /> <!-- Daimon Crystal -->
 		<ingredient id="5582" count="1" /> <!-- Blue Soul Crystal - Stage 12 -->
 		<ingredient id="2133" count="170" /> <!-- Gemstone A -->
 		<production id="8820" count="1" /> <!-- Daimon Crystal - Magic Mental Shield -->
+	</item>
+	<item> <!-- Masterwork: Daimon Crystal - Wisdom to Daimon Crystal - Wisdom (Magic Mental Shield) -->
+		<ingredient id="11137" count="1" />
+		<ingredient id="5582" count="1" />
+		<ingredient id="2133" count="170" />
+		<production id="11140" count="1" />
 	</item>
 </list>

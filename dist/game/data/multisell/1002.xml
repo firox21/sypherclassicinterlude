@@ -22,11 +22,19 @@
 		<!-- Zubei's Gauntlets - Heavy Armor -->
 		<production count="1" id="5710" />
 	</item>
+	<item> <!-- Masterwork: Sealed Zubei's Gauntlets to Zubei's Gauntlets (Heavy Armor) -->
+		<ingredient count="1" id="11349" />
+		<production count="1" id="11356" />
+	</item>
 	<item>
 		<!-- Sealed Zubei's Gauntlets -->
 		<ingredient count="1" id="612" />
 		<!-- Zubei's Gauntlets - Light Armor -->
 		<production count="1" id="5711" />
+	</item>
+	<item> <!-- Masterwork: Sealed Zubei's Gauntlets to Zubei's Gauntlets (Light Armor) -->
+		<ingredient count="1" id="11349" />
+		<production count="1" id="11357" />
 	</item>
 	<item>
 		<!-- Sealed Zubei's Gauntlets -->
@@ -34,11 +42,19 @@
 		<!-- Zubei's Gauntlets - Robe -->
 		<production count="1" id="5712" />
 	</item>
+	<item> <!-- Masterwork: Sealed Zubei's Gauntlets to Zubei's Gauntlets (Robe) -->
+		<ingredient count="1" id="11349" />
+		<production count="1" id="11358" />
+	</item>
 	<item>
 		<!-- Sealed Avadon Gloves -->
 		<ingredient count="1" id="2464" />
 		<!-- Avadon Gloves - Heavy Armor -->
 		<production count="1" id="5714" />
+	</item>
+	<item> <!-- Masterwork: Sealed Avadon Gloves to Avadon Gloves (Heavy Armor) -->
+		<ingredient count="1" id="11351" />
+		<production count="1" id="11365" />
 	</item>
 	<item>
 		<!-- Sealed Avadon Gloves -->
@@ -46,11 +62,19 @@
 		<!-- Avadon Gloves - Light Armor -->
 		<production count="1" id="5715" />
 	</item>
+	<item> <!-- Masterwork: Sealed Avadon Gloves to Avadon Gloves (Light Armor) -->
+		<ingredient count="1" id="11351" />
+		<production count="1" id="11366" />
+	</item>
 	<item>
 		<!-- Sealed Avadon Gloves -->
 		<ingredient count="1" id="2464" />
 		<!-- Avadon Gloves - Robe -->
 		<production count="1" id="5716" />
+	</item>
+	<item> <!-- Masterwork: Sealed Avadon Gloves to Avadon Gloves (Robe) -->
+		<ingredient count="1" id="11351" />
+		<production count="1" id="11367" />
 	</item>
 	<item>
 		<!-- Sealed Blue Wolf Gloves -->
@@ -58,11 +82,19 @@
 		<!-- Blue Wolf Gloves - Heavy Armor -->
 		<production count="1" id="5718" />
 	</item>
+	<item> <!-- Masterwork: Sealed Blue Wolf Gloves to Blue Wolf Gloves (Heavy Armor) -->
+		<ingredient count="1" id="11392" />
+		<production count="1" id="11399" />
+	</item>
 	<item>
 		<!-- Sealed Blue Wolf Gloves -->
 		<ingredient count="1" id="2487" />
 		<!-- Blue Wolf Gloves - Light Armor -->
 		<production count="1" id="5719" />
+	</item>
+	<item> <!-- Masterwork: Sealed Blue Wolf Gloves to Blue Wolf Gloves (Light Armor) -->
+		<ingredient count="1" id="11392" />
+		<production count="1" id="11400" />
 	</item>
 	<item>
 		<!-- Sealed Blue Wolf Gloves -->
@@ -70,11 +102,19 @@
 		<!-- Blue Wolf Gloves - Robe -->
 		<production count="1" id="5720" />
 	</item>
+	<item> <!-- Masterwork: Sealed Blue Wolf Gloves to Blue Wolf Gloves (Robe) -->
+		<ingredient count="1" id="11392" />
+		<production count="1" id="11401" />
+	</item>
 	<item>
 		<!-- Sealed Doom Gloves -->
 		<ingredient count="1" id="2475" />
 		<!-- Doom Gloves - Heavy Armor -->
 		<production count="1" id="5722" />
+	</item>
+	<item> <!-- Masterwork: Sealed Doom Gloves to Doom Gloves (Heavy Armor) -->
+		<ingredient count="1" id="11389" />
+		<production count="1" id="11379" />
 	</item>
 	<item>
 		<!-- Sealed Doom Gloves -->
@@ -82,11 +122,19 @@
 		<!-- Doom Gloves - Light Armor -->
 		<production count="1" id="5723" />
 	</item>
+	<item> <!-- Masterwork: Sealed Doom Gloves to Doom Gloves (Light Armor) -->
+		<ingredient count="1" id="11389" />
+		<production count="1" id="11380" />
+	</item>
 	<item>
 		<!-- Sealed Doom Gloves -->
 		<ingredient count="1" id="2475" />
 		<!-- Doom Gloves - Robe -->
 		<production count="1" id="5724" />
+	</item>
+	<item> <!-- Masterwork: Sealed Doom Gloves to Doom Gloves (Robe) -->
+		<ingredient count="1" id="11389" />
+		<production count="1" id="11381" />
 	</item>
 	<item>
 		<!-- Sealed Zubei's Boots -->
@@ -94,11 +142,19 @@
 		<!-- Zubei's Boots - Heavy Armor -->
 		<production count="1" id="5726" />
 	</item>
+	<item> <!-- Masterwork: Sealed Zubei's Boots to Zubei's Boots (Heavy Armor) -->
+		<ingredient count="1" id="11350" />
+		<production count="1" id="11359" />
+	</item>
 	<item>
 		<!-- Sealed Zubei's Boots -->
 		<ingredient count="1" id="554" />
 		<!-- Zubei's Boots - Light Armor -->
 		<production count="1" id="5727" />
+	</item>
+	<item> <!-- Masterwork: Sealed Zubei's Boots to Zubei's Boots (Light Armor) -->
+		<ingredient count="1" id="11350" />
+		<production count="1" id="11360" />
 	</item>
 	<item>
 		<!-- Sealed Zubei's Boots -->
@@ -106,11 +162,19 @@
 		<!-- Zubei's Boots - Robe -->
 		<production count="1" id="5728" />
 	</item>
+	<item> <!-- Masterwork: Sealed Zubei's Boots to Zubei's Boots (Robe) -->
+		<ingredient count="1" id="11350" />
+		<production count="1" id="11361" />
+	</item>
 	<item>
 		<!-- Sealed Avadon Boots -->
 		<ingredient count="1" id="600" />
 		<!-- Avadon Boots - Heavy Armor -->
 		<production count="1" id="5730" />
+	</item>
+	<item> <!-- Masterwork: Sealed Avadon Boots to Avadon Boots (Heavy Armor) -->
+		<ingredient count="1" id="11352" />
+		<production count="1" id="11370" />
 	</item>
 	<item>
 		<!-- Sealed Avadon Boots -->
@@ -118,11 +182,19 @@
 		<!-- Avadon Boots - Light Armor -->
 		<production count="1" id="5731" />
 	</item>
+	<item> <!-- Masterwork: Sealed Avadon Boots to Avadon Boots (Light Armor) -->
+		<ingredient count="1" id="11352" />
+		<production count="1" id="11371" />
+	</item>
 	<item>
 		<!-- Sealed Avadon Boots -->
 		<ingredient count="1" id="600" />
 		<!-- Avadon Boots - Robe -->
 		<production count="1" id="5732" />
+	</item>
+	<item> <!-- Masterwork: Sealed Avadon Boots to Avadon Boots (Robe) -->
+		<ingredient count="1" id="11352" />
+		<production count="1" id="11372" />
 	</item>
 	<item>
 		<!-- Sealed Blue Wolf Boots -->
@@ -130,11 +202,19 @@
 		<!-- Blue Wolf Boots - Heavy Armor -->
 		<production count="1" id="5734" />
 	</item>
+	<item> <!-- Masterwork: Sealed Blue Wolf Boots to Blue Wolf Boots (Heavy Armor) -->
+		<ingredient count="1" id="11391" />
+		<production count="1" id="11396" />
+	</item>
 	<item>
 		<!-- Sealed Blue Wolf Boots -->
 		<ingredient count="1" id="2439" />
 		<!-- Blue Wolf Boots - Light Armor -->
 		<production count="1" id="5735" />
+	</item>
+	<item> <!-- Masterwork: Sealed Blue Wolf Boots to Blue Wolf Boots (Light Armor) -->
+		<ingredient count="1" id="11391" />
+		<production count="1" id="11397" />
 	</item>
 	<item>
 		<!-- Sealed Blue Wolf Boots -->
@@ -142,11 +222,19 @@
 		<!-- Blue Wolf Boots - Robe -->
 		<production count="1" id="5736" />
 	</item>
+	<item> <!-- Masterwork: Sealed Blue Wolf Boots to Blue Wolf Boots (Robe) -->
+		<ingredient count="1" id="11391" />
+		<production count="1" id="11398" />
+	</item>
 	<item>
 		<!-- Sealed Doom Boots -->
 		<ingredient count="1" id="601" />
 		<!-- Doom Boots - Heavy Armor -->
 		<production count="1" id="5738" />
+	</item>
+	<item> <!-- Masterwork: Sealed Doom Boots to Doom Boots (Heavy Armor) -->
+		<ingredient count="1" id="11390" />
+		<production count="1" id="11382" />
 	</item>
 	<item>
 		<!-- Sealed Doom Boots -->
@@ -154,10 +242,18 @@
 		<!-- Doom Boots - Light Armor -->
 		<production count="1" id="5739" />
 	</item>
+	<item> <!-- Masterwork: Sealed Doom Boots to Doom Boots (Light Armor) -->
+		<ingredient count="1" id="11390" />
+		<production count="1" id="11383" />
+	</item>
 	<item>
 		<!-- Sealed Doom Boots -->
 		<ingredient count="1" id="601" />
 		<!-- Doom Boots - Robe -->
 		<production count="1" id="5740" />
+	</item>
+	<item> <!-- Masterwork: Sealed Doom Boots to Doom Boots (Robe) -->
+		<ingredient count="1" id="11390" />
+		<production count="1" id="11384" />
 	</item>
 </list>

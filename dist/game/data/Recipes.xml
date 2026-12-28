@@ -3029,6 +3029,7 @@
 		<ingredient id="1459" count="28" />
 		<ingredient id="2132" count="4" />
 		<production id="856" count="1" />
+		<productionRare id="11575" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="329" recipeId="4126" name="mk_adamantite_earing_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3041,6 +3042,7 @@
 		<ingredient id="1459" count="35" />
 		<ingredient id="2132" count="4" />
 		<production id="856" count="1" />
+		<productionRare id="11575" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="330" recipeId="4938" name="mk_adamantite_ring_i" craftLevel="6" type="dwarven" successRate="70">
@@ -3053,6 +3055,7 @@
 		<ingredient id="1459" count="22" />
 		<ingredient id="2132" count="2" />
 		<production id="887" count="1" />
+		<productionRare id="11577" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="331" recipeId="4127" name="mk_adamantite_ring_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3065,6 +3068,7 @@
 		<ingredient id="1459" count="32" />
 		<ingredient id="2132" count="2" />
 		<production id="887" count="1" />
+		<productionRare id="11577" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="332" recipeId="4939" name="mk_adamantite_necklace_i" craftLevel="6" type="dwarven" successRate="70">
@@ -3077,6 +3081,7 @@
 		<ingredient id="1459" count="34" />
 		<ingredient id="2132" count="5" />
 		<production id="918" count="1" />
+		<productionRare id="11576" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="333" recipeId="4128" name="mk_adamantite_necklace_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3089,6 +3094,7 @@
 		<ingredient id="1459" count="58" />
 		<ingredient id="2132" count="5" />
 		<production id="918" count="1" />
+		<productionRare id="11576" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="334" recipeId="4973" name="mk_earing_of_black_ore_i" craftLevel="7" type="dwarven" successRate="70">
@@ -3101,6 +3107,7 @@
 		<ingredient id="1460" count="16" />
 		<ingredient id="2132" count="6" />
 		<production id="864" count="1" />
+		<productionRare id="11578" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="335" recipeId="4129" name="mk_earing_of_black_ore_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3113,6 +3120,7 @@
 		<ingredient id="1460" count="25" />
 		<ingredient id="2132" count="6" />
 		<production id="864" count="1" />
+		<productionRare id="11578" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="336" recipeId="4974" name="mk_ring_of_black_ore_i" craftLevel="7" type="dwarven" successRate="70">
@@ -3125,6 +3133,7 @@
 		<ingredient id="1460" count="10" />
 		<ingredient id="2132" count="4" />
 		<production id="895" count="1" />
+		<productionRare id="11580" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="337" recipeId="4130" name="mk_ring_of_black_ore_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3137,6 +3146,7 @@
 		<ingredient id="1460" count="18" />
 		<ingredient id="2132" count="4" />
 		<production id="895" count="1" />
+		<productionRare id="11580" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="338" recipeId="4975" name="mk_necklace_of_black_ore_i" craftLevel="7" type="dwarven" successRate="70">
@@ -3149,6 +3159,7 @@
 		<ingredient id="1460" count="20" />
 		<ingredient id="2132" count="8" />
 		<production id="926" count="1" />
+		<productionRare id="11579" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="339" recipeId="4131" name="mk_necklace_of_black_ore_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3161,6 +3172,7 @@
 		<ingredient id="1460" count="37" />
 		<ingredient id="2132" count="8" />
 		<production id="926" count="1" />
+		<productionRare id="11579" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="340" recipeId="4132" name="mk_composite_shield" craftLevel="5" type="dwarven" successRate="100">
@@ -3182,6 +3194,7 @@
 		<ingredient id="1459" count="82" />
 		<ingredient id="2132" count="12" />
 		<production id="357" count="1" />
+		<productionRare id="11364" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="342" recipeId="4133" name="mk_shrnoen's_breastplate_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3193,6 +3206,7 @@
 		<ingredient id="1459" count="129" />
 		<ingredient id="2132" count="12" />
 		<production id="357" count="1" />
+		<productionRare id="11364" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="343" recipeId="4941" name="mk_shrnoen's_gaiters_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3204,6 +3218,7 @@
 		<ingredient id="1459" count="45" />
 		<ingredient id="2132" count="7" />
 		<production id="383" count="1" />
+		<productionRare id="11355" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="344" recipeId="4134" name="mk_shrnoen's_gaiters_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3215,6 +3230,7 @@
 		<ingredient id="1459" count="72" />
 		<ingredient id="2132" count="7" />
 		<production id="383" count="1" />
+		<productionRare id="11355" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="345" recipeId="4976" name="mk_implosion_boots_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3364,6 +3380,7 @@
 		<ingredient id="1459" count="82" />
 		<ingredient id="2132" count="12" />
 		<production id="2376" count="1" />
+		<productionRare id="11376" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="358" recipeId="4141" name="mk_avadon_breastplate_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3375,6 +3392,7 @@
 		<ingredient id="1459" count="129" />
 		<ingredient id="2132" count="12" />
 		<production id="2376" count="1" />
+		<productionRare id="11376" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="359" recipeId="4945" name="mk_avadon_gaiters_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3386,6 +3404,7 @@
 		<ingredient id="1459" count="45" />
 		<ingredient id="2132" count="7" />
 		<production id="2379" count="1" />
+		<productionRare id="11375" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="360" recipeId="4142" name="mk_avadon_gaiters_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3397,6 +3416,7 @@
 		<ingredient id="1459" count="72" />
 		<ingredient id="2132" count="7" />
 		<production id="2379" count="1" />
+		<productionRare id="11375" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="361" recipeId="4946" name="mk_shrnoen's_leather_shirts_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3408,6 +3428,7 @@
 		<ingredient id="1459" count="65" />
 		<ingredient id="2132" count="9" />
 		<production id="2384" count="1" />
+		<productionRare id="11354" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="362" recipeId="4143" name="mk_shrnoen's_leather_shirts_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3420,6 +3441,7 @@
 		<ingredient id="1459" count="118" />
 		<ingredient id="2132" count="9" />
 		<production id="2384" count="1" />
+		<productionRare id="11354" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="363" recipeId="4947" name="mk_shrnoen's_leather_gaiters_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3431,6 +3453,7 @@
 		<ingredient id="1459" count="34" />
 		<ingredient id="2132" count="5" />
 		<production id="2388" count="1" />
+		<productionRare id="11353" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="364" recipeId="4144" name="mk_shrnoen's_leather_gaiters_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3443,6 +3466,7 @@
 		<ingredient id="1459" count="70" />
 		<ingredient id="2132" count="5" />
 		<production id="2388" count="1" />
+		<productionRare id="11353" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="365" recipeId="4948" name="mk_avadon_leather_mail_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3455,6 +3479,7 @@
 		<ingredient id="1459" count="95" />
 		<ingredient id="2132" count="14" />
 		<production id="2390" count="1" />
+		<productionRare id="11368" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="366" recipeId="4145" name="mk_avadon_leather_mail_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3468,6 +3493,7 @@
 		<ingredient id="1459" count="161" />
 		<ingredient id="2132" count="14" />
 		<production id="2390" count="1" />
+		<productionRare id="11368" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="367" recipeId="4949" name="mk_tunic_of_shrnoen_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3479,6 +3505,7 @@
 		<ingredient id="1459" count="65" />
 		<ingredient id="2132" count="9" />
 		<production id="2397" count="1" />
+		<productionRare id="11377" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="368" recipeId="4146" name="mk_tunic_of_shrnoen_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3491,6 +3518,7 @@
 		<ingredient id="1459" count="118" />
 		<ingredient id="2132" count="9" />
 		<production id="2397" count="1" />
+		<productionRare id="11377" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="369" recipeId="4950" name="mk_hose_of_shrnoen_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3502,6 +3530,7 @@
 		<ingredient id="1459" count="34" />
 		<ingredient id="2132" count="5" />
 		<production id="2402" count="1" />
+		<productionRare id="11378" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="370" recipeId="4147" name="mk_hose_of_shrnoen_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3514,6 +3543,7 @@
 		<ingredient id="1459" count="70" />
 		<ingredient id="2132" count="5" />
 		<production id="2402" count="1" />
+		<productionRare id="11378" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="371" recipeId="4951" name="mk_avadon_robe_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3526,6 +3556,7 @@
 		<ingredient id="1459" count="95" />
 		<ingredient id="2132" count="14" />
 		<production id="2406" count="1" />
+		<productionRare id="11369" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="372" recipeId="4148" name="mk_avadon_robe_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3539,6 +3570,7 @@
 		<ingredient id="1459" count="161" />
 		<ingredient id="2132" count="14" />
 		<production id="2406" count="1" />
+		<productionRare id="11369" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="373" recipeId="4952" name="mk_avadon_circlet_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3550,6 +3582,7 @@
 		<ingredient id="1459" count="30" />
 		<ingredient id="2132" count="4" />
 		<production id="2415" count="1" />
+		<productionRare id="11373" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="374" recipeId="4149" name="mk_avadon_circlet_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3561,6 +3594,7 @@
 		<ingredient id="1459" count="41" />
 		<ingredient id="2132" count="4" />
 		<production id="2415" count="1" />
+		<productionRare id="11373" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="375" recipeId="4953" name="mk_avadon_gloves_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3572,6 +3606,7 @@
 		<ingredient id="1459" count="25" />
 		<ingredient id="2132" count="2" />
 		<production id="2464" count="1" />
+		<productionRare id="11351" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="376" recipeId="4150" name="mk_avadon_gloves_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -3584,6 +3619,7 @@
 		<ingredient id="1459" count="33" />
 		<ingredient id="2132" count="2" />
 		<production id="2464" count="1" />
+		<productionRare id="11351" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="377" recipeId="4954" name="mk_silent_chain_gloves_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3665,6 +3701,7 @@
 		<ingredient id="1460" count="15" />
 		<ingredient id="2132" count="4" />
 		<production id="110" count="1" />
+		<productionRare id="11385" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="384" recipeId="4154" name="mk_doom_shield_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3678,6 +3715,7 @@
 		<ingredient id="1460" count="20" />
 		<ingredient id="2132" count="4" />
 		<production id="110" count="1" />
+		<productionRare id="11385" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="385" recipeId="4981" name="mk_blue_wolve's_breastplate_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3689,6 +3727,7 @@
 		<ingredient id="1460" count="40" />
 		<ingredient id="2132" count="20" />
 		<production id="358" count="1" />
+		<productionRare id="11405" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="386" recipeId="4155" name="mk_blue_wolve's_breastplate_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3700,6 +3739,7 @@
 		<ingredient id="1460" count="89" />
 		<ingredient id="2132" count="20" />
 		<production id="358" count="1" />
+		<productionRare id="11405" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="387" recipeId="4957" name="mk_boots_of_blessing_i" craftLevel="6" type="dwarven" successRate="60">
@@ -3734,6 +3774,7 @@
 		<ingredient id="1460" count="20" />
 		<ingredient id="2132" count="12" />
 		<production id="2380" count="1" />
+		<productionRare id="11394" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="390" recipeId="4157" name="mk_blue_wolve's_gaiters_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3745,6 +3786,7 @@
 		<ingredient id="1460" count="49" />
 		<ingredient id="2132" count="12" />
 		<production id="2380" count="1" />
+		<productionRare id="11394" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="391" recipeId="4983" name="mk_doom_plate_armor_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3757,6 +3799,7 @@
 		<ingredient id="1460" count="60" />
 		<ingredient id="2132" count="31" />
 		<production id="2381" count="1" />
+		<productionRare id="11386" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="392" recipeId="4158" name="mk_doom_plate_armor_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3769,6 +3812,7 @@
 		<ingredient id="1460" count="136" />
 		<ingredient id="2132" count="31" />
 		<production id="2381" count="1" />
+		<productionRare id="11386" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="393" recipeId="4984" name="mk_blue_wolve's_leather_mail_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3781,6 +3825,7 @@
 		<ingredient id="1460" count="48" />
 		<ingredient id="2132" count="22" />
 		<production id="2391" count="1" />
+		<productionRare id="11395" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="394" recipeId="4159" name="mk_blue_wolve's_leather_mail_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3794,6 +3839,7 @@
 		<ingredient id="1460" count="107" />
 		<ingredient id="2132" count="22" />
 		<production id="2391" count="1" />
+		<productionRare id="11395" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="395" recipeId="4985" name="mk_leather_mail_of_doom_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3806,6 +3852,7 @@
 		<ingredient id="1460" count="48" />
 		<ingredient id="2132" count="22" />
 		<production id="2392" count="1" />
+		<productionRare id="11388" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="396" recipeId="4160" name="mk_leather_mail_of_doom_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3819,6 +3866,7 @@
 		<ingredient id="1460" count="107" />
 		<ingredient id="2132" count="22" />
 		<production id="2392" count="1" />
+		<productionRare id="11388" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="397" recipeId="4986" name="mk_blue_wolve's_tunic_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3830,6 +3878,7 @@
 		<ingredient id="1460" count="32" />
 		<ingredient id="2132" count="14" />
 		<production id="2398" count="1" />
+		<productionRare id="11402" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="398" recipeId="4161" name="mk_blue_wolve's_tunic_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3842,6 +3891,7 @@
 		<ingredient id="1460" count="73" />
 		<ingredient id="2132" count="14" />
 		<production id="2398" count="1" />
+		<productionRare id="11402" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="399" recipeId="4987" name="mk_tunic_of_doom_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3853,6 +3903,7 @@
 		<ingredient id="1460" count="32" />
 		<ingredient id="2132" count="14" />
 		<production id="2399" count="1" />
+		<productionRare id="11393" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="400" recipeId="4162" name="mk_tunic_of_doom_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3865,6 +3916,7 @@
 		<ingredient id="1460" count="73" />
 		<ingredient id="2132" count="14" />
 		<production id="2399" count="1" />
+		<productionRare id="11393" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="401" recipeId="4988" name="mk_blue_wolve's_hose_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3876,6 +3928,7 @@
 		<ingredient id="1460" count="18" />
 		<ingredient id="2132" count="8" />
 		<production id="2403" count="1" />
+		<productionRare id="11404" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="402" recipeId="4163" name="mk_blue_wolve's_hose_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3888,6 +3941,7 @@
 		<ingredient id="1460" count="47" />
 		<ingredient id="2132" count="8" />
 		<production id="2403" count="1" />
+		<productionRare id="11404" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="403" recipeId="4989" name="mk_hose_of_doom_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3899,6 +3953,7 @@
 		<ingredient id="1460" count="18" />
 		<ingredient id="2132" count="8" />
 		<production id="2404" count="1" />
+		<productionRare id="11406" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="404" recipeId="4164" name="mk_hose_of_doom_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3911,6 +3966,7 @@
 		<ingredient id="1460" count="47" />
 		<ingredient id="2132" count="8" />
 		<production id="2404" count="1" />
+		<productionRare id="11406" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="405" recipeId="4990" name="mk_blue_wolve's_helmet_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3922,6 +3978,7 @@
 		<ingredient id="1460" count="14" />
 		<ingredient id="2132" count="7" />
 		<production id="2416" count="1" />
+		<productionRare id="11403" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="406" recipeId="4165" name="mk_blue_wolve's_helmet_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3933,6 +3990,7 @@
 		<ingredient id="1460" count="39" />
 		<ingredient id="2132" count="7" />
 		<production id="2416" count="1" />
+		<productionRare id="11403" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="407" recipeId="4991" name="mk_doom_helmet_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3944,6 +4002,7 @@
 		<ingredient id="1460" count="14" />
 		<ingredient id="2132" count="7" />
 		<production id="2417" count="1" />
+		<productionRare id="11387" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="408" recipeId="4166" name="mk_doom_helmet_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3955,6 +4014,7 @@
 		<ingredient id="1460" count="39" />
 		<ingredient id="2132" count="7" />
 		<production id="2417" count="1" />
+		<productionRare id="11387" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="409" recipeId="4992" name="mk_blue_wolve's_boots_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3966,6 +4026,7 @@
 		<ingredient id="1460" count="8" />
 		<ingredient id="2132" count="4" />
 		<production id="2439" count="1" />
+		<productionRare id="11391" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="410" recipeId="4167" name="mk_blue_wolve's_boots_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -3978,6 +4039,7 @@
 		<ingredient id="1460" count="15" />
 		<ingredient id="2132" count="4" />
 		<production id="2439" count="1" />
+		<productionRare id="11391" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="411" recipeId="4993" name="mk_doom_gloves_i" craftLevel="7" type="dwarven" successRate="60">
@@ -3989,6 +4051,7 @@
 		<ingredient id="1460" count="8" />
 		<ingredient id="2132" count="4" />
 		<production id="2475" count="1" />
+		<productionRare id="11389" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="412" recipeId="4168" name="mk_doom_gloves_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4001,6 +4064,7 @@
 		<ingredient id="1460" count="15" />
 		<ingredient id="2132" count="4" />
 		<production id="2475" count="1" />
+		<productionRare id="11389" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="413" recipeId="4994" name="mk_elemental_gloves_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4104,6 +4168,7 @@
 		<ingredient id="1460" count="8" />
 		<ingredient id="2132" count="4" />
 		<production id="2487" count="1" />
+		<productionRare id="11392" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="422" recipeId="4173" name="mk_blue_wolve's_gloves_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4116,6 +4181,7 @@
 		<ingredient id="1460" count="15" />
 		<ingredient id="2132" count="4" />
 		<production id="2487" count="1" />
+		<productionRare id="11392" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="423" recipeId="4958" name="mk_shrnoen's_boots_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4127,6 +4193,7 @@
 		<ingredient id="1459" count="25" />
 		<ingredient id="2132" count="2" />
 		<production id="554" count="1" />
+		<productionRare id="11350" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="424" recipeId="4174" name="mk_shrnoen's_boots_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4139,6 +4206,7 @@
 		<ingredient id="1459" count="33" />
 		<ingredient id="2132" count="2" />
 		<production id="554" count="1" />
+		<productionRare id="11350" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="425" recipeId="4959" name="mk_avadon_boots_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4150,6 +4218,7 @@
 		<ingredient id="1459" count="25" />
 		<ingredient id="2132" count="2" />
 		<production id="600" count="1" />
+		<productionRare id="11352" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="426" recipeId="4175" name="mk_avadon_boots_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4162,6 +4231,7 @@
 		<ingredient id="1459" count="33" />
 		<ingredient id="2132" count="2" />
 		<production id="600" count="1" />
+		<productionRare id="11352" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="427" recipeId="4999" name="mk_doom_boots_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4173,6 +4243,7 @@
 		<ingredient id="1460" count="8" />
 		<ingredient id="2132" count="4" />
 		<production id="601" count="1" />
+		<productionRare id="11390" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="428" recipeId="4176" name="mk_doom_boots_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4185,6 +4256,7 @@
 		<ingredient id="1460" count="15" />
 		<ingredient id="2132" count="4" />
 		<production id="601" count="1" />
+		<productionRare id="11390" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="429" recipeId="4960" name="mk_shrnoen's_gauntlet_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4196,6 +4268,7 @@
 		<ingredient id="1459" count="25" />
 		<ingredient id="2132" count="2" />
 		<production id="612" count="1" />
+		<productionRare id="11349" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="430" recipeId="4177" name="mk_shrnoen's_gauntlet_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4208,6 +4281,7 @@
 		<ingredient id="1459" count="33" />
 		<ingredient id="2132" count="2" />
 		<production id="612" count="1" />
+		<productionRare id="11349" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="431" recipeId="4961" name="mk_shrnoen's_shield_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4220,6 +4294,7 @@
 		<ingredient id="1459" count="25" />
 		<ingredient id="2132" count="3" />
 		<production id="633" count="1" />
+		<productionRare id="11362" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="432" recipeId="4178" name="mk_shrnoen's_shield_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4233,6 +4308,7 @@
 		<ingredient id="1459" count="16" />
 		<ingredient id="2132" count="3" />
 		<production id="633" count="1" />
+		<productionRare id="11362" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="433" recipeId="4962" name="mk_shrnoen's_helmet_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4244,6 +4320,7 @@
 		<ingredient id="1459" count="30" />
 		<ingredient id="2132" count="4" />
 		<production id="503" count="1" />
+		<productionRare id="11363" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="434" recipeId="4179" name="mk_shrnoen's_helmet_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4255,6 +4332,7 @@
 		<ingredient id="1459" count="41" />
 		<ingredient id="2132" count="4" />
 		<production id="503" count="1" />
+		<productionRare id="11363" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="435" recipeId="4180" name="mk_silver_arrow" craftLevel="4" type="dwarven" successRate="100">
@@ -4298,6 +4376,7 @@
 		<ingredient id="1459" count="350" />
 		<ingredient id="2132" count="62" />
 		<production id="78" count="1" />
+		<productionRare id="10870" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="439" recipeId="4182" name="mk_great_sword_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4310,6 +4389,7 @@
 		<ingredient id="1459" count="317" />
 		<ingredient id="2132" count="62" />
 		<production id="78" count="1" />
+		<productionRare id="10870" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="440" recipeId="4964" name="mk_heavy_war_axe_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4322,6 +4402,7 @@
 		<ingredient id="1459" count="325" />
 		<ingredient id="2132" count="62" />
 		<production id="91" count="1" />
+		<productionRare id="10938" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="441" recipeId="4183" name="mk_heavy_war_axe_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4335,6 +4416,7 @@
 		<ingredient id="1459" count="498" />
 		<ingredient id="2132" count="62" />
 		<production id="91" count="1" />
+		<productionRare id="10938" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="442" recipeId="4965" name="mk_sprite's_staff_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4347,6 +4429,7 @@
 		<ingredient id="1459" count="330" />
 		<ingredient id="2132" count="62" />
 		<production id="92" count="1" />
+		<productionRare id="10916" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="443" recipeId="4184" name="mk_sprite's_staff_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4360,6 +4443,7 @@
 		<ingredient id="1459" count="491" />
 		<ingredient id="2132" count="62" />
 		<production id="92" count="1" />
+		<productionRare id="10916" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="444" recipeId="4966" name="mk_kshanberk_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4372,6 +4456,7 @@
 		<ingredient id="1459" count="360" />
 		<ingredient id="2132" count="62" />
 		<production id="142" count="1" />
+		<productionRare id="10930" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="445" recipeId="4185" name="mk_kshanberk_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4384,6 +4469,7 @@
 		<ingredient id="1459" count="517" />
 		<ingredient id="2132" count="62" />
 		<production id="142" count="1" />
+		<productionRare id="10930" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="446" recipeId="4967" name="mk_sword_of_valhalla_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4396,6 +4482,7 @@
 		<ingredient id="1459" count="360" />
 		<ingredient id="2132" count="62" />
 		<production id="148" count="1" />
+		<productionRare id="10893" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="447" recipeId="4186" name="mk_sword_of_valhalla_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4408,6 +4495,7 @@
 		<ingredient id="1459" count="517" />
 		<ingredient id="2132" count="62" />
 		<production id="148" count="1" />
+		<productionRare id="10893" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="448" recipeId="4968" name="mk_kris_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4420,6 +4508,7 @@
 		<ingredient id="1459" count="360" />
 		<ingredient id="2132" count="62" />
 		<production id="229" count="1" />
+		<productionRare id="10926" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="449" recipeId="4187" name="mk_kris_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4432,6 +4521,7 @@
 		<ingredient id="1459" count="517" />
 		<ingredient id="2132" count="62" />
 		<production id="229" count="1" />
+		<productionRare id="10926" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="450" recipeId="4969" name="mk_hell_knife_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4468,6 +4558,7 @@
 		<ingredient id="1459" count="325" />
 		<ingredient id="2132" count="62" />
 		<production id="267" count="1" />
+		<productionRare id="10902" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="453" recipeId="4189" name="mk_arthro_nail_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4481,6 +4572,7 @@
 		<ingredient id="1459" count="498" />
 		<ingredient id="2132" count="62" />
 		<production id="267" count="1" />
+		<productionRare id="10902" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="454" recipeId="4971" name="mk_dark_elven_long_bow_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4493,6 +4585,7 @@
 		<ingredient id="1459" count="350" />
 		<ingredient id="2132" count="62" />
 		<production id="284" count="1" />
+		<productionRare id="10886" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="455" recipeId="4190" name="mk_dark_elven_long_bow_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4506,6 +4599,7 @@
 		<ingredient id="1459" count="534" />
 		<ingredient id="2132" count="62" />
 		<production id="284" count="1" />
+		<productionRare id="10886" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="456" recipeId="4972" name="mk_great_axe_i" craftLevel="6" type="dwarven" successRate="60">
@@ -4518,6 +4612,7 @@
 		<ingredient id="1459" count="360" />
 		<ingredient id="2132" count="62" />
 		<production id="300" count="1" />
+		<productionRare id="10874" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="457" recipeId="4191" name="mk_great_axe_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4531,6 +4626,7 @@
 		<ingredient id="1459" count="353" />
 		<ingredient id="2132" count="62" />
 		<production id="300" count="1" />
+		<productionRare id="10874" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="458" recipeId="5000" name="mk_sword_of_damascus_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4543,6 +4639,7 @@
 		<ingredient id="1460" count="160" />
 		<ingredient id="2132" count="98" />
 		<production id="79" count="1" />
+		<productionRare id="10959" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="459" recipeId="4192" name="mk_sword_of_damascus_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4555,6 +4652,7 @@
 		<ingredient id="1460" count="341" />
 		<ingredient id="2132" count="98" />
 		<production id="79" count="1" />
+		<productionRare id="10959" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="460" recipeId="5001" name="mk_lancia_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4567,6 +4665,7 @@
 		<ingredient id="1460" count="168" />
 		<ingredient id="2132" count="98" />
 		<production id="97" count="1" />
+		<productionRare id="10967" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="461" recipeId="4193" name="mk_lancia_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4580,6 +4679,7 @@
 		<ingredient id="1460" count="291" />
 		<ingredient id="2132" count="98" />
 		<production id="97" count="1" />
+		<productionRare id="10967" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="462" recipeId="5002" name="mk_deadman's_glory_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4592,6 +4692,7 @@
 		<ingredient id="1460" count="165" />
 		<ingredient id="2132" count="98" />
 		<production id="171" count="1" />
+		<productionRare id="10979" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="463" recipeId="4194" name="mk_deadman's_glory_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4605,6 +4706,7 @@
 		<ingredient id="1460" count="339" />
 		<ingredient id="2132" count="98" />
 		<production id="171" count="1" />
+		<productionRare id="10979" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="464" recipeId="5003" name="mk_art_of_battle_axe_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4617,6 +4719,7 @@
 		<ingredient id="1460" count="165" />
 		<ingredient id="2132" count="98" />
 		<production id="175" count="1" />
+		<productionRare id="10988" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="465" recipeId="4195" name="mk_art_of_battle_axe_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4630,6 +4733,7 @@
 		<ingredient id="1460" count="339" />
 		<ingredient id="2132" count="98" />
 		<production id="175" count="1" />
+		<productionRare id="10988" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="466" recipeId="5004" name="mk_staff_of_evil_sprit_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4642,6 +4746,7 @@
 		<ingredient id="1460" count="165" />
 		<ingredient id="2132" count="98" />
 		<production id="210" count="1" />
+		<productionRare id="10975" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="467" recipeId="4196" name="mk_staff_of_evil_sprit_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4655,6 +4760,7 @@
 		<ingredient id="1460" count="342" />
 		<ingredient id="2132" count="98" />
 		<production id="210" count="1" />
+		<productionRare id="10975" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="468" recipeId="5005" name="mk_demon's_sword_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4691,6 +4797,7 @@
 		<ingredient id="1460" count="165" />
 		<ingredient id="2132" count="98" />
 		<production id="268" count="1" />
+		<productionRare id="10971" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="471" recipeId="4198" name="mk_bellion_cestus_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4704,6 +4811,7 @@
 		<ingredient id="1460" count="339" />
 		<ingredient id="2132" count="98" />
 		<production id="268" count="1" />
+		<productionRare id="10971" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="472" recipeId="5007" name="mk_hazard_bow_i" craftLevel="7" type="dwarven" successRate="60">
@@ -4716,6 +4824,7 @@
 		<ingredient id="1460" count="155" />
 		<ingredient id="2132" count="98" />
 		<production id="287" count="1" />
+		<productionRare id="11009" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="473" recipeId="4199" name="mk_hazard_bow_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -4729,6 +4838,7 @@
 		<ingredient id="1460" count="328" />
 		<ingredient id="2132" count="98" />
 		<production id="287" count="1" />
+		<productionRare id="11009" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="474" recipeId="4122" name="mk_maestro_holder" craftLevel="6" type="dwarven" successRate="100">
@@ -4769,6 +4879,7 @@
 		<ingredient id="1459" count="8" />
 		<ingredient id="2132" count="3" />
 		<production id="673" count="1" />
+		<productionRare id="11374" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="479" recipeId="4441" name="mk_avadon_shield_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -4782,6 +4893,7 @@
 		<ingredient id="1459" count="16" />
 		<ingredient id="2132" count="3" />
 		<production id="673" count="1" />
+		<productionRare id="11374" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="480" recipeId="5153" name="mk_comp_soulshot_d" craftLevel="2" type="dwarven" successRate="100">
@@ -4997,6 +5109,7 @@
 		<ingredient id="1460" count="37" />
 		<ingredient id="2132" count="73" />
 		<production id="5297" count="1" />
+		<productionRare id="11422" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="514" recipeId="5333" name="mk_sealed_dark_crystal_leather_mail_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5009,6 +5122,7 @@
 		<ingredient id="1460" count="70" />
 		<ingredient id="2132" count="67" />
 		<production id="5297" count="1" />
+		<productionRare id="11422" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="515" recipeId="5334" name="mk_sealed_tallum_leather_mail_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5022,6 +5136,7 @@
 		<ingredient id="1460" count="56" />
 		<ingredient id="2132" count="112" />
 		<production id="5301" count="1" />
+		<productionRare id="11430" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="516" recipeId="5335" name="mk_sealed_tallum_leather_mail_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5035,6 +5150,7 @@
 		<ingredient id="1460" count="99" />
 		<ingredient id="2132" count="103" />
 		<production id="5301" count="1" />
+		<productionRare id="11430" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="517" recipeId="5336" name="mk_sealed_leather_mail_of_nightmare_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5048,6 +5164,7 @@
 		<ingredient id="1461" count="44" />
 		<ingredient id="2133" count="17" />
 		<production id="5320" count="1" />
+		<productionRare id="11466" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="518" recipeId="5337" name="mk_sealed_leather_mail_of_nightmare_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5061,6 +5178,7 @@
 		<ingredient id="1461" count="87" />
 		<ingredient id="2133" count="17" />
 		<production id="5320" count="1" />
+		<productionRare id="11466" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="519" recipeId="5338" name="mk_sealed_majestic_leather_mail_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5074,6 +5192,7 @@
 		<ingredient id="1461" count="44" />
 		<ingredient id="2133" count="17" />
 		<production id="5323" count="1" />
+		<productionRare id="11459" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="520" recipeId="5339" name="mk_sealed_majestic_leather_mail_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5087,6 +5206,7 @@
 		<ingredient id="1461" count="87" />
 		<ingredient id="2133" count="17" />
 		<production id="5323" count="1" />
+		<productionRare id="11459" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="521" recipeId="5340" name="mk_sealed_legging_of_dark_crystal_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5099,6 +5219,7 @@
 		<ingredient id="1460" count="22" />
 		<ingredient id="2132" count="43" />
 		<production id="5298" count="1" />
+		<productionRare id="11428" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="522" recipeId="5341" name="mk_sealed_legging_of_dark_crystal_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5111,6 +5232,7 @@
 		<ingredient id="1460" count="44" />
 		<ingredient id="2132" count="39" />
 		<production id="5298" count="1" />
+		<productionRare id="11428" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="523" recipeId="5346" name="mk_sealed_tallum_tunic_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5123,6 +5245,7 @@
 		<ingredient id="1460" count="37" />
 		<ingredient id="2132" count="73" />
 		<production id="5304" count="1" />
+		<productionRare id="11432" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="524" recipeId="5347" name="mk_sealed_tallum_tunic_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5135,6 +5258,7 @@
 		<ingredient id="1460" count="70" />
 		<ingredient id="2132" count="67" />
 		<production id="5304" count="1" />
+		<productionRare id="11432" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="525" recipeId="5348" name="mk_sealed_dark_crystal_robe_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5148,6 +5272,7 @@
 		<ingredient id="1460" count="49" />
 		<ingredient id="2132" count="112" />
 		<production id="5308" count="1" />
+		<productionRare id="11423" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="526" recipeId="5349" name="mk_sealed_dark_crystal_robe_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5161,6 +5286,7 @@
 		<ingredient id="1460" count="173" />
 		<ingredient id="2132" count="103" />
 		<production id="5308" count="1" />
+		<productionRare id="11423" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="527" recipeId="5350" name="mk_sealed_robe_of_nightmare_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5174,6 +5300,7 @@
 		<ingredient id="1461" count="53" />
 		<ingredient id="2133" count="17" />
 		<production id="5326" count="1" />
+		<productionRare id="11467" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="528" recipeId="5351" name="mk_sealed_robe_of_nightmare_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5187,6 +5314,7 @@
 		<ingredient id="1461" count="87" />
 		<ingredient id="2133" count="17" />
 		<production id="5326" count="1" />
+		<productionRare id="11467" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="529" recipeId="5352" name="mk_sealed_majestic_robe_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5200,6 +5328,7 @@
 		<ingredient id="1461" count="53" />
 		<ingredient id="2133" count="17" />
 		<production id="5329" count="1" />
+		<productionRare id="11460" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="530" recipeId="5353" name="mk_sealed_majestic_robe_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5213,6 +5342,7 @@
 		<ingredient id="1461" count="87" />
 		<ingredient id="2133" count="17" />
 		<production id="5329" count="1" />
+		<productionRare id="11460" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="531" recipeId="5354" name="mk_sealed_tallum_hose_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5225,6 +5355,7 @@
 		<ingredient id="1460" count="22" />
 		<ingredient id="2132" count="43" />
 		<production id="5305" count="1" />
+		<productionRare id="11435" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="532" recipeId="5355" name="mk_sealed_tallum_hose_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5237,6 +5368,7 @@
 		<ingredient id="1460" count="21" />
 		<ingredient id="2132" count="39" />
 		<production id="5305" count="1" />
+		<productionRare id="11435" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="533" recipeId="5364" name="mk_sealed_dark_crystal_shield_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5250,6 +5382,7 @@
 		<ingredient id="1460" count="9" />
 		<ingredient id="2132" count="22" />
 		<production id="5292" count="1" />
+		<productionRare id="11425" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="534" recipeId="5365" name="mk_sealed_dark_crystal_shield_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5263,6 +5396,7 @@
 		<ingredient id="1460" count="20" />
 		<ingredient id="2132" count="20" />
 		<production id="5292" count="1" />
+		<productionRare id="11425" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="535" recipeId="5366" name="mk_sealed_shield_of_nightmare_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5276,6 +5410,7 @@
 		<ingredient id="1461" count="12" />
 		<ingredient id="2133" count="3" />
 		<production id="5315" count="1" />
+		<productionRare id="11469" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="536" recipeId="5367" name="mk_sealed_shield_of_nightmare_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5289,6 +5424,7 @@
 		<ingredient id="1461" count="26" />
 		<ingredient id="2133" count="3" />
 		<production id="5315" count="1" />
+		<productionRare id="11469" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="537" recipeId="5368" name="mk_sealed_dark_crystal_boots_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5301,6 +5437,7 @@
 		<ingredient id="1460" count="10" />
 		<ingredient id="2132" count="21" />
 		<production id="5291" count="1" />
+		<productionRare id="11424" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="538" recipeId="5369" name="mk_sealed_dark_crystal_boots_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5313,6 +5450,7 @@
 		<ingredient id="1460" count="18" />
 		<ingredient id="2132" count="19" />
 		<production id="5291" count="1" />
+		<productionRare id="11424" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="539" recipeId="5370" name="mk_sealed_tallum_boots_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5325,6 +5463,7 @@
 		<ingredient id="1460" count="10" />
 		<ingredient id="2132" count="21" />
 		<production id="5296" count="1" />
+		<productionRare id="11431" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="540" recipeId="5371" name="mk_sealed_tallum_boots_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5337,6 +5476,7 @@
 		<ingredient id="1460" count="18" />
 		<ingredient id="2132" count="19" />
 		<production id="5296" count="1" />
+		<productionRare id="11431" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="541" recipeId="5380" name="mk_sealed_boots_of_nightmare_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5349,6 +5489,7 @@
 		<ingredient id="1461" count="11" />
 		<ingredient id="2133" count="3" />
 		<production id="5314" count="1" />
+		<productionRare id="11468" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="542" recipeId="5381" name="mk_sealed_boots_of_nightmare_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5361,6 +5502,7 @@
 		<ingredient id="1461" count="20" />
 		<ingredient id="2133" count="3" />
 		<production id="5314" count="1" />
+		<productionRare id="11468" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="543" recipeId="5382" name="mk_sealed_magestic_boots_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5373,6 +5515,7 @@
 		<ingredient id="1461" count="11" />
 		<ingredient id="2133" count="3" />
 		<production id="5319" count="1" />
+		<productionRare id="11461" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="544" recipeId="5383" name="mk_sealed_magestic_boots_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5385,6 +5528,7 @@
 		<ingredient id="1461" count="20" />
 		<ingredient id="2133" count="3" />
 		<production id="5319" count="1" />
+		<productionRare id="11461" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="545" recipeId="5392" name="mk_sealed_dark_crystal_gloves_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5397,6 +5541,7 @@
 		<ingredient id="1460" count="10" />
 		<ingredient id="2132" count="21" />
 		<production id="5290" count="1" />
+		<productionRare id="11421" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="546" recipeId="5393" name="mk_sealed_dark_crystal_gloves_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5409,6 +5554,7 @@
 		<ingredient id="1460" count="18" />
 		<ingredient id="2132" count="19" />
 		<production id="5290" count="1" />
+		<productionRare id="11421" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="547" recipeId="5394" name="mk_sealed_tallum_gloves_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5421,6 +5567,7 @@
 		<ingredient id="1460" count="10" />
 		<ingredient id="2132" count="21" />
 		<production id="5295" count="1" />
+		<productionRare id="11429" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="548" recipeId="5395" name="mk_sealed_tallum_gloves_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5433,6 +5580,7 @@
 		<ingredient id="1460" count="18" />
 		<ingredient id="2132" count="19" />
 		<production id="5295" count="1" />
+		<productionRare id="11429" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="549" recipeId="5404" name="mk_sealed_gloves_of_nightmare_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5445,6 +5593,7 @@
 		<ingredient id="1461" count="11" />
 		<ingredient id="2133" count="3" />
 		<production id="5313" count="1" />
+		<productionRare id="11465" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="550" recipeId="5405" name="mk_sealed_gloves_of_nightmare_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5457,6 +5606,7 @@
 		<ingredient id="1461" count="20" />
 		<ingredient id="2133" count="3" />
 		<production id="5313" count="1" />
+		<productionRare id="11465" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="551" recipeId="5406" name="mk_sealed_magestic_gloves_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5469,6 +5619,7 @@
 		<ingredient id="1461" count="11" />
 		<ingredient id="2133" count="3" />
 		<production id="5318" count="1" />
+		<productionRare id="11458" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="552" recipeId="5407" name="mk_sealed_magestic_gloves_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5481,6 +5632,7 @@
 		<ingredient id="1461" count="20" />
 		<ingredient id="2133" count="3" />
 		<production id="5318" count="1" />
+		<productionRare id="11458" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="553" recipeId="5416" name="mk_sealed_dark_crystal_breastplate_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5492,6 +5644,7 @@
 		<ingredient id="1460" count="40" />
 		<ingredient id="2132" count="101" />
 		<production id="5287" count="1" />
+		<productionRare id="11427" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="554" recipeId="5417" name="mk_sealed_dark_crystal_breastplate_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5503,6 +5656,7 @@
 		<ingredient id="1460" count="80" />
 		<ingredient id="2132" count="93" />
 		<production id="5287" count="1" />
+		<productionRare id="11427" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="555" recipeId="5418" name="mk_sealed_tallum_plate_armor_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5515,6 +5669,7 @@
 		<ingredient id="1460" count="63" />
 		<ingredient id="2132" count="156" />
 		<production id="5293" count="1" />
+		<productionRare id="11433" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="556" recipeId="5419" name="mk_sealed_tallum_plate_armor_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5527,6 +5682,7 @@
 		<ingredient id="1460" count="118" />
 		<ingredient id="2132" count="142" />
 		<production id="5293" count="1" />
+		<productionRare id="11433" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="557" recipeId="5420" name="mk_sealed_armor_of_nightmare_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5539,6 +5695,7 @@
 		<ingredient id="1461" count="61" />
 		<ingredient id="2133" count="23" />
 		<production id="5311" count="1" />
+		<productionRare id="11464" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="558" recipeId="5421" name="mk_sealed_armor_of_nightmare_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5551,6 +5708,7 @@
 		<ingredient id="1461" count="104" />
 		<ingredient id="2133" count="23" />
 		<production id="5311" count="1" />
+		<productionRare id="11464" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="559" recipeId="5422" name="mk_sealed_majestic_platte_armor_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5563,6 +5721,7 @@
 		<ingredient id="1461" count="61" />
 		<ingredient id="2133" count="23" />
 		<production id="5316" count="1" />
+		<productionRare id="11463" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="560" recipeId="5423" name="mk_sealed_majestic_platte_armor_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5575,6 +5734,7 @@
 		<ingredient id="1461" count="104" />
 		<ingredient id="2133" count="23" />
 		<production id="5316" count="1" />
+		<productionRare id="11463" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="561" recipeId="5424" name="mk_sealed_dark_crystal_gaiters_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5586,6 +5746,7 @@
 		<ingredient id="1460" count="27" />
 		<ingredient id="2132" count="59" />
 		<production id="5288" count="1" />
+		<productionRare id="11420" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="562" recipeId="5425" name="mk_sealed_dark_crystal_gaiters_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5597,6 +5758,7 @@
 		<ingredient id="1460" count="49" />
 		<ingredient id="2132" count="54" />
 		<production id="5288" count="1" />
+		<productionRare id="11420" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="563" recipeId="5426" name="mk_sealed_dark_crystal_helmet_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5608,6 +5770,7 @@
 		<ingredient id="1460" count="19" />
 		<ingredient id="2132" count="33" />
 		<production id="5289" count="1" />
+		<productionRare id="11426" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="564" recipeId="5427" name="mk_sealed_dark_crystal_helmet_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5619,6 +5782,7 @@
 		<ingredient id="1460" count="32" />
 		<ingredient id="2132" count="30" />
 		<production id="5289" count="1" />
+		<productionRare id="11426" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="565" recipeId="5428" name="mk_sealed_tallum_bonnet_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5630,6 +5794,7 @@
 		<ingredient id="1460" count="19" />
 		<ingredient id="2132" count="33" />
 		<production id="5294" count="1" />
+		<productionRare id="11434" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="566" recipeId="5429" name="mk_sealed_tallum_bonnet_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5641,6 +5806,7 @@
 		<ingredient id="1460" count="32" />
 		<ingredient id="2132" count="30" />
 		<production id="5294" count="1" />
+		<productionRare id="11434" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="567" recipeId="5430" name="mk_sealed_helm_of_nightmare_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5652,6 +5818,7 @@
 		<ingredient id="1461" count="15" />
 		<ingredient id="2133" count="5" />
 		<production id="5312" count="1" />
+		<productionRare id="11470" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="568" recipeId="5431" name="mk_sealed_helm_of_nightmare_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5663,6 +5830,7 @@
 		<ingredient id="1461" count="27" />
 		<ingredient id="2133" count="5" />
 		<production id="5312" count="1" />
+		<productionRare id="11470" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="569" recipeId="5432" name="mk_sealed_magestic_circlet_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5674,6 +5842,7 @@
 		<ingredient id="1461" count="15" />
 		<ingredient id="2133" count="5" />
 		<production id="5317" count="1" />
+		<productionRare id="11462" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="570" recipeId="5433" name="mk_sealed_magestic_circlet_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5685,6 +5854,7 @@
 		<ingredient id="1461" count="27" />
 		<ingredient id="2133" count="5" />
 		<production id="5317" count="1" />
+		<productionRare id="11462" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="571" recipeId="5434" name="mk_dragon_slayer_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5698,6 +5868,7 @@
 		<ingredient id="1461" count="195" />
 		<ingredient id="2133" count="74" />
 		<production id="81" count="1" />
+		<productionRare id="11096" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="572" recipeId="5435" name="mk_dragon_slayer_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5711,6 +5882,7 @@
 		<ingredient id="1461" count="369" />
 		<ingredient id="2133" count="74" />
 		<production id="81" count="1" />
+		<productionRare id="11096" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="573" recipeId="5436" name="mk_berserker_blade" craftLevel="6" type="dwarven" successRate="100">
@@ -5746,6 +5918,7 @@
 		<ingredient id="1460" count="215" />
 		<ingredient id="2132" count="143" />
 		<production id="2504" count="1" />
+		<productionRare id="11029" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="576" recipeId="5439" name="mk_meteor_shower_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5760,6 +5933,7 @@
 		<ingredient id="1460" count="415" />
 		<ingredient id="2132" count="143" />
 		<production id="2504" count="1" />
+		<productionRare id="11029" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="577" recipeId="5440" name="mk_elysian_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5774,6 +5948,7 @@
 		<ingredient id="1461" count="194" />
 		<ingredient id="2133" count="74" />
 		<production id="164" count="1" />
+		<productionRare id="11120" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="578" recipeId="5441" name="mk_elysian_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5788,6 +5963,7 @@
 		<ingredient id="1461" count="370" />
 		<ingredient id="2133" count="74" />
 		<production id="164" count="1" />
+		<productionRare id="11120" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="579" recipeId="5442" name="mk_soul_bow_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5802,6 +5978,7 @@
 		<ingredient id="1461" count="197" />
 		<ingredient id="2133" count="74" />
 		<production id="289" count="1" />
+		<productionRare id="11124" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="580" recipeId="5443" name="mk_soul_bow_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5816,6 +5993,7 @@
 		<ingredient id="1461" count="369" />
 		<ingredient id="2133" count="74" />
 		<production id="289" count="1" />
+		<productionRare id="11124" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="581" recipeId="5444" name="mk_carnium_bow_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5830,6 +6008,7 @@
 		<ingredient id="1460" count="219" />
 		<ingredient id="2132" count="143" />
 		<production id="288" count="1" />
+		<productionRare id="11053" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="582" recipeId="5445" name="mk_carnium_bow_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5844,6 +6023,7 @@
 		<ingredient id="1460" count="421" />
 		<ingredient id="2132" count="143" />
 		<production id="288" count="1" />
+		<productionRare id="11053" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="583" recipeId="5446" name="mk_bloody_orchid_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5857,6 +6037,7 @@
 		<ingredient id="1460" count="193" />
 		<ingredient id="2132" count="143" />
 		<production id="235" count="1" />
+		<productionRare id="11037" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="584" recipeId="5447" name="mk_bloody_orchid_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5870,6 +6051,7 @@
 		<ingredient id="1460" count="344" />
 		<ingredient id="2132" count="143" />
 		<production id="235" count="1" />
+		<productionRare id="11037" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="585" recipeId="5448" name="mk_soul_separator_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5883,6 +6065,7 @@
 		<ingredient id="1461" count="161" />
 		<ingredient id="2133" count="74" />
 		<production id="236" count="1" />
+		<productionRare id="11116" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="586" recipeId="5449" name="mk_soul_separator_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5896,6 +6079,7 @@
 		<ingredient id="1461" count="295" />
 		<ingredient id="2133" count="74" />
 		<production id="236" count="1" />
+		<productionRare id="11116" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="587" recipeId="5450" name="mk_dragon_grinder_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5910,6 +6094,7 @@
 		<ingredient id="1461" count="194" />
 		<ingredient id="2133" count="74" />
 		<production id="270" count="1" />
+		<productionRare id="11092" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="588" recipeId="5451" name="mk_dragon_grinder_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5924,6 +6109,7 @@
 		<ingredient id="1461" count="370" />
 		<ingredient id="2133" count="74" />
 		<production id="270" count="1" />
+		<productionRare id="11092" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="589" recipeId="5452" name="mk_blood_tornado_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5938,6 +6124,7 @@
 		<ingredient id="1460" count="215" />
 		<ingredient id="2132" count="143" />
 		<production id="269" count="1" />
+		<productionRare id="11033" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="590" recipeId="5453" name="mk_blood_tornado_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -5952,6 +6139,7 @@
 		<ingredient id="1460" count="415" />
 		<ingredient id="2132" count="143" />
 		<production id="269" count="1" />
+		<productionRare id="11033" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="591" recipeId="5456" name="mk_tallum_glaive_i" craftLevel="8" type="dwarven" successRate="60">
@@ -5966,6 +6154,7 @@
 		<ingredient id="1461" count="193" />
 		<ingredient id="2133" count="74" />
 		<production id="305" count="1" />
+		<productionRare id="11128" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="592" recipeId="5457" name="mk_tallum_glaive_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -5980,6 +6169,7 @@
 		<ingredient id="1461" count="366" />
 		<ingredient id="2133" count="74" />
 		<production id="305" count="1" />
+		<productionRare id="11128" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="593" recipeId="5458" name="mk_halbard_i" craftLevel="7" type="dwarven" successRate="60">
@@ -5994,6 +6184,7 @@
 		<ingredient id="1460" count="222" />
 		<ingredient id="2132" count="143" />
 		<production id="98" count="1" />
+		<productionRare id="11070" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="594" recipeId="5459" name="mk_halbard_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -6008,6 +6199,7 @@
 		<ingredient id="1460" count="419" />
 		<ingredient id="2132" count="143" />
 		<production id="98" count="1" />
+		<productionRare id="11070" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="595" recipeId="5460" name="mk_dasparion's_staff_i" craftLevel="7" type="dwarven" successRate="60">
@@ -6022,6 +6214,7 @@
 		<ingredient id="1460" count="216" />
 		<ingredient id="2132" count="143" />
 		<production id="212" count="1" />
+		<productionRare id="11017" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="596" recipeId="5461" name="mk_dasparion's_staff_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -6036,6 +6229,7 @@
 		<ingredient id="1460" count="412" />
 		<ingredient id="2132" count="143" />
 		<production id="212" count="1" />
+		<productionRare id="11017" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="597" recipeId="5462" name="mk_worldtree's_branch_i" craftLevel="8" type="dwarven" successRate="60">
@@ -6050,6 +6244,7 @@
 		<ingredient id="1461" count="193" />
 		<ingredient id="2133" count="74" />
 		<production id="213" count="1" />
+		<productionRare id="11104" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="598" recipeId="5463" name="mk_worldtree's_branch_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -6064,6 +6259,7 @@
 		<ingredient id="1461" count="366" />
 		<ingredient id="2133" count="74" />
 		<production id="213" count="1" />
+		<productionRare id="11104" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="599" recipeId="5464" name="mk_dark_legion's_edge_i" craftLevel="8" type="dwarven" successRate="60">
@@ -6077,6 +6273,7 @@
 		<ingredient id="1461" count="161" />
 		<ingredient id="2133" count="74" />
 		<production id="2500" count="1" />
+		<productionRare id="11080" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="600" recipeId="5465" name="mk_dark_legion's_edge_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -6090,6 +6287,7 @@
 		<ingredient id="1461" count="295" />
 		<ingredient id="2133" count="74" />
 		<production id="2500" count="1" />
+		<productionRare id="11080" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="601" recipeId="5466" name="mk_sword_of_miracle_i" craftLevel="8" type="dwarven" successRate="60">
@@ -6103,6 +6301,7 @@
 		<ingredient id="1461" count="152" />
 		<ingredient id="2133" count="74" />
 		<production id="151" count="1" />
+		<productionRare id="11108" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="602" recipeId="5467" name="mk_sword_of_miracle_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -6116,6 +6315,7 @@
 		<ingredient id="1461" count="372" />
 		<ingredient id="2133" count="74" />
 		<production id="151" count="1" />
+		<productionRare id="11108" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="603" recipeId="5468" name="mk_elemental_sword_i" craftLevel="7" type="dwarven" successRate="60">
@@ -6129,6 +6329,7 @@
 		<ingredient id="1460" count="193" />
 		<ingredient id="2132" count="143" />
 		<production id="150" count="1" />
+		<productionRare id="11041" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="604" recipeId="5469" name="mk_elemental_sword_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -6142,6 +6343,7 @@
 		<ingredient id="1460" count="344" />
 		<ingredient id="2132" count="143" />
 		<production id="150" count="1" />
+		<productionRare id="11041" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="605" recipeId="5470" name="mk_tallum_blade_i" craftLevel="7" type="dwarven" successRate="60">
@@ -6155,6 +6357,7 @@
 		<ingredient id="1460" count="192" />
 		<ingredient id="2132" count="143" />
 		<production id="80" count="1" />
+		<productionRare id="11058" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="606" recipeId="5471" name="mk_tallum_blade_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -6168,6 +6371,7 @@
 		<ingredient id="1460" count="344" />
 		<ingredient id="2132" count="143" />
 		<production id="80" count="1" />
+		<productionRare id="11058" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="607" recipeId="5472" name="mk_iron_thread" craftLevel="4" type="dwarven" successRate="100">
@@ -6220,6 +6424,7 @@
 		<ingredient id="1460" count="18" />
 		<ingredient id="2132" count="29" />
 		<production id="6324" count="1" />
+		<productionRare id="11583" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="614" recipeId="6332" name="mk_sealed_phoenix's_earing_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -6232,6 +6437,7 @@
 		<ingredient id="1460" count="27" />
 		<ingredient id="2132" count="29" />
 		<production id="6324" count="1" />
+		<productionRare id="11583" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="615" recipeId="6337" name="mk_sealed_majestic_earing_i" craftLevel="8" type="dwarven" successRate="70">
@@ -6244,6 +6450,7 @@
 		<ingredient id="1461" count="15" />
 		<ingredient id="2133" count="5" />
 		<production id="6327" count="1" />
+		<productionRare id="11592" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="616" recipeId="6338" name="mk_sealed_majestic_earing_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -6256,6 +6463,7 @@
 		<ingredient id="1461" count="24" />
 		<ingredient id="2133" count="5" />
 		<production id="6327" count="1" />
+		<productionRare id="11592" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="617" recipeId="6329" name="mk_sealed_phoenix's_necklace_i" craftLevel="7" type="dwarven" successRate="70">
@@ -6268,6 +6476,7 @@
 		<ingredient id="1460" count="23" />
 		<ingredient id="2132" count="12" />
 		<production id="6323" count="1" />
+		<productionRare id="11581" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="618" recipeId="6330" name="mk_sealed_phoenix's_necklace_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -6280,6 +6489,7 @@
 		<ingredient id="1460" count="37" />
 		<ingredient id="2132" count="12" />
 		<production id="6323" count="1" />
+		<productionRare id="11581" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="619" recipeId="6335" name="mk_sealed_majestic_necklace_i" craftLevel="8" type="dwarven" successRate="70">
@@ -6292,6 +6502,7 @@
 		<ingredient id="1461" count="17" />
 		<ingredient id="2133" count="6" />
 		<production id="6326" count="1" />
+		<productionRare id="11590" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="620" recipeId="6336" name="mk_sealed_majestic_necklace_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -6304,6 +6515,7 @@
 		<ingredient id="1461" count="34" />
 		<ingredient id="2133" count="6" />
 		<production id="6326" count="1" />
+		<productionRare id="11590" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="621" recipeId="6333" name="mk_sealed_phoenix's_ring_i" craftLevel="7" type="dwarven" successRate="70">
@@ -6316,6 +6528,7 @@
 		<ingredient id="1460" count="11" />
 		<ingredient id="2132" count="18" />
 		<production id="6325" count="1" />
+		<productionRare id="11582" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="622" recipeId="6334" name="mk_sealed_phoenix's_ring_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -6328,6 +6541,7 @@
 		<ingredient id="1460" count="17" />
 		<ingredient id="2132" count="18" />
 		<production id="6325" count="1" />
+		<productionRare id="11582" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="623" recipeId="6339" name="mk_sealed_majestic_ring_i" craftLevel="8" type="dwarven" successRate="70">
@@ -6340,6 +6554,7 @@
 		<ingredient id="1461" count="12" />
 		<ingredient id="2133" count="3" />
 		<production id="6328" count="1" />
+		<productionRare id="11591" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="624" recipeId="6340" name="mk_sealed_majestic_ring_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -6352,6 +6567,7 @@
 		<ingredient id="1461" count="15" />
 		<ingredient id="2133" count="3" />
 		<production id="6328" count="1" />
+		<productionRare id="11591" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="625" recipeId="6901" name="mk_shining_arrow" craftLevel="5" type="dwarven" successRate="100">
@@ -6371,6 +6587,7 @@
 		<ingredient id="1462" count="211" />
 		<ingredient id="2134" count="43" />
 		<production id="6364" count="1" />
+		<productionRare id="11235" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="627" recipeId="6882" name="mk_forgotten_blade_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6384,6 +6601,7 @@
 		<ingredient id="1462" count="399" />
 		<ingredient id="2134" count="43" />
 		<production id="6364" count="1" />
+		<productionRare id="11235" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="628" recipeId="6883" name="mk_basalt_battlehammer_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6398,6 +6616,7 @@
 		<ingredient id="1462" count="211" />
 		<ingredient id="2134" count="43" />
 		<production id="6365" count="1" />
+		<productionRare id="11210" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="629" recipeId="6884" name="mk_basalt_battlehammer_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6412,6 +6631,7 @@
 		<ingredient id="1462" count="398" />
 		<ingredient id="2134" count="43" />
 		<production id="6365" count="1" />
+		<productionRare id="11210" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="630" recipeId="6885" name="mk_imperial_staff_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6426,6 +6646,7 @@
 		<ingredient id="1462" count="210" />
 		<ingredient id="2134" count="43" />
 		<production id="6366" count="1" />
+		<productionRare id="11230" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="631" recipeId="6886" name="mk_imperial_staff_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6440,6 +6661,7 @@
 		<ingredient id="1462" count="400" />
 		<ingredient id="2134" count="43" />
 		<production id="6366" count="1" />
+		<productionRare id="11230" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="632" recipeId="6887" name="mk_angel_slayer_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6453,6 +6675,7 @@
 		<ingredient id="1462" count="211" />
 		<ingredient id="2134" count="43" />
 		<production id="6367" count="1" />
+		<productionRare id="11226" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="633" recipeId="6888" name="mk_angel_slayer_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6466,6 +6689,7 @@
 		<ingredient id="1462" count="399" />
 		<ingredient id="2134" count="43" />
 		<production id="6367" count="1" />
+		<productionRare id="11226" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="634" recipeId="6889" name="mk_shining_bow_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6506,6 +6730,7 @@
 		<ingredient id="1462" count="214" />
 		<ingredient id="2134" count="43" />
 		<production id="6369" count="1" />
+		<productionRare id="11202" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="637" recipeId="6892" name="mk_dragon_hunter_axe_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6520,6 +6745,7 @@
 		<ingredient id="1462" count="395" />
 		<ingredient id="2134" count="43" />
 		<production id="6369" count="1" />
+		<productionRare id="11202" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="638" recipeId="6893" name="mk_saint_spear_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6534,6 +6760,7 @@
 		<ingredient id="1462" count="214" />
 		<ingredient id="2134" count="43" />
 		<production id="6370" count="1" />
+		<productionRare id="11218" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="639" recipeId="6894" name="mk_saint_spear_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6548,6 +6775,7 @@
 		<ingredient id="1462" count="395" />
 		<ingredient id="2134" count="43" />
 		<production id="6370" count="1" />
+		<productionRare id="11218" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="640" recipeId="6895" name="mk_demon_splinter_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6562,6 +6790,7 @@
 		<ingredient id="1462" count="211" />
 		<ingredient id="2134" count="43" />
 		<production id="6371" count="1" />
+		<productionRare id="11194" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="641" recipeId="6896" name="mk_demon_splinter_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6576,6 +6805,7 @@
 		<ingredient id="1462" count="398" />
 		<ingredient id="2134" count="43" />
 		<production id="6371" count="1" />
+		<productionRare id="11194" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="642" recipeId="6897" name="mk_heavens_divider_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6589,6 +6819,7 @@
 		<ingredient id="1462" count="212" />
 		<ingredient id="2134" count="43" />
 		<production id="6372" count="1" />
+		<productionRare id="11239" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="643" recipeId="6898" name="mk_heavens_divider_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6602,6 +6833,7 @@
 		<ingredient id="1462" count="399" />
 		<ingredient id="2134" count="43" />
 		<production id="6372" count="1" />
+		<productionRare id="11239" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="644" recipeId="6899" name="mk_arcana_mace_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6616,6 +6848,7 @@
 		<ingredient id="1462" count="211" />
 		<ingredient id="2134" count="43" />
 		<production id="6579" count="1" />
+		<productionRare id="11222" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="645" recipeId="6900" name="mk_arcana_mace_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6630,6 +6863,7 @@
 		<ingredient id="1462" count="398" />
 		<ingredient id="2134" count="43" />
 		<production id="6579" count="1" />
+		<productionRare id="11222" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="646" recipeId="6847" name="mk_sealed_sanddragon's_earing_i" craftLevel="9" type="dwarven" successRate="70">
@@ -6642,6 +6876,7 @@
 		<ingredient id="1462" count="18" />
 		<ingredient id="2134" count="3" />
 		<production id="6724" count="1" />
+		<productionRare id="11595" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="647" recipeId="6848" name="mk_sealed_sanddragon's_earing_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6654,6 +6889,7 @@
 		<ingredient id="1462" count="29" />
 		<ingredient id="2134" count="3" />
 		<production id="6724" count="1" />
+		<productionRare id="11595" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="648" recipeId="6849" name="mk_sealed_ring_of_aurakyria_i" craftLevel="9" type="dwarven" successRate="70">
@@ -6666,6 +6902,7 @@
 		<ingredient id="1462" count="12" />
 		<ingredient id="2134" count="2" />
 		<production id="6725" count="1" />
+		<productionRare id="11594" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="649" recipeId="6850" name="mk_sealed_ring_of_aurakyria_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6678,6 +6915,7 @@
 		<ingredient id="1462" count="20" />
 		<ingredient id="2134" count="2" />
 		<production id="6725" count="1" />
+		<productionRare id="11594" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="650" recipeId="6851" name="mk_sealed_dragon_necklace_i" craftLevel="9" type="dwarven" successRate="70">
@@ -6690,6 +6928,7 @@
 		<ingredient id="1462" count="24" />
 		<ingredient id="2134" count="4" />
 		<production id="6726" count="1" />
+		<productionRare id="11593" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="651" recipeId="6852" name="mk_sealed_dragon_necklace_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6702,6 +6941,7 @@
 		<ingredient id="1462" count="39" />
 		<ingredient id="2134" count="4" />
 		<production id="6726" count="1" />
+		<productionRare id="11593" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="652" recipeId="6853" name="mk_sealed_imperial_crusader_armor_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6713,6 +6953,7 @@
 		<ingredient id="1462" count="62" />
 		<ingredient id="2134" count="11" />
 		<production id="6674" count="1" />
+		<productionRare id="11504" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="653" recipeId="6854" name="mk_sealed_imperial_crusader_armor_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6724,6 +6965,7 @@
 		<ingredient id="1462" count="117" />
 		<ingredient id="2134" count="11" />
 		<production id="6674" count="1" />
+		<productionRare id="11504" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="654" recipeId="6855" name="mk_sealed_imperial_crusader_gaiters_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6735,6 +6977,7 @@
 		<ingredient id="1462" count="37" />
 		<ingredient id="2134" count="6" />
 		<production id="6675" count="1" />
+		<productionRare id="11499" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="655" recipeId="6856" name="mk_sealed_imperial_crusader_gaiters_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6746,6 +6989,7 @@
 		<ingredient id="1462" count="73" />
 		<ingredient id="2134" count="6" />
 		<production id="6675" count="1" />
+		<productionRare id="11499" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="656" recipeId="6857" name="mk_sealed_imperial_crusader_gauntlet_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6758,6 +7002,7 @@
 		<ingredient id="1462" count="16" />
 		<ingredient id="2134" count="2" />
 		<production id="6676" count="1" />
+		<productionRare id="11500" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="657" recipeId="6858" name="mk_sealed_imperial_crusader_gauntlet_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6770,6 +7015,7 @@
 		<ingredient id="1462" count="30" />
 		<ingredient id="2134" count="2" />
 		<production id="6676" count="1" />
+		<productionRare id="11500" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="658" recipeId="6859" name="mk_sealed_imperial_crusader_boots_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6782,6 +7028,7 @@
 		<ingredient id="1462" count="16" />
 		<ingredient id="2134" count="2" />
 		<production id="6677" count="1" />
+		<productionRare id="11501" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="659" recipeId="6860" name="mk_sealed_imperial_crusader_boots_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6794,6 +7041,7 @@
 		<ingredient id="1462" count="30" />
 		<ingredient id="2134" count="2" />
 		<production id="6677" count="1" />
+		<productionRare id="11501" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="660" recipeId="6861" name="mk_sealed_imperial_crusader_shield_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6807,6 +7055,7 @@
 		<ingredient id="1462" count="17" />
 		<ingredient id="2134" count="2" />
 		<production id="6678" count="1" />
+		<productionRare id="11502" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="661" recipeId="6862" name="mk_sealed_imperial_crusader_shield_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6820,6 +7069,7 @@
 		<ingredient id="1462" count="32" />
 		<ingredient id="2134" count="2" />
 		<production id="6678" count="1" />
+		<productionRare id="11502" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="662" recipeId="6863" name="mk_sealed_imperial_crusader_helmet_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6831,6 +7081,7 @@
 		<ingredient id="1462" count="25" />
 		<ingredient id="2134" count="4" />
 		<production id="6679" count="1" />
+		<productionRare id="11503" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="663" recipeId="6864" name="mk_sealed_imperial_crusader_helmet_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6842,6 +7093,7 @@
 		<ingredient id="1462" count="43" />
 		<ingredient id="2134" count="4" />
 		<production id="6679" count="1" />
+		<productionRare id="11503" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="664" recipeId="6865" name="mk_sealed_draconic_leather_armor_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6855,6 +7107,7 @@
 		<ingredient id="1462" count="75" />
 		<ingredient id="2134" count="14" />
 		<production id="6680" count="1" />
+		<productionRare id="11493" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="665" recipeId="6866" name="mk_sealed_draconic_leather_armor_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6868,6 +7121,7 @@
 		<ingredient id="1462" count="144" />
 		<ingredient id="2134" count="14" />
 		<production id="6680" count="1" />
+		<productionRare id="11493" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="666" recipeId="6867" name="mk_sealed_draconic_leather_gloves_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6880,6 +7134,7 @@
 		<ingredient id="1462" count="16" />
 		<ingredient id="2134" count="2" />
 		<production id="6681" count="1" />
+		<productionRare id="11491" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="667" recipeId="6868" name="mk_sealed_draconic_leather_gloves_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6892,6 +7147,7 @@
 		<ingredient id="1462" count="30" />
 		<ingredient id="2134" count="2" />
 		<production id="6681" count="1" />
+		<productionRare id="11491" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="668" recipeId="6869" name="mk_sealed_draconic_leather_boots_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6904,6 +7160,7 @@
 		<ingredient id="1462" count="16" />
 		<ingredient id="2134" count="2" />
 		<production id="6682" count="1" />
+		<productionRare id="11492" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="669" recipeId="6870" name="mk_sealed_draconic_leather_boots_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6916,6 +7173,7 @@
 		<ingredient id="1462" count="30" />
 		<ingredient id="2134" count="2" />
 		<production id="6682" count="1" />
+		<productionRare id="11492" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="670" recipeId="6871" name="mk_sealed_draconic_leather_helmet_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6927,6 +7185,7 @@
 		<ingredient id="1462" count="25" />
 		<ingredient id="2134" count="4" />
 		<production id="6683" count="1" />
+		<productionRare id="11494" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="671" recipeId="6872" name="mk_sealed_draconic_leather_helmet_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6938,6 +7197,7 @@
 		<ingredient id="1462" count="43" />
 		<ingredient id="2134" count="4" />
 		<production id="6683" count="1" />
+		<productionRare id="11494" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="672" recipeId="6873" name="mk_sealed_major_arcana_robe_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6951,6 +7211,7 @@
 		<ingredient id="1462" count="75" />
 		<ingredient id="2134" count="14" />
 		<production id="6684" count="1" />
+		<productionRare id="11496" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="673" recipeId="6874" name="mk_sealed_major_arcana_robe_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6964,6 +7225,7 @@
 		<ingredient id="1462" count="144" />
 		<ingredient id="2134" count="14" />
 		<production id="6684" count="1" />
+		<productionRare id="11496" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="674" recipeId="6875" name="mk_sealed_major_arcana_gloves_i" craftLevel="9" type="dwarven" successRate="60">
@@ -6976,6 +7238,7 @@
 		<ingredient id="1462" count="16" />
 		<ingredient id="2134" count="2" />
 		<production id="6685" count="1" />
+		<productionRare id="11495" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="675" recipeId="6876" name="mk_sealed_major_arcana_gloves_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -6988,6 +7251,7 @@
 		<ingredient id="1462" count="30" />
 		<ingredient id="2134" count="2" />
 		<production id="6685" count="1" />
+		<productionRare id="11495" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="676" recipeId="6877" name="mk_sealed_major_arcana_boots_i" craftLevel="9" type="dwarven" successRate="60">
@@ -7000,6 +7264,7 @@
 		<ingredient id="1462" count="16" />
 		<ingredient id="2134" count="2" />
 		<production id="6686" count="1" />
+		<productionRare id="11497" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="677" recipeId="6878" name="mk_sealed_major_arcana_boots_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -7012,6 +7277,7 @@
 		<ingredient id="1462" count="30" />
 		<ingredient id="2134" count="2" />
 		<production id="6686" count="1" />
+		<productionRare id="11497" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="678" recipeId="6879" name="mk_sealed_major_arcana_hood_i" craftLevel="9" type="dwarven" successRate="60">
@@ -7023,6 +7289,7 @@
 		<ingredient id="1462" count="25" />
 		<ingredient id="2134" count="4" />
 		<production id="6687" count="1" />
+		<productionRare id="11498" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="679" recipeId="6880" name="mk_sealed_major_arcana_hood_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -7034,6 +7301,7 @@
 		<ingredient id="1462" count="43" />
 		<ingredient id="2134" count="4" />
 		<production id="6687" count="1" />
+		<productionRare id="11498" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="680" recipeId="6920" name="mk_fish_oil_average" craftLevel="2" type="common" successRate="100">
@@ -7762,6 +8030,7 @@
 		<ingredient id="1462" count="214" />
 		<ingredient id="2134" count="43" />
 		<production id="7575" count="1" />
+		<productionRare id="11198" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="775" recipeId="7581" name="mk_draconic_bow_ii" craftLevel="9" type="dwarven" successRate="100">
@@ -7776,6 +8045,7 @@
 		<ingredient id="1462" count="399" />
 		<ingredient id="2134" count="43" />
 		<production id="7575" count="1" />
+		<productionRare id="11198" count="1" rarity="5" />
 		<statUse name="MP" value="225" />
 	</item>
 	<item id="776" recipeId="7689" name="mk_racoon_ear" craftLevel="4" type="common" successRate="100">
@@ -7959,6 +8229,7 @@
 		<ingredient id="1459" count="325" />
 		<ingredient id="2132" count="62" />
 		<production id="7892" count="1" />
+		<productionRare id="10898" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="795" recipeId="8309" name="mk_spell_breaker_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -7972,6 +8243,7 @@
 		<ingredient id="1459" count="499" />
 		<ingredient id="2132" count="62" />
 		<production id="7892" count="1" />
+		<productionRare id="10898" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="796" recipeId="8322" name="mk_ice_storm_hammer_i" craftLevel="6" type="dwarven" successRate="60">
@@ -7984,6 +8256,7 @@
 		<ingredient id="1459" count="360" />
 		<ingredient id="2132" count="62" />
 		<production id="7900" count="1" />
+		<productionRare id="10906" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="797" recipeId="8321" name="mk_ice_storm_hammer_ii" craftLevel="6" type="dwarven" successRate="100">
@@ -7997,6 +8270,7 @@
 		<ingredient id="1459" count="353" />
 		<ingredient id="2132" count="62" />
 		<production id="7900" count="1" />
+		<productionRare id="10906" count="1" rarity="5" />
 		<statUse name="MP" value="174" />
 	</item>
 	<item id="798" recipeId="8306" name="mk_tears_of_wizard_i" craftLevel="7" type="dwarven" successRate="60">
@@ -8009,6 +8283,7 @@
 		<ingredient id="1460" count="160" />
 		<ingredient id="2132" count="98" />
 		<production id="7889" count="1" />
+		<productionRare id="11005" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="799" recipeId="8305" name="mk_tears_of_wizard_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -8021,6 +8296,7 @@
 		<ingredient id="1460" count="341" />
 		<ingredient id="2132" count="98" />
 		<production id="7889" count="1" />
+		<productionRare id="11005" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="800" recipeId="8312" name="mk_bone_of_kaim_vanul_i" craftLevel="7" type="dwarven" successRate="60">
@@ -8033,6 +8309,7 @@
 		<ingredient id="1460" count="165" />
 		<ingredient id="2132" count="98" />
 		<production id="7893" count="1" />
+		<productionRare id="10997" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="801" recipeId="8311" name="mk_bone_of_kaim_vanul_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -8046,6 +8323,7 @@
 		<ingredient id="1460" count="339" />
 		<ingredient id="2132" count="98" />
 		<production id="7893" count="1" />
+		<productionRare id="10997" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="802" recipeId="8324" name="mk_star_buster_i" craftLevel="7" type="dwarven" successRate="60">
@@ -8058,6 +8336,7 @@
 		<ingredient id="1460" count="168" />
 		<ingredient id="2132" count="98" />
 		<production id="7901" count="1" />
+		<productionRare id="10983" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="803" recipeId="8323" name="mk_star_buster_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -8071,6 +8350,7 @@
 		<ingredient id="1460" count="291" />
 		<ingredient id="2132" count="98" />
 		<production id="7901" count="1" />
+		<productionRare id="10983" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="804" recipeId="8314" name="mk_eye_of_soul_i" craftLevel="7" type="dwarven" successRate="60">
@@ -8085,6 +8365,7 @@
 		<ingredient id="1460" count="215" />
 		<ingredient id="2132" count="143" />
 		<production id="7894" count="1" />
+		<productionRare id="11045" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="805" recipeId="8313" name="mk_eye_of_soul_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -8099,6 +8380,7 @@
 		<ingredient id="1460" count="415" />
 		<ingredient id="2132" count="143" />
 		<production id="7894" count="1" />
+		<productionRare id="11045" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="806" recipeId="8316" name="mk_dragon_flame_head_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8113,6 +8395,7 @@
 		<ingredient id="1461" count="194" />
 		<ingredient id="2133" count="74" />
 		<production id="7895" count="1" />
+		<productionRare id="11100" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="807" recipeId="8315" name="mk_dragon_flame_head_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8127,6 +8410,7 @@
 		<ingredient id="1461" count="370" />
 		<ingredient id="2133" count="74" />
 		<production id="7895" count="1" />
+		<productionRare id="11100" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="808" recipeId="8326" name="mk_doom_crusher_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8141,6 +8425,7 @@
 		<ingredient id="1461" count="193" />
 		<ingredient id="2133" count="74" />
 		<production id="7902" count="1" />
+		<productionRare id="11088" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="809" recipeId="8325" name="mk_doom_crusher_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8155,6 +8440,7 @@
 		<ingredient id="1461" count="366" />
 		<ingredient id="2133" count="74" />
 		<production id="7902" count="1" />
+		<productionRare id="11088" count="1" rarity="5" />
 		<statUse name="MP" value="201" />
 	</item>
 	<item id="810" recipeId="8298" name="mk_guardians_sword_i" craftLevel="7" type="dwarven" successRate="60">
@@ -8167,6 +8453,7 @@
 		<ingredient id="1460" count="159" />
 		<ingredient id="2132" count="98" />
 		<production id="7883" count="1" />
+		<productionRare id="10955" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="811" recipeId="8297" name="mk_guardians_sword_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -8179,6 +8466,7 @@
 		<ingredient id="1460" count="300" />
 		<ingredient id="2132" count="98" />
 		<production id="7883" count="1" />
+		<productionRare id="10955" count="1" rarity="5" />
 		<statUse name="MP" value="183" />
 	</item>
 	<item id="812" recipeId="8487" name="mk_hammer_of_destroyer_i" craftLevel="7" type="dwarven" successRate="60">
@@ -8193,6 +8481,7 @@
 		<ingredient id="1460" count="222" />
 		<ingredient id="2132" count="143" />
 		<production id="7899" count="1" />
+		<productionRare id="11062" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="813" recipeId="8320" name="mk_hammer_of_destroyer_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -8207,6 +8496,7 @@
 		<ingredient id="1460" count="419" />
 		<ingredient id="2132" count="143" />
 		<production id="7899" count="1" />
+		<productionRare id="11062" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="814" recipeId="8300" name="mk_inferno_master_i" craftLevel="7" type="dwarven" successRate="60">
@@ -8220,6 +8510,7 @@
 		<ingredient id="1460" count="230" />
 		<ingredient id="2132" count="143" />
 		<production id="7884" count="1" />
+		<productionRare id="11049" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="815" recipeId="8299" name="mk_inferno_master_ii" craftLevel="7" type="dwarven" successRate="100">
@@ -8233,6 +8524,7 @@
 		<ingredient id="1460" count="417" />
 		<ingredient id="2132" count="143" />
 		<production id="7884" count="1" />
+		<productionRare id="11049" count="1" rarity="5" />
 		<statUse name="MP" value="192" />
 	</item>
 	<item id="816" recipeId="8318" name="mk_dwarven_hammer" craftLevel="6" type="dwarven" successRate="100">
@@ -8458,6 +8750,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8678" count="1" />
+		<productionRare id="11169" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="845" recipeId="8691" name="mk_sirr_blade_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8471,6 +8764,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8678" count="1" />
+		<productionRare id="11169" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="846" recipeId="8692" name="mk_sword_of_ipos_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8484,6 +8778,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8679" count="1" />
+		<productionRare id="11161" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="847" recipeId="8693" name="mk_sword_of_ipos_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8497,6 +8792,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8679" count="1" />
+		<productionRare id="11161" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="848" recipeId="8694" name="mk_barakiel_axe_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8511,6 +8807,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8680" count="1" />
+		<productionRare id="11141" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="849" recipeId="8695" name="mk_barakiel_axe_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8525,6 +8822,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8680" count="1" />
+		<productionRare id="11141" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="850" recipeId="8696" name="mk_tuning_fork_of_behemoth_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8539,6 +8837,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8681" count="1" />
+		<productionRare id="11149" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="851" recipeId="8697" name="mk_tuning_fork_of_behemoth_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8553,6 +8852,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8681" count="1" />
+		<productionRare id="11149" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="852" recipeId="8698" name="mk_naga_storm_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8566,6 +8866,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8682" count="1" />
+		<productionRare id="11133" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="853" recipeId="8699" name="mk_naga_storm_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8579,6 +8880,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8682" count="1" />
+		<productionRare id="11133" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="854" recipeId="8700" name="mk_tiphon_spear_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8593,6 +8895,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8683" count="1" />
+		<productionRare id="11177" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="855" recipeId="8701" name="mk_tiphon_spear_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8607,6 +8910,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8683" count="1" />
+		<productionRare id="11177" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="856" recipeId="8702" name="mk_shyid_bow_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8621,6 +8925,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8684" count="1" />
+		<productionRare id="11157" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="857" recipeId="8703" name="mk_shyid_bow_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8635,6 +8940,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8684" count="1" />
+		<productionRare id="11157" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="858" recipeId="8704" name="mk_sobekk_hurricane_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8649,6 +8955,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8685" count="1" />
+		<productionRare id="11165" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="859" recipeId="8705" name="mk_sobekk_hurricane_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8663,6 +8970,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8685" count="1" />
+		<productionRare id="11165" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="860" recipeId="8706" name="mk_tongue_of_themis_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8676,6 +8984,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8686" count="1" />
+		<productionRare id="11182" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="861" recipeId="8707" name="mk_tongue_of_themis_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8689,6 +8998,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8686" count="1" />
+		<productionRare id="11182" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="862" recipeId="8708" name="mk_hand_of_cabrio_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8703,6 +9013,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8687" count="1" />
+		<productionRare id="11186" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="863" recipeId="8709" name="mk_hand_of_cabrio_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8717,6 +9028,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8687" count="1" />
+		<productionRare id="11186" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="864" recipeId="8710" name="mk_crystal_of_deamon_i" craftLevel="8" type="dwarven" successRate="60">
@@ -8731,6 +9043,7 @@
 		<ingredient id="1461" count="254" />
 		<ingredient id="2133" count="100" />
 		<production id="8688" count="1" />
+		<productionRare id="11137" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="865" recipeId="8711" name="mk_crystal_of_deamon_ii" craftLevel="8" type="dwarven" successRate="100">
@@ -8745,6 +9058,7 @@
 		<ingredient id="1461" count="480" />
 		<ingredient id="2133" count="100" />
 		<production id="8688" count="1" />
+		<productionRare id="11137" count="1" rarity="5" />
 		<statUse name="MP" value="210" />
 	</item>
 	<item id="866" recipeId="9162" name="mk_magic_sign_event_1" craftLevel="1" type="common" successRate="100">

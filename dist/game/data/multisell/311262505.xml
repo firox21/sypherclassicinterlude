@@ -11,6 +11,11 @@
 		<!-- Tateossian Earring -->
 		<production count="1" id="858" />
 	</item>
+	<item> <!-- Masterwork: Sealed Tateossian Earring to Tateossian Earring -->
+		<ingredient count="1" id="11595" />
+		<ingredient count="731441" id="5575" />
+		<production count="1" id="11598" />
+	</item>
 	<item>
 		<!-- Sealed Tateossian Ring -->
 		<ingredient count="1" id="6725" />
@@ -19,6 +24,11 @@
 		<!-- Tateossian Ring -->
 		<production count="1" id="889" />
 	</item>
+	<item> <!-- Masterwork: Sealed Tateossian Ring to Tateossian Ring -->
+		<ingredient count="1" id="11594" />
+		<ingredient count="487627" id="5575" />
+		<production count="1" id="11597" />
+	</item>
 	<item>
 		<!-- Sealed Tateossian Necklace -->
 		<ingredient count="1" id="6726" />
@@ -26,5 +36,10 @@
 		<ingredient count="975255" id="5575" />
 		<!-- Tateossian Necklace -->
 		<production count="1" id="920" />
+	</item>
+	<item> <!-- Masterwork: Sealed Tateossian Necklace to Tateossian Necklace -->
+		<ingredient count="1" id="11593" />
+		<ingredient count="975255" id="5575" />
+		<production count="1" id="11596" />
 	</item>
 </list>

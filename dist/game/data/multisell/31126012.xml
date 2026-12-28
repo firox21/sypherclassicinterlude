@@ -11,119 +11,239 @@
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5290" count="1" /> <!-- Sealed Dark Crystal Gloves -->
 	</item>
+	<item> <!-- Masterwork: Dark Crystal Gloves (Heavy Armor) to Sealed Dark Crystal Gloves -->
+		<ingredient id="11408" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11421" count="1" />
+	</item>
 	<item>
 		<ingredient id="5766" count="1" /> <!-- Dark Crystal Gloves - Light Armor -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5290" count="1" /> <!-- Sealed Dark Crystal Gloves -->
+	</item>
+	<item> <!-- Masterwork: Dark Crystal Gloves (Light Armor) to Sealed Dark Crystal Gloves -->
+		<ingredient id="11409" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11421" count="1" />
 	</item>
 	<item>
 		<ingredient id="5767" count="1" /> <!-- Dark Crystal Gloves - Robe -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5290" count="1" /> <!-- Sealed Dark Crystal Gloves -->
 	</item>
+	<item> <!-- Masterwork: Dark Crystal Gloves (Robe) to Sealed Dark Crystal Gloves -->
+		<ingredient id="11410" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11421" count="1" />
+	</item>
 	<item>
 		<ingredient id="5777" count="1" /> <!-- Dark Crystal Boots - Heavy Armor -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5291" count="1" /> <!-- Sealed Dark Crystal Boots -->
+	</item>
+	<item> <!-- Masterwork: Dark Crystal Boots (Heavy Armor) to Sealed Dark Crystal Boots -->
+		<ingredient id="11413" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11424" count="1" />
 	</item>
 	<item>
 		<ingredient id="5778" count="1" /> <!-- Dark Crystal Boots - Light Armor -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5291" count="1" /> <!-- Sealed Dark Crystal Boots -->
 	</item>
+	<item> <!-- Masterwork: Dark Crystal Boots (Light Armor) to Sealed Dark Crystal Boots -->
+		<ingredient id="11414" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11424" count="1" />
+	</item>
 	<item>
 		<ingredient id="5779" count="1" /> <!-- Dark Crystal Boots - Robe -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5291" count="1" /> <!-- Sealed Dark Crystal Boots -->
+	</item>
+	<item> <!-- Masterwork: Dark Crystal Boots (Robe) to Sealed Dark Crystal Boots -->
+		<ingredient id="11415" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11424" count="1" />
 	</item>
 	<item>
 		<ingredient id="5768" count="1" /> <!-- Tallum Gloves - Heavy Armor -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5295" count="1" /> <!-- Sealed Tallum Gloves -->
 	</item>
+	<item> <!-- Masterwork: Tallum Gloves (Heavy Armor) to Sealed Tallum Gloves -->
+		<ingredient id="11437" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11429" count="1" />
+	</item>
 	<item>
 		<ingredient id="5769" count="1" /> <!-- Tallum Gloves - Light Armor -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5295" count="1" /> <!-- Sealed Tallum Gloves -->
+	</item>
+	<item> <!-- Masterwork: Tallum Gloves (Light Armor) to Sealed Tallum Gloves -->
+		<ingredient id="11438" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11429" count="1" />
 	</item>
 	<item>
 		<ingredient id="5770" count="1" /> <!-- Tallum Gloves - Robe -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5295" count="1" /> <!-- Sealed Tallum Gloves -->
 	</item>
+	<item> <!-- Masterwork: Tallum Gloves (Robe) to Sealed Tallum Gloves -->
+		<ingredient id="11439" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11429" count="1" />
+	</item>
 	<item>
 		<ingredient id="5780" count="1" /> <!-- Tallum Boots - Heavy Armor -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5296" count="1" /> <!-- Sealed Tallum Boots -->
+	</item>
+	<item> <!-- Masterwork: Tallum Boots (Heavy Armor) to Sealed Tallum Boots -->
+		<ingredient id="11441" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11431" count="1" />
 	</item>
 	<item>
 		<ingredient id="5781" count="1" /> <!-- Tallum Boots - Light Armor -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5296" count="1" /> <!-- Sealed Tallum Boots -->
 	</item>
+	<item> <!-- Masterwork: Tallum Boots (Light Armor) to Sealed Tallum Boots -->
+		<ingredient id="11442" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11431" count="1" />
+	</item>
 	<item>
 		<ingredient id="5782" count="1" /> <!-- Tallum Boots - Robe -->
 		<ingredient id="5575" count="4350" /> <!-- Ancient Adena -->
 		<production id="5296" count="1" /> <!-- Sealed Tallum Boots -->
+	</item>
+	<item> <!-- Masterwork: Tallum Boots (Robe) to Sealed Tallum Boots -->
+		<ingredient id="11443" count="1" />
+		<ingredient id="5575" count="4350" />
+		<production id="11431" count="1" />
 	</item>
 	<item>
 		<ingredient id="5771" count="1" /> <!-- Gauntlets of Nightmare - Heavy Armor -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5313" count="1" /> <!-- Sealed Gauntlets of Nightmare -->
 	</item>
+	<item> <!-- Masterwork: Gauntlets of Nightmare (Heavy Armor) to Sealed Gauntlets of Nightmare -->
+		<ingredient id="11472" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11465" count="1" />
+	</item>
 	<item>
 		<ingredient id="5772" count="1" /> <!-- Gauntlets of Nightmare - Light Armor -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5313" count="1" /> <!-- Sealed Gauntlets of Nightmare -->
+	</item>
+	<item> <!-- Masterwork: Gauntlets of Nightmare (Light Armor) to Sealed Gauntlets of Nightmare -->
+		<ingredient id="11473" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11465" count="1" />
 	</item>
 	<item>
 		<ingredient id="5773" count="1" /> <!-- Gauntlets of Nightmare - Robe -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5313" count="1" /> <!-- Sealed Gauntlets of Nightmare -->
 	</item>
+	<item> <!-- Masterwork: Gauntlets of Nightmare (Robe) to Sealed Gauntlets of Nightmare -->
+		<ingredient id="11474" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11465" count="1" />
+	</item>
 	<item>
 		<ingredient id="5783" count="1" /> <!-- Boots of Nightmare - Heavy Armor -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5314" count="1" /> <!-- Sealed Boots of Nightmare -->
+	</item>
+	<item> <!-- Masterwork: Boots of Nightmare (Heavy Armor) to Sealed Boots of Nightmare -->
+		<ingredient id="11477" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11468" count="1" />
 	</item>
 	<item>
 		<ingredient id="5784" count="1" /> <!-- Boots of Nightmare - Light Armor -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5314" count="1" /> <!-- Sealed Boots of Nightmare -->
 	</item>
+	<item> <!-- Masterwork: Boots of Nightmare (Light Armor) to Sealed Boots of Nightmare -->
+		<ingredient id="11478" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11468" count="1" />
+	</item>
 	<item>
 		<ingredient id="5785" count="1" /> <!-- Boots of Nightmare - Robe -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5314" count="1" /> <!-- Sealed Boots of Nightmare -->
+	</item>
+	<item> <!-- Masterwork: Boots of Nightmare (Robe) to Sealed Boots of Nightmare -->
+		<ingredient id="11479" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11468" count="1" />
 	</item>
 	<item>
 		<ingredient id="5774" count="1" /> <!-- Majestic Gauntlets - Heavy Armor -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5318" count="1" /> <!-- Sealed Majestic Gauntlets -->
 	</item>
+	<item> <!-- Masterwork: Majestic Gauntlets (Heavy Armor) to Sealed Majestic Gauntlets -->
+		<ingredient id="11448" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11458" count="1" />
+	</item>
 	<item>
 		<ingredient id="5775" count="1" /> <!-- Majestic Gauntlets - Light Armor -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5318" count="1" /> <!-- Sealed Majestic Gauntlets -->
+	</item>
+	<item> <!-- Masterwork: Majestic Gauntlets (Light Armor) to Sealed Majestic Gauntlets -->
+		<ingredient id="11449" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11458" count="1" />
 	</item>
 	<item>
 		<ingredient id="5776" count="1" /> <!-- Majestic Gauntlets - Robe -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5318" count="1" /> <!-- Sealed Majestic Gauntlets -->
 	</item>
+	<item> <!-- Masterwork: Majestic Gauntlets (Robe) to Sealed Majestic Gauntlets -->
+		<ingredient id="11450" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11458" count="1" />
+	</item>
 	<item>
 		<ingredient id="5786" count="1" /> <!-- Majestic Boots - Heavy Armor -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5319" count="1" /> <!-- Sealed Majestic Boots -->
+	</item>
+	<item> <!-- Masterwork: Majestic Boots (Heavy Armor) to Sealed Majestic Boots -->
+		<ingredient id="11453" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11461" count="1" />
 	</item>
 	<item>
 		<ingredient id="5787" count="1" /> <!-- Majestic Boots - Light Armor -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5319" count="1" /> <!-- Sealed Majestic Boots -->
 	</item>
+	<item> <!-- Masterwork: Majestic Boots (Light Armor) to Sealed Majestic Boots -->
+		<ingredient id="11454" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11461" count="1" />
+	</item>
 	<item>
 		<ingredient id="5788" count="1" /> <!-- Majestic Boots - Robe -->
 		<ingredient id="5575" count="6600" /> <!-- Ancient Adena -->
 		<production id="5319" count="1" /> <!-- Sealed Majestic Boots -->
+	</item>
+	<item> <!-- Masterwork: Majestic Boots (Robe) to Sealed Majestic Boots -->
+		<ingredient id="11455" count="1" />
+		<ingredient id="5575" count="6600" />
+		<production id="11461" count="1" />
 	</item>
 </list>

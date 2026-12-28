@@ -13,6 +13,12 @@
 		<!-- Forgotten Blade - Haste -->
 		<production count="1" id="6581" />
 	</item>
+	<item> <!-- Masterwork: Forgotten Blade - Lightning to Forgotten Blade - Lightning (Haste) -->
+		<ingredient count="1" id="11235" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11236" />
+	</item>
 	<item>
 		<!-- Forgotten Blade -->
 		<ingredient count="1" id="6364" />
@@ -22,6 +28,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Forgotten Blade - Health -->
 		<production count="1" id="6582" />
+	</item>
+	<item> <!-- Masterwork: Forgotten Blade - Lightning to Forgotten Blade - Lightning (Health) -->
+		<ingredient count="1" id="11235" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11237" />
 	</item>
 	<item>
 		<!-- Forgotten Blade -->
@@ -33,6 +45,12 @@
 		<!-- Forgotten Blade - Focus -->
 		<production count="1" id="6583" />
 	</item>
+	<item> <!-- Masterwork: Forgotten Blade - Lightning to Forgotten Blade - Lightning (Focus) -->
+		<ingredient count="1" id="11235" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11238" />
+	</item>
 	<item>
 		<!-- Basalt Battlehammer -->
 		<ingredient count="1" id="6365" />
@@ -42,6 +60,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Basalt Battlehammer - HP Drain -->
 		<production count="1" id="6584" />
+	</item>
+	<item> <!-- Masterwork: Basalt Battlehammer - Concentration to Basalt Battlehammer - Concentration (HP Drain) -->
+		<ingredient count="1" id="11210" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11211" />
 	</item>
 	<item>
 		<!-- Basalt Battlehammer -->
@@ -53,6 +77,12 @@
 		<!-- Basalt Battlehammer - Health -->
 		<production count="1" id="6585" />
 	</item>
+	<item> <!-- Masterwork: Basalt Battlehammer - Concentration to Basalt Battlehammer - Concentration (Health) -->
+		<ingredient count="1" id="11210" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11212" />
+	</item>
 	<item>
 		<!-- Basalt Battlehammer -->
 		<ingredient count="1" id="6365" />
@@ -62,6 +92,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Basalt Battlehammer - HP Regeneration -->
 		<production count="1" id="6586" />
+	</item>
+	<item> <!-- Masterwork: Basalt Battlehammer - Concentration to Basalt Battlehammer - Concentration (HP Regeneration) -->
+		<ingredient count="1" id="11210" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11213" />
 	</item>
 	<item>
 		<!-- Imperial Staff -->
@@ -73,6 +109,12 @@
 		<!-- Imperial Staff - Empower -->
 		<production count="1" id="6587" />
 	</item>
+	<item> <!-- Masterwork: Imperial Staff - Nature to Imperial Staff - Nature (Empower) -->
+		<ingredient count="1" id="11230" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11231" />
+	</item>
 	<item>
 		<!-- Imperial Staff -->
 		<ingredient count="1" id="6366" />
@@ -82,6 +124,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Imperial Staff - MP Regeneration -->
 		<production count="1" id="6588" />
+	</item>
+	<item> <!-- Masterwork: Imperial Staff - Nature to Imperial Staff - Nature (MP Regeneration) -->
+		<ingredient count="1" id="11230" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11232" />
 	</item>
 	<item>
 		<!-- Imperial Staff -->
@@ -93,6 +141,12 @@
 		<!-- Imperial Staff - Magic Hold -->
 		<production count="1" id="6589" />
 	</item>
+	<item> <!-- Masterwork: Imperial Staff - Nature to Imperial Staff - Nature (Magic Hold) -->
+		<ingredient count="1" id="11230" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11233" />
+	</item>
 	<item>
 		<!-- Angel Slayer -->
 		<ingredient count="1" id="6367" />
@@ -102,6 +156,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Angel Slayer - Critical Damage -->
 		<production count="1" id="6590" />
+	</item>
+	<item> <!-- Masterwork: Angel Slayer - Concentration to Angel Slayer - Concentration (Critical Damage) -->
+		<ingredient count="1" id="11226" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11227" />
 	</item>
 	<item>
 		<!-- Angel Slayer -->
@@ -113,6 +173,12 @@
 		<!-- Angel Slayer - HP Drain -->
 		<production count="1" id="6591" />
 	</item>
+	<item> <!-- Masterwork: Angel Slayer - Concentration to Angel Slayer - Concentration (HP Drain) -->
+		<ingredient count="1" id="11226" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11228" />
+	</item>
 	<item>
 		<!-- Angel Slayer -->
 		<ingredient count="1" id="6367" />
@@ -122,6 +188,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Angel Slayer - Haste -->
 		<production count="1" id="6592" />
+	</item>
+	<item> <!-- Masterwork: Angel Slayer - Concentration to Angel Slayer - Concentration (Haste) -->
+		<ingredient count="1" id="11226" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11229" />
 	</item>
 	<item>
 		<!-- Draconic Bow -->
@@ -133,6 +205,12 @@
 		<!-- Draconic Bow - Cheap Shot -->
 		<production count="1" id="7576" />
 	</item>
+	<item> <!-- Masterwork: Draconic Bow - Earth to Draconic Bow - Earth (Cheap Shot) -->
+		<ingredient count="1" id="11198" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11199" />
+	</item>
 	<item>
 		<!-- Draconic Bow -->
 		<ingredient count="1" id="7575" />
@@ -142,6 +220,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Draconic Bow - Focus -->
 		<production count="1" id="7577" />
+	</item>
+	<item> <!-- Masterwork: Draconic Bow - Earth to Draconic Bow - Earth (Focus) -->
+		<ingredient count="1" id="11198" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11200" />
 	</item>
 	<item>
 		<!-- Draconic Bow -->
@@ -153,6 +237,12 @@
 		<!-- Draconic Bow - Critical Slow -->
 		<production count="1" id="7578" />
 	</item>
+	<item> <!-- Masterwork: Draconic Bow - Earth to Draconic Bow - Earth (Critical Slow) -->
+		<ingredient count="1" id="11198" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11201" />
+	</item>
 	<item>
 		<!-- Dragon Hunter Axe -->
 		<ingredient count="1" id="6369" />
@@ -162,6 +252,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Dragon Hunter Axe - HP Regeneration -->
 		<production count="1" id="6596" />
+	</item>
+	<item> <!-- Masterwork: Dragon Hunter Axe - Thunder to Dragon Hunter Axe - Thunder (HP Regeneration) -->
+		<ingredient count="1" id="11202" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11203" />
 	</item>
 	<item>
 		<!-- Dragon Hunter Axe -->
@@ -173,6 +269,12 @@
 		<!-- Dragon Hunter Axe - Health -->
 		<production count="1" id="6597" />
 	</item>
+	<item> <!-- Masterwork: Dragon Hunter Axe - Thunder to Dragon Hunter Axe - Thunder (Health) -->
+		<ingredient count="1" id="11202" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11204" />
+	</item>
 	<item>
 		<!-- Dragon Hunter Axe -->
 		<ingredient count="1" id="6369" />
@@ -182,6 +284,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Dragon Hunter Axe - HP Drain -->
 		<production count="1" id="6598" />
+	</item>
+	<item> <!-- Masterwork: Dragon Hunter Axe - Thunder to Dragon Hunter Axe - Thunder (HP Drain) -->
+		<ingredient count="1" id="11202" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11205" />
 	</item>
 	<item>
 		<!-- Saint Spear -->
@@ -193,6 +301,12 @@
 		<!-- Saint Spear - Health -->
 		<production count="1" id="6599" />
 	</item>
+	<item> <!-- Masterwork: Saint Spear - Destruction to Saint Spear - Destruction (Health) -->
+		<ingredient count="1" id="11218" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11219" />
+	</item>
 	<item>
 		<!-- Saint Spear -->
 		<ingredient count="1" id="6370" />
@@ -202,6 +316,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Saint Spear - Guidance -->
 		<production count="1" id="6600" />
+	</item>
+	<item> <!-- Masterwork: Saint Spear - Destruction to Saint Spear - Destruction (Guidance) -->
+		<ingredient count="1" id="11218" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11220" />
 	</item>
 	<item>
 		<!-- Saint Spear -->
@@ -213,6 +333,12 @@
 		<!-- Saint Spear - Haste -->
 		<production count="1" id="6601" />
 	</item>
+	<item> <!-- Masterwork: Saint Spear - Destruction to Saint Spear - Destruction (Haste) -->
+		<ingredient count="1" id="11218" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11221" />
+	</item>
 	<item>
 		<!-- Demon Splinter -->
 		<ingredient count="1" id="6371" />
@@ -222,6 +348,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Demon Splinter - Focus -->
 		<production count="1" id="6602" />
+	</item>
+	<item> <!-- Masterwork: Demon Splinter - Thunder to Demon Splinter - Thunder (Focus) -->
+		<ingredient count="1" id="11194" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11195" />
 	</item>
 	<item>
 		<!-- Demon Splinter -->
@@ -233,6 +365,12 @@
 		<!-- Demon Splinter - Health -->
 		<production count="1" id="6603" />
 	</item>
+	<item> <!-- Masterwork: Demon Splinter - Thunder to Demon Splinter - Thunder (Health) -->
+		<ingredient count="1" id="11194" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11196" />
+	</item>
 	<item>
 		<!-- Demon Splinter -->
 		<ingredient count="1" id="6371" />
@@ -242,6 +380,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Demon Splinter - Critical Stun -->
 		<production count="1" id="6604" />
+	</item>
+	<item> <!-- Masterwork: Demon Splinter - Thunder to Demon Splinter - Thunder (Critical Stun) -->
+		<ingredient count="1" id="11194" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11197" />
 	</item>
 	<item>
 		<!-- Heaven's Divider -->
@@ -253,6 +397,12 @@
 		<!-- Heavens Divider - Haste -->
 		<production count="1" id="6605" />
 	</item>
+	<item> <!-- Masterwork: Heaven's Divider - Thunder to Heaven's Divider - Thunder (Haste) -->
+		<ingredient count="1" id="11239" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11240" />
+	</item>
 	<item>
 		<!-- Heaven's Divider -->
 		<ingredient count="1" id="6372" />
@@ -262,6 +412,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Heavens Divider - Health -->
 		<production count="1" id="6606" />
+	</item>
+	<item> <!-- Masterwork: Heaven's Divider - Thunder to Heaven's Divider - Thunder (Health) -->
+		<ingredient count="1" id="11239" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11241" />
 	</item>
 	<item>
 		<!-- Heaven's Divider -->
@@ -273,6 +429,12 @@
 		<!-- Heavens Divider - Focus -->
 		<production count="1" id="6607" />
 	</item>
+	<item> <!-- Masterwork: Heaven's Divider - Thunder to Heaven's Divider - Thunder (Focus) -->
+		<ingredient count="1" id="11239" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11242" />
+	</item>
 	<item>
 		<!-- Arcana Mace -->
 		<ingredient count="1" id="6579" />
@@ -282,6 +444,12 @@
 		<ingredient count="82" id="2134" />
 		<!-- Arcana Mace - Acumen -->
 		<production count="1" id="6608" />
+	</item>
+	<item> <!-- Masterwork: Arcana Mace - Nature to Arcana Mace - Nature (Acumen) -->
+		<ingredient count="1" id="11222" />
+		<ingredient count="1" id="5908" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11223" />
 	</item>
 	<item>
 		<!-- Arcana Mace -->
@@ -293,6 +461,12 @@
 		<!-- Arcana Mace - MP Regeneration -->
 		<production count="1" id="6609" />
 	</item>
+	<item> <!-- Masterwork: Arcana Mace - Nature to Arcana Mace - Nature (MP Regeneration) -->
+		<ingredient count="1" id="11222" />
+		<ingredient count="1" id="5911" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11224" />
+	</item>
 	<item>
 		<!-- Arcana Mace -->
 		<ingredient count="1" id="6579" />
@@ -302,5 +476,11 @@
 		<ingredient count="82" id="2134" />
 		<!-- Arcana Mace - Mana Up -->
 		<production count="1" id="6610" />
+	</item>
+	<item> <!-- Masterwork: Arcana Mace - Nature to Arcana Mace - Nature (Mana Up) -->
+		<ingredient count="1" id="11222" />
+		<ingredient count="1" id="5914" />
+		<ingredient count="82" id="2134" />
+		<production count="1" id="11225" />
 	</item>
 </list>

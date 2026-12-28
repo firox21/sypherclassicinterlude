@@ -11,6 +11,11 @@
 		<!-- Dark Crystal Breastplate -->
 		<production count="1" id="365" />
 	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal breastplate to Dark Crystal Breastplate -->
+		<ingredient count="1" id="11427" />
+		<ingredient count="347250" id="5575" />
+		<production count="1" id="11418" />
+	</item>
 	<item>
 		<!-- Sealed Dark Crystal Gaiters -->
 		<ingredient count="1" id="5288" />
@@ -18,6 +23,11 @@
 		<ingredient count="216750" id="5575" />
 		<!-- Dark Crystal Gaiters -->
 		<production count="1" id="388" />
+	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Gaiters to Dark Crystal Gaiters -->
+		<ingredient count="1" id="11420" />
+		<ingredient count="216750" id="5575" />
+		<production count="1" id="11407" />
 	</item>
 	<item>
 		<!-- Sealed Dark Crystal Helmet -->
@@ -27,6 +37,11 @@
 		<!-- Dark Crystal Helmet -->
 		<production count="1" id="512" />
 	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Helmet (Heavy Armor) to Dark Crystal Helmet (Heavy Armor) -->
+		<ingredient count="1" id="11426" />
+		<ingredient count="130500" id="5575" />
+		<production count="1" id="11417" />
+	</item>
 	<item>
 		<!-- Sealed Dark Crystal Shield -->
 		<ingredient count="1" id="5292" />
@@ -34,6 +49,11 @@
 		<ingredient count="91500" id="5575" />
 		<!-- Dark Crystal Shield -->
 		<production count="1" id="641" />
+	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Shield to Dark Crystal Shield -->
+		<ingredient count="1" id="11425" />
+		<ingredient count="91500" id="5575" />
+		<production count="1" id="11416" />
 	</item>
 	<item>
 		<!-- Sealed Dark Crystal Robe -->
@@ -43,6 +63,11 @@
 		<!-- Dark Crystal Robe -->
 		<production count="1" id="2407" />
 	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Robe to Dark Crystal Robe -->
+		<ingredient count="1" id="11423" />
+		<ingredient count="381000" id="5575" />
+		<production count="1" id="11412" />
+	</item>
 	<item>
 		<!-- Sealed Dark Crystal Leather Armor -->
 		<ingredient count="1" id="5297" />
@@ -50,6 +75,11 @@
 		<ingredient count="260250" id="5575" />
 		<!-- Dark Crystal Leather Armor -->
 		<production count="1" id="2385" />
+	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Leather Armor to Dark Crystal Leather Armor -->
+		<ingredient count="1" id="11422" />
+		<ingredient count="260250" id="5575" />
+		<production count="1" id="11411" />
 	</item>
 	<item>
 		<!-- Sealed Dark Crystal Leggings -->
@@ -59,6 +89,11 @@
 		<!-- Dark Crystal Leggings -->
 		<production count="1" id="2389" />
 	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Leggings to Dark Crystal Leggings -->
+		<ingredient count="1" id="11428" />
+		<ingredient count="162750" id="5575" />
+		<production count="1" id="11419" />
+	</item>
 	<item>
 		<!-- Sealed Tallum Plate Armor -->
 		<ingredient count="1" id="5293" />
@@ -66,6 +101,11 @@
 		<ingredient count="507750" id="5575" />
 		<!-- Tallum Plate Armor -->
 		<production count="1" id="2382" />
+	</item>
+	<item> <!-- Masterwork: Sealed Tallum Plate Armor to Tallum Plate Armor -->
+		<ingredient count="1" id="11433" />
+		<ingredient count="507750" id="5575" />
+		<production count="1" id="11445" />
 	</item>
 	<item>
 		<!-- Sealed Tallum Helmet -->
@@ -75,6 +115,11 @@
 		<!-- Tallum Helm -->
 		<production count="1" id="547" />
 	</item>
+	<item> <!-- Masterwork: Sealed Tallum Helmet (Heavy Armor) to Tallum Helmet (Heavy Armor) -->
+		<ingredient count="1" id="11434" />
+		<ingredient count="130500" id="5575" />
+		<production count="1" id="11446" />
+	</item>
 	<item>
 		<!-- Sealed Tallum Leather Armor -->
 		<ingredient count="1" id="5301" />
@@ -82,6 +127,11 @@
 		<ingredient count="381000" id="5575" />
 		<!-- Tallum Leather Armor -->
 		<production count="1" id="2393" />
+	</item>
+	<item> <!-- Masterwork: Sealed Tallum Leather Armor to Tallum Leather Armor -->
+		<ingredient count="1" id="11430" />
+		<ingredient count="381000" id="5575" />
+		<production count="1" id="11440" />
 	</item>
 	<item>
 		<!-- Sealed Tallum Tunic -->
@@ -91,6 +141,11 @@
 		<!-- Tallum Tunic -->
 		<production count="1" id="2400" />
 	</item>
+	<item> <!-- Masterwork: Sealed Tallum Tunic to Tallum Tunic -->
+		<ingredient count="1" id="11432" />
+		<ingredient count="260250" id="5575" />
+		<production count="1" id="11444" />
+	</item>
 	<item>
 		<!-- Sealed Tallum Stockings -->
 		<ingredient count="1" id="5305" />
@@ -98,6 +153,11 @@
 		<ingredient count="162750" id="5575" />
 		<!-- Tallum Stockings -->
 		<production count="1" id="2405" />
+	</item>
+	<item> <!-- Masterwork: Sealed Tallum Stockings to Tallum Stockings -->
+		<ingredient count="1" id="11435" />
+		<ingredient count="162750" id="5575" />
+		<production count="1" id="11447" />
 	</item>
 	<item>
 		<!-- Sealed Leather Armor of Nightmare -->
@@ -107,6 +167,11 @@
 		<!-- Leather Armor of Nightmare -->
 		<production count="1" id="2394" />
 	</item>
+	<item> <!-- Masterwork: Sealed Leather Armor of Nightmare to Leather Armor of Nightmare -->
+		<ingredient count="1" id="11466" />
+		<ingredient count="579750" id="5575" />
+		<production count="1" id="11475" />
+	</item>
 	<item>
 		<!-- Sealed Robe of Nightmare -->
 		<ingredient count="1" id="5326" />
@@ -114,6 +179,11 @@
 		<ingredient count="579750" id="5575" />
 		<!-- Robe of Nightmare -->
 		<production count="1" id="2408" />
+	</item>
+	<item> <!-- Masterwork: Sealed Robe of Nightmare to Robe of Nightmare -->
+		<ingredient count="1" id="11467" />
+		<ingredient count="579750" id="5575" />
+		<production count="1" id="11476" />
 	</item>
 	<item>
 		<!-- Sealed Armor of Nightmare -->
@@ -123,6 +193,11 @@
 		<!-- Armor of Nightmare -->
 		<production count="1" id="374" />
 	</item>
+	<item> <!-- Masterwork: Sealed Armor of Nightmare to Armor of Nightmare -->
+		<ingredient count="1" id="11464" />
+		<ingredient count="772500" id="5575" />
+		<production count="1" id="11471" />
+	</item>
 	<item>
 		<!-- Sealed Helm of Nightmare -->
 		<ingredient count="1" id="5312" />
@@ -130,6 +205,11 @@
 		<ingredient count="198000" id="5575" />
 		<!-- Helm of Nightmare -->
 		<production count="1" id="2418" />
+	</item>
+	<item> <!-- Masterwork: Sealed Helm of Nightmare (Heavy Armor) to Helm of Nightmare (Heavy Armor) -->
+		<ingredient count="1" id="11470" />
+		<ingredient count="198000" id="5575" />
+		<production count="1" id="11481" />
 	</item>
 	<item>
 		<!-- Sealed Shield of Nightmare -->
@@ -139,6 +219,11 @@
 		<!-- Shield of Nightmare -->
 		<production count="1" id="2498" />
 	</item>
+	<item> <!-- Masterwork: Sealed Shield of Nightmare to Shield of Nightmare -->
+		<ingredient count="1" id="11469" />
+		<ingredient count="138750" id="5575" />
+		<production count="1" id="11480" />
+	</item>
 	<item>
 		<!-- Sealed Majestic Plate Armor -->
 		<ingredient count="1" id="5316" />
@@ -146,6 +231,11 @@
 		<ingredient count="772500" id="5575" />
 		<!-- Majestic Plate Armor -->
 		<production count="1" id="2383" />
+	</item>
+	<item> <!-- Masterwork: Sealed Majestic Plate Armor to Majestic Plate Armor -->
+		<ingredient count="1" id="11463" />
+		<ingredient count="772500" id="5575" />
+		<production count="1" id="11457" />
 	</item>
 	<item>
 		<!-- Sealed Majestic Circlet -->
@@ -155,6 +245,11 @@
 		<!-- Majestic Circlet -->
 		<production count="1" id="2419" />
 	</item>
+	<item> <!-- Masterwork: Sealed Majestic Circlet (Heavy Armor) to Majestic Circlet (Heavy Armor) -->
+		<ingredient count="1" id="11462" />
+		<ingredient count="198000" id="5575" />
+		<production count="1" id="11456" />
+	</item>
 	<item>
 		<!-- Sealed Majestic Leather Armor -->
 		<ingredient count="1" id="5323" />
@@ -162,6 +257,11 @@
 		<ingredient count="579750" id="5575" />
 		<!-- Majestic Leather Armor -->
 		<production count="1" id="2395" />
+	</item>
+	<item> <!-- Masterwork: Sealed Majestic Leather Armor to Majestic Leather Armor -->
+		<ingredient count="1" id="11459" />
+		<ingredient count="579750" id="5575" />
+		<production count="1" id="11451" />
 	</item>
 	<item>
 		<!-- Sealed Majestic Robe -->
@@ -171,6 +271,11 @@
 		<!-- Majestic Robe -->
 		<production count="1" id="2409" />
 	</item>
+	<item> <!-- Masterwork: Sealed Majestic Robe to Majestic Robe -->
+		<ingredient count="1" id="11460" />
+		<ingredient count="579750" id="5575" />
+		<production count="1" id="11452" />
+	</item>
 	<item>
 		<!-- Sealed Dark Crystal Gloves -->
 		<ingredient count="1" id="5290" />
@@ -178,6 +283,11 @@
 		<ingredient count="87000" id="5575" />
 		<!-- Dark Crystal Gloves - Heavy Armor -->
 		<production count="1" id="5765" />
+	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Gloves to Dark Crystal Gloves (Heavy Armor) -->
+		<ingredient count="1" id="11421" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11408" />
 	</item>
 	<item>
 		<!-- Sealed Dark Crystal Gloves -->
@@ -187,6 +297,11 @@
 		<!-- Dark Crystal Gloves - Light Armor -->
 		<production count="1" id="5766" />
 	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Gloves to Dark Crystal Gloves (Light Armor) -->
+		<ingredient count="1" id="11421" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11409" />
+	</item>
 	<item>
 		<!-- Sealed Dark Crystal Gloves -->
 		<ingredient count="1" id="5290" />
@@ -194,6 +309,11 @@
 		<ingredient count="87000" id="5575" />
 		<!-- Dark Crystal Gloves - Robe -->
 		<production count="1" id="5767" />
+	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Gloves to Dark Crystal Gloves (Robe) -->
+		<ingredient count="1" id="11421" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11410" />
 	</item>
 	<item>
 		<!-- Sealed Tallum Gloves -->
@@ -203,6 +323,11 @@
 		<!-- Tallum Gloves - Heavy Armor -->
 		<production count="1" id="5768" />
 	</item>
+	<item> <!-- Masterwork: Sealed Tallum Gloves to Tallum Gloves (Heavy Armor) -->
+		<ingredient count="1" id="11429" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11437" />
+	</item>
 	<item>
 		<!-- Sealed Tallum Gloves -->
 		<ingredient count="1" id="5295" />
@@ -210,6 +335,11 @@
 		<ingredient count="87000" id="5575" />
 		<!-- Tallum Gloves - Light Armor -->
 		<production count="1" id="5769" />
+	</item>
+	<item> <!-- Masterwork: Sealed Tallum Gloves to Tallum Gloves (Light Armor) -->
+		<ingredient count="1" id="11429" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11438" />
 	</item>
 	<item>
 		<!-- Sealed Tallum Gloves -->
@@ -219,6 +349,11 @@
 		<!-- Tallum Gloves - Robe -->
 		<production count="1" id="5770" />
 	</item>
+	<item> <!-- Masterwork: Sealed Tallum Gloves to Tallum Gloves (Robe) -->
+		<ingredient count="1" id="11429" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11439" />
+	</item>
 	<item>
 		<!-- Sealed Gauntlets of Nightmare -->
 		<ingredient count="1" id="5313" />
@@ -226,6 +361,11 @@
 		<ingredient count="132000" id="5575" />
 		<!-- Gauntlets of Nightmare - Heavy Armor -->
 		<production count="1" id="5771" />
+	</item>
+	<item> <!-- Masterwork: Sealed Gauntlets of Nightmare to Gauntlets of Nightmare (Heavy Armor) -->
+		<ingredient count="1" id="11465" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11472" />
 	</item>
 	<item>
 		<!-- Sealed Gauntlets of Nightmare -->
@@ -235,6 +375,11 @@
 		<!-- Gauntlets of Nightmare - Light Armor -->
 		<production count="1" id="5772" />
 	</item>
+	<item> <!-- Masterwork: Sealed Gauntlets of Nightmare to Gauntlets of Nightmare (Light Armor) -->
+		<ingredient count="1" id="11465" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11473" />
+	</item>
 	<item>
 		<!-- Sealed Gauntlets of Nightmare -->
 		<ingredient count="1" id="5313" />
@@ -242,6 +387,11 @@
 		<ingredient count="132000" id="5575" />
 		<!-- Gauntlets of Nightmare - Robe -->
 		<production count="1" id="5773" />
+	</item>
+	<item> <!-- Masterwork: Sealed Gauntlets of Nightmare to Gauntlets of Nightmare (Robe) -->
+		<ingredient count="1" id="11465" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11474" />
 	</item>
 	<item>
 		<!-- Sealed Majestic Gauntlets -->
@@ -251,6 +401,11 @@
 		<!-- Majestic Gauntlets - Heavy Armor -->
 		<production count="1" id="5774" />
 	</item>
+	<item> <!-- Masterwork: Sealed Majestic Gauntlets to Majestic Gauntlets (Heavy Armor) -->
+		<ingredient count="1" id="11458" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11448" />
+	</item>
 	<item>
 		<!-- Sealed Majestic Gauntlets -->
 		<ingredient count="1" id="5318" />
@@ -258,6 +413,11 @@
 		<ingredient count="132000" id="5575" />
 		<!-- Majestic Gauntlets - Light Armor -->
 		<production count="1" id="5775" />
+	</item>
+	<item> <!-- Masterwork: Sealed Majestic Gauntlets to Majestic Gauntlets (Light Armor) -->
+		<ingredient count="1" id="11458" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11449" />
 	</item>
 	<item>
 		<!-- Sealed Majestic Gauntlets -->
@@ -267,6 +427,11 @@
 		<!-- Majestic Gauntlets - Robe -->
 		<production count="1" id="5776" />
 	</item>
+	<item> <!-- Masterwork: Sealed Majestic Gauntlets to Majestic Gauntlets (Robe) -->
+		<ingredient count="1" id="11458" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11450" />
+	</item>
 	<item>
 		<!-- Sealed Dark Crystal Boots -->
 		<ingredient count="1" id="5291" />
@@ -274,6 +439,11 @@
 		<ingredient count="87000" id="5575" />
 		<!-- Dark Crystal Boots - Heavy Armor -->
 		<production count="1" id="5777" />
+	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Boots to Dark Crystal Boots (Heavy Armor) -->
+		<ingredient count="1" id="11424" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11413" />
 	</item>
 	<item>
 		<!-- Sealed Dark Crystal Boots -->
@@ -283,6 +453,11 @@
 		<!-- Dark Crystal Boots - Light Armor -->
 		<production count="1" id="5778" />
 	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Boots to Dark Crystal Boots (Light Armor) -->
+		<ingredient count="1" id="11424" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11414" />
+	</item>
 	<item>
 		<!-- Sealed Dark Crystal Boots -->
 		<ingredient count="1" id="5291" />
@@ -290,6 +465,11 @@
 		<ingredient count="87000" id="5575" />
 		<!-- Dark Crystal Boots - Robe -->
 		<production count="1" id="5779" />
+	</item>
+	<item> <!-- Masterwork: Sealed Dark Crystal Boots to Dark Crystal Boots (Robe) -->
+		<ingredient count="1" id="11424" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11415" />
 	</item>
 	<item>
 		<!-- Sealed Tallum Boots -->
@@ -299,6 +479,11 @@
 		<!-- Tallum Boots - Heavy Armor -->
 		<production count="1" id="5780" />
 	</item>
+	<item> <!-- Masterwork: Sealed Tallum Boots to Tallum Boots (Heavy Armor) -->
+		<ingredient count="1" id="11431" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11441" />
+	</item>
 	<item>
 		<!-- Sealed Tallum Boots -->
 		<ingredient count="1" id="5296" />
@@ -306,6 +491,11 @@
 		<ingredient count="87000" id="5575" />
 		<!-- Tallum Boots - Light Armor -->
 		<production count="1" id="5781" />
+	</item>
+	<item> <!-- Masterwork: Sealed Tallum Boots to Tallum Boots (Light Armor) -->
+		<ingredient count="1" id="11431" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11442" />
 	</item>
 	<item>
 		<!-- Sealed Tallum Boots -->
@@ -315,6 +505,11 @@
 		<!-- Tallum Boots - Robe -->
 		<production count="1" id="5782" />
 	</item>
+	<item> <!-- Masterwork: Sealed Tallum Boots to Tallum Boots (Robe) -->
+		<ingredient count="1" id="11431" />
+		<ingredient count="87000" id="5575" />
+		<production count="1" id="11443" />
+	</item>
 	<item>
 		<!-- Sealed Boots of Nightmare -->
 		<ingredient count="1" id="5314" />
@@ -322,6 +517,11 @@
 		<ingredient count="132000" id="5575" />
 		<!-- Boots of Nightmare - Heavy Armor -->
 		<production count="1" id="5783" />
+	</item>
+	<item> <!-- Masterwork: Sealed Boots of Nightmare to Boots of Nightmare (Heavy Armor) -->
+		<ingredient count="1" id="11468" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11477" />
 	</item>
 	<item>
 		<!-- Sealed Boots of Nightmare -->
@@ -331,6 +531,11 @@
 		<!-- Boots of Nightmare - Light Armor -->
 		<production count="1" id="5784" />
 	</item>
+	<item> <!-- Masterwork: Sealed Boots of Nightmare to Boots of Nightmare (Light Armor) -->
+		<ingredient count="1" id="11468" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11478" />
+	</item>
 	<item>
 		<!-- Sealed Boots of Nightmare -->
 		<ingredient count="1" id="5314" />
@@ -338,6 +543,11 @@
 		<ingredient count="132000" id="5575" />
 		<!-- Boots of Nightmare - Robe -->
 		<production count="1" id="5785" />
+	</item>
+	<item> <!-- Masterwork: Sealed Boots of Nightmare to Boots of Nightmare (Robe) -->
+		<ingredient count="1" id="11468" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11479" />
 	</item>
 	<item>
 		<!-- Sealed Majestic Boots -->
@@ -347,6 +557,11 @@
 		<!-- Majestic Boots - Heavy Armor -->
 		<production count="1" id="5786" />
 	</item>
+	<item> <!-- Masterwork: Sealed Majestic Boots to Majestic Boots (Heavy Armor) -->
+		<ingredient count="1" id="11461" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11453" />
+	</item>
 	<item>
 		<!-- Sealed Majestic Boots -->
 		<ingredient count="1" id="5319" />
@@ -355,6 +570,11 @@
 		<!-- Majestic Boots - Light Armor -->
 		<production count="1" id="5787" />
 	</item>
+	<item> <!-- Masterwork: Sealed Majestic Boots to Majestic Boots (Light Armor) -->
+		<ingredient count="1" id="11461" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11454" />
+	</item>
 	<item>
 		<!-- Sealed Majestic Boots -->
 		<ingredient count="1" id="5319" />
@@ -362,6 +582,11 @@
 		<ingredient count="132000" id="5575" />
 		<!-- Majestic Boots - Robe -->
 		<production count="1" id="5788" />
+	</item>
+	<item> <!-- Masterwork: Sealed Majestic Boots to Majestic Boots (Robe) -->
+		<ingredient count="1" id="11461" />
+		<ingredient count="132000" id="5575" />
+		<production count="1" id="11455" />
 	</item>
 	<item>
 		<!-- Sealed Apella Sandals -->

@@ -730,37 +730,73 @@
 		<ingredient id="4714" count="1" /> <!-- Keshanberk - Guidance -->
 		<production id="142" count="1" /> <!-- Keshanberk -->
 	</item>
+	<item> <!-- Masterwork: Keshanberk - Destruction (Guidance) to Keshanberk - Destruction -->
+		<ingredient id="10931" count="1" />
+		<production id="10930" count="1" />
+	</item>
 	<item>
 		<ingredient id="4715" count="1" /> <!-- Keshanberk - Focus -->
 		<production id="142" count="1" /> <!-- Keshanberk -->
+	</item>
+	<item> <!-- Masterwork: Keshanberk - Destruction (Focus) to Keshanberk - Destruction -->
+		<ingredient id="10932" count="1" />
+		<production id="10930" count="1" />
 	</item>
 	<item>
 		<ingredient id="4716" count="1" /> <!-- Keshanberk - Back Blow -->
 		<production id="142" count="1" /> <!-- Keshanberk -->
 	</item>
+	<item> <!-- Masterwork: Keshanberk - Destruction (Back Blow) to Keshanberk - Destruction -->
+		<ingredient id="10933" count="1" />
+		<production id="10930" count="1" />
+	</item>
 	<item>
 		<ingredient id="4723" count="1" /> <!-- Great Sword - Health -->
 		<production id="78" count="1" /> <!-- Great Sword -->
+	</item>
+	<item> <!-- Masterwork: Great Sword - Lightning (Health) to Great Sword - Lightning -->
+		<ingredient id="10871" count="1" />
+		<production id="10870" count="1" />
 	</item>
 	<item>
 		<ingredient id="4724" count="1" /> <!-- Great Sword - Critical Damage -->
 		<production id="78" count="1" /> <!-- Great Sword -->
 	</item>
+	<item> <!-- Masterwork: Great Sword - Lightning (Critical Damage) to Great Sword - Lightning -->
+		<ingredient id="10872" count="1" />
+		<production id="10870" count="1" />
+	</item>
 	<item>
 		<ingredient id="4725" count="1" /> <!-- Great Sword - Focus -->
 		<production id="78" count="1" /> <!-- Great Sword -->
+	</item>
+	<item> <!-- Masterwork: Great Sword - Lightning (Focus) to Great Sword - Lightning -->
+		<ingredient id="10873" count="1" />
+		<production id="10870" count="1" />
 	</item>
 	<item>
 		<ingredient id="4747" count="1" /> <!-- Heavy War Axe - Anger -->
 		<production id="91" count="1" /> <!-- Heavy War Axe -->
 	</item>
+	<item> <!-- Masterwork: Heavy War Axe - Earth (Anger) to Heavy War Axe - Earth -->
+		<ingredient id="10939" count="1" />
+		<production id="10938" count="1" />
+	</item>
 	<item>
 		<ingredient id="4748" count="1" /> <!-- Heavy War Axe - Health -->
 		<production id="91" count="1" /> <!-- Heavy War Axe -->
 	</item>
+	<item> <!-- Masterwork: Heavy War Axe - Earth (Health) to Heavy War Axe - Earth -->
+		<ingredient id="10940" count="1" />
+		<production id="10938" count="1" />
+	</item>
 	<item>
 		<ingredient id="4749" count="1" /> <!-- Heavy War Axe - Rsk. Focus -->
 		<production id="91" count="1" /> <!-- Heavy War Axe -->
+	</item>
+	<item> <!-- Masterwork: Heavy War Axe - Earth (Rsk. Focus) to Heavy War Axe - Earth -->
+		<ingredient id="10941" count="1" />
+		<production id="10938" count="1" />
 	</item>
 	<item>
 		<ingredient id="7813" count="1" /> <!-- Hell Knife - Magic Regeneration -->
@@ -778,53 +814,105 @@
 		<ingredient id="4777" count="1" /> <!-- Kris - Evasion -->
 		<production id="229" count="1" /> <!-- Kris -->
 	</item>
+	<item> <!-- Masterwork: Kris - Confusion (Evasion) to Kris - Confusion -->
+		<ingredient id="10927" count="1" />
+		<production id="10926" count="1" />
+	</item>
 	<item>
 		<ingredient id="4778" count="1" /> <!-- Kris - Focus -->
 		<production id="229" count="1" /> <!-- Kris -->
+	</item>
+	<item> <!-- Masterwork: Kris - Confusion (Focus) to Kris - Confusion -->
+		<ingredient id="10928" count="1" />
+		<production id="10926" count="1" />
 	</item>
 	<item>
 		<ingredient id="4779" count="1" /> <!-- Kris - Back Blow -->
 		<production id="229" count="1" /> <!-- Kris -->
 	</item>
+	<item> <!-- Masterwork: Kris - Confusion (Back Blow) to Kris - Confusion -->
+		<ingredient id="10929" count="1" />
+		<production id="10926" count="1" />
+	</item>
 	<item>
 		<ingredient id="4801" count="1" /> <!-- Arthro Nail - Critical Poison -->
 		<production id="267" count="1" /> <!-- Arthro Nail -->
+	</item>
+	<item> <!-- Masterwork: Arthro Nail - Destruction (Critical Poison) to Arthro Nail - Destruction -->
+		<ingredient id="10903" count="1" />
+		<production id="10902" count="1" />
 	</item>
 	<item>
 		<ingredient id="4802" count="1" /> <!-- Arthro Nail - Rsk. Evasion -->
 		<production id="267" count="1" /> <!-- Arthro Nail -->
 	</item>
+	<item> <!-- Masterwork: Arthro Nail - Destruction (Rsk. Evasion) to Arthro Nail - Destruction -->
+		<ingredient id="10904" count="1" />
+		<production id="10902" count="1" />
+	</item>
 	<item>
 		<ingredient id="4803" count="1" /> <!-- Arthro Nail - Rsk. Haste -->
 		<production id="267" count="1" /> <!-- Arthro Nail -->
+	</item>
+	<item> <!-- Masterwork: Arthro Nail - Destruction (Rsk. Haste) to Arthro Nail - Destruction -->
+		<ingredient id="10905" count="1" />
+		<production id="10902" count="1" />
 	</item>
 	<item>
 		<ingredient id="4825" count="1" /> <!-- Dark Elven Long Bow - Evasion -->
 		<production id="284" count="1" /> <!-- Dark Elven Long Bow -->
 	</item>
+	<item> <!-- Masterwork: Dark Elven Longbow - Concentration (Evasion) to Dark Elven Longbow - Concentration -->
+		<ingredient id="10887" count="1" />
+		<production id="10886" count="1" />
+	</item>
 	<item>
 		<ingredient id="4826" count="1" /> <!-- Dark Elven Long Bow - Critical Bleed -->
 		<production id="284" count="1" /> <!-- Dark Elven Long Bow -->
+	</item>
+	<item> <!-- Masterwork: Dark Elven Longbow - Concentration (Critical Bleed) to Dark Elven Longbow - Concentration -->
+		<ingredient id="10888" count="1" />
+		<production id="10886" count="1" />
 	</item>
 	<item>
 		<ingredient id="4827" count="1" /> <!-- Dark Elven Long Bow - Miser -->
 		<production id="284" count="1" /> <!-- Dark Elven Long Bow -->
 	</item>
+	<item> <!-- Masterwork: Dark Elven Longbow - Concentration (Miser) to Dark Elven Longbow - Concentration -->
+		<ingredient id="10889" count="1" />
+		<production id="10886" count="1" />
+	</item>
 	<item>
 		<ingredient id="4855" count="1" /> <!-- Great Axe - Anger -->
 		<production id="300" count="1" /> <!-- Great Axe -->
+	</item>
+	<item> <!-- Masterwork: Great Axe - Thunder (Anger) to Great Axe - Thunder -->
+		<ingredient id="10875" count="1" />
+		<production id="10874" count="1" />
 	</item>
 	<item>
 		<ingredient id="4856" count="1" /> <!-- Great Axe - Critical Stun -->
 		<production id="300" count="1" /> <!-- Great Axe -->
 	</item>
+	<item> <!-- Masterwork: Great Axe - Thunder (Critical Stun) to Great Axe - Thunder -->
+		<ingredient id="10876" count="1" />
+		<production id="10874" count="1" />
+	</item>
 	<item>
 		<ingredient id="4857" count="1" /> <!-- Great Axe - Light -->
 		<production id="300" count="1" /> <!-- Great Axe -->
 	</item>
+	<item> <!-- Masterwork: Great Axe - Thunder (Light Armor) to Great Axe - Thunder -->
+		<ingredient id="10877" count="1" />
+		<production id="10874" count="1" />
+	</item>
 	<item>
 		<ingredient id="4897" count="1" /> <!-- Sprite's Staff - Magic Regeneration -->
 		<production id="92" count="1" /> <!-- Sprite's Staff -->
+	</item>
+	<item> <!-- Masterwork: Spirit's Staff - Hail (Magic Regeneration) to Spirit's Staff - Hail -->
+		<ingredient id="10917" count="1" />
+		<production id="10916" count="1" />
 	</item>
 	<item>
 		<ingredient id="4898" count="1" /> <!-- Sprite's Staff - Mental Shield -->
@@ -834,53 +922,105 @@
 		<ingredient id="4899" count="1" /> <!-- Sprite's Staff - Magic Hold -->
 		<production id="92" count="1" /> <!-- Sprite's Staff -->
 	</item>
+	<item> <!-- Masterwork: Spirit's Staff - Hail (Magic Hold) to Spirit's Staff - Hail -->
+		<ingredient id="10919" count="1" />
+		<production id="10916" count="1" />
+	</item>
 	<item>
 		<ingredient id="7722" count="1" /> <!-- Sword of Valhalla - Acumen -->
 		<production id="148" count="1" /> <!-- Sword of Valhalla -->
+	</item>
+	<item> <!-- Masterwork: Sword of Valhalla - Nature (Acumen) to Sword of Valhalla - Nature -->
+		<ingredient id="10894" count="1" />
+		<production id="10893" count="1" />
 	</item>
 	<item>
 		<ingredient id="7723" count="1" /> <!-- Sword of Valhalla - Magic Weakness -->
 		<production id="148" count="1" /> <!-- Sword of Valhalla -->
 	</item>
+	<item> <!-- Masterwork: Sword of Valhalla - Nature (Magic Weakness) to Sword of Valhalla - Nature -->
+		<ingredient id="10895" count="1" />
+		<production id="10893" count="1" />
+	</item>
 	<item>
 		<ingredient id="7724" count="1" /> <!-- Sword of Valhalla - Magic Regeneration -->
 		<production id="148" count="1" /> <!-- Sword of Valhalla -->
+	</item>
+	<item> <!-- Masterwork: Sword of Valhalla - Nature (Magic Regeneration) to Sword of Valhalla - Nature -->
+		<ingredient id="10896" count="1" />
+		<production id="10893" count="1" />
 	</item>
 	<item>
 		<ingredient id="4717" count="1" /> <!-- Sword of Damascus - Focus -->
 		<production id="79" count="1" /> <!-- Sword of Damascus -->
 	</item>
+	<item> <!-- Masterwork: Damascus Sword (Earth) (Focus) to Damascus Sword (Earth) -->
+		<ingredient id="10960" count="1" />
+		<production id="10959" count="1" />
+	</item>
 	<item>
 		<ingredient id="4718" count="1" /> <!-- Sword of Damascus - Critical Damage -->
 		<production id="79" count="1" /> <!-- Sword of Damascus -->
+	</item>
+	<item> <!-- Masterwork: Damascus Sword (Earth) (Critical Damage) to Damascus Sword (Earth) -->
+		<ingredient id="10961" count="1" />
+		<production id="10959" count="1" />
 	</item>
 	<item>
 		<ingredient id="4719" count="1" /> <!-- Sword of Damascus - Haste -->
 		<production id="79" count="1" /> <!-- Sword of Damascus -->
 	</item>
+	<item> <!-- Masterwork: Damascus Sword (Earth) (Haste) to Damascus Sword (Earth) -->
+		<ingredient id="10962" count="1" />
+		<production id="10959" count="1" />
+	</item>
 	<item>
 		<ingredient id="4750" count="1" /> <!-- Deadman's Glory - Anger -->
 		<production id="171" count="1" /> <!-- Deadman's Glory -->
+	</item>
+	<item> <!-- Masterwork: Deadman's Glory - Landslide (Anger) to Deadman's Glory - Landslide -->
+		<ingredient id="10980" count="1" />
+		<production id="10979" count="1" />
 	</item>
 	<item>
 		<ingredient id="4751" count="1" /> <!-- Deadman's Glory - Health -->
 		<production id="171" count="1" /> <!-- Deadman's Glory -->
 	</item>
+	<item> <!-- Masterwork: Deadman's Glory - Landslide (Health) to Deadman's Glory - Landslide -->
+		<ingredient id="10981" count="1" />
+		<production id="10979" count="1" />
+	</item>
 	<item>
 		<ingredient id="4752" count="1" /> <!-- Deadman's Glory - Haste -->
 		<production id="171" count="1" /> <!-- Deadman's Glory -->
+	</item>
+	<item> <!-- Masterwork: Deadman's Glory - Landslide (Haste) to Deadman's Glory - Landslide -->
+		<ingredient id="10982" count="1" />
+		<production id="10979" count="1" />
 	</item>
 	<item>
 		<ingredient id="4753" count="1" /> <!-- Art of Battle Axe - Health -->
 		<production id="175" count="1" /> <!-- Art of Battle Axe -->
 	</item>
+	<item> <!-- Masterwork: Art of Battle Axe - Landslide (Health) to Art of Battle Axe - Landslide -->
+		<ingredient id="10989" count="1" />
+		<production id="10988" count="1" />
+	</item>
 	<item>
 		<ingredient id="4754" count="1" /> <!-- Art of Battle Axe - Rsk. Focus -->
 		<production id="175" count="1" /> <!-- Art of Battle Axe -->
 	</item>
+	<item> <!-- Masterwork: Art of Battle Axe - Landslide (Rsk. Focus) to Art of Battle Axe - Landslide -->
+		<ingredient id="10990" count="1" />
+		<production id="10988" count="1" />
+	</item>
 	<item>
 		<ingredient id="4755" count="1" /> <!-- Art of Battle Axe - Haste -->
 		<production id="175" count="1" /> <!-- Art of Battle Axe -->
+	</item>
+	<item> <!-- Masterwork: Art of Battle Axe - Landslide (Haste) to Art of Battle Axe - Landslide -->
+		<ingredient id="10991" count="1" />
+		<production id="10988" count="1" />
 	</item>
 	<item>
 		<ingredient id="4780" count="1" /> <!-- Demon's Dagger - Critical Bleed -->
@@ -898,49 +1038,97 @@
 		<ingredient id="4804" count="1" /> <!-- Bellion Cestus - Critical Drain -->
 		<production id="268" count="1" /> <!-- Bellion Cestus -->
 	</item>
+	<item> <!-- Masterwork: Bellion Cestus - Great Gale (Critical Drain) to Bellion Cestus - Great Gale -->
+		<ingredient id="10972" count="1" />
+		<production id="10971" count="1" />
+	</item>
 	<item>
 		<ingredient id="4805" count="1" /> <!-- Bellion Cestus - Critical Poison -->
 		<production id="268" count="1" /> <!-- Bellion Cestus -->
+	</item>
+	<item> <!-- Masterwork: Bellion Cestus - Great Gale (Critical Poison) to Bellion Cestus - Great Gale -->
+		<ingredient id="10973" count="1" />
+		<production id="10971" count="1" />
 	</item>
 	<item>
 		<ingredient id="4806" count="1" /> <!-- Bellion Cestus - Rsk. Haste -->
 		<production id="268" count="1" /> <!-- Bellion Cestus -->
 	</item>
+	<item> <!-- Masterwork: Bellion Cestus - Great Gale (Rsk. Haste) to Bellion Cestus - Great Gale -->
+		<ingredient id="10974" count="1" />
+		<production id="10971" count="1" />
+	</item>
 	<item>
 		<ingredient id="4828" count="1" /> <!-- Bow of Peril - Guidance -->
 		<production id="287" count="1" /> <!-- Bow of Peril -->
+	</item>
+	<item> <!-- Masterwork: Bow of Peril - Earth (Guidance) to Bow of Peril - Earth -->
+		<ingredient id="11010" count="1" />
+		<production id="11009" count="1" />
 	</item>
 	<item>
 		<ingredient id="4829" count="1" /> <!-- Bow of Peril - Quick Recovery -->
 		<production id="287" count="1" /> <!-- Bow of Peril -->
 	</item>
+	<item> <!-- Masterwork: Bow of Peril - Earth (Quick Recovery) to Bow of Peril - Earth -->
+		<ingredient id="11011" count="1" />
+		<production id="11009" count="1" />
+	</item>
 	<item>
 		<ingredient id="4830" count="1" /> <!-- Bow of Peril - Cheap Shot -->
 		<production id="287" count="1" /> <!-- Bow of Peril -->
+	</item>
+	<item> <!-- Masterwork: Bow of Peril - Earth (Cheap Shot) to Bow of Peril - Earth -->
+		<ingredient id="11012" count="1" />
+		<production id="11009" count="1" />
 	</item>
 	<item>
 		<ingredient id="4858" count="1" /> <!-- Lance - Anger -->
 		<production id="97" count="1" /> <!-- Lance -->
 	</item>
+	<item> <!-- Masterwork: Lance (Earth) (Anger) to Lance (Earth) -->
+		<ingredient id="10968" count="1" />
+		<production id="10967" count="1" />
+	</item>
 	<item>
 		<ingredient id="4859" count="1" /> <!-- Lance - Critical Stun -->
 		<production id="97" count="1" /> <!-- Lance -->
+	</item>
+	<item> <!-- Masterwork: Lance (Earth) (Critical Stun) to Lance (Earth) -->
+		<ingredient id="10969" count="1" />
+		<production id="10967" count="1" />
 	</item>
 	<item>
 		<ingredient id="4860" count="1" /> <!-- Lance - Towering Blow -->
 		<production id="97" count="1" /> <!-- Lance -->
 	</item>
+	<item> <!-- Masterwork: Lance (Earth) (Long Blow) to Lance (Earth) -->
+		<ingredient id="10970" count="1" />
+		<production id="10967" count="1" />
+	</item>
 	<item>
 		<ingredient id="4900" count="1" /> <!-- Staff of Evil Spirits - Magic Focus -->
 		<production id="210" count="1" /> <!-- Staff of Evil Spirits -->
+	</item>
+	<item> <!-- Masterwork: Staff of Evil Spirits - Holy Spirit (Magic Focus) to Staff of Evil Spirits - Holy Spirit -->
+		<ingredient id="10976" count="1" />
+		<production id="10975" count="1" />
 	</item>
 	<item>
 		<ingredient id="4901" count="1" /> <!-- Staff of Evil Spirits - Blessed Body -->
 		<production id="210" count="1" /> <!-- Staff of Evil Spirits -->
 	</item>
+	<item> <!-- Masterwork: Staff of Evil Spirits - Holy Spirit (Blessed Body) to Staff of Evil Spirits - Holy Spirit -->
+		<ingredient id="10977" count="1" />
+		<production id="10975" count="1" />
+	</item>
 	<item>
 		<ingredient id="4902" count="1" /> <!-- Staff of Evil Spirits - Magic Poison -->
 		<production id="210" count="1" /> <!-- Staff of Evil Spirits -->
+	</item>
+	<item> <!-- Masterwork: Staff of Evil Spirits - Holy Spirit (Magic Poison) to Staff of Evil Spirits - Holy Spirit -->
+		<ingredient id="10978" count="1" />
+		<production id="10975" count="1" />
 	</item>
 	<item>
 		<ingredient id="6307" count="1" /> <!-- Sword of Limit - Guidance -->
@@ -994,517 +1182,1033 @@
 		<ingredient id="5596" count="1" /> <!-- Dasparion's Staff - Mana Up -->
 		<production id="212" count="1" /> <!-- Dasparion's Staff -->
 	</item>
+	<item> <!-- Masterwork: Dasparion's Staff - Hail (Mana Up) to Dasparion's Staff - Hail -->
+		<ingredient id="11018" count="1" />
+		<production id="11017" count="1" />
+	</item>
 	<item>
 		<ingredient id="5597" count="1" /> <!-- Dasparion's Staff - Conversion -->
 		<production id="212" count="1" /> <!-- Dasparion's Staff -->
+	</item>
+	<item> <!-- Masterwork: Dasparion's Staff - Hail (Conversion) to Dasparion's Staff - Hail -->
+		<ingredient id="11019" count="1" />
+		<production id="11017" count="1" />
 	</item>
 	<item>
 		<ingredient id="5598" count="1" /> <!-- Dasparion's Staff - Acumen -->
 		<production id="212" count="1" /> <!-- Dasparion's Staff -->
 	</item>
+	<item> <!-- Masterwork: Dasparion's Staff - Hail (Acumen) to Dasparion's Staff - Hail -->
+		<ingredient id="11020" count="1" />
+		<production id="11017" count="1" />
+	</item>
 	<item>
 		<ingredient id="5599" count="1" /> <!-- Meteor Shower - Focus -->
 		<production id="2504" count="1" /> <!-- Meteor Shower -->
+	</item>
+	<item> <!-- Masterwork: Meteor Shower - Earth (Focus) to Meteor Shower - Earth -->
+		<ingredient id="11030" count="1" />
+		<production id="11029" count="1" />
 	</item>
 	<item>
 		<ingredient id="5600" count="1" /> <!-- Meteor Shower - Critical Bleed -->
 		<production id="2504" count="1" /> <!-- Meteor Shower -->
 	</item>
+	<item> <!-- Masterwork: Meteor Shower - Earth (Critical Bleed) to Meteor Shower - Earth -->
+		<ingredient id="11031" count="1" />
+		<production id="11029" count="1" />
+	</item>
 	<item>
 		<ingredient id="5601" count="1" /> <!-- Meteor Shower - Rsk. Haste -->
 		<production id="2504" count="1" /> <!-- Meteor Shower -->
+	</item>
+	<item> <!-- Masterwork: Meteor Shower - Earth (Rsk. Haste) to Meteor Shower - Earth -->
+		<ingredient id="11032" count="1" />
+		<production id="11029" count="1" />
 	</item>
 	<item>
 		<ingredient id="5602" count="1" /> <!-- Elysian - Health -->
 		<production id="164" count="1" /> <!-- Elysian -->
 	</item>
+	<item> <!-- Masterwork: Elysian - Great Gale (Health) to Elysian - Great Gale -->
+		<ingredient id="11121" count="1" />
+		<production id="11120" count="1" />
+	</item>
 	<item>
 		<ingredient id="5603" count="1" /> <!-- Elysian - Anger -->
 		<production id="164" count="1" /> <!-- Elysian -->
+	</item>
+	<item> <!-- Masterwork: Elysian - Great Gale (Anger) to Elysian - Great Gale -->
+		<ingredient id="11122" count="1" />
+		<production id="11120" count="1" />
 	</item>
 	<item>
 		<ingredient id="5604" count="1" /> <!-- Elysian - Critical Drain -->
 		<production id="164" count="1" /> <!-- Elysian -->
 	</item>
+	<item> <!-- Masterwork: Elysian - Great Gale (Critical Drain) to Elysian - Great Gale -->
+		<ingredient id="11123" count="1" />
+		<production id="11120" count="1" />
+	</item>
 	<item>
 		<ingredient id="5605" count="1" /> <!-- Branch of the Mother Tree - Conversion -->
 		<production id="213" count="1" /> <!-- Branch of the Mother Tree -->
+	</item>
+	<item> <!-- Masterwork: Branch of the Mother Tree - Nature (Conversion) to Branch of the Mother Tree - Nature -->
+		<ingredient id="11105" count="1" />
+		<production id="11104" count="1" />
 	</item>
 	<item>
 		<ingredient id="5606" count="1" /> <!-- Branch of the Mother Tree - Magic Damage -->
 		<production id="213" count="1" /> <!-- Branch of the Mother Tree -->
 	</item>
+	<item> <!-- Masterwork: Branch of the Mother Tree - Nature (Magic Damage) to Branch of the Mother Tree - Nature -->
+		<ingredient id="11106" count="1" />
+		<production id="11104" count="1" />
+	</item>
 	<item>
 		<ingredient id="5607" count="1" /> <!-- Branch of the Mother Tree - Acumen -->
 		<production id="213" count="1" /> <!-- Branch of the Mother Tree -->
+	</item>
+	<item> <!-- Masterwork: Branch of the Mother Tree - Nature (Acumen) to Branch of the Mother Tree - Nature -->
+		<ingredient id="11107" count="1" />
+		<production id="11104" count="1" />
 	</item>
 	<item>
 		<ingredient id="5608" count="1" /> <!-- Carnage Bow - Light -->
 		<production id="288" count="1" /> <!-- Carnage Bow -->
 	</item>
+	<item> <!-- Masterwork: Carnage Bow - Concentration (Light Armor) to Carnage Bow - Concentration -->
+		<ingredient id="11054" count="1" />
+		<production id="11053" count="1" />
+	</item>
 	<item>
 		<ingredient id="5609" count="1" /> <!-- Carnage Bow - Critical Bleed -->
 		<production id="288" count="1" /> <!-- Carnage Bow -->
+	</item>
+	<item> <!-- Masterwork: Carnage Bow - Concentration (Critical Bleed) to Carnage Bow - Concentration -->
+		<ingredient id="11055" count="1" />
+		<production id="11053" count="1" />
 	</item>
 	<item>
 		<ingredient id="5610" count="1" /> <!-- Carnage Bow - Mana Up -->
 		<production id="288" count="1" /> <!-- Carnage Bow -->
 	</item>
+	<item> <!-- Masterwork: Carnage Bow - Concentration (Mana Up) to Carnage Bow - Concentration -->
+		<ingredient id="11056" count="1" />
+		<production id="11053" count="1" />
+	</item>
 	<item>
 		<ingredient id="5611" count="1" /> <!-- Soul Bow - Cheap Shot -->
 		<production id="289" count="1" /> <!-- Soul Bow -->
+	</item>
+	<item> <!-- Masterwork: Soul Bow - Clairvoyance (Cheap Shot) to Soul Bow - Clairvoyance -->
+		<ingredient id="11125" count="1" />
+		<production id="11124" count="1" />
 	</item>
 	<item>
 		<ingredient id="5612" count="1" /> <!-- Soul Bow - Quick Recovery -->
 		<production id="289" count="1" /> <!-- Soul Bow -->
 	</item>
+	<item> <!-- Masterwork: Soul Bow - Clairvoyance (Quick Recovery) to Soul Bow - Clairvoyance -->
+		<ingredient id="11126" count="1" />
+		<production id="11124" count="1" />
+	</item>
 	<item>
 		<ingredient id="5613" count="1" /> <!-- Soul Bow - Critical Poison -->
 		<production id="289" count="1" /> <!-- Soul Bow -->
+	</item>
+	<item> <!-- Masterwork: Soul Bow - Clairvoyance (Critical Poison) to Soul Bow - Clairvoyance -->
+		<ingredient id="11127" count="1" />
+		<production id="11124" count="1" />
 	</item>
 	<item>
 		<ingredient id="5614" count="1" /> <!-- Bloody Orchid - Focus -->
 		<production id="235" count="1" /> <!-- Bloody Orchid -->
 	</item>
+	<item> <!-- Masterwork: Bloody Orchid - Confusion (Focus) to Bloody Orchid - Confusion -->
+		<ingredient id="11038" count="1" />
+		<production id="11037" count="1" />
+	</item>
 	<item>
 		<ingredient id="5615" count="1" /> <!-- Bloody Orchid - Back Blow -->
 		<production id="235" count="1" /> <!-- Bloody Orchid -->
+	</item>
+	<item> <!-- Masterwork: Bloody Orchid - Confusion (Back Blow) to Bloody Orchid - Confusion -->
+		<ingredient id="11039" count="1" />
+		<production id="11037" count="1" />
 	</item>
 	<item>
 		<ingredient id="5616" count="1" /> <!-- Bloody Orchid - Critical Bleed -->
 		<production id="235" count="1" /> <!-- Bloody Orchid -->
 	</item>
+	<item> <!-- Masterwork: Bloody Orchid - Confusion (Critical Bleed) to Bloody Orchid - Confusion -->
+		<ingredient id="11040" count="1" />
+		<production id="11037" count="1" />
+	</item>
 	<item>
 		<ingredient id="5617" count="1" /> <!-- Soul Separator - Guidance -->
 		<production id="236" count="1" /> <!-- Soul Separator -->
+	</item>
+	<item> <!-- Masterwork: Soul Separator - On Fire (Guidance) to Soul Separator - On Fire -->
+		<ingredient id="11117" count="1" />
+		<production id="11116" count="1" />
 	</item>
 	<item>
 		<ingredient id="5618" count="1" /> <!-- Soul Separator - Critical Damage -->
 		<production id="236" count="1" /> <!-- Soul Separator -->
 	</item>
+	<item> <!-- Masterwork: Soul Separator - On Fire (Critical Damage) to Soul Separator - On Fire -->
+		<ingredient id="11118" count="1" />
+		<production id="11116" count="1" />
+	</item>
 	<item>
 		<ingredient id="5619" count="1" /> <!-- Soul Separator - Rsk. Haste -->
 		<production id="236" count="1" /> <!-- Soul Separator -->
+	</item>
+	<item> <!-- Masterwork: Soul Separator - On Fire (Rsk. Haste) to Soul Separator - On Fire -->
+		<ingredient id="11119" count="1" />
+		<production id="11116" count="1" />
 	</item>
 	<item>
 		<ingredient id="5620" count="1" /> <!-- Blood Tornado - Haste -->
 		<production id="269" count="1" /> <!-- Blood Tornado -->
 	</item>
+	<item> <!-- Masterwork: Blood Tornado - Destruction (Haste) to Blood Tornado - Destruction -->
+		<ingredient id="11034" count="1" />
+		<production id="11033" count="1" />
+	</item>
 	<item>
 		<ingredient id="5621" count="1" /> <!-- Blood Tornado - Focus -->
 		<production id="269" count="1" /> <!-- Blood Tornado -->
+	</item>
+	<item> <!-- Masterwork: Blood Tornado - Destruction (Focus) to Blood Tornado - Destruction -->
+		<ingredient id="11035" count="1" />
+		<production id="11033" count="1" />
 	</item>
 	<item>
 		<ingredient id="5622" count="1" /> <!-- Blood Tornado - Anger -->
 		<production id="269" count="1" /> <!-- Blood Tornado -->
 	</item>
+	<item> <!-- Masterwork: Blood Tornado - Destruction (Anger) to Blood Tornado - Destruction -->
+		<ingredient id="11036" count="1" />
+		<production id="11033" count="1" />
+	</item>
 	<item>
 		<ingredient id="5623" count="1" /> <!-- Dragon Grinder - Rsk. Evasion -->
 		<production id="270" count="1" /> <!-- Dragon Grinder -->
+	</item>
+	<item> <!-- Masterwork: Dragon Grinder - Earth (Rsk. Evasion) to Dragon Grinder - Earth -->
+		<ingredient id="11093" count="1" />
+		<production id="11092" count="1" />
 	</item>
 	<item>
 		<ingredient id="5624" count="1" /> <!-- Dragon Grinder - Guidance -->
 		<production id="270" count="1" /> <!-- Dragon Grinder -->
 	</item>
+	<item> <!-- Masterwork: Dragon Grinder - Earth (Guidance) to Dragon Grinder - Earth -->
+		<ingredient id="11094" count="1" />
+		<production id="11092" count="1" />
+	</item>
 	<item>
 		<ingredient id="5625" count="1" /> <!-- Dragon Grinder - Health -->
 		<production id="270" count="1" /> <!-- Dragon Grinder -->
+	</item>
+	<item> <!-- Masterwork: Dragon Grinder - Earth (Health) to Dragon Grinder - Earth -->
+		<ingredient id="11095" count="1" />
+		<production id="11092" count="1" />
 	</item>
 	<item>
 		<ingredient id="5626" count="1" /> <!-- Halberd - Haste -->
 		<production id="98" count="1" /> <!-- Halberd -->
 	</item>
+	<item> <!-- Masterwork: Halberd - Lightning (Haste) to Halberd - Lightning -->
+		<ingredient id="11071" count="1" />
+		<production id="11070" count="1" />
+	</item>
 	<item>
 		<ingredient id="5627" count="1" /> <!-- Halberd - Critical Stun -->
 		<production id="98" count="1" /> <!-- Halberd -->
+	</item>
+	<item> <!-- Masterwork: Halberd - Lightning (Critical Stun) to Halberd - Lightning -->
+		<ingredient id="11072" count="1" />
+		<production id="11070" count="1" />
 	</item>
 	<item>
 		<ingredient id="5628" count="1" /> <!-- Halberd - Wide Blow -->
 		<production id="98" count="1" /> <!-- Halberd -->
 	</item>
+	<item> <!-- Masterwork: Halberd - Lightning (Wide Blow) to Halberd - Lightning -->
+		<ingredient id="11073" count="1" />
+		<production id="11070" count="1" />
+	</item>
 	<item>
 		<ingredient id="5632" count="1" /> <!-- Tallum Glaive - Guidance -->
 		<production id="305" count="1" /> <!-- Tallum Glaive -->
+	</item>
+	<item> <!-- Masterwork: Tallum Glaive - On Fire (Guidance) to Tallum Glaive - On Fire -->
+		<ingredient id="11129" count="1" />
+		<production id="11128" count="1" />
 	</item>
 	<item>
 		<ingredient id="5633" count="1" /> <!-- Tallum Glaive - Health -->
 		<production id="305" count="1" /> <!-- Tallum Glaive -->
 	</item>
+	<item> <!-- Masterwork: Tallum Glaive - On Fire (Health) to Tallum Glaive - On Fire -->
+		<ingredient id="11130" count="1" />
+		<production id="11128" count="1" />
+	</item>
 	<item>
 		<ingredient id="5634" count="1" /> <!-- Tallum Glaive - Wide Blow -->
 		<production id="305" count="1" /> <!-- Tallum Glaive -->
+	</item>
+	<item> <!-- Masterwork: Tallum Glaive - On Fire (Wide Blow) to Tallum Glaive - On Fire -->
+		<ingredient id="11131" count="1" />
+		<production id="11128" count="1" />
 	</item>
 	<item>
 		<ingredient id="5635" count="1" /> <!-- Tallum Blade - Critical Poison -->
 		<production id="80" count="1" /> <!-- Tallum Blade -->
 	</item>
+	<item> <!-- Masterwork: Tallum Blade - Destruction (Critical Poison) to Tallum Blade - Destruction -->
+		<ingredient id="11059" count="1" />
+		<production id="11058" count="1" />
+	</item>
 	<item>
 		<ingredient id="5636" count="1" /> <!-- Tallum Blade - Haste -->
 		<production id="80" count="1" /> <!-- Tallum Blade -->
+	</item>
+	<item> <!-- Masterwork: Tallum Blade - Destruction (Haste) to Tallum Blade - Destruction -->
+		<ingredient id="11060" count="1" />
+		<production id="11058" count="1" />
 	</item>
 	<item>
 		<ingredient id="5637" count="1" /> <!-- Tallum Blade - Anger -->
 		<production id="80" count="1" /> <!-- Tallum Blade -->
 	</item>
+	<item> <!-- Masterwork: Tallum Blade - Destruction (Anger) to Tallum Blade - Destruction -->
+		<ingredient id="11061" count="1" />
+		<production id="11058" count="1" />
+	</item>
 	<item>
 		<ingredient id="5638" count="1" /> <!-- Elemental Sword - M. Atk. -->
 		<production id="150" count="1" /> <!-- Elemental Sword -->
+	</item>
+	<item> <!-- Masterwork: Elemental Sword - Hail (M. Atk.) to Elemental Sword - Hail -->
+		<ingredient id="11042" count="1" />
+		<production id="11041" count="1" />
 	</item>
 	<item>
 		<ingredient id="5639" count="1" /> <!-- Elemental Sword - Magic Paralyze -->
 		<production id="150" count="1" /> <!-- Elemental Sword -->
 	</item>
+	<item> <!-- Masterwork: Elemental Sword - Hail (Magic Paralyze) to Elemental Sword - Hail -->
+		<ingredient id="11043" count="1" />
+		<production id="11041" count="1" />
+	</item>
 	<item>
 		<ingredient id="5640" count="1" /> <!-- Elemental Sword - Empower -->
 		<production id="150" count="1" /> <!-- Elemental Sword -->
+	</item>
+	<item> <!-- Masterwork: Elemental Sword - Hail (Empower) to Elemental Sword - Hail -->
+		<ingredient id="11044" count="1" />
+		<production id="11041" count="1" />
 	</item>
 	<item>
 		<ingredient id="5641" count="1" /> <!-- Sword of Miracles - M. Atk. -->
 		<production id="151" count="1" /> <!-- Sword of Miracles -->
 	</item>
+	<item> <!-- Masterwork: Sword of Miracles - Holy Spirit (M. Atk.) to Sword of Miracles - Holy Spirit -->
+		<ingredient id="11109" count="1" />
+		<production id="11108" count="1" />
+	</item>
 	<item>
 		<ingredient id="5642" count="1" /> <!-- Sword of Miracles - Magic Silence -->
 		<production id="151" count="1" /> <!-- Sword of Miracles -->
+	</item>
+	<item> <!-- Masterwork: Sword of Miracles - Holy Spirit (Magic Silence) to Sword of Miracles - Holy Spirit -->
+		<ingredient id="11110" count="1" />
+		<production id="11108" count="1" />
 	</item>
 	<item>
 		<ingredient id="5643" count="1" /> <!-- Sword of Miracles - Acumen -->
 		<production id="151" count="1" /> <!-- Sword of Miracles -->
 	</item>
+	<item> <!-- Masterwork: Sword of Miracles - Holy Spirit (Acumen) to Sword of Miracles - Holy Spirit -->
+		<ingredient id="11111" count="1" />
+		<production id="11108" count="1" />
+	</item>
 	<item>
 		<ingredient id="5644" count="1" /> <!-- Dragon Slayer - Health -->
 		<production id="81" count="1" /> <!-- Dragon Slayer -->
+	</item>
+	<item> <!-- Masterwork: Dragon Slayer - Evil Spirit (Health) to Dragon Slayer - Evil Spirit -->
+		<ingredient id="11097" count="1" />
+		<production id="11096" count="1" />
 	</item>
 	<item>
 		<ingredient id="5645" count="1" /> <!-- Dragon Slayer - Critical Bleed -->
 		<production id="81" count="1" /> <!-- Dragon Slayer -->
 	</item>
+	<item> <!-- Masterwork: Dragon Slayer - Evil Spirit (Critical Bleed) to Dragon Slayer - Evil Spirit -->
+		<ingredient id="11098" count="1" />
+		<production id="11096" count="1" />
+	</item>
 	<item>
 		<ingredient id="5646" count="1" /> <!-- Dragon Slayer - Critical Drain -->
 		<production id="81" count="1" /> <!-- Dragon Slayer -->
+	</item>
+	<item> <!-- Masterwork: Dragon Slayer - Evil Spirit (Critical Drain) to Dragon Slayer - Evil Spirit -->
+		<ingredient id="11099" count="1" />
+		<production id="11096" count="1" />
 	</item>
 	<item>
 		<ingredient id="5647" count="1" /> <!-- Dark Legion's Edge - Critical Damage -->
 		<production id="2500" count="1" /> <!-- Dark Legion's Edge -->
 	</item>
+	<item> <!-- Masterwork: Dark Legion's Edge - Thunder (Critical Damage) to Dark Legion's Edge - Thunder -->
+		<ingredient id="11081" count="1" />
+		<production id="11080" count="1" />
+	</item>
 	<item>
 		<ingredient id="5648" count="1" /> <!-- Dark Legion's Edge - Health -->
 		<production id="2500" count="1" /> <!-- Dark Legion's Edge -->
+	</item>
+	<item> <!-- Masterwork: Dark Legion's Edge - Thunder (Health) to Dark Legion's Edge - Thunder -->
+		<ingredient id="11082" count="1" />
+		<production id="11080" count="1" />
 	</item>
 	<item>
 		<ingredient id="5649" count="1" /> <!-- Dark Legion's Edge - Rsk. Focus -->
 		<production id="2500" count="1" /> <!-- Dark Legion's Edge -->
 	</item>
+	<item> <!-- Masterwork: Dark Legion's Edge - Thunder (Rsk. Focus) to Dark Legion's Edge - Thunder -->
+		<ingredient id="11083" count="1" />
+		<production id="11080" count="1" />
+	</item>
 	<item>
 		<ingredient id="6581" count="1" /> <!-- Forgotten Blade - Haste -->
 		<production id="6364" count="1" /> <!-- Forgotten Blade -->
+	</item>
+	<item> <!-- Masterwork: Forgotten Blade - Lightning (Haste) to Forgotten Blade - Lightning -->
+		<ingredient id="11236" count="1" />
+		<production id="11235" count="1" />
 	</item>
 	<item>
 		<ingredient id="6582" count="1" /> <!-- Forgotten Blade - Health -->
 		<production id="6364" count="1" /> <!-- Forgotten Blade -->
 	</item>
+	<item> <!-- Masterwork: Forgotten Blade - Lightning (Health) to Forgotten Blade - Lightning -->
+		<ingredient id="11237" count="1" />
+		<production id="11235" count="1" />
+	</item>
 	<item>
 		<ingredient id="6583" count="1" /> <!-- Forgotten Blade - Focus -->
 		<production id="6364" count="1" /> <!-- Forgotten Blade -->
+	</item>
+	<item> <!-- Masterwork: Forgotten Blade - Lightning (Focus) to Forgotten Blade - Lightning -->
+		<ingredient id="11238" count="1" />
+		<production id="11235" count="1" />
 	</item>
 	<item>
 		<ingredient id="6584" count="1" /> <!-- Basalt Battlehammer - HP Drain -->
 		<production id="6365" count="1" /> <!-- Basalt Battlehammer -->
 	</item>
+	<item> <!-- Masterwork: Basalt Battlehammer - Concentration (HP Drain) to Basalt Battlehammer - Concentration -->
+		<ingredient id="11211" count="1" />
+		<production id="11210" count="1" />
+	</item>
 	<item>
 		<ingredient id="6585" count="1" /> <!-- Basalt Battlehammer - Health -->
 		<production id="6365" count="1" /> <!-- Basalt Battlehammer -->
+	</item>
+	<item> <!-- Masterwork: Basalt Battlehammer - Concentration (Health) to Basalt Battlehammer - Concentration -->
+		<ingredient id="11212" count="1" />
+		<production id="11210" count="1" />
 	</item>
 	<item>
 		<ingredient id="6586" count="1" /> <!-- Basalt Battlehammer - HP Regeneration -->
 		<production id="6365" count="1" /> <!-- Basalt Battlehammer -->
 	</item>
+	<item> <!-- Masterwork: Basalt Battlehammer - Concentration (HP Regeneration) to Basalt Battlehammer - Concentration -->
+		<ingredient id="11213" count="1" />
+		<production id="11210" count="1" />
+	</item>
 	<item>
 		<ingredient id="6587" count="1" /> <!-- Imperial Staff - Empower -->
 		<production id="6366" count="1" /> <!-- Imperial Staff -->
+	</item>
+	<item> <!-- Masterwork: Imperial Staff - Nature (Empower) to Imperial Staff - Nature -->
+		<ingredient id="11231" count="1" />
+		<production id="11230" count="1" />
 	</item>
 	<item>
 		<ingredient id="6588" count="1" /> <!-- Imperial Staff - MP Regeneration -->
 		<production id="6366" count="1" /> <!-- Imperial Staff -->
 	</item>
+	<item> <!-- Masterwork: Imperial Staff - Nature (MP Regeneration) to Imperial Staff - Nature -->
+		<ingredient id="11232" count="1" />
+		<production id="11230" count="1" />
+	</item>
 	<item>
 		<ingredient id="6589" count="1" /> <!-- Imperial Staff - Magic Hold -->
 		<production id="6366" count="1" /> <!-- Imperial Staff -->
+	</item>
+	<item> <!-- Masterwork: Imperial Staff - Nature (Magic Hold) to Imperial Staff - Nature -->
+		<ingredient id="11233" count="1" />
+		<production id="11230" count="1" />
 	</item>
 	<item>
 		<ingredient id="6590" count="1" /> <!-- Angel Slayer - Critical Damage -->
 		<production id="6367" count="1" /> <!-- Angel Slayer -->
 	</item>
+	<item> <!-- Masterwork: Angel Slayer - Concentration (Critical Damage) to Angel Slayer - Concentration -->
+		<ingredient id="11227" count="1" />
+		<production id="11226" count="1" />
+	</item>
 	<item>
 		<ingredient id="6591" count="1" /> <!-- Angel Slayer - HP Drain -->
 		<production id="6367" count="1" /> <!-- Angel Slayer -->
+	</item>
+	<item> <!-- Masterwork: Angel Slayer - Concentration (HP Drain) to Angel Slayer - Concentration -->
+		<ingredient id="11228" count="1" />
+		<production id="11226" count="1" />
 	</item>
 	<item>
 		<ingredient id="6592" count="1" /> <!-- Angel Slayer - Haste -->
 		<production id="6367" count="1" /> <!-- Angel Slayer -->
 	</item>
+	<item> <!-- Masterwork: Angel Slayer - Concentration (Haste) to Angel Slayer - Concentration -->
+		<ingredient id="11229" count="1" />
+		<production id="11226" count="1" />
+	</item>
 	<item>
 		<ingredient id="7576" count="1" /> <!-- Draconic Bow - Cheap Shot -->
 		<production id="7575" count="1" /> <!-- Draconic Bow -->
+	</item>
+	<item> <!-- Masterwork: Draconic Bow - Earth (Cheap Shot) to Draconic Bow - Earth -->
+		<ingredient id="11199" count="1" />
+		<production id="11198" count="1" />
 	</item>
 	<item>
 		<ingredient id="7577" count="1" /> <!-- Draconic Bow - Focus -->
 		<production id="7575" count="1" /> <!-- Draconic Bow -->
 	</item>
+	<item> <!-- Masterwork: Draconic Bow - Earth (Focus) to Draconic Bow - Earth -->
+		<ingredient id="11200" count="1" />
+		<production id="11198" count="1" />
+	</item>
 	<item>
 		<ingredient id="7578" count="1" /> <!-- Draconic Bow - Critical Slow -->
 		<production id="7575" count="1" /> <!-- Draconic Bow -->
+	</item>
+	<item> <!-- Masterwork: Draconic Bow - Earth (Critical Slow) to Draconic Bow - Earth -->
+		<ingredient id="11201" count="1" />
+		<production id="11198" count="1" />
 	</item>
 	<item>
 		<ingredient id="6596" count="1" /> <!-- Dragon Hunter Axe - HP Regeneration -->
 		<production id="6369" count="1" /> <!-- Dragon Hunter Axe -->
 	</item>
+	<item> <!-- Masterwork: Dragon Hunter Axe - Thunder (HP Regeneration) to Dragon Hunter Axe - Thunder -->
+		<ingredient id="11203" count="1" />
+		<production id="11202" count="1" />
+	</item>
 	<item>
 		<ingredient id="6597" count="1" /> <!-- Dragon Hunter Axe - Health -->
 		<production id="6369" count="1" /> <!-- Dragon Hunter Axe -->
+	</item>
+	<item> <!-- Masterwork: Dragon Hunter Axe - Thunder (Health) to Dragon Hunter Axe - Thunder -->
+		<ingredient id="11204" count="1" />
+		<production id="11202" count="1" />
 	</item>
 	<item>
 		<ingredient id="6598" count="1" /> <!-- Dragon Hunter Axe - HP Drain -->
 		<production id="6369" count="1" /> <!-- Dragon Hunter Axe -->
 	</item>
+	<item> <!-- Masterwork: Dragon Hunter Axe - Thunder (HP Drain) to Dragon Hunter Axe - Thunder -->
+		<ingredient id="11205" count="1" />
+		<production id="11202" count="1" />
+	</item>
 	<item>
 		<ingredient id="6599" count="1" /> <!-- Saint Spear - Health -->
 		<production id="6370" count="1" /> <!-- Saint Spear -->
+	</item>
+	<item> <!-- Masterwork: Saint Spear - Destruction (Health) to Saint Spear - Destruction -->
+		<ingredient id="11219" count="1" />
+		<production id="11218" count="1" />
 	</item>
 	<item>
 		<ingredient id="6600" count="1" /> <!-- Saint Spear - Guidance -->
 		<production id="6370" count="1" /> <!-- Saint Spear -->
 	</item>
+	<item> <!-- Masterwork: Saint Spear - Destruction (Guidance) to Saint Spear - Destruction -->
+		<ingredient id="11220" count="1" />
+		<production id="11218" count="1" />
+	</item>
 	<item>
 		<ingredient id="6601" count="1" /> <!-- Saint Spear - Haste -->
 		<production id="6370" count="1" /> <!-- Saint Spear -->
+	</item>
+	<item> <!-- Masterwork: Saint Spear - Destruction (Haste) to Saint Spear - Destruction -->
+		<ingredient id="11221" count="1" />
+		<production id="11218" count="1" />
 	</item>
 	<item>
 		<ingredient id="6602" count="1" /> <!-- Demon Splinter - Focus -->
 		<production id="6371" count="1" /> <!-- Demon Splinter -->
 	</item>
+	<item> <!-- Masterwork: Demon Splinter - Thunder (Focus) to Demon Splinter - Thunder -->
+		<ingredient id="11195" count="1" />
+		<production id="11194" count="1" />
+	</item>
 	<item>
 		<ingredient id="6603" count="1" /> <!-- Demon Splinter - Health -->
 		<production id="6371" count="1" /> <!-- Demon Splinter -->
+	</item>
+	<item> <!-- Masterwork: Demon Splinter - Thunder (Health) to Demon Splinter - Thunder -->
+		<ingredient id="11196" count="1" />
+		<production id="11194" count="1" />
 	</item>
 	<item>
 		<ingredient id="6604" count="1" /> <!-- Demon Splinter - Critical Stun -->
 		<production id="6371" count="1" /> <!-- Demon Splinter -->
 	</item>
+	<item> <!-- Masterwork: Demon Splinter - Thunder (Critical Stun) to Demon Splinter - Thunder -->
+		<ingredient id="11197" count="1" />
+		<production id="11194" count="1" />
+	</item>
 	<item>
 		<ingredient id="6605" count="1" /> <!-- Heavens Divider - Haste -->
 		<production id="6372" count="1" /> <!-- Heaven's Divider -->
+	</item>
+	<item> <!-- Masterwork: Heaven's Divider - Thunder (Haste) to Heaven's Divider - Thunder -->
+		<ingredient id="11240" count="1" />
+		<production id="11239" count="1" />
 	</item>
 	<item>
 		<ingredient id="6606" count="1" /> <!-- Heavens Divider - Health -->
 		<production id="6372" count="1" /> <!-- Heaven's Divider -->
 	</item>
+	<item> <!-- Masterwork: Heaven's Divider - Thunder (Health) to Heaven's Divider - Thunder -->
+		<ingredient id="11241" count="1" />
+		<production id="11239" count="1" />
+	</item>
 	<item>
 		<ingredient id="6607" count="1" /> <!-- Heavens Divider - Focus -->
 		<production id="6372" count="1" /> <!-- Heaven's Divider -->
+	</item>
+	<item> <!-- Masterwork: Heaven's Divider - Thunder (Focus) to Heaven's Divider - Thunder -->
+		<ingredient id="11242" count="1" />
+		<production id="11239" count="1" />
 	</item>
 	<item>
 		<ingredient id="8108" count="1" /> <!-- Infernal Master - Haste -->
 		<production id="7884" count="1" /> <!-- Infernal Master -->
 	</item>
+	<item> <!-- Masterwork: Infernal Master - Concentration (Haste) to Infernal Master - Concentration -->
+		<ingredient id="11050" count="1" />
+		<production id="11049" count="1" />
+	</item>
 	<item>
 		<ingredient id="8109" count="1" /> <!-- Infernal Master - Critical Damage -->
 		<production id="7884" count="1" /> <!-- Infernal Master -->
+	</item>
+	<item> <!-- Masterwork: Infernal Master - Concentration (Critical Damage) to Infernal Master - Concentration -->
+		<ingredient id="11051" count="1" />
+		<production id="11049" count="1" />
 	</item>
 	<item>
 		<ingredient id="8110" count="1" /> <!-- Infernal Master - Focus -->
 		<production id="7884" count="1" /> <!-- Infernal Master -->
 	</item>
+	<item> <!-- Masterwork: Infernal Master - Concentration (Focus) to Infernal Master - Concentration -->
+		<ingredient id="11052" count="1" />
+		<production id="11049" count="1" />
+	</item>
 	<item>
 		<ingredient id="8126" count="1" /> <!-- Destroyer Hammer - Health -->
 		<production id="7899" count="1" /> <!-- Destroyer Hammer -->
+	</item>
+	<item> <!-- Masterwork: Destroyer Hammer - Lightning (Health) to Destroyer Hammer - Lightning -->
+		<ingredient id="11063" count="1" />
+		<production id="11062" count="1" />
 	</item>
 	<item>
 		<ingredient id="8127" count="1" /> <!-- Destroyer Hammer - Haste -->
 		<production id="7899" count="1" /> <!-- Destroyer Hammer -->
 	</item>
+	<item> <!-- Masterwork: Destroyer Hammer - Lightning (Haste) to Destroyer Hammer - Lightning -->
+		<ingredient id="11064" count="1" />
+		<production id="11062" count="1" />
+	</item>
 	<item>
 		<ingredient id="8128" count="1" /> <!-- Destroyer Hammer - Critical Drain -->
 		<production id="7899" count="1" /> <!-- Destroyer Hammer -->
+	</item>
+	<item> <!-- Masterwork: Destroyer Hammer - Lightning (Critical Drain) to Destroyer Hammer - Lightning -->
+		<ingredient id="11065" count="1" />
+		<production id="11062" count="1" />
 	</item>
 	<item>
 		<ingredient id="8147" count="1" /> <!-- Spiritual Eye - Mana Up -->
 		<production id="7894" count="1" /> <!-- Spiritual Eye -->
 	</item>
+	<item> <!-- Masterwork: Spiritual Eye - Hail (Mana Up) to Spiritual Eye - Hail -->
+		<ingredient id="11046" count="1" />
+		<production id="11045" count="1" />
+	</item>
 	<item>
 		<ingredient id="8148" count="1" /> <!-- Spiritual Eye - Magic Poison -->
 		<production id="7894" count="1" /> <!-- Spiritual Eye -->
+	</item>
+	<item> <!-- Masterwork: Spiritual Eye - Hail (Magic Poison) to Spiritual Eye - Hail -->
+		<ingredient id="11047" count="1" />
+		<production id="11045" count="1" />
 	</item>
 	<item>
 		<ingredient id="8149" count="1" /> <!-- Spiritual Eye - Acumen -->
 		<production id="7894" count="1" /> <!-- Spiritual Eye -->
 	</item>
+	<item> <!-- Masterwork: Spiritual Eye - Hail (Acumen) to Spiritual Eye - Hail -->
+		<ingredient id="11048" count="1" />
+		<production id="11045" count="1" />
+	</item>
 	<item>
 		<ingredient id="8135" count="1" /> <!-- Doom Crusher - Health -->
 		<production id="7902" count="1" /> <!-- Doom Crusher -->
+	</item>
+	<item> <!-- Masterwork: Doom Crusher - Thunder (Health) to Doom Crusher - Thunder -->
+		<ingredient id="11089" count="1" />
+		<production id="11088" count="1" />
 	</item>
 	<item>
 		<ingredient id="8136" count="1" /> <!-- Doom Crusher - Anger -->
 		<production id="7902" count="1" /> <!-- Doom Crusher -->
 	</item>
+	<item> <!-- Masterwork: Doom Crusher - Thunder (Anger) to Doom Crusher - Thunder -->
+		<ingredient id="11090" count="1" />
+		<production id="11088" count="1" />
+	</item>
 	<item>
 		<ingredient id="8137" count="1" /> <!-- Doom Crusher - Rsk. Haste -->
 		<production id="7902" count="1" /> <!-- Doom Crusher -->
+	</item>
+	<item> <!-- Masterwork: Doom Crusher - Thunder (Rsk. Haste) to Doom Crusher - Thunder -->
+		<ingredient id="11091" count="1" />
+		<production id="11088" count="1" />
 	</item>
 	<item>
 		<ingredient id="8150" count="1" /> <!-- Flaming Dragon Skull - Acumen -->
 		<production id="7895" count="1" /> <!-- Flaming Dragon Skull -->
 	</item>
+	<item> <!-- Masterwork: Flaming Dragon Skull - Wisdom (Acumen) to Flaming Dragon Skull - Wisdom -->
+		<ingredient id="11101" count="1" />
+		<production id="11100" count="1" />
+	</item>
 	<item>
 		<ingredient id="8151" count="1" /> <!-- Flaming Dragon Skull - M. Atk. -->
 		<production id="7895" count="1" /> <!-- Flaming Dragon Skull -->
+	</item>
+	<item> <!-- Masterwork: Flaming Dragon Skull - Wisdom (M. Atk.) to Flaming Dragon Skull - Wisdom -->
+		<ingredient id="11102" count="1" />
+		<production id="11100" count="1" />
 	</item>
 	<item>
 		<ingredient id="8152" count="1" /> <!-- Flaming Dragon Skull - Magic Silence -->
 		<production id="7895" count="1" /> <!-- Flaming Dragon Skull -->
 	</item>
+	<item> <!-- Masterwork: Flaming Dragon Skull - Wisdom (Magic Silence) to Flaming Dragon Skull - Wisdom -->
+		<ingredient id="11103" count="1" />
+		<production id="11100" count="1" />
+	</item>
 	<item>
 		<ingredient id="8788" count="1" /> <!-- Sirra's Blade - Haste -->
 		<production id="8678" count="1" /> <!-- Sirra's Blade -->
+	</item>
+	<item> <!-- Masterwork: Sirra's Blade - Landslide (Haste) to Sirra's Blade - Landslide -->
+		<ingredient id="11170" count="1" />
+		<production id="11169" count="1" />
 	</item>
 	<item>
 		<ingredient id="8789" count="1" /> <!-- Sirra's Blade - Health -->
 		<production id="8678" count="1" /> <!-- Sirra's Blade -->
 	</item>
+	<item> <!-- Masterwork: Sirra's Blade - Landslide (Health) to Sirra's Blade - Landslide -->
+		<ingredient id="11171" count="1" />
+		<production id="11169" count="1" />
+	</item>
 	<item>
 		<ingredient id="8790" count="1" /> <!-- Sirra's Blade - Critical Poison -->
 		<production id="8678" count="1" /> <!-- Sirra's Blade -->
+	</item>
+	<item> <!-- Masterwork: Sirra's Blade - Landslide (Critical Poison) to Sirra's Blade - Landslide -->
+		<ingredient id="11172" count="1" />
+		<production id="11169" count="1" />
 	</item>
 	<item>
 		<ingredient id="8791" count="1" /> <!-- Sword of Ipos - Focus -->
 		<production id="8679" count="1" /> <!-- Sword of Ipos -->
 	</item>
+	<item> <!-- Masterwork: Sword of Ipos - Earth (Focus) to Sword of Ipos - Earth -->
+		<ingredient id="11162" count="1" />
+		<production id="11161" count="1" />
+	</item>
 	<item>
 		<ingredient id="8792" count="1" /> <!-- Sword of Ipos - Haste -->
 		<production id="8679" count="1" /> <!-- Sword of Ipos -->
+	</item>
+	<item> <!-- Masterwork: Sword of Ipos - Earth (Haste) to Sword of Ipos - Earth -->
+		<ingredient id="11163" count="1" />
+		<production id="11161" count="1" />
 	</item>
 	<item>
 		<ingredient id="8793" count="1" /> <!-- Sword of Ipos - Health -->
 		<production id="8679" count="1" /> <!-- Sword of Ipos -->
 	</item>
+	<item> <!-- Masterwork: Sword of Ipos - Earth (Health) to Sword of Ipos - Earth -->
+		<ingredient id="11164" count="1" />
+		<production id="11161" count="1" />
+	</item>
 	<item>
 		<ingredient id="8794" count="1" /> <!-- Barakiel's Axe - Health -->
 		<production id="8680" count="1" /> <!-- Barakiel's Axe -->
+	</item>
+	<item> <!-- Masterwork: Barakiel's Axe - Mild (Health) to Barakiel's Axe - Mild -->
+		<ingredient id="11142" count="1" />
+		<production id="11141" count="1" />
 	</item>
 	<item>
 		<ingredient id="8795" count="1" /> <!-- Barakiel's Axe - Haste -->
 		<production id="8680" count="1" /> <!-- Barakiel's Axe -->
 	</item>
+	<item> <!-- Masterwork: Barakiel's Axe - Mild (Haste) to Barakiel's Axe - Mild -->
+		<ingredient id="11143" count="1" />
+		<production id="11141" count="1" />
+	</item>
 	<item>
 		<ingredient id="8796" count="1" /> <!-- Barakiel's Axe - Focus -->
 		<production id="8680" count="1" /> <!-- Barakiel's Axe -->
+	</item>
+	<item> <!-- Masterwork: Barakiel's Axe - Mild (Focus) to Barakiel's Axe - Mild -->
+		<ingredient id="11144" count="1" />
+		<production id="11141" count="1" />
 	</item>
 	<item>
 		<ingredient id="8797" count="1" /> <!-- Behemoth's Tuning Fork - Focus -->
 		<production id="8681" count="1" /> <!-- Behemoth's Tuning Fork -->
 	</item>
+	<item> <!-- Masterwork: Behemoth' Tuning Fork - Destruction (Focus) to Behemoth' Tuning Fork - Destruction -->
+		<ingredient id="11150" count="1" />
+		<production id="11149" count="1" />
+	</item>
 	<item>
 		<ingredient id="8798" count="1" /> <!-- Behemoth's Tuning Fork - Health -->
 		<production id="8681" count="1" /> <!-- Behemoth's Tuning Fork -->
+	</item>
+	<item> <!-- Masterwork: Behemoth' Tuning Fork - Destruction (Health) to Behemoth' Tuning Fork - Destruction -->
+		<ingredient id="11151" count="1" />
+		<production id="11149" count="1" />
 	</item>
 	<item>
 		<ingredient id="8799" count="1" /> <!-- Behemoth's Tuning Fork - Anger -->
 		<production id="8681" count="1" /> <!-- Behemoth's Tuning Fork -->
 	</item>
+	<item> <!-- Masterwork: Behemoth' Tuning Fork - Destruction (Anger) to Behemoth' Tuning Fork - Destruction -->
+		<ingredient id="11152" count="1" />
+		<production id="11149" count="1" />
+	</item>
 	<item>
 		<ingredient id="8800" count="1" /> <!-- Naga Storm - Focus -->
 		<production id="8682" count="1" /> <!-- Naga Storm -->
+	</item>
+	<item> <!-- Masterwork: Naga Storm - Molar (Focus) to Naga Storm - Molar -->
+		<ingredient id="11134" count="1" />
+		<production id="11133" count="1" />
 	</item>
 	<item>
 		<ingredient id="8801" count="1" /> <!-- Naga Storm - Critical Damage -->
 		<production id="8682" count="1" /> <!-- Naga Storm -->
 	</item>
+	<item> <!-- Masterwork: Naga Storm - Molar (Critical Damage) to Naga Storm - Molar -->
+		<ingredient id="11135" count="1" />
+		<production id="11133" count="1" />
+	</item>
 	<item>
 		<ingredient id="8802" count="1" /> <!-- Naga Storm - Back Blow -->
 		<production id="8682" count="1" /> <!-- Naga Storm -->
+	</item>
+	<item> <!-- Masterwork: Naga Storm - Molar (Back Blow) to Naga Storm - Molar -->
+		<ingredient id="11136" count="1" />
+		<production id="11133" count="1" />
 	</item>
 	<item>
 		<ingredient id="8803" count="1" /> <!-- Tiphon's Spear - Critical Stun -->
 		<production id="8683" count="1" /> <!-- Tiphon's Spear -->
 	</item>
+	<item> <!-- Masterwork: Tiphon's Spear - Landslide (Critical Stun) to Tiphon's Spear - Landslide -->
+		<ingredient id="11178" count="1" />
+		<production id="11177" count="1" />
+	</item>
 	<item>
 		<ingredient id="8804" count="1" /> <!-- Tiphon's Spear - Towering Blow -->
 		<production id="8683" count="1" /> <!-- Tiphon's Spear --> <!-- Tiphon's Spear -->
+	</item>
+	<item> <!-- Masterwork: Tiphon's Spear - Landslide (Long Blow) to Tiphon's Spear - Landslide -->
+		<ingredient id="11179" count="1" />
+		<production id="11177" count="1" />
 	</item>
 	<item>
 		<ingredient id="8805" count="1" /> <!-- Tiphon's Spear - Wild Blow -->
 		<production id="8683" count="1" /> <!-- Tiphon's Spear -->
 	</item>
+	<item> <!-- Masterwork: Tiphon's Spear - Landslide (Wild Blow) to Tiphon's Spear - Landslide -->
+		<ingredient id="11180" count="1" />
+		<production id="11177" count="1" />
+	</item>
 	<item>
 		<ingredient id="8806" count="1" /> <!-- Shyeed's Bow - Cheap Shot -->
 		<production id="8684" count="1" /> <!-- Shyeed's Bow -->
+	</item>
+	<item> <!-- Masterwork: Shyeed's Bow - Concentration (Cheap Shot) to Shyeed's Bow - Concentration -->
+		<ingredient id="11158" count="1" />
+		<production id="11157" count="1" />
 	</item>
 	<item>
 		<ingredient id="8807" count="1" /> <!-- Shyeed's Bow - Focus -->
 		<production id="8684" count="1" /> <!-- Shyeed's Bow -->
 	</item>
+	<item> <!-- Masterwork: Shyeed's Bow - Concentration (Focus) to Shyeed's Bow - Concentration -->
+		<ingredient id="11159" count="1" />
+		<production id="11157" count="1" />
+	</item>
 	<item>
 		<ingredient id="8808" count="1" /> <!-- Shyeed's Bow - Quick Recovery -->
 		<production id="8684" count="1" /> <!-- Shyeed's Bow -->
+	</item>
+	<item> <!-- Masterwork: Shyeed's Bow - Concentration (Quick Recovery) to Shyeed's Bow - Concentration -->
+		<ingredient id="11160" count="1" />
+		<production id="11157" count="1" />
 	</item>
 	<item>
 		<ingredient id="8809" count="1" /> <!-- Sobekk's Hurricane - Rsk. Haste -->
 		<production id="8685" count="1" /> <!-- Sobekk's Hurricane -->
 	</item>
+	<item> <!-- Masterwork: Sobekk's Hurricane - Landslide (Rsk. Haste) to Sobekk's Hurricane - Landslide -->
+		<ingredient id="11166" count="1" />
+		<production id="11165" count="1" />
+	</item>
 	<item>
 		<ingredient id="8810" count="1" /> <!-- Sobekk's Hurricane - Haste -->
 		<production id="8685" count="1" /> <!-- Sobekk's Hurricane -->
+	</item>
+	<item> <!-- Masterwork: Sobekk's Hurricane - Landslide (Haste) to Sobekk's Hurricane - Landslide -->
+		<ingredient id="11167" count="1" />
+		<production id="11165" count="1" />
 	</item>
 	<item>
 		<ingredient id="8811" count="1" /> <!-- Sobekk's Hurricane - Critical Drain -->
 		<production id="8685" count="1" /> <!-- Sobekk's Hurricane -->
 	</item>
+	<item> <!-- Masterwork: Sobekk's Hurricane - Landslide (Critical Drain) to Sobekk's Hurricane - Landslide -->
+		<ingredient id="11168" count="1" />
+		<production id="11165" count="1" />
+	</item>
 	<item>
 		<ingredient id="8812" count="1" /> <!-- Themis' Tongue - Mana Up -->
 		<production id="8686" count="1" /> <!-- Themis' Tongue -->
+	</item>
+	<item> <!-- Masterwork: Themis' Tongue - Cleverness (Mana Up) to Themis' Tongue - Cleverness -->
+		<ingredient id="11183" count="1" />
+		<production id="11182" count="1" />
 	</item>
 	<item>
 		<ingredient id="8813" count="1" /> <!-- Themis' Tongue - Mental Shield -->
 		<production id="8686" count="1" /> <!-- Themis' Tongue -->
 	</item>
+	<item> <!-- Masterwork: Themis' Tongue - Cleverness (Magic Mental Shield) to Themis' Tongue - Cleverness -->
+		<ingredient id="11184" count="1" />
+		<production id="11182" count="1" />
+	</item>
 	<item>
 		<ingredient id="8814" count="1" /> <!-- Themis' Tongue - Magic Focus -->
 		<production id="8686" count="1" /> <!-- Themis' Tongue -->
+	</item>
+	<item> <!-- Masterwork: Themis' Tongue - Cleverness (Magic Focus) to Themis' Tongue - Cleverness -->
+		<ingredient id="11185" count="1" />
+		<production id="11182" count="1" />
 	</item>
 	<item>
 		<ingredient id="8815" count="1" /> <!-- Cabrio's Hand - Conversion -->
 		<production id="8687" count="1" /> <!-- Cabrio's Hand -->
 	</item>
+	<item> <!-- Masterwork: Cabrio's Hand - Cleverness (Conversion) to Cabrio's Hand - Cleverness -->
+		<ingredient id="11187" count="1" />
+		<production id="11186" count="1" />
+	</item>
 	<item>
 		<ingredient id="8816" count="1" /> <!-- Cabrio's Hand - Mana Up -->
 		<production id="8687" count="1" /> <!-- Cabrio's Hand -->
+	</item>
+	<item> <!-- Masterwork: Cabrio's Hand - Cleverness (Mana Up) to Cabrio's Hand - Cleverness -->
+		<ingredient id="11188" count="1" />
+		<production id="11186" count="1" />
 	</item>
 	<item>
 		<ingredient id="8817" count="1" /> <!-- Cabrio's Hand - Magic Silence -->
 		<production id="8687" count="1" /> <!-- Cabrio's Hand -->
 	</item>
+	<item> <!-- Masterwork: Cabrio's Hand - Cleverness (Magic Silence) to Cabrio's Hand - Cleverness -->
+		<ingredient id="11189" count="1" />
+		<production id="11186" count="1" />
+	</item>
 	<item>
 		<ingredient id="8818" count="1" /> <!-- Daimon Crystal - Mana Up -->
 		<production id="8688" count="1" /> <!-- Daimon Crystal -->
+	</item>
+	<item> <!-- Masterwork: Daimon Crystal - Wisdom (Mana Up) to Daimon Crystal - Wisdom -->
+		<ingredient id="11138" count="1" />
+		<production id="11137" count="1" />
 	</item>
 	<item>
 		<ingredient id="8819" count="1" /> <!-- Daimon Crystal - Acumen -->
 		<production id="8688" count="1" /> <!-- Daimon Crystal -->
 	</item>
+	<item> <!-- Masterwork: Daimon Crystal - Wisdom (Acumen) to Daimon Crystal - Wisdom -->
+		<ingredient id="11139" count="1" />
+		<production id="11137" count="1" />
+	</item>
 	<item>
 		<ingredient id="8820" count="1" /> <!-- Daimon Crystal - Mental Shield -->
 		<production id="8688" count="1" /> <!-- Daimon Crystal -->
+	</item>
+	<item> <!-- Masterwork: Daimon Crystal - Wisdom (Magic Mental Shield) to Daimon Crystal - Wisdom -->
+		<ingredient id="11140" count="1" />
+		<production id="11137" count="1" />
 	</item>
 	<item>
 		<ingredient id="6608" count="1" /> <!-- Arcana Mace - Acumen -->
 		<production id="6579" count="1" /> <!-- Arcana Mace -->
 	</item>
+	<item> <!-- Masterwork: Arcana Mace - Nature (Acumen) to Arcana Mace - Nature -->
+		<ingredient id="11223" count="1" />
+		<production id="11222" count="1" />
+	</item>
 	<item>
 		<ingredient id="6609" count="1" /> <!-- Arcana Mace - MP Regeneration -->
 		<production id="6579" count="1" /> <!-- Arcana Mace -->
 	</item>
+	<item> <!-- Masterwork: Arcana Mace - Nature (MP Regeneration) to Arcana Mace - Nature -->
+		<ingredient id="11224" count="1" />
+		<production id="11222" count="1" />
+	</item>
 	<item>
 		<ingredient id="6610" count="1" /> <!-- Arcana Mace - Mana Up -->
 		<production id="6579" count="1" /> <!-- Arcana Mace -->
+	</item>
+	<item> <!-- Masterwork: Arcana Mace - Nature (Mana Up) to Arcana Mace - Nature -->
+		<ingredient id="11225" count="1" />
+		<production id="11222" count="1" />
 	</item>
 	<item>
 		<ingredient id="8111" count="1" /> <!-- Mysterious Sword - Acumen -->
@@ -1582,17 +2286,33 @@
 		<ingredient id="8129" count="1" /> <!-- Ice Storm Hammer - Focus -->
 		<production id="7900" count="1" /> <!-- Ice Storm Hammer -->
 	</item>
+	<item> <!-- Masterwork: Ice Storm Hammer - Lightning (Focus) to Ice Storm Hammer - Lightning -->
+		<ingredient id="10907" count="1" />
+		<production id="10906" count="1" />
+	</item>
 	<item>
 		<ingredient id="8130" count="1" /> <!-- Ice Storm Hammer - Anger -->
 		<production id="7900" count="1" /> <!-- Ice Storm Hammer -->
+	</item>
+	<item> <!-- Masterwork: Ice Storm Hammer - Lightning (Anger) to Ice Storm Hammer - Lightning -->
+		<ingredient id="10908" count="1" />
+		<production id="10906" count="1" />
 	</item>
 	<item>
 		<ingredient id="8131" count="1" /> <!-- Ice Storm Hammer - Critical Bleed -->
 		<production id="7900" count="1" /> <!-- Ice Storm Hammer -->
 	</item>
+	<item> <!-- Masterwork: Ice Storm Hammer - Lightning (Critical Bleed) to Ice Storm Hammer - Lightning -->
+		<ingredient id="10909" count="1" />
+		<production id="10906" count="1" />
+	</item>
 	<item>
 		<ingredient id="8143" count="1" /> <!-- Spell Breaker - Magic Hold -->
 		<production id="7892" count="1" /> <!-- Spell Breaker -->
+	</item>
+	<item> <!-- Masterwork: Spell Breaker - Hail (Magic Hold) to Spell Breaker - Tidal Wave -->
+		<ingredient id="10901" count="1" />
+		<production id="10898" count="1" />
 	</item>
 	<item>
 		<ingredient id="8142" count="1" /> <!-- Spell Breaker - Mental Shield -->
@@ -1602,52 +2322,104 @@
 		<ingredient id="8141" count="1" /> <!-- Spell Breaker - Acumen -->
 		<production id="7892" count="1" /> <!-- Spell Breaker -->
 	</item>
+	<item> <!-- Masterwork: Spell Breaker - Hail (Acumen) to Spell Breaker - Tidal Wave -->
+		<ingredient id="10899" count="1" />
+		<production id="10898" count="1" />
+	</item>
 	<item>
 		<ingredient id="8105" count="1" /> <!-- Guardian Sword - Critical Drain -->
 		<production id="7883" count="1" /> <!-- Guardian Sword -->
+	</item>
+	<item> <!-- Masterwork: Guardian's Sword - Great Gale (Critical Drain) to Guardian's Sword - Great Gale -->
+		<ingredient id="10956" count="1" />
+		<production id="10955" count="1" />
 	</item>
 	<item>
 		<ingredient id="8106" count="1" /> <!-- Guardian Sword - Health -->
 		<production id="7883" count="1" /> <!-- Guardian Sword -->
 	</item>
+	<item> <!-- Masterwork: Guardian's Sword - Great Gale (Health) to Guardian's Sword - Great Gale -->
+		<ingredient id="10957" count="1" />
+		<production id="10955" count="1" />
+	</item>
 	<item>
 		<ingredient id="8107" count="1" /> <!-- Guardian Sword - Critical Bleed -->
 		<production id="7883" count="1" /> <!-- Guardian Sword -->
+	</item>
+	<item> <!-- Masterwork: Guardian's Sword - Great Gale (Critical Bleed) to Guardian's Sword - Great Gale -->
+		<ingredient id="10958" count="1" />
+		<production id="10955" count="1" />
 	</item>
 	<item>
 		<ingredient id="8117" count="1" /> <!-- Wizard's Tear - Acumen -->
 		<production id="7889" count="1" /> <!-- Wizard's Tear -->
 	</item>
+	<item> <!-- Masterwork: Wizard's Tear - Cleverness (Acumen) to Wizard's Tear - Cleverness -->
+		<ingredient id="11006" count="1" />
+		<production id="11005" count="1" />
+	</item>
 	<item>
 		<ingredient id="8118" count="1" /> <!-- Wizard's Tear - M. Atk. -->
 		<production id="7889" count="1" /> <!-- Wizard's Tear -->
+	</item>
+	<item> <!-- Masterwork: Wizard's Tear - Cleverness (M. Atk.) to Wizard's Tear - Cleverness -->
+		<ingredient id="11007" count="1" />
+		<production id="11005" count="1" />
 	</item>
 	<item>
 		<ingredient id="8119" count="1" /> <!-- Wizard's Tear - Conversion -->
 		<production id="7889" count="1" /> <!-- Wizard's Tear -->
 	</item>
+	<item> <!-- Masterwork: Wizard's Tear - Cleverness (Conversion) to Wizard's Tear - Cleverness -->
+		<ingredient id="11008" count="1" />
+		<production id="11005" count="1" />
+	</item>
 	<item>
 		<ingredient id="8132" count="1" /> <!-- Star Buster - Health -->
 		<production id="7901" count="1" /> <!-- Star Buster -->
+	</item>
+	<item> <!-- Masterwork: Star Buster - Great Gale (Health) to Star Buster - Great Gale -->
+		<ingredient id="10984" count="1" />
+		<production id="10983" count="1" />
 	</item>
 	<item>
 		<ingredient id="8133" count="1" /> <!-- Star Buster - Haste -->
 		<production id="7901" count="1" /> <!-- Star Buster -->
 	</item>
+	<item> <!-- Masterwork: Star Buster - Great Gale (Haste) to Star Buster - Great Gale -->
+		<ingredient id="10985" count="1" />
+		<production id="10983" count="1" />
+	</item>
 	<item>
 		<ingredient id="8134" count="1" /> <!-- Star Buster - Rsk. Focus -->
 		<production id="7901" count="1" /> <!-- Star Buster -->
+	</item>
+	<item> <!-- Masterwork: Star Buster - Great Gale (Rsk. Focus) to Star Buster - Great Gale -->
+		<ingredient id="10986" count="1" />
+		<production id="10983" count="1" />
 	</item>
 	<item>
 		<ingredient id="8144" count="1" /> <!-- Kaim Vanul's Bones - Mana Up -->
 		<production id="7893" count="1" /> <!-- Kaim Vanul's Bones -->
 	</item>
+	<item> <!-- Masterwork: Kaim Vanul's Bones - Earth (Mana Up) to Kaim Vanul's Bones - Earth -->
+		<ingredient id="10998" count="1" />
+		<production id="10997" count="1" />
+	</item>
 	<item>
 		<ingredient id="8145" count="1" /> <!-- Kaim Vanul's Bones - Magic Silence -->
 		<production id="7893" count="1" /> <!-- Kaim Vanul's Bones -->
 	</item>
+	<item> <!-- Masterwork: Kaim Vanul's Bones - Earth (Magic Silence) to Kaim Vanul's Bones - Earth -->
+		<ingredient id="10999" count="1" />
+		<production id="10997" count="1" />
+	</item>
 	<item>
 		<ingredient id="8146" count="1" /> <!-- Kaim Vanul's Bones - Conversion -->
 		<production id="7893" count="1" /> <!-- Kaim Vanul's Bones -->
+	</item>
+	<item> <!-- Masterwork: Kaim Vanul's Bones - Earth (Conversion) to Kaim Vanul's Bones - Earth -->
+		<ingredient id="11000" count="1" />
+		<production id="10997" count="1" />
 	</item>
 </list>
