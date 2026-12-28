@@ -2,7 +2,7 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
 	<item id="4100" name="Zubei's Gauntlet Part" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Zubei's Gauntlets. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -13,7 +13,7 @@
 	</item>
 	<item id="4101" name="Zubei's Shield Fragment" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Zubei's Shield. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -24,7 +24,7 @@
 	</item>
 	<item id="4102" name="Zubei's Helmet Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Zubei's Helmet. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -35,7 +35,7 @@
 	</item>
 	<item id="4103" name="Pata Blade" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Pata. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -46,7 +46,7 @@
 	</item>
 	<item id="4104" name="Great Sword Blade" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to Great Sword. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -57,7 +57,7 @@
 	</item>
 	<item id="4105" name="Heavy War Axe Head" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Heavy War Axe. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -68,7 +68,7 @@
 	</item>
 	<item id="4106" name="Sprite's Staff Head" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make a Spirit's Staff. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -79,7 +79,7 @@
 	</item>
 	<item id="4107" name="Keshanberk Blade" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Keshanberk. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -90,7 +90,7 @@
 	</item>
 	<item id="4108" name="Sword of Valhalla Blade" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Sword of Valhalla. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -101,7 +101,7 @@
 	</item>
 	<item id="4109" name="Kris Edge" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make a Kris. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -112,7 +112,7 @@
 	</item>
 	<item id="4110" name="Hell Knife Edge" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Twilight Knife. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -123,7 +123,7 @@
 	</item>
 	<item id="4111" name="Arthro Nail Blade" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Arthro Nail. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -134,7 +134,7 @@
 	</item>
 	<item id="4112" name="Dark Elven Longbow Shaft" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make a Dark Elven Longbow. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -145,7 +145,7 @@
 	</item>
 	<item id="4113" name="Great Axe Head" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to Great Axe. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -156,7 +156,7 @@
 	</item>
 	<item id="4114" name="Sword of Damascus Blade" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Damascus Sword. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -167,7 +167,7 @@
 	</item>
 	<item id="4115" name="Lance Blade" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make a Lance. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -178,7 +178,7 @@
 	</item>
 	<item id="4116" name="Deadman's Glory Stone" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Deadman's Glory. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -189,7 +189,7 @@
 	</item>
 	<item id="4117" name="Art of Battle Axe Blade" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Art of Battle Axe. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -200,7 +200,7 @@
 	</item>
 	<item id="4118" name="Evil Spirit Head" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make the Staff of Evil Spirits. May also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -211,7 +211,7 @@
 	</item>
 	<item id="4119" name="Demon's Sword Edge" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make a Demon's Dagger. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -222,7 +222,7 @@
 	</item>
 	<item id="4120" name="Bellion Cestus Edge" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Bellion Cestus. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -233,7 +233,7 @@
 	</item>
 	<item id="4121" name="Bow of Peril Shaft" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make a Bow of Peril. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

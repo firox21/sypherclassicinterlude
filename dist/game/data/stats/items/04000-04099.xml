@@ -440,7 +440,7 @@
 	</item>
 	<item id="4039" name="Mold Glue" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_reagent_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_reagent_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -451,7 +451,7 @@
 	</item>
 	<item id="4040" name="Mold Lubricant" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_reagent_gold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_reagent_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -462,7 +462,7 @@
 	</item>
 	<item id="4041" name="Mold Hardener" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_reagent_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_reagent_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -473,7 +473,7 @@
 	</item>
 	<item id="4042" name="Enria" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_gem_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_gem_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -484,7 +484,7 @@
 	</item>
 	<item id="4043" name="Asofe" type="EtcItem">
 		<!-- Crystal representing life and protection. It is used for making elixirs. Can also be sold at a general store. -->
-		<set name="icon" val="icon.etc_gem_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_gem_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -495,7 +495,7 @@
 	</item>
 	<item id="4044" name="Thons" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_gem_clear_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_gem_clear_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -506,7 +506,7 @@
 	</item>
 	<item id="4045" name="Maestro Holder" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_lump_yellow_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_lump_yellow_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -517,7 +517,7 @@
 	</item>
 	<item id="4046" name="Maestro Anvil Lock" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_lump_dark_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_lump_dark_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -528,7 +528,7 @@
 	</item>
 	<item id="4047" name="Craftsman Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -539,7 +539,7 @@
 	</item>
 	<item id="4048" name="Maestro Mold" type="EtcItem">
 		<!-- Material used to make Dwarven items. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_silver_mold_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_silver_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -550,7 +550,7 @@
 	</item>
 	<item id="4049" name="Adamantite Earring Gemstone" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make admantite earrings. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_crystal_ball_gold_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_crystal_ball_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -561,7 +561,7 @@
 	</item>
 	<item id="4050" name="Adamantite Ring Wire" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make admantite ring. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_jewel_box_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_jewel_box_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -572,7 +572,7 @@
 	</item>
 	<item id="4051" name="Adamantite Necklace Chain" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make admantite necklace. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_jewel_box_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_jewel_box_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -583,7 +583,7 @@
 	</item>
 	<item id="4052" name="Earring of Black Ore Piece " type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Black Ore Earring. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_broken_crystal_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_broken_crystal_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -594,7 +594,7 @@
 	</item>
 	<item id="4053" name="Ring of Black Ore Gemstone" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Black Ore Ring. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_gem_black_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_gem_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -605,7 +605,7 @@
 	</item>
 	<item id="4054" name="Necklace of Black Ore Beads" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Black Ore Necklace. Can also be sold at ordinary shops. -->
-		<set name="icon" val="BranchSys2.icon.etc_blackorenecklace_beads_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_blackorenecklace_beads_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -616,7 +616,7 @@
 	</item>
 	<item id="4055" name="Composite Shield Fragment" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Compound Shield. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -627,7 +627,7 @@
 	</item>
 	<item id="4056" name="Zubei's Breastplate Part" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Zubei's Breastplate. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -638,7 +638,7 @@
 	</item>
 	<item id="4057" name="Zubei's Gaiter Material" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Zubei's Gaiters. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -649,7 +649,7 @@
 	</item>
 	<item id="4058" name="Implosion Boot Fragment" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Implosion Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -660,7 +660,7 @@
 	</item>
 	<item id="4059" name="Boots of Silence Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make silent Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -671,7 +671,7 @@
 	</item>
 	<item id="4060" name="Guardian's Boots Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make guardian Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -682,7 +682,7 @@
 	</item>
 	<item id="4061" name="Paradia Boots Pattern" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Paradia Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -693,7 +693,7 @@
 	</item>
 	<item id="4062" name="Elemental Boots Lining" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Elemental Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -704,7 +704,7 @@
 	</item>
 	<item id="4063" name="Boots of Grace Lining" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make grace Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -715,7 +715,7 @@
 	</item>
 	<item id="4064" name="Avadon Breastplate Part" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make an Avadon Breastplate. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -726,7 +726,7 @@
 	</item>
 	<item id="4065" name="Avadon Gaiters Material" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Avadon Gaiters. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -737,7 +737,7 @@
 	</item>
 	<item id="4066" name="Zubei's Leather Shirt Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Zubei's Leather Shirt. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -748,7 +748,7 @@
 	</item>
 	<item id="4067" name="Zubei's Leather Gaiter Texture" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Zubei's Leather Gaiters. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -759,7 +759,7 @@
 	</item>
 	<item id="4068" name="Avadon Leather Armor Lining" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Avadon Leather Armor. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -770,7 +770,7 @@
 	</item>
 	<item id="4069" name="Tunic of Zubei Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Tunic of Zubei. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -781,7 +781,7 @@
 	</item>
 	<item id="4070" name="Stockings of Zubei Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Stockings of Zubei. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -792,7 +792,7 @@
 	</item>
 	<item id="4071" name="Avadon Robe Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Avadon Robe. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -803,7 +803,7 @@
 	</item>
 	<item id="4072" name="Avadon Circlet Pattern" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Avadon Circlet. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -814,7 +814,7 @@
 	</item>
 	<item id="4073" name="Avadon Gloves Fragment" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Avadon Gloves. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -825,7 +825,7 @@
 	</item>
 	<item id="4074" name="Chain Gloves of Silence Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Chain Gloves of Silence. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -836,7 +836,7 @@
 	</item>
 	<item id="4075" name="Guardian's Gloves Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to Guardian's Gloves. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -847,7 +847,7 @@
 	</item>
 	<item id="4076" name="Gloves of Blessing Pattern" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Gloves of Blessing. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -858,7 +858,7 @@
 	</item>
 	<item id="4077" name="Doom Shield Fragment" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Doom Shield. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -869,7 +869,7 @@
 	</item>
 	<item id="4078" name="Blue Wolf Breastplate Part" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Blue Wolf Breastplate. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -880,7 +880,7 @@
 	</item>
 	<item id="4079" name="Boots of Blessing Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Boots of Blessing. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -891,7 +891,7 @@
 	</item>
 	<item id="4080" name="Blue Wolf Gaiter Material" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Blue Wolf Gaiters. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -902,7 +902,7 @@
 	</item>
 	<item id="4081" name="Doom Plate Armor Temper" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Doom Plate Armor. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_lump_white_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_lump_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -913,7 +913,7 @@
 	</item>
 	<item id="4082" name="Blue Wolf Leather Armor Texture" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Blue Wolf Leather Armor. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -924,7 +924,7 @@
 	</item>
 	<item id="4083" name="Leather Armor of Doom Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Leather Armor of Doom. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -935,7 +935,7 @@
 	</item>
 	<item id="4084" name="Blue Wolf Tunic Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Blue Wolf Tunic. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -946,7 +946,7 @@
 	</item>
 	<item id="4085" name="Tunic of Doom Pattern" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Tunic of Doom. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -957,7 +957,7 @@
 	</item>
 	<item id="4086" name="Blue Wolf Stockings Pattern" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Blue Wolf Stockings. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -968,7 +968,7 @@
 	</item>
 	<item id="4087" name="Stockings of Doom Pattern" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Stockings of Doom. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -979,7 +979,7 @@
 	</item>
 	<item id="4088" name="Blue Wolf Helmet Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Blue Wolf Helmet. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -990,7 +990,7 @@
 	</item>
 	<item id="4089" name="Doom Helmet Pattern" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Doom Helmet. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1001,7 +1001,7 @@
 	</item>
 	<item id="4090" name="Blue Wolf Boots Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Blue Wolf Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1012,7 +1012,7 @@
 	</item>
 	<item id="4091" name="Doom Gloves Fragment" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Doom Gloves. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1023,7 +1023,7 @@
 	</item>
 	<item id="4092" name="Elemental Gloves Lining" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Elemental Gloves. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1034,7 +1034,7 @@
 	</item>
 	<item id="4093" name="Gloves of Grace Lining" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Gloves of Grace. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1045,7 +1045,7 @@
 	</item>
 	<item id="4094" name="Implosion Gauntlet Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Implosion Gauntlets. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1056,7 +1056,7 @@
 	</item>
 	<item id="4095" name="Paradia Gloves Pattern" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Paradia Gloves. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_letter_red_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_letter_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1067,7 +1067,7 @@
 	</item>
 	<item id="4096" name="Blue Wolf Gloves Fabric" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Blue Wolf Gloves. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1078,7 +1078,7 @@
 	</item>
 	<item id="4097" name="Zubei's Boots Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Zubei's Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1089,7 +1089,7 @@
 	</item>
 	<item id="4098" name="Avadon Boots Design" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Avadon Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1100,7 +1100,7 @@
 	</item>
 	<item id="4099" name="Doom Boots Part" type="EtcItem">
 		<!-- Main ingredient definitely required for a Dwarf to make Doom Boots. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

@@ -973,7 +973,7 @@
 	</item>
 	<item id="7684" name="Cat Ear Fabric" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_piece_of_cloth_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -984,7 +984,7 @@
 	</item>
 	<item id="7685" name="Outlaw's Eyepatch Strap" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_braided_hemp_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_braided_hemp_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -995,7 +995,7 @@
 	</item>
 	<item id="7686" name="Maiden's Hairpin Piece" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_broken_crystal_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_broken_crystal_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1006,7 +1006,7 @@
 	</item>
 	<item id="7687" name="Rabbit Ear Fabric" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_piece_of_cloth_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1017,7 +1017,7 @@
 	</item>
 	<item id="7688" name="Cat Ears Fabric" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_piece_of_cloth_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1146,7 +1146,7 @@
 	</item>
 	<item id="7697" name="Piece of Forget-me-not Hairpin" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_broken_crystal_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_broken_crystal_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1157,7 +1157,7 @@
 	</item>
 	<item id="7698" name="Piece of Daisy Hairpin" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_broken_crystal_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_broken_crystal_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

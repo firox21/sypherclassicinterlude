@@ -936,7 +936,7 @@
 	</item>
 	<item id="5757" name="Sealed Zubei's Gauntlet Fragment" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a pair of Sealed Zubei's Gauntlets. It can also be sold to a regular store. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -947,7 +947,7 @@
 	</item>
 	<item id="5758" name="Sealed Avadon Gloves Fragment" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a pair of Sealed Avadon Gloves. It can also be sold to a regular store. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -958,7 +958,7 @@
 	</item>
 	<item id="5759" name="Sealed Blue Wolf Gloves Fabric" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a pair of Sealed Blue Wolf Gloves. It can also be sold to a regular store. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -969,7 +969,7 @@
 	</item>
 	<item id="5760" name="Sealed Doom Gloves Fragment" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a pair of Sealed Doom Gloves. It can also be sold to a regular store. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -980,7 +980,7 @@
 	</item>
 	<item id="5761" name="Sealed Zubei's Boot Design" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a pair of Sealed Zubei's Boots. It can also be sold to a regular store. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -991,7 +991,7 @@
 	</item>
 	<item id="5762" name="Sealed Avadon Boot Design" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a pair of Sealed Avadon Boots. It can also be sold to a regular store. -->
-		<set name="icon" val="icon.etc_codran_seed_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_codran_seed_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1002,7 +1002,7 @@
 	</item>
 	<item id="5763" name="Sealed Blue Wolf Boots Design" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a pair of Sealed Blue Wolf Boots. It can also be sold to a regular store. -->
-		<set name="icon" val="icon.etc_codran_seed_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_codran_seed_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1013,7 +1013,7 @@
 	</item>
 	<item id="5764" name="Sealed Doom Boots Part" type="EtcItem">
 		<!-- Essential ingredient needed by a Dwarf to make a pair of Sealed Doom Boots. It can also be sold to a regular store. -->
-		<set name="icon" val="icon.etc_codran_seed_i00" />
+		<set name="icon" val="SypherIcons.part_b_etc_codran_seed_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

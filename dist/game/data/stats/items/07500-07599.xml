@@ -1084,7 +1084,7 @@
 	</item>
 	<item id="7579" name="Draconic Bow Shaft" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

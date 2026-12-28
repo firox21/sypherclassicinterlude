@@ -68,7 +68,7 @@
 	</item>
 	<item id="6904" name="Party Mask Fabric" type="EtcItem">
 		<!-- Main ingredient essentially required to make a Party Mask. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_piece_of_cloth_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_piece_of_cloth_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -79,7 +79,7 @@
 	</item>
 	<item id="6905" name="Hair Pin Piece" type="EtcItem">
 		<!-- Main ingredient essentially required to make a Lady's Hairpin. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_broken_crystal_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_broken_crystal_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -90,7 +90,7 @@
 	</item>
 	<item id="6906" name="Pirate's Eyepatch String" type="EtcItem">
 		<!-- Main component necessary to make a Pirate's Eyepatch. May also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_braided_hemp_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_braided_hemp_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -101,7 +101,7 @@
 	</item>
 	<item id="6907" name="Monocle Piece" type="EtcItem">
 		<!-- Main ingredient essentially required to make a Monocle. Can also be sold at ordinary shops. -->
-		<set name="icon" val="icon.etc_bark_blue_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bark_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -112,7 +112,7 @@
 	</item>
 	<item id="6908" name="Fish Oil" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fish_oil_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_fish_oil_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -122,7 +122,7 @@
 	</item>
 	<item id="6909" name="Greater Fish Oil" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fish_oil_i01" />
+		<set name="icon" val="SypherIcons.mat_etc_fish_oil_i01" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -132,7 +132,7 @@
 	</item>
 	<item id="6910" name="Premium Fish Oil" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fish_oil_i02" />
+		<set name="icon" val="SypherIcons.mat_etc_fish_oil_i02" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -142,7 +142,7 @@
 	</item>
 	<item id="6911" name="Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fish_scale_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_fish_scale_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -152,7 +152,7 @@
 	</item>
 	<item id="6912" name="Shiny Fish Scale" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fish_scale_i01" />
+		<set name="icon" val="SypherIcons.mat_etc_fish_scale_i01" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -162,7 +162,7 @@
 	</item>
 	<item id="6913" name="Fish Gem" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fish_gem_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_fish_gem_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -172,7 +172,7 @@
 	</item>
 	<item id="6914" name="Corroded Shiny Fish Gem" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fish_gem_i01" />
+		<set name="icon" val="SypherIcons.mat_etc_fish_gem_i01" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -182,7 +182,7 @@
 	</item>
 	<item id="6915" name="Thin Fish Bone" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fang_gray_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_fang_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -192,7 +192,7 @@
 	</item>
 	<item id="6916" name="Thick Fish Bone" type="EtcItem">
 		<!-- Corroded item. Can be traded for a pack through the Aden Reconstruction Society, and can also be sold in shops. -->
-		<set name="icon" val="icon.etc_fang_ivory_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_fang_ivory_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

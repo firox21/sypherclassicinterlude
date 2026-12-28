@@ -2,7 +2,7 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
 	<item id="2100" name="Paradia Staff Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Paradia Staff. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -13,7 +13,7 @@
 	</item>
 	<item id="2101" name="Inferno Staff Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Inferno Staff. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -24,7 +24,7 @@
 	</item>
 	<item id="2102" name="Pa'agrio Hammer Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Pa'agrio Hammer. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -35,7 +35,7 @@
 	</item>
 	<item id="2103" name="Sage's Staff Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Sage's Staff. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -46,7 +46,7 @@
 	</item>
 	<item id="2104" name="Club of Nature Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Club of Nature. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -57,7 +57,7 @@
 	</item>
 	<item id="2105" name="Mace of The Underworld Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Mace of Underworld. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -68,7 +68,7 @@
 	</item>
 	<item id="2106" name="Grace Dagger Edge" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Grace Dagger. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -79,7 +79,7 @@
 	</item>
 	<item id="2107" name="Dark Screamer Edge" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Dark Screamer. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -90,7 +90,7 @@
 	</item>
 	<item id="2108" name="Fisted Blade Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Fisted Blade. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -101,7 +101,7 @@
 	</item>
 	<item id="2109" name="Akat Longbow Shaft" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Akat Longbow. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -112,7 +112,7 @@
 	</item>
 	<item id="2110" name="Heathen's Book Page" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Heathen's Book. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_piece_of_paper_white_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_piece_of_paper_white_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -123,7 +123,7 @@
 	</item>
 	<item id="2111" name="Hex Doll Fragment" type="EtcItem">
 		<!-- Key material that Dwarves use to make a Hex Doll. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_bark_gold_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_bark_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -134,7 +134,7 @@
 	</item>
 	<item id="2112" name="Pa'agrian Axe Blade" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Pa'agrio Axe. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -145,7 +145,7 @@
 	</item>
 	<item id="2113" name="Scorpion Blade" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Scorpion. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -156,7 +156,7 @@
 	</item>
 	<item id="2114" name="Widowmaker Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make a Widowmaker. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -167,7 +167,7 @@
 	</item>
 	<item id="2115" name="Samurai Long Sword Blade" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Samurai Long Sword. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -178,7 +178,7 @@
 	</item>
 	<item id="2116" name="Deadman's Staff Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Deadman's Staff. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -189,7 +189,7 @@
 	</item>
 	<item id="2117" name="Ghoul's Staff Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Ghoul's Staff. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -200,7 +200,7 @@
 	</item>
 	<item id="2118" name="Demon's Staff Head" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Demon's Staff. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -211,7 +211,7 @@
 	</item>
 	<item id="2119" name="Crystal Dagger Blade" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Crystal Dagger. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -222,7 +222,7 @@
 	</item>
 	<item id="2120" name="Great Pata Blade" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Great Pata. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -233,7 +233,7 @@
 	</item>
 	<item id="2121" name="Eminence Bow Shaft" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Eminence Bow. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -244,7 +244,7 @@
 	</item>
 	<item id="2122" name="Orcish Poleaxe Blade" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Orcish Poleaxe. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -255,7 +255,7 @@
 	</item>
 	<item id="2123" name="Candle of Wisdom Model" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Candle of Wisdom. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_mold_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_mold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -266,7 +266,7 @@
 	</item>
 	<item id="2124" name="Blessed Branch Splinter" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Blessed Branch. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_blue_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_branch_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -277,7 +277,7 @@
 	</item>
 	<item id="2125" name="Phoenix Feather Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Phoenix Feather. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_feather_gold_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_feather_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -288,7 +288,7 @@
 	</item>
 	<item id="2126" name="Cerberus Eye Fragment" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Cerberus eye. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_eyeball_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_eyeball_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -299,7 +299,7 @@
 	</item>
 	<item id="2127" name="Scroll of Destruction Page" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Scroll of Destruction. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_scroll_gray_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_scroll_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -310,7 +310,7 @@
 	</item>
 	<item id="2128" name="Claws of Black Dragon Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Black Dragon Claw. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_claw_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_claw_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -321,7 +321,7 @@
 	</item>
 	<item id="2129" name="Three Eyed Crow's Feather Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make the Three Eyed Crow's Feather. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_feather_black_i00" />
+		<set name="icon" val="SypherIcons.part_c_etc_feather_black_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -331,7 +331,7 @@
 		<set name="is_stackable" val="true" />
 	</item>
 	<item id="2130" name="Gemstone (D-grade)" type="EtcItem">
-		<set name="icon" val="icon.etc_crystal_ball_silver_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_crystal_ball_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -340,7 +340,7 @@
 		<set name="commissionItemType" val="GEMSTONE" />
 	</item>
 	<item id="2131" name="Gemstone (C-grade)" type="EtcItem">
-		<set name="icon" val="icon.etc_crystal_ball_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_crystal_ball_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -349,7 +349,7 @@
 		<set name="commissionItemType" val="GEMSTONE" />
 	</item>
 	<item id="2132" name="Gemstone (B-grade)" type="EtcItem">
-		<set name="icon" val="icon.etc_bead_green_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bead_green_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -358,7 +358,7 @@
 		<set name="commissionItemType" val="GEMSTONE" />
 	</item>
 	<item id="2133" name="Gemstone (A-grade)" type="EtcItem">
-		<set name="icon" val="icon.etc_bead_red_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bead_red_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -367,7 +367,7 @@
 		<set name="commissionItemType" val="GEMSTONE" />
 	</item>
 	<item id="2134" name="Gemstone (S-grade)" type="EtcItem">
-		<set name="icon" val="icon.etc_bead_silver_i00" />
+		<set name="icon" val="SypherIcons.mat_etc_bead_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

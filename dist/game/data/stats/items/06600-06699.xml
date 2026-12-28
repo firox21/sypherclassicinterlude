@@ -1759,7 +1759,7 @@
 	</item>
 	<item id="6688" name="Forgotten Blade Edge" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1770,7 +1770,7 @@
 	</item>
 	<item id="6689" name="Basalt Battlehammer Head" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1781,7 +1781,7 @@
 	</item>
 	<item id="6690" name="Imperial Staff Head" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_bark_blue_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_bark_blue_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1792,7 +1792,7 @@
 	</item>
 	<item id="6691" name="Angel Slayer Blade" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1802,7 +1802,7 @@
 		<set name="is_stackable" val="true" />
 	</item>
 	<item id="6692" name="Shining Bow Shaft" type="EtcItem">
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1813,7 +1813,7 @@
 	</item>
 	<item id="6693" name="Dragon Hunter Axe Blade" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1824,7 +1824,7 @@
 	</item>
 	<item id="6694" name="Saint Spear Blade" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1835,7 +1835,7 @@
 	</item>
 	<item id="6695" name="Demon Splinter Blade" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1846,7 +1846,7 @@
 	</item>
 	<item id="6696" name="Heaven's Divider Edge" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1857,7 +1857,7 @@
 	</item>
 	<item id="6697" name="Arcana Mace Head" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1868,7 +1868,7 @@
 	</item>
 	<item id="6698" name="Sealed Tateossian Earring Part" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_broken_crystal_silver_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_broken_crystal_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1879,7 +1879,7 @@
 	</item>
 	<item id="6699" name="Sealed Tateossian Ring Gem" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_crystal_ball_gold_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_crystal_ball_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

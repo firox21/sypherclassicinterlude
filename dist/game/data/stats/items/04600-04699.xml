@@ -340,7 +340,7 @@
 	</item>
 	<item id="4630" name="Red Soul Crystal - Stage 1" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_01" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -355,7 +355,7 @@
 	</item>
 	<item id="4631" name="Red Soul Crystal - Stage 2" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_02" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -370,7 +370,7 @@
 	</item>
 	<item id="4632" name="Red Soul Crystal - Stage 3" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_03" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -385,7 +385,7 @@
 	</item>
 	<item id="4633" name="Red Soul Crystal - Stage 4" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_04" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -400,7 +400,7 @@
 	</item>
 	<item id="4634" name="Red Soul Crystal - Stage 5" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_05" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -415,7 +415,7 @@
 	</item>
 	<item id="4635" name="Red Soul Crystal - Stage 6" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_06" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -430,7 +430,7 @@
 	</item>
 	<item id="4636" name="Red Soul Crystal - Stage 7" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_07" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -445,7 +445,7 @@
 	</item>
 	<item id="4637" name="Red Soul Crystal - Stage 8" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_08" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -460,7 +460,7 @@
 	</item>
 	<item id="4638" name="Red Soul Crystal - Stage 9" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_09" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -475,7 +475,7 @@
 	</item>
 	<item id="4639" name="Red Soul Crystal - Stage 10" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i00" />
+		<set name="icon" val="SypherIcons.soul_crystal_red_10" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -505,7 +505,7 @@
 	</item>
 	<item id="4641" name="Green Soul Crystal - Stage 1" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_01" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -520,7 +520,7 @@
 	</item>
 	<item id="4642" name="Green Soul Crystal - Stage 2" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_02" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -535,7 +535,7 @@
 	</item>
 	<item id="4643" name="Green Soul Crystal - Stage 3" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_03" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -550,7 +550,7 @@
 	</item>
 	<item id="4644" name="Green Soul Crystal - Stage 4" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_04" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -565,7 +565,7 @@
 	</item>
 	<item id="4645" name="Green Soul Crystal - Stage 5" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_05" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -580,7 +580,7 @@
 	</item>
 	<item id="4646" name="Green Soul Crystal - Stage 6" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_06" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -595,7 +595,7 @@
 	</item>
 	<item id="4647" name="Green Soul Crystal - Stage 7" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_07" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -610,7 +610,7 @@
 	</item>
 	<item id="4648" name="Green Soul Crystal - Stage 8" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_08" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -625,7 +625,7 @@
 	</item>
 	<item id="4649" name="Green Soul Crystal - Stage 9" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_09" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -640,7 +640,7 @@
 	</item>
 	<item id="4650" name="Green Soul Crystal - Stage 10" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i02" />
+		<set name="icon" val="SypherIcons.soul_crystal_green_10" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -670,7 +670,7 @@
 	</item>
 	<item id="4652" name="Blue Soul Crystal - Stage 1" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_01" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -685,7 +685,7 @@
 	</item>
 	<item id="4653" name="Blue Soul Crystal - Stage 2" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_02" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -700,7 +700,7 @@
 	</item>
 	<item id="4654" name="Blue Soul Crystal - Stage 3" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_03" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -715,7 +715,7 @@
 	</item>
 	<item id="4655" name="Blue Soul Crystal - Stage 4" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_04" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -730,7 +730,7 @@
 	</item>
 	<item id="4656" name="Blue Soul Crystal - Stage 5" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_05" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -745,7 +745,7 @@
 	</item>
 	<item id="4657" name="Blue Soul Crystal - Stage 6" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_06" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -760,7 +760,7 @@
 	</item>
 	<item id="4658" name="Blue Soul Crystal - Stage 7" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_07" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -775,7 +775,7 @@
 	</item>
 	<item id="4659" name="Blue Soul Crystal - Stage 8" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_08" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -790,7 +790,7 @@
 	</item>
 	<item id="4660" name="Blue Soul Crystal - Stage 9" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_09" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />
@@ -805,7 +805,7 @@
 	</item>
 	<item id="4661" name="Blue Soul Crystal - Stage 10" type="EtcItem">
 		
-		<set name="icon" val="icon.etc_soul_stone_i01" />
+		<set name="icon" val="SypherIcons.soul_crystal_blue_10" />
 		<set name="default_action" val="SKILL_REDUCE" />
 		<set name="etcitem_type" val="SCROLL" />
 		<set name="material" val="CRYSTAL" />

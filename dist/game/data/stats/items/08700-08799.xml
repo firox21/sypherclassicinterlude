@@ -170,7 +170,7 @@
 	</item>
 	<item id="8712" name="Sirra's Blade Edge" type="EtcItem">
 
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -181,7 +181,7 @@
 	</item>
 	<item id="8713" name="Sword of Ipos Blade" type="EtcItem">
 
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -192,7 +192,7 @@
 	</item>
 	<item id="8714" name="Barakiel's Axe Piece" type="EtcItem">
 
-		<set name="icon" val="icon.etc_bark_gold_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_bark_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -203,7 +203,7 @@
 	</item>
 	<item id="8715" name="Behemoth' Tuning Fork Piece" type="EtcItem">
 
-		<set name="icon" val="icon.etc_bark_gold_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_bark_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -214,7 +214,7 @@
 	</item>
 	<item id="8716" name="Naga Storm Piece" type="EtcItem">
 
-		<set name="icon" val="icon.etc_bark_gold_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_bark_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -225,7 +225,7 @@
 	</item>
 	<item id="8717" name="Tiphon's Spear Edge" type="EtcItem">
 
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -236,7 +236,7 @@
 	</item>
 	<item id="8718" name="Shyeed's Bow Shaft" type="EtcItem">
 
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -247,7 +247,7 @@
 	</item>
 	<item id="8719" name="Sobekk's Hurricane Edge" type="EtcItem">
 
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -258,7 +258,7 @@
 	</item>
 	<item id="8720" name="Themis' Tongue Piece" type="EtcItem">
 
-		<set name="icon" val="icon.etc_bark_gold_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_bark_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -269,7 +269,7 @@
 	</item>
 	<item id="8721" name="Cabrio's Hand Head" type="EtcItem">
 
-		<set name="icon" val="icon.etc_squares_gray_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_squares_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -280,7 +280,7 @@
 	</item>
 	<item id="8722" name="Daimon Crystal Fragment" type="EtcItem">
 
-		<set name="icon" val="icon.etc_bark_gold_i00" />
+		<set name="icon" val="SypherIcons.part_a_etc_bark_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
