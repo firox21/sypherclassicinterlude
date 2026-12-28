@@ -901,7 +901,7 @@
 			<skill id="55811" level="1" /> <!-- Cleric's Cloak -->
 		</skills>
 	</item>
-	<item id="28589" name="Masterwork Warden's Cloak" type="Armor">
+	<item id="28589" name="Warden's Cloak" type="Armor">
 		<!-- Masterwork. STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Def. +5%, M. Def. +5%, Speed +8. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_elmoreden_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
@@ -916,11 +916,11 @@
 			<stat type="pDef">20</stat>
 		</stats>
 		<skills>
-			<skill id="55810" level="1" /> <!-- Masterwork Warden's Cloak -->
+			<skill id="55810" level="1" /> <!-- Warden's Cloak -->
 			<skill id="55824" level="1" /> <!-- Warden's Fate -->
 		</skills>
 	</item>
-	<item id="28590" name="Masterwork Arcanist's Cloak" type="Armor">
+	<item id="28590" name="Arcanist's Cloak" type="Armor">
 		<!-- Masterwork. STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, M. Atk. +10%, Casting Spd. +5%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_aden_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
@@ -935,11 +935,11 @@
 			<stat type="pDef">20</stat>
 		</stats>
 		<skills>
-			<skill id="55806" level="1" /> <!-- Masterwork Arcanist's Cloak -->
+			<skill id="55806" level="1" /> <!-- Arcanist's Cloak -->
 			<skill id="55822" level="1" /> <!-- Arcanist's Fate -->
 		</skills>
 	</item>
-	<item id="28591" name="Masterwork Blademaster's Cloak" type="Armor">
+	<item id="28591" name="Blademaster's Cloak" type="Armor">
 		<!-- Masterwork. STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Atk. +5%, Atk. Spd. +3%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_elmore_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
@@ -954,11 +954,11 @@
 			<stat type="pDef">20</stat>
 		</stats>
 		<skills>
-			<skill id="55808" level="1" /> <!-- Masterwork Blademaster's Cloak -->
+			<skill id="55808" level="1" /> <!-- Blademaster's Cloak -->
 			<skill id="55823" level="1" /> <!-- Blademaster's Fate -->
 		</skills>
 	</item>
-	<item id="28592" name="Masterwork Cleric's Cloak" type="Armor">
+	<item id="28592" name="Cleric's Cloak" type="Armor">
 		<!-- Masterwork. STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Def. +5%, M. Def. +5%, Heal amount +5%, Magic skill reuse -5%. -->
 		<set name="icon" val="BranchIcon.icon.g_bm_perios_cloak_normal" />
 		<set name="default_action" val="EQUIP" />
@@ -973,7 +973,7 @@
 			<stat type="pDef">20</stat>
 		</stats>
 		<skills>
-			<skill id="55812" level="1" /> <!-- Masterwork Cleric's Cloak -->
+			<skill id="55812" level="1" /> <!-- Cleric's Cloak -->
 			<skill id="55825" level="1" /> <!-- Cleric's Fate -->
 		</skills>
 	</item>

@@ -34,7 +34,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="55802" toLevel="1" name="Masterwork Golden Cloak">
+	<skill id="55802" toLevel="1" name="Golden Cloak">
 		<!-- STR/CON/INT/MEN +1, PvP Defense +3%, Max HP +300, Max CP +300. -->
 		<icon>icon.cloak_noblesse2_i00</icon>
 		<operateType>P</operateType>
@@ -100,7 +100,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="55804" toLevel="1" name="Masterwork Champion's Cloak">
+	<skill id="55804" toLevel="1" name="Champion's Cloak">
 		<!-- STR/DEX/CON/INT/WIT/MEN +1, PvP Attack +5%, PvP Defense +5%, Max HP +300, Max CP +300. -->
 		<icon>BranchSys3.icon1.g_pl_cape</icon>
 		<operateType>P</operateType>
@@ -198,7 +198,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="55806" toLevel="1" name="Masterwork Arcanist's Cloak">
+	<skill id="55806" toLevel="1" name="Arcanist's Cloak">
 		<!-- STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, M. Atk. +10%, Casting Spd. +5%. -->
 		<icon>BranchIcon.icon.g_bm_aden_cloak_normal</icon>
 		<operateType>P</operateType>
@@ -304,7 +304,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="55808" toLevel="1" name="Masterwork Blademaster's Cloak">
+	<skill id="55808" toLevel="1" name="Blademaster's Cloak">
 		<!-- STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Atk. +5%, Atk. Spd. +3%. -->
 		<icon>BranchIcon.icon.g_bm_elmore_cloak_normal</icon>
 		<operateType>P</operateType>
@@ -414,7 +414,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="55810" toLevel="1" name="Masterwork Warden's Cloak">
+	<skill id="55810" toLevel="1" name="Warden's Cloak">
 		<!-- STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Def. +5%, M. Def. +5%, Speed +8. -->
 		<icon>BranchIcon.icon.g_bm_elmoreden_cloak_normal</icon>
 		<operateType>P</operateType>
@@ -532,7 +532,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="55812" toLevel="1" name="Masterwork Cleric's Cloak">
+	<skill id="55812" toLevel="1" name="Cleric's Cloak">
 		<!-- STR/DEX/CON/INT/WIT/MEN +2, PvP Attack +10%, PvP Defense +10%, Max HP +400, Max CP +400, P. Def. +5%, M. Def. +5%, Heal amount +5%, Magic skill reuse -5%. -->
 		<icon>BranchIcon.icon.g_bm_perios_cloak_normal</icon>
 		<operateType>P</operateType>
@@ -595,19 +595,20 @@
 	</skill>
 	<skill id="55821" toLevel="1" name="Champion's Blessing">
 		<!-- Removes all debuffs from nearby party members and makes them immune to debuffs for 30 seconds. Fixed reuse time: 12 minutes. -->
-		<icon>BranchSys3.icon1.g_pl_cape</icon>
+		<icon>SypherSkillIcons.champions_blessing</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>PARTY</affectScope>
 		<affectRange>900</affectRange>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>30</abnormalTime>
+		<abnormalType>SIGEL_SHIELD</abnormalType> <!-- Used only by the five cloak skills: the newest one replaces the others -->
 		<abnormalVisualEffect>INFINITE_SHIELD4_AVE_2</abnormalVisualEffect> <!-- In the client this number shows the animation in SypherEffects.u -->
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>1</effectPoint>
 		<hitTime>1000</hitTime>
 		<hitCancelTime>0</hitCancelTime>
-		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its reuse time -->
+		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its casting and reuse time -->
 		<magicLevel>1</magicLevel>
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
@@ -627,19 +628,20 @@
 	</skill>
 	<skill id="55822" toLevel="1" name="Arcanist's Fate">
 		<!-- For 59 seconds, increases nearby party members' magic Critical Damage by 25% and magic Critical Rate by 50%. Fixed reuse time: 12 minutes. -->
-		<icon>BranchIcon.icon.g_bm_aden_cloak_normal</icon>
+		<icon>SypherSkillIcons.arcanists_fate</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>PARTY</affectScope>
 		<affectRange>900</affectRange>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>59</abnormalTime>
+		<abnormalType>SIGEL_SHIELD</abnormalType> <!-- Used only by the five cloak skills: the newest one replaces the others -->
 		<abnormalVisualEffect>INFINITE_SHIELD2_AVE</abnormalVisualEffect> <!-- In the client this number shows the animation in SypherEffects.u -->
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>1</effectPoint>
 		<hitTime>1000</hitTime>
 		<hitCancelTime>0</hitCancelTime>
-		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its reuse time -->
+		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its casting and reuse time -->
 		<magicLevel>1</magicLevel>
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
@@ -657,19 +659,20 @@
 	</skill>
 	<skill id="55823" toLevel="1" name="Blademaster's Fate">
 		<!-- For 59 seconds, increases nearby party members' physical Critical Damage by 25% and physical Critical Rate by 50%. Fixed reuse time: 12 minutes. -->
-		<icon>BranchIcon.icon.g_bm_elmore_cloak_normal</icon>
+		<icon>SypherSkillIcons.blademasters_fate</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>PARTY</affectScope>
 		<affectRange>900</affectRange>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>59</abnormalTime>
+		<abnormalType>SIGEL_SHIELD</abnormalType> <!-- Used only by the five cloak skills: the newest one replaces the others -->
 		<abnormalVisualEffect>INFINITE_SHIELD3_AVE</abnormalVisualEffect> <!-- In the client this number shows the animation in SypherEffects.u -->
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>1</effectPoint>
 		<hitTime>1000</hitTime>
 		<hitCancelTime>0</hitCancelTime>
-		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its reuse time -->
+		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its casting and reuse time -->
 		<magicLevel>1</magicLevel>
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
@@ -695,19 +698,20 @@
 	</skill>
 	<skill id="55824" toLevel="1" name="Warden's Fate">
 		<!-- For 59 seconds, increases nearby party members' P. Def. and M. Def. by 1000 and decreases the reuse time of their magic and physical skills by 10%. Fixed reuse time: 12 minutes. -->
-		<icon>BranchIcon.icon.g_bm_elmoreden_cloak_normal</icon>
+		<icon>SypherSkillIcons.wardens_fate</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>PARTY</affectScope>
 		<affectRange>900</affectRange>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>59</abnormalTime>
+		<abnormalType>SIGEL_SHIELD</abnormalType> <!-- Used only by the five cloak skills: the newest one replaces the others -->
 		<abnormalVisualEffect>INFINITE_SHIELD4_AVE</abnormalVisualEffect> <!-- In the client this number shows the animation in SypherEffects.u -->
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>1</effectPoint>
 		<hitTime>1000</hitTime>
 		<hitCancelTime>0</hitCancelTime>
-		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its reuse time -->
+		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its casting and reuse time -->
 		<magicLevel>1</magicLevel>
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
@@ -733,19 +737,20 @@
 	</skill>
 	<skill id="55825" toLevel="1" name="Cleric's Fate">
 		<!-- Makes nearby party members invincible for 9 seconds, even while they attack or cast. Fixed reuse time: 12 minutes. -->
-		<icon>BranchIcon.icon.g_bm_perios_cloak_normal</icon>
+		<icon>SypherSkillIcons.clerics_fate</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>PARTY</affectScope>
 		<affectRange>900</affectRange>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>9</abnormalTime>
+		<abnormalType>SIGEL_SHIELD</abnormalType> <!-- Used only by the five cloak skills: the newest one replaces the others -->
 		<abnormalVisualEffect>INFINITE_SHIELD1_AVE</abnormalVisualEffect> <!-- In the client this number shows the animation in SypherEffects.u -->
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>1</effectPoint>
 		<hitTime>1000</hitTime>
 		<hitCancelTime>0</hitCancelTime>
-		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its reuse time -->
+		<isMagic>2</isMagic> <!-- Static Skill: nothing changes its casting and reuse time -->
 		<magicLevel>1</magicLevel>
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
