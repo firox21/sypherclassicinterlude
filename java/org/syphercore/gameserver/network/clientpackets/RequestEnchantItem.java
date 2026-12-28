@@ -19,6 +19,7 @@ import org.syphercore.gameserver.model.skill.CommonSkill;
 import org.syphercore.gameserver.model.skill.Skill;
 import org.syphercore.gameserver.network.SystemMessageId;
 import org.syphercore.gameserver.network.serverpackets.EnchantResult;
+import org.syphercore.gameserver.network.serverpackets.ExUserInfoEquipSlot;
 import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
 import org.syphercore.gameserver.network.serverpackets.MagicSkillUse;
 import org.syphercore.gameserver.network.serverpackets.SystemMessage;
@@ -456,6 +457,8 @@ public class RequestEnchantItem extends ClientPacket
 			
 			request.setProcessing(false);
 			player.broadcastUserInfo(UserInfoType.ENCHANTLEVEL);
+			// The client redraws the glow of an enchanted armor set only when it gets the equipped items.
+			player.sendPacket(new ExUserInfoEquipSlot(player));
 		}
 	}
 }
