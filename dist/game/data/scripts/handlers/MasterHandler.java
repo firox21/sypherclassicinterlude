@@ -123,6 +123,7 @@ import handlers.admincommandhandlers.AdminVitality;
 import handlers.admincommandhandlers.AdminZone;
 import handlers.admincommandhandlers.AdminZones;
 import handlers.bypasshandlers.Augment;
+import handlers.bypasshandlers.AutoPotionSync;
 import handlers.bypasshandlers.Buy;
 import handlers.bypasshandlers.BuyShadowItem;
 import handlers.bypasshandlers.ChangePlayerName;
@@ -462,6 +463,7 @@ public class MasterHandler
 		{
 			// Bypass Handlers
 			Augment.class,
+			AutoPotionSync.class,
 			Buy.class,
 			BuyShadowItem.class,
 			ChangePlayerName.class,
