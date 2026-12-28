@@ -4,6 +4,7 @@ import java.text.DecimalFormat;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
@@ -30,6 +31,7 @@ import org.syphercore.gameserver.model.actor.Player;
 import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
 import org.syphercore.gameserver.model.holders.DropGroupHolder;
 import org.syphercore.gameserver.model.holders.DropHolder;
+import org.syphercore.gameserver.model.holders.MinionHolder;
 import org.syphercore.gameserver.model.item.ItemTemplate;
 import org.syphercore.gameserver.model.itemcontainer.Inventory;
 import org.syphercore.gameserver.model.item.type.CrystalType;
@@ -79,6 +81,10 @@ public class DropSearchBoard implements IParseBoardHandler {
 	private static final int PAGE_SIZE_ITEMS = 9;
 	private static final int PAGE_SIZE_NPC_DROPS = 7;
 	private static final int MAX_INTERLUDE_NPC_LEVEL = 87;
+	/** Items above this id are listed when a monster of this world drops them, like the Cloak Fragment. */
+	private static final int MAX_INTERLUDE_ITEM_ID = 9999;
+	/** Raid bosses without a spawn entry that scripts do spawn: Chaos Golem, Benom and Anakazel (Dimensional Rift). */
+	private static final Set<Integer> SCRIPT_RAID_BOSSES = Set.of(25512, 29054, 25333, 25334, 25335, 25336, 25337, 25338);
 	private static final int[] QUEST_CATEGORY_ITEM_IDS = {
 		1248, 3447, 3852, 3858, 3874, 4295, 4673, 5011, 6007, 6008, 6009, 6010, 6013, 6017, 6018, 6020, 6029, 6031, 6033, 7080, 7081, 7186, 7187, 7211, 7212, 7213, 7214, 7215, 7216, 7217, 7218, 7219, 7220, 7221, 7222, 7223, 7224, 7225, 7226, 7227, 7228, 7229, 7230, 7233, 7234, 7248, 9910, 9911
 	};
@@ -143,6 +149,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 		final double chance;
 		final boolean isSpoil;
 		final boolean isRaid;
+		final boolean isEpic;
 		/** Pooled drops from {@link NpcTemplate#getDropGroups()}; {@code 0} for flat/spoil rows. */
 		final int dropGroupOrdinal;
 		final boolean isDropGroupHeader;
@@ -161,6 +168,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 			max = dropHolder.getMax();
 			chance = dropHolder.getChance();
 			isRaid = npcTemplate.isRaid();
+			isEpic = npcTemplate.isType("GrandBoss");
 		}
 
 		CBDropHolder(final NpcTemplate npcTemplate, final int groupOrdinal, final double groupChancePercent) {
@@ -175,6 +183,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 			max = 0;
 			chance = groupChancePercent;
 			isRaid = npcTemplate.isRaid();
+			isEpic = npcTemplate.isType("GrandBoss");
 		}
 	}
 
@@ -184,7 +193,13 @@ public class DropSearchBoard implements IParseBoardHandler {
 	private final Map<Integer, List<CBDropHolder>> DROP_INDEX_CACHE = new HashMap<>();
 	private final Map<Integer, ItemTemplate> ITEMS_CACHE = new HashMap<>();
 	private final Map<Integer, List<CBDropHolder>> NPC_DROP_CACHE = new HashMap<>();
+	/** Monsters that the search lists. */
 	private final Map<Integer, NpcTemplate> NPCS_CACHE = new HashMap<>();
+	/** Everything that has a drop list window, listed in the search or not. */
+	private final Map<Integer, NpcTemplate> NPC_TEMPLATES = new HashMap<>();
+	private static final String[] MINION_KEYS = {
+		"Privates", "Privates1", "Privates2", "Privates3"
+	};
 	private static final QuestSource[] QUEST_SOURCES = {
 		new QuestSource(21066, 6010, 44.2),
 		new QuestSource(21115, 6009, 47),
@@ -194,71 +209,122 @@ public class DropSearchBoard implements IParseBoardHandler {
 		new QuestSource(21061, 6013, 10.4)
 	};
 
-	public DropSearchBoard() {
+	private boolean indexBuilt = false;
+
+	/**
+	 * Built at the first request and not in the constructor: scripts load before the spawns do,
+	 * and the index needs the spawns to know which monsters exist in this world.
+	 */
+	private synchronized void ensureDropIndex() {
+		if (indexBuilt)
+			return;
 		buildDropIndex();
+		indexBuilt = true;
 	}
 
 	private void buildDropIndex() {
-		// Do not use SpawnTable.getSpawnCount here: this runs from MasterHandler while scripts load,
-		// before SpawnData.init() fills SpawnTable — every count would be 0 and the index would stay empty.
-		for (final Entry<Integer, NpcTemplate> entry : NpcData.getInstance().getAllTemplates().entrySet()) {
-			final NpcTemplate npcTemplate = entry.getValue();
-			if (!isValidInterludeNpc(npcTemplate))
+		final Set<Integer> spawnedNpcIds = getSpawnedNpcIds();
+		final Set<Integer> spawnedItemIds = new HashSet<>();
+		for (final int npcId : spawnedNpcIds) {
+			final NpcTemplate npcTemplate = NpcData.getInstance().getTemplate(npcId);
+			if (npcTemplate != null)
+				spawnedItemIds.addAll(getAllDropItemIds(npcTemplate));
+		}
+
+		for (final NpcTemplate npcTemplate : NpcData.getInstance().getAllTemplates().values()) {
+			final Set<Integer> itemIds = getAllDropItemIds(npcTemplate);
+			if (itemIds.isEmpty() && npcTemplate.isNpc())
 				continue;
+
+			// Every drop list can be opened from the monster itself, the search only lists monsters of this world.
+			final boolean listed = isListedNpc(npcTemplate, spawnedNpcIds, itemIds, spawnedItemIds);
 			NPC_DROP_CACHE.put(npcTemplate.getId(), new ArrayList<>());
+			NPC_TEMPLATES.put(npcTemplate.getId(), npcTemplate);
+			if (listed)
+				NPCS_CACHE.put(npcTemplate.getId(), npcTemplate);
+
 			final List<DropHolder> dropList = npcTemplate.getDropList();
 			if (dropList != null) {
 				for (final DropHolder dropHolder : dropList)
-					addToDropIndex(npcTemplate, dropHolder);
+					addToDropIndex(npcTemplate, dropHolder, listed);
 			}
 			final List<DropGroupHolder> dropGroups = npcTemplate.getDropGroups();
 			if (dropGroups != null) {
 				int groupOrdinal = 1;
 				for (final DropGroupHolder dropGroup : dropGroups) {
-					final List<DropHolder> validDropList = dropGroup.getDropList().stream().filter(dropHolder -> isValidInterludeItem(dropHolder.getItemId())).collect(Collectors.toList());
-					if (validDropList.isEmpty())
+					// Herbs are not shown, so a group of herbs gets no header either.
+					if (dropGroup.getDropList().stream().allMatch(dropHolder -> isHerbItem(dropHolder.getItemId())))
 						continue;
-					addDropGroupBanner(npcTemplate, groupOrdinal, dropGroup.getChance());
+					NPC_DROP_CACHE.get(npcTemplate.getId()).add(new CBDropHolder(npcTemplate, groupOrdinal, dropGroup.getChance()));
 					final double groupChanceFactor = dropGroup.getChance() / 100;
-					for (final DropHolder dropHolder : validDropList)
-						addToDropIndex(npcTemplate, new DropHolder(dropHolder.getDropType(), dropHolder.getItemId(), dropHolder.getMin(), dropHolder.getMax(), dropHolder.getChance() * groupChanceFactor));
+					for (final DropHolder dropHolder : dropGroup.getDropList())
+						addToDropIndex(npcTemplate, new DropHolder(dropHolder.getDropType(), dropHolder.getItemId(), dropHolder.getMin(), dropHolder.getMax(), dropHolder.getChance() * groupChanceFactor), listed);
 					groupOrdinal++;
 				}
 			}
 			final List<DropHolder> spoilList = npcTemplate.getSpoilList();
 			if (spoilList != null) {
 				for (final DropHolder dropHolder : spoilList)
-					addToDropIndex(npcTemplate, dropHolder);
+					addToDropIndex(npcTemplate, dropHolder, listed);
 			}
-			NPCS_CACHE.putIfAbsent(npcTemplate.getId(), npcTemplate);
 		}
 		DROP_INDEX_CACHE.values().forEach(l -> l.sort(Comparator.comparingInt(d -> d.npcLevel)));
-		final Set<Integer> indexedItemIds = DROP_INDEX_CACHE.keySet();
-		for (final ItemTemplate item : ItemData.getInstance().getAllItems()) {
-			if (item != null && indexedItemIds.contains(item.getId()))
-				ITEMS_CACHE.put(item.getId(), item);
+		for (final int itemId : DROP_INDEX_CACHE.keySet()) {
+			final ItemTemplate item = ItemData.getInstance().getTemplate(itemId);
+			if (item != null)
+				ITEMS_CACHE.put(itemId, item);
 		}
 	}
 
-	private void addToDropIndex(final NpcTemplate npcTemplate, final DropHolder dropHolder) {
-		if (!isValidInterludeItem(dropHolder.getItemId()))
-			return;
+	private void addToDropIndex(final NpcTemplate npcTemplate, final DropHolder dropHolder, final boolean listed) {
 		final CBDropHolder dHolder = new CBDropHolder(npcTemplate, dropHolder);
-		if (dHolder.itemId != Inventory.ADENA_ID)
+		if (listed && dHolder.itemId != Inventory.ADENA_ID)
 			DROP_INDEX_CACHE.computeIfAbsent(dHolder.itemId, k -> new ArrayList<>()).add(dHolder);
 		NPC_DROP_CACHE.get(npcTemplate.getId()).add(dHolder);
 	}
 
-	private void addDropGroupBanner(final NpcTemplate npcTemplate, final int groupOrdinal, final double groupChancePercent) {
-		NPC_DROP_CACHE.get(npcTemplate.getId()).add(new CBDropHolder(npcTemplate, groupOrdinal, groupChancePercent));
+	private static final Set<Integer> getAllDropItemIds(final NpcTemplate npcTemplate) {
+		final Set<Integer> itemIds = new HashSet<>();
+		if (npcTemplate.getDropList() != null)
+			npcTemplate.getDropList().forEach(dropHolder -> itemIds.add(dropHolder.getItemId()));
+		if (npcTemplate.getSpoilList() != null)
+			npcTemplate.getSpoilList().forEach(dropHolder -> itemIds.add(dropHolder.getItemId()));
+		if (npcTemplate.getDropGroups() != null)
+			npcTemplate.getDropGroups().forEach(dropGroup -> dropGroup.getDropList().forEach(dropHolder -> itemIds.add(dropHolder.getItemId())));
+		return itemIds;
 	}
 
-	private static final boolean isValidInterludeNpc(final NpcTemplate npcTemplate) {
-		return npcTemplate != null && !npcTemplate.isNpc() && npcTemplate.getLevel() <= MAX_INTERLUDE_NPC_LEVEL;
+	/** Every NPC with a spawn entry, their minions, and the raid and grand bosses kept in the database. */
+	private static final Set<Integer> getSpawnedNpcIds() {
+		final Set<Integer> npcIds = new HashSet<>();
+		for (final NpcSpawnTemplate spawn : SpawnData.getInstance().getNpcSpawns(spawnTemplate -> true)) {
+			npcIds.add(spawn.getId());
+			if (spawn.getMinions() != null)
+				spawn.getMinions().forEach(minion -> npcIds.add(minion.getId()));
+		}
+		npcIds.addAll(DBSpawnManager.getInstance().getSpawns().keySet());
+		npcIds.addAll(GrandBossManager.getInstance().getTrackedBossIds());
+		for (final int npcId : new ArrayList<>(npcIds)) {
+			final NpcTemplate npcTemplate = NpcData.getInstance().getTemplate(npcId);
+			if (npcTemplate == null || npcTemplate.getParameters() == null)
+				continue;
+			for (final String key : MINION_KEYS) {
+				for (final MinionHolder minion : npcTemplate.getParameters().getMinionList(key))
+					npcIds.add(minion.getId());
+			}
+		}
+		return npcIds;
 	}
 
-	private static final boolean isValidInterludeItem(final int itemId) {
-		return itemId == Inventory.ADENA_ID || itemId <= 9999;
+	private static final boolean isListedNpc(final NpcTemplate npcTemplate, final Set<Integer> spawnedNpcIds, final Set<Integer> itemIds, final Set<Integer> spawnedItemIds) {
+		if (npcTemplate.isNpc())
+			return false;
+		if (spawnedNpcIds.contains(npcTemplate.getId()))
+			return true;
+		// Not in the spawn data: scripts may still spawn it (rift, festival, polymorphs), unless it belongs to a later chronicle.
+		if (npcTemplate.isType("RaidBoss"))
+			return SCRIPT_RAID_BOSSES.contains(npcTemplate.getId());
+		return npcTemplate.getLevel() <= MAX_INTERLUDE_NPC_LEVEL && itemIds.stream().allMatch(itemId -> itemId <= MAX_INTERLUDE_ITEM_ID || spawnedItemIds.contains(itemId));
 	}
 
 	public @Override final String[] getCommunityBoardCommands() {
@@ -267,6 +333,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 
 	public @Override final boolean parseCommunityBoardCommand(final String command, final Player player) {
 		try {
+			ensureDropIndex();
 			final String[] parts = command.split(";", 4);
 			if (parts.length < 2 || parts[1].trim().isEmpty() || parts[1].trim().equalsIgnoreCase("main")) {
 				showMainLanding(player);
@@ -302,11 +369,13 @@ public class DropSearchBoard implements IParseBoardHandler {
 				}
 				case "search_monster" -> {
 					player.getQuickVariables().set(QV_SEARCH_TEXT, parts.length >= 3 ? parts[2].trim() : "");
+					player.getQuickVariables().set(QV_NPCS_PAGE, 1);
 					showNpcSearchPage(player);
 					yield true;
 				}
 				case "search_item" -> {
 					player.getQuickVariables().set(QV_SEARCH_TEXT, parts.length >= 3 ? parts[2].trim() : "");
+					player.getQuickVariables().set(QV_ITEMS_PAGE, 1);
 					showItemSearchPage(player);
 					yield true;
 				}
@@ -349,6 +418,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 						yield false;
 					player.getQuickVariables().set(QV_ITEM_ID, itemId);
 					player.getQuickVariables().set(QV_IS_SPOIL, 1);
+					player.getQuickVariables().set(QV_DROPS_PAGE, 1);
 					showDropsPage(player);
 					yield true;
 				}
@@ -358,6 +428,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 						yield false;
 					player.getQuickVariables().set(QV_ITEM_ID, itemId);
 					player.getQuickVariables().set(QV_IS_SPOIL, 0);
+					player.getQuickVariables().set(QV_DROPS_PAGE, 1);
 					showDropsPage(player);
 					yield true;
 				}
@@ -367,6 +438,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 						yield false;
 					player.getQuickVariables().set(QV_NPC_ID, id);
 					player.getQuickVariables().set(QV_IS_NPC_SPOIL, 0);
+					player.getQuickVariables().set(QV_NPC_DROP_PAGE, 1);
 					showNpcDropsPage(player);
 					yield true;
 				}
@@ -376,6 +448,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 						yield false;
 					player.getQuickVariables().set(QV_NPC_ID, id);
 					player.getQuickVariables().set(QV_IS_NPC_SPOIL, 1);
+					player.getQuickVariables().set(QV_NPC_DROP_PAGE, 1);
 					showNpcDropsPage(player);
 					yield true;
 				}
@@ -442,13 +515,13 @@ public class DropSearchBoard implements IParseBoardHandler {
 		if (dropHolder.isDropGroupHeader)
 			return;
 
-		final double dropAmountBonus = player.getStat().getValue(Stat.BONUS_DROP_AMOUNT, 1);
-		final double dropRateBonus = player.getStat().getValue(Stat.BONUS_DROP_RATE, 1);
+		final double dropAmountBonus = player.getStat().getMul(Stat.BONUS_DROP_AMOUNT, 1);
+		final double dropRateBonus = player.getStat().getMul(Stat.BONUS_DROP_RATE, 1);
 		double rateChance = 1;
 		double rateAmount = 1;
 
 		if (dropHolder.isSpoil) {
-			rateChance = Config.RATE_SPOIL_DROP_CHANCE_MULTIPLIER * player.getStat().getValue(Stat.BONUS_SPOIL_RATE, 1);
+			rateChance = Config.RATE_SPOIL_DROP_CHANCE_MULTIPLIER * player.getStat().getMul(Stat.BONUS_SPOIL_RATE, 1);
 			rateAmount = Config.RATE_SPOIL_DROP_AMOUNT_MULTIPLIER;
 			if (Config.PREMIUM_SYSTEM_ENABLED && player.hasPremiumStatus()) {
 				rateChance *= Config.PREMIUM_RATE_SPOIL_CHANCE;
@@ -462,7 +535,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 			else if (item.hasExImmediateEffect())
 				rateChance *= Config.RATE_HERB_DROP_CHANCE_MULTIPLIER;
 			else if (dropHolder.isRaid)
-				rateChance *= Config.RATE_RAID_DROP_CHANCE_MULTIPLIER;
+				rateChance *= dropHolder.isEpic ? Config.RATE_EPIC_DROP_CHANCE_MULTIPLIER : Config.RATE_RAID_DROP_CHANCE_MULTIPLIER;
 			else
 				rateChance *= Config.RATE_DEATH_DROP_CHANCE_MULTIPLIER;
 
@@ -471,15 +544,21 @@ public class DropSearchBoard implements IParseBoardHandler {
 			else if (item.hasExImmediateEffect())
 				rateAmount *= Config.RATE_HERB_DROP_AMOUNT_MULTIPLIER;
 			else if (dropHolder.isRaid)
-				rateAmount *= Config.RATE_RAID_DROP_AMOUNT_MULTIPLIER;
+				rateAmount *= dropHolder.isEpic ? Config.RATE_EPIC_DROP_AMOUNT_MULTIPLIER : Config.RATE_RAID_DROP_AMOUNT_MULTIPLIER;
 			else
 				rateAmount *= Config.RATE_DEATH_DROP_AMOUNT_MULTIPLIER;
 
 			if (Config.PREMIUM_SYSTEM_ENABLED && player.hasPremiumStatus()) {
 				final var premiumChance = Config.PREMIUM_RATE_DROP_CHANCE_BY_ID.get(dropHolder.itemId);
-				rateChance *= premiumChance != null ? premiumChance : Config.PREMIUM_RATE_DROP_CHANCE;
+				if (premiumChance != null)
+					rateChance *= premiumChance;
+				else if (!item.hasExImmediateEffect() && !dropHolder.isRaid)
+					rateChance *= Config.PREMIUM_RATE_DROP_CHANCE;
 				final var premiumAmount = Config.PREMIUM_RATE_DROP_AMOUNT_BY_ID.get(dropHolder.itemId);
-				rateAmount *= premiumAmount != null ? premiumAmount : Config.PREMIUM_RATE_DROP_AMOUNT;
+				if (premiumAmount != null)
+					rateAmount *= premiumAmount;
+				else if (!item.hasExImmediateEffect() && !dropHolder.isRaid)
+					rateAmount *= Config.PREMIUM_RATE_DROP_AMOUNT;
 			}
 
 			rateAmount *= dropAmountBonus;
@@ -566,7 +645,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 	private void showDropsPage(final Player player) {
 		final int itemId = player.getQuickVariables().getInt(QV_ITEM_ID);
 		final ItemTemplate item = getItemTemplate(itemId);
-		if (item == null || !isValidInterludeItem(itemId))
+		if (item == null)
 			return;
 
 		String html = HtmCache.getInstance().getHtm(player, HTML_DIR + "main_drops.html");
@@ -640,7 +719,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 		else if (searchText.contains("itemlist ")) {
 			for (final String token : searchText.split("itemlist ")[1].split(" ")) {
 				final int id = parseInt(token, -1);
-				if (id > 0 && isValidInterludeItem(id))
+				if (id > 0 && getItemTemplate(id) != null)
 					items.add(id);
 			}
 		}
@@ -715,7 +794,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 
 	public void showNpcDropsPage(final Player player, final int htmlNpcObjectId) {
 		final int npcId = player.getQuickVariables().getInt(QV_NPC_ID);
-		final NpcTemplate npc = NPCS_CACHE.get(npcId);
+		final NpcTemplate npc = NPC_TEMPLATES.get(npcId);
 		final List<CBDropHolder> allDrops = NPC_DROP_CACHE.get(npcId);
 		if (npc == null || allDrops == null)
 			return;
@@ -754,7 +833,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 				final String rowBg = (itemRowVisual % 2 == 0) ? ROW_BG_A : ROW_BG_B;
 				itemRowVisual++;
 				applyRateMultiplier(player, d);
-				final ItemTemplate item = ITEMS_CACHE.get(d.itemId);
+				final ItemTemplate item = getItemTemplate(d.itemId);
 				String itemName = ItemData.getInstance().getTemplate(d.itemId).getName();
 				if (itemName.startsWith("Recipe: "))
 					itemName = itemName.substring("Recipe: ".length());
@@ -782,6 +861,7 @@ public class DropSearchBoard implements IParseBoardHandler {
 	}
 
 	public final boolean openNpcDropsFromShift(final Player player, final Npc npc) {
+		ensureDropIndex();
 		final int templateId = npc.getTemplate().getId();
 		if (NPC_DROP_CACHE.get(templateId) == null)
 			return false;
