@@ -1,25 +1,69 @@
 package org.emrgcore.gameserver.network.serverpackets;
 
 import org.emrgcore.commons.network.WritableBuffer;
+import org.emrgcore.gameserver.data.xml.ItemData;
+import org.emrgcore.gameserver.model.item.ItemTemplate;
 import org.emrgcore.gameserver.network.GameClient;
 import org.emrgcore.gameserver.network.ServerPackets;
 
 public class ExAutoSoulShot extends ServerPacket
 {
 	private final int _itemId;
-	private final boolean _enable;
+	private final int _enable;
 	private final int _type;
 	
 	/**
-	 * @param itemId
-	 * @param enable
-	 * @param type
+	 * @param itemId the shot item id
+	 * @param enable {@code true} to show the shot as active
 	 */
-	public ExAutoSoulShot(int itemId, boolean enable, int type)
+	public ExAutoSoulShot(int itemId, boolean enable)
+	{
+		this(itemId, enable ? 1 : 0, getSlot(itemId));
+	}
+	
+	/**
+	 * @param itemId the shot item id
+	 * @param enable 0: off, 1: on, 2: off and 3: on for a shot the player picked by hand
+	 * @param type the shot slot of the client, see {@link #getSlot(int)}
+	 */
+	public ExAutoSoulShot(int itemId, int enable, int type)
 	{
 		_itemId = itemId;
 		_enable = enable;
 		_type = type;
+	}
+	
+	/**
+	 * @param itemId the shot item id
+	 * @return the client slot of the shot, 0: soulshot, 1: spiritshot, 2: beast soulshot, 3: beast spiritshot
+	 */
+	public static int getSlot(int itemId)
+	{
+		final ItemTemplate template = ItemData.getInstance().getTemplate(itemId);
+		if (template == null)
+		{
+			return 0;
+		}
+		
+		switch (template.getDefaultAction())
+		{
+			case SPIRITSHOT:
+			{
+				return 1;
+			}
+			case SUMMON_SOULSHOT:
+			{
+				return 2;
+			}
+			case SUMMON_SPIRITSHOT:
+			{
+				return 3;
+			}
+			default:
+			{
+				return 0;
+			}
+		}
 	}
 	
 	@Override

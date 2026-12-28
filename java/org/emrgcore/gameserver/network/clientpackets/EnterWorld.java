@@ -652,11 +652,11 @@ public class EnterWorld extends ClientPacket
 			player.sendPacket(new ExOneDayReceiveRewardList(player, true));
 		}
 		
-		// Handle soulshots, disable all on EnterWorld
-		player.sendPacket(new ExAutoSoulShot(0, true, 0));
-		player.sendPacket(new ExAutoSoulShot(0, true, 1));
-		player.sendPacket(new ExAutoSoulShot(0, true, 2));
-		player.sendPacket(new ExAutoSoulShot(0, true, 3));
+		// Handle soulshots, initialize the client shot slots on EnterWorld
+		player.sendPacket(new ExAutoSoulShot(0, 1, 0));
+		player.sendPacket(new ExAutoSoulShot(0, 1, 1));
+		player.sendPacket(new ExAutoSoulShot(0, 1, 2));
+		player.sendPacket(new ExAutoSoulShot(0, 1, 3));
 		
 		// Fix for equipped item skills
 		if (!player.getEffectList().getCurrentAbnormalVisualEffects().isEmpty())
