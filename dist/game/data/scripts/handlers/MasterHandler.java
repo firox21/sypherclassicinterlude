@@ -139,6 +139,7 @@ import handlers.bypasshandlers.Loto;
 import handlers.bypasshandlers.Multisell;
 import handlers.bypasshandlers.NpcViewMod;
 import handlers.bypasshandlers.Observation;
+import handlers.bypasshandlers.PanelActions;
 import handlers.bypasshandlers.PremiumService;
 import handlers.bypasshandlers.PlayerHelp;
 import handlers.bypasshandlers.PrivateWarehouse;
@@ -479,6 +480,7 @@ public class MasterHandler
 			Multisell.class,
 			NpcViewMod.class,
 			Observation.class,
+			PanelActions.class,
 			QuestLink.class,
 			PlayerHelp.class,
 			PremiumService.class,
