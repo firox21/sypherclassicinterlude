@@ -1,13 +1,13 @@
 package handlers.playeractions;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.handler.IPlayerActionHandler;
-import org.emrgcore.gameserver.model.ActionDataHolder;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Pet;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.handler.IPlayerActionHandler;
+import org.syphercore.gameserver.model.ActionDataHolder;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Pet;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 /**
  * Pet attack player action handler.

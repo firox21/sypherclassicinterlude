@@ -1,12 +1,12 @@
 package quests.Q00409_PathOfTheElvenOracle;
 
-import org.emrgcore.gameserver.enums.ClassId;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.network.serverpackets.SocialAction;
+import org.syphercore.gameserver.enums.ClassId;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.network.serverpackets.SocialAction;
 
 public class Q00409_PathOfTheElvenOracle extends Quest
 {

@@ -1,18 +1,18 @@
 package handlers.usercommandhandlers;
 
-import static org.emrgcore.gameserver.ai.CtrlIntention.AI_INTENTION_ACTIVE;
+import static org.syphercore.gameserver.ai.CtrlIntention.AI_INTENTION_ACTIVE;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
-import org.emrgcore.gameserver.model.skill.SkillCastingType;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.Config;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.SkillCaster;
+import org.syphercore.gameserver.model.skill.SkillCastingType;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
 
 /**
  * Unstuck user command.

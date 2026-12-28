@@ -1,20 +1,20 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.ShotType;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectFlag;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.item.type.CrystalType;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.stats.Formulas;
-import org.emrgcore.gameserver.model.stats.Stat;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ExMagicAttackInfo;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.ShotType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectFlag;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.item.type.CrystalType;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.stats.Formulas;
+import org.syphercore.gameserver.model.stats.Stat;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ExMagicAttackInfo;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 /**
  * Heal effect implementation.

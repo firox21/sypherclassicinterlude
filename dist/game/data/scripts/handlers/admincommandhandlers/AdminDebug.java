@@ -7,18 +7,18 @@ import java.util.StringTokenizer;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ScheduledFuture;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.geoengine.pathfinding.GeoLocation;
-import org.emrgcore.gameserver.handler.AdminCommandHandler;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.ExServerPrimitive;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.geoengine.pathfinding.GeoLocation;
+import org.syphercore.gameserver.handler.AdminCommandHandler;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.ExServerPrimitive;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.Util;
 
 public class AdminDebug implements IAdminCommandHandler
 {

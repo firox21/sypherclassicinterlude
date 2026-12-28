@@ -1,7 +1,7 @@
 package quests.not_done;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.model.quest.Quest;
+import org.syphercore.Config;
+import org.syphercore.gameserver.model.quest.Quest;
 
 public class Q10864_MonsterArenaBraveWarrior25Battles extends Quest
 {

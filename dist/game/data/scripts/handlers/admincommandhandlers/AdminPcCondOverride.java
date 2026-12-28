@@ -2,12 +2,12 @@ package handlers.admincommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Handler provides ability to override server's conditions for admin.<br>

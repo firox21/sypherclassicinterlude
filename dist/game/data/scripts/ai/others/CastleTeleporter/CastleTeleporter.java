@@ -2,18 +2,18 @@ package ai.others.CastleTeleporter;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.instancemanager.MapRegionManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.siege.Siege;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.serverpackets.NpcSay;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.instancemanager.MapRegionManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.siege.Siege;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.serverpackets.NpcSay;
 
 import ai.AbstractNpcAI;
 

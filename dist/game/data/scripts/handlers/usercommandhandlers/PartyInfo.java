@@ -1,9 +1,9 @@
 package handlers.usercommandhandlers;
 
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 /**
  * Party Info user command.

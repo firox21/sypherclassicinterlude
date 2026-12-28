@@ -3,19 +3,19 @@ package handlers.effecthandlers;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.emrgcore.gameserver.enums.StatModifierType;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.conditions.Condition;
-import org.emrgcore.gameserver.model.conditions.ConditionPlayerIsInCombat;
-import org.emrgcore.gameserver.model.conditions.ConditionUsingItemType;
-import org.emrgcore.gameserver.model.conditions.ConditionUsingMagicWeapon;
-import org.emrgcore.gameserver.model.conditions.ConditionUsingTwoHandWeapon;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.item.type.ArmorType;
-import org.emrgcore.gameserver.model.item.type.WeaponType;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.stats.Stat;
+import org.syphercore.gameserver.enums.StatModifierType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.conditions.Condition;
+import org.syphercore.gameserver.model.conditions.ConditionPlayerIsInCombat;
+import org.syphercore.gameserver.model.conditions.ConditionUsingItemType;
+import org.syphercore.gameserver.model.conditions.ConditionUsingMagicWeapon;
+import org.syphercore.gameserver.model.conditions.ConditionUsingTwoHandWeapon;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.item.type.ArmorType;
+import org.syphercore.gameserver.model.item.type.WeaponType;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.stats.Stat;
 
 public abstract class AbstractStatEffect extends AbstractEffect
 {

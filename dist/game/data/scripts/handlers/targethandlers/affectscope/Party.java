@@ -4,17 +4,17 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.function.Consumer;
 import java.util.function.Predicate;
 
-import org.emrgcore.gameserver.handler.AffectObjectHandler;
-import org.emrgcore.gameserver.handler.IAffectObjectHandler;
-import org.emrgcore.gameserver.handler.IAffectScopeHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.targets.AffectScope;
+import org.syphercore.gameserver.handler.AffectObjectHandler;
+import org.syphercore.gameserver.handler.IAffectObjectHandler;
+import org.syphercore.gameserver.handler.IAffectScopeHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.targets.AffectScope;
 
 public class Party implements IAffectScopeHandler
 {
@@ -28,7 +28,7 @@ public class Party implements IAffectScopeHandler
 		if (target.isPlayable())
 		{
 			final Player player = target.asPlayer();
-			final org.emrgcore.gameserver.model.Party party = player.getParty();
+			final org.syphercore.gameserver.model.Party party = player.getParty();
 			
 			// Create the target filter.
 			final AtomicInteger affected = new AtomicInteger(0);
@@ -53,7 +53,7 @@ public class Party implements IAffectScopeHandler
 				
 				if (p != player)
 				{
-					final org.emrgcore.gameserver.model.Party targetParty = p.getParty();
+					final org.syphercore.gameserver.model.Party targetParty = p.getParty();
 					if ((party == null) || (targetParty == null) || (party.getLeaderObjectId() != targetParty.getLeaderObjectId()))
 					{
 						return false;

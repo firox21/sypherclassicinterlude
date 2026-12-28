@@ -1,9 +1,9 @@
 package ai.others.SevenSignsTeleport;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.sevensigns.SevenSigns;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.sevensigns.SevenSigns;
 
 import ai.AbstractNpcAI;
 

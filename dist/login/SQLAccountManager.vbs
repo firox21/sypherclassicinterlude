@@ -15,4 +15,4 @@ Else
 End If
 
 'Run the installer.
-shell.Run "cmd /c start ""EmrgCore - SQL Account Manager"" " & path & "java -Djava.util.logging.config.file=console.cfg -cp ./../libs/* org.emrgcore.tools.accountmanager.SQLAccountManager", 1, False
+shell.Run "cmd /c start ""SypherCore - SQL Account Manager"" " & path & "java -Djava.util.logging.config.file=console.cfg -cp ./../libs/* org.syphercore.tools.accountmanager.SQLAccountManager", 1, False

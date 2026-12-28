@@ -3,11 +3,11 @@ package quests.Q00369_CollectorOfJewels;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.ItemChanceHolder;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.ItemChanceHolder;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
 
 /**
  * Collector of Jewels (369)

@@ -3,15 +3,15 @@ package events.SquashEvent;
 import java.util.Arrays;
 import java.util.List;
 
-import org.emrgcore.gameserver.data.xml.ItemData;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.type.CrystalType;
-import org.emrgcore.gameserver.model.quest.LongTimeEvent;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.gameserver.data.xml.ItemData;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.type.CrystalType;
+import org.syphercore.gameserver.model.quest.LongTimeEvent;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
 
 public class SquashEvent extends LongTimeEvent
 {

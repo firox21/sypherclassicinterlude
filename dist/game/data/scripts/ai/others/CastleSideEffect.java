@@ -1,10 +1,10 @@
 package ai.others;
 
-import org.emrgcore.gameserver.instancemanager.CastleManager;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.siege.Castle;
-import org.emrgcore.gameserver.model.zone.ZoneType;
-import org.emrgcore.gameserver.network.serverpackets.ExCastleState;
+import org.syphercore.gameserver.instancemanager.CastleManager;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.siege.Castle;
+import org.syphercore.gameserver.model.zone.ZoneType;
+import org.syphercore.gameserver.network.serverpackets.ExCastleState;
 
 import ai.AbstractNpcAI;
 

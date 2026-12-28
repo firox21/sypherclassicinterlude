@@ -3,15 +3,15 @@ package handlers.effecthandlers;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectFlag;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.itemcontainer.Inventory;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.serverpackets.InventoryUpdate;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectFlag;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
 
 /**
  * Disarm effect implementation.

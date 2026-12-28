@@ -1,12 +1,12 @@
 package quests.Q00365_DevilsLegacy;
 
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.model.skill.Skill;
 
 public class Q00365_DevilsLegacy extends Quest
 {

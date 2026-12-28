@@ -3,14 +3,14 @@ package handlers.admincommandhandlers;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
 
-import org.emrgcore.gameserver.Shutdown;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.taskmanager.GameTimeTaskManager;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.Shutdown;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.taskmanager.GameTimeTaskManager;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * This class handles following admin commands: - server_shutdown [sec] = shows menu or shuts down server in sec seconds

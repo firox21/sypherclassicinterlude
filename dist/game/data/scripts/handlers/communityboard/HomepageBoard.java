@@ -1,9 +1,9 @@
 package handlers.communityboard;
 
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.handler.CommunityBoardHandler;
-import org.emrgcore.gameserver.handler.IParseBoardHandler;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.handler.CommunityBoardHandler;
+import org.syphercore.gameserver.handler.IParseBoardHandler;
+import org.syphercore.gameserver.model.actor.Player;
 
 /**
  * Homepage board.

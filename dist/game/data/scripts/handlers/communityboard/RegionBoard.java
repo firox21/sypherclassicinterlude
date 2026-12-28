@@ -9,16 +9,16 @@ import java.util.Collection;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.commons.database.DatabaseFactory;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.data.sql.ClanTable;
-import org.emrgcore.gameserver.handler.CommunityBoardHandler;
-import org.emrgcore.gameserver.handler.IWriteBoardHandler;
-import org.emrgcore.gameserver.instancemanager.CastleManager;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.siege.Castle;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.commons.database.DatabaseFactory;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.data.sql.ClanTable;
+import org.syphercore.gameserver.handler.CommunityBoardHandler;
+import org.syphercore.gameserver.handler.IWriteBoardHandler;
+import org.syphercore.gameserver.instancemanager.CastleManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.siege.Castle;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Region board.

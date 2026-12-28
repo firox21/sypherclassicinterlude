@@ -1,24 +1,24 @@
 package quests.Q00500_BrothersBoundInChains;
 
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.enums.QuestType;
-import org.emrgcore.gameserver.enums.SkillFinishType;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.Containers;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.ListenerRegisterType;
-import org.emrgcore.gameserver.model.events.annotations.RegisterEvent;
-import org.emrgcore.gameserver.model.events.annotations.RegisterType;
-import org.emrgcore.gameserver.model.events.impl.creature.npc.OnAttackableKill;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerSummonAgathion;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerUnsummonAgathion;
-import org.emrgcore.gameserver.model.events.listeners.ConsumerEventListener;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.enums.QuestType;
+import org.syphercore.gameserver.enums.SkillFinishType;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.Containers;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.ListenerRegisterType;
+import org.syphercore.gameserver.model.events.annotations.RegisterEvent;
+import org.syphercore.gameserver.model.events.annotations.RegisterType;
+import org.syphercore.gameserver.model.events.impl.creature.npc.OnAttackableKill;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerSummonAgathion;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerUnsummonAgathion;
+import org.syphercore.gameserver.model.events.listeners.ConsumerEventListener;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.model.skill.Skill;
 
 /**
  * Brothers Bound in Chains (500)

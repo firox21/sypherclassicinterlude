@@ -5,19 +5,19 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.QuestSound;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.model.skill.AbnormalType;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.serverpackets.NpcSay;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.QuestSound;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.model.skill.AbnormalType;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.serverpackets.NpcSay;
 
 public class Q00501_ProofOfClanAlliance extends Quest
 {

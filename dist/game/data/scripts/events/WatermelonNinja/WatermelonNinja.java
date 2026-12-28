@@ -6,15 +6,15 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.ItemChanceHolder;
-import org.emrgcore.gameserver.model.quest.LongTimeEvent;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.ItemChanceHolder;
+import org.syphercore.gameserver.model.quest.LongTimeEvent;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
 
 /**
  * @URL https://eu.4gameforum.com/threads/653089/

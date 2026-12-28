@@ -1,8 +1,8 @@
 package ai.others.CastleWarehouse;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
 
 import ai.AbstractNpcAI;
 

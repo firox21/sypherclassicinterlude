@@ -8,26 +8,26 @@ import java.util.Map;
 import java.util.Set;
 import java.util.StringTokenizer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.data.xml.SkillTreeData;
-import org.emrgcore.gameserver.enums.SkillFinishType;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.html.PageBuilder;
-import org.emrgcore.gameserver.model.html.PageResult;
-import org.emrgcore.gameserver.model.html.styles.ButtonsStyle;
-import org.emrgcore.gameserver.model.skill.AbnormalType;
-import org.emrgcore.gameserver.model.skill.BuffInfo;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.SkillCoolTime;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.GMAudit;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.data.xml.SkillTreeData;
+import org.syphercore.gameserver.enums.SkillFinishType;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.html.PageBuilder;
+import org.syphercore.gameserver.model.html.PageResult;
+import org.syphercore.gameserver.model.html.styles.ButtonsStyle;
+import org.syphercore.gameserver.model.skill.AbnormalType;
+import org.syphercore.gameserver.model.skill.BuffInfo;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.SkillCoolTime;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.GMAudit;
 
 public class AdminBuffs implements IAdminCommandHandler
 {

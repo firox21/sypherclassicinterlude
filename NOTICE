@@ -2,6 +2,6 @@
 This repository includes software derived from the Lineage II Java emulator community (L2J family and forks).
 Per-file GPL and project banners were removed in favor of this consolidated notice before distribution branding work.
 Retain and consult the project's LICENSE terms (if present) for obligations when you distribute source or binaries.
-Mainline package identifier: org.emrgcore.
+Mainline package identifier: org.syphercore.
 
 Lineage 2 Sypher 2027 All Rights Reserved.

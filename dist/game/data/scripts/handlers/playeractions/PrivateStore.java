@@ -2,16 +2,16 @@ package handlers.playeractions;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.gameserver.enums.PrivateStoreType;
-import org.emrgcore.gameserver.handler.IPlayerActionHandler;
-import org.emrgcore.gameserver.model.ActionDataHolder;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.PrivateStoreManageListBuy;
-import org.emrgcore.gameserver.network.serverpackets.PrivateStoreManageListSell;
-import org.emrgcore.gameserver.network.serverpackets.RecipeShopManageList;
+import org.syphercore.gameserver.enums.PrivateStoreType;
+import org.syphercore.gameserver.handler.IPlayerActionHandler;
+import org.syphercore.gameserver.model.ActionDataHolder;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.PrivateStoreManageListBuy;
+import org.syphercore.gameserver.network.serverpackets.PrivateStoreManageListSell;
+import org.syphercore.gameserver.network.serverpackets.RecipeShopManageList;
 
 /**
  * Open/Close private store player action handler.

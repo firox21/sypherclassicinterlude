@@ -8,22 +8,22 @@ import java.util.StringTokenizer;
 import java.util.concurrent.TimeUnit;
 import java.util.logging.Logger;
 
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.data.xml.NpcData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.GrandBossManager;
-import org.emrgcore.gameserver.instancemanager.QuestManager;
-import org.emrgcore.gameserver.instancemanager.ZoneManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.GrandBoss;
-import org.emrgcore.gameserver.model.actor.templates.NpcTemplate;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.zone.type.BossZone;
-import org.emrgcore.gameserver.model.zone.type.NoRestartZone;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.GMAudit;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.data.xml.NpcData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.GrandBossManager;
+import org.syphercore.gameserver.instancemanager.QuestManager;
+import org.syphercore.gameserver.instancemanager.ZoneManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.GrandBoss;
+import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.zone.type.BossZone;
+import org.syphercore.gameserver.model.zone.type.NoRestartZone;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.GMAudit;
 
 public class AdminGrandBoss implements IAdminCommandHandler
 {

@@ -2,18 +2,18 @@ package handlers.effecthandlers;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.data.xml.CubicData;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.templates.CubicTemplate;
-import org.emrgcore.gameserver.model.cubic.Cubic;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.stats.Stat;
-import org.emrgcore.gameserver.network.serverpackets.ExUserInfoCubic;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.data.xml.CubicData;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.templates.CubicTemplate;
+import org.syphercore.gameserver.model.cubic.Cubic;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.stats.Stat;
+import org.syphercore.gameserver.network.serverpackets.ExUserInfoCubic;
 
 /**
  * Summon Cubic effect implementation.

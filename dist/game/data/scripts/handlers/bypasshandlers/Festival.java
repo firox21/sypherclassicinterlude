@@ -4,20 +4,20 @@ import java.util.Calendar;
 import java.util.List;
 import java.util.logging.Level;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.PartyMessageType;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.FestivalGuide;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.sevensigns.SevenSigns;
-import org.emrgcore.gameserver.model.sevensigns.SevenSignsFestival;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.PartyMessageType;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.FestivalGuide;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.sevensigns.SevenSigns;
+import org.syphercore.gameserver.model.sevensigns.SevenSignsFestival;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 public class Festival implements IBypassHandler
 {

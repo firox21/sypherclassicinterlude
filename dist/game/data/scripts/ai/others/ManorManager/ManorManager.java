@@ -1,25 +1,25 @@
 package ai.others.ManorManager;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.instancemanager.CastleManorManager;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Merchant;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.ListenerRegisterType;
-import org.emrgcore.gameserver.model.events.annotations.Id;
-import org.emrgcore.gameserver.model.events.annotations.RegisterEvent;
-import org.emrgcore.gameserver.model.events.annotations.RegisterType;
-import org.emrgcore.gameserver.model.events.impl.creature.npc.OnNpcManorBypass;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.BuyListSeed;
-import org.emrgcore.gameserver.network.serverpackets.ExShowCropInfo;
-import org.emrgcore.gameserver.network.serverpackets.ExShowManorDefaultInfo;
-import org.emrgcore.gameserver.network.serverpackets.ExShowProcureCropDetail;
-import org.emrgcore.gameserver.network.serverpackets.ExShowSeedInfo;
-import org.emrgcore.gameserver.network.serverpackets.ExShowSellCropList;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.instancemanager.CastleManorManager;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Merchant;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.ListenerRegisterType;
+import org.syphercore.gameserver.model.events.annotations.Id;
+import org.syphercore.gameserver.model.events.annotations.RegisterEvent;
+import org.syphercore.gameserver.model.events.annotations.RegisterType;
+import org.syphercore.gameserver.model.events.impl.creature.npc.OnNpcManorBypass;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.BuyListSeed;
+import org.syphercore.gameserver.network.serverpackets.ExShowCropInfo;
+import org.syphercore.gameserver.network.serverpackets.ExShowManorDefaultInfo;
+import org.syphercore.gameserver.network.serverpackets.ExShowProcureCropDetail;
+import org.syphercore.gameserver.network.serverpackets.ExShowSeedInfo;
+import org.syphercore.gameserver.network.serverpackets.ExShowSellCropList;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 import ai.AbstractNpcAI;
 

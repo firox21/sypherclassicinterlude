@@ -1,15 +1,15 @@
 package handlers.playeractions;
 
-import org.emrgcore.gameserver.data.xml.PetDataTable;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.handler.IPlayerActionHandler;
-import org.emrgcore.gameserver.model.ActionDataHolder;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Pet;
-import org.emrgcore.gameserver.model.skill.CommonSkill;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.targets.TargetType;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.data.xml.PetDataTable;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.handler.IPlayerActionHandler;
+import org.syphercore.gameserver.model.ActionDataHolder;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Pet;
+import org.syphercore.gameserver.model.skill.CommonSkill;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.targets.TargetType;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 /**
  * Pet skill use player action handler.

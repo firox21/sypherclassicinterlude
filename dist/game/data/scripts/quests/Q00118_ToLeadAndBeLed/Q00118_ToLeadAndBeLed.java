@@ -1,13 +1,13 @@
 package quests.Q00118_ToLeadAndBeLed;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.util.Util;
 
 import quests.Q00123_TheLeaderAndTheFollower.Q00123_TheLeaderAndTheFollower;
 

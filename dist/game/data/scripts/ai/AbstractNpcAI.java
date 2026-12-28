@@ -2,10 +2,10 @@ package ai;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.MinionHolder;
-import org.emrgcore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.MinionHolder;
+import org.syphercore.gameserver.model.quest.Quest;
 
 /**
  * Abstract NPC AI class for datapack based AIs.

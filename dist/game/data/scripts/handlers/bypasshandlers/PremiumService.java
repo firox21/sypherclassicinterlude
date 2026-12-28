@@ -1,22 +1,22 @@
 package handlers.bypasshandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.sql.CharInfoTable;
-import org.emrgcore.gameserver.instancemanager.CharacterPremiumPointsManager;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Pet;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.clan.ClanMember;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.PartySmallWindowAll;
-import org.emrgcore.gameserver.network.serverpackets.PartySmallWindowDeleteAll;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.sql.CharInfoTable;
+import org.syphercore.gameserver.instancemanager.CharacterPremiumPointsManager;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Pet;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.clan.ClanMember;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.PartySmallWindowAll;
+import org.syphercore.gameserver.network.serverpackets.PartySmallWindowDeleteAll;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.util.Util;
 
 import handlers.itemhandlers.CustomServiceItem;
 

@@ -1,14 +1,14 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.OnCreatureDamageReceived;
-import org.emrgcore.gameserver.model.events.listeners.FunctionEventListener;
-import org.emrgcore.gameserver.model.events.returns.DamageReturn;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.OnCreatureDamageReceived;
+import org.syphercore.gameserver.model.events.listeners.FunctionEventListener;
+import org.syphercore.gameserver.model.events.returns.DamageReturn;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
 
 public class ReduceDamage extends AbstractEffect
 {

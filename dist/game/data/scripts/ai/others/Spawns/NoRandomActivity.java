@@ -1,10 +1,10 @@
 package ai.others.Spawns;
 
-import org.emrgcore.gameserver.model.Spawn;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.spawns.SpawnGroup;
-import org.emrgcore.gameserver.model.spawns.SpawnTemplate;
+import org.syphercore.gameserver.model.Spawn;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.spawns.SpawnGroup;
+import org.syphercore.gameserver.model.spawns.SpawnTemplate;
 
 import ai.AbstractNpcAI;
 

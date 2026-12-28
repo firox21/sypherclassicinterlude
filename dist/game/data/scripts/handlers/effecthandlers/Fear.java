@@ -1,20 +1,20 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.ai.CtrlEvent;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.instance.Defender;
-import org.emrgcore.gameserver.model.actor.instance.FortCommander;
-import org.emrgcore.gameserver.model.actor.instance.SiegeFlag;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectFlag;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.ai.CtrlEvent;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.instance.Defender;
+import org.syphercore.gameserver.model.actor.instance.FortCommander;
+import org.syphercore.gameserver.model.actor.instance.SiegeFlag;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectFlag;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Fear effect implementation.

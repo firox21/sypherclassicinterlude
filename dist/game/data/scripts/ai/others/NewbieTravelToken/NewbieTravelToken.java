@@ -3,11 +3,11 @@ package ai.others.NewbieTravelToken;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.util.Util;
 
 import ai.AbstractNpcAI;
 

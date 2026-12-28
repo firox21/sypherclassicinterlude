@@ -1,23 +1,23 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.enums.SubclassInfoType;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.olympiad.OlympiadManager;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.AcquireSkillDone;
-import org.emrgcore.gameserver.network.serverpackets.AcquireSkillList;
-import org.emrgcore.gameserver.network.serverpackets.ExSubjobInfo;
-import org.emrgcore.gameserver.network.serverpackets.PartySmallWindowAll;
-import org.emrgcore.gameserver.network.serverpackets.PartySmallWindowDeleteAll;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.enums.SubclassInfoType;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.olympiad.OlympiadManager;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.AcquireSkillDone;
+import org.syphercore.gameserver.network.serverpackets.AcquireSkillList;
+import org.syphercore.gameserver.network.serverpackets.ExSubjobInfo;
+import org.syphercore.gameserver.network.serverpackets.PartySmallWindowAll;
+import org.syphercore.gameserver.network.serverpackets.PartySmallWindowDeleteAll;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 public class ClassChange extends AbstractEffect
 {

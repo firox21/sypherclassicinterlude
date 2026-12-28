@@ -2,10 +2,10 @@ package handlers.bypasshandlers;
 
 import java.util.logging.Level;
 
-import org.emrgcore.gameserver.data.xml.MultisellData;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.data.xml.MultisellData;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
 
 public class Multisell implements IBypassHandler
 {

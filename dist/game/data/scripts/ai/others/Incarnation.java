@@ -1,18 +1,18 @@
 package ai.others;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.ListenerRegisterType;
-import org.emrgcore.gameserver.model.events.annotations.Id;
-import org.emrgcore.gameserver.model.events.annotations.RegisterEvent;
-import org.emrgcore.gameserver.model.events.annotations.RegisterType;
-import org.emrgcore.gameserver.model.events.impl.creature.OnCreatureAttack;
-import org.emrgcore.gameserver.model.events.impl.creature.OnCreatureSkillFinishCast;
-import org.emrgcore.gameserver.model.events.impl.creature.npc.OnNpcSpawn;
-import org.emrgcore.gameserver.model.events.listeners.ConsumerEventListener;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.ListenerRegisterType;
+import org.syphercore.gameserver.model.events.annotations.Id;
+import org.syphercore.gameserver.model.events.annotations.RegisterEvent;
+import org.syphercore.gameserver.model.events.annotations.RegisterType;
+import org.syphercore.gameserver.model.events.impl.creature.OnCreatureAttack;
+import org.syphercore.gameserver.model.events.impl.creature.OnCreatureSkillFinishCast;
+import org.syphercore.gameserver.model.events.impl.creature.npc.OnNpcSpawn;
+import org.syphercore.gameserver.model.events.listeners.ConsumerEventListener;
 
 import ai.AbstractNpcAI;
 

@@ -6,9 +6,9 @@ import java.sql.ResultSet;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-import org.emrgcore.commons.database.DatabaseFactory;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.commons.database.DatabaseFactory;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
 
 /**
  * This class handles following admin commands: - delete = deletes target

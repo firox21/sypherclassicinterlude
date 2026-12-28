@@ -3,22 +3,22 @@ package handlers.effecthandlers;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
-import org.emrgcore.gameserver.ai.CtrlEvent;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.FlyType;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectFlag;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.stats.Formulas;
-import org.emrgcore.gameserver.network.serverpackets.FlyToLocation;
-import org.emrgcore.gameserver.network.serverpackets.ValidateLocation;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.ai.CtrlEvent;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.FlyType;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectFlag;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.stats.Formulas;
+import org.syphercore.gameserver.network.serverpackets.FlyToLocation;
+import org.syphercore.gameserver.network.serverpackets.ValidateLocation;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Check if this effect is not counted as being stunned.

@@ -1,11 +1,11 @@
 package handlers.bypasshandlers;
 
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.skill.CommonSkill;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.skill.CommonSkill;
+import org.syphercore.gameserver.model.skill.SkillCaster;
 
 public class SupportBlessing implements IBypassHandler
 {

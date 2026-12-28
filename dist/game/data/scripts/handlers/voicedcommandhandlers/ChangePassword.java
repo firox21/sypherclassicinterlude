@@ -4,11 +4,11 @@ import java.util.StringTokenizer;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-import org.emrgcore.gameserver.LoginServerThread;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.LoginServerThread;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 public class ChangePassword implements IVoicedCommandHandler
 {

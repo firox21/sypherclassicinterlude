@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.Player;
 
 /**
  * What Christina can cast: the pages with their buffs and the two one-click profiles.<br>

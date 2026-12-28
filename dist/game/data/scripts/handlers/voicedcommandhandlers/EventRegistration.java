@@ -1,10 +1,10 @@
 package handlers.voicedcommandhandlers;
 
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.instancemanager.QuestManager;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Event;
-import org.emrgcore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.instancemanager.QuestManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Event;
+import org.syphercore.gameserver.model.quest.Quest;
 
 /**
  * Voiced signup / leave for Auto PvP events (TvT, CtF, DM).

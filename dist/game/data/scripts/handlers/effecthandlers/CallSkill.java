@@ -1,17 +1,17 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.BuffInfo;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
-import org.emrgcore.gameserver.network.serverpackets.MagicSkillUse;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.BuffInfo;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.SkillCaster;
+import org.syphercore.gameserver.network.serverpackets.MagicSkillUse;
 
 /**
  * Call Skill effect implementation.
@@ -46,7 +46,7 @@ public class CallSkill extends AbstractEffect
 		final Skill triggerSkill;
 		if (_skillLevelScaleTo <= 0)
 		{
-			// EmrgCore: Use 0 to trigger max effector learned skill level.
+			// SypherCore: Use 0 to trigger max effector learned skill level.
 			if (_skill.getSkillLevel() == 0)
 			{
 				final int knownLevel = effector.getSkillLevel(_skill.getSkillId());

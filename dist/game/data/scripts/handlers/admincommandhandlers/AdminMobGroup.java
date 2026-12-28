@@ -1,18 +1,18 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.data.xml.NpcData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.MobGroup;
-import org.emrgcore.gameserver.model.MobGroupTable;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.templates.NpcTemplate;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.MagicSkillUse;
-import org.emrgcore.gameserver.network.serverpackets.SetupGauge;
-import org.emrgcore.gameserver.util.Broadcast;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.data.xml.NpcData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.MobGroup;
+import org.syphercore.gameserver.model.MobGroupTable;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.MagicSkillUse;
+import org.syphercore.gameserver.network.serverpackets.SetupGauge;
+import org.syphercore.gameserver.util.Broadcast;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * Admin commands handler for controllable mobs.

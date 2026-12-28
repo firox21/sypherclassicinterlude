@@ -2,19 +2,19 @@ package handlers.dailymissionhandlers;
 
 import java.util.List;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.DailyMissionStatus;
-import org.emrgcore.gameserver.handler.AbstractDailyMissionHandler;
-import org.emrgcore.gameserver.model.CommandChannel;
-import org.emrgcore.gameserver.model.DailyMissionDataHolder;
-import org.emrgcore.gameserver.model.DailyMissionPlayerEntry;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.Containers;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.npc.OnAttackableKill;
-import org.emrgcore.gameserver.model.events.listeners.ConsumerEventListener;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.DailyMissionStatus;
+import org.syphercore.gameserver.handler.AbstractDailyMissionHandler;
+import org.syphercore.gameserver.model.CommandChannel;
+import org.syphercore.gameserver.model.DailyMissionDataHolder;
+import org.syphercore.gameserver.model.DailyMissionPlayerEntry;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.Containers;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.npc.OnAttackableKill;
+import org.syphercore.gameserver.model.events.listeners.ConsumerEventListener;
 
 public class BossDailyMissionHandler extends AbstractDailyMissionHandler
 {

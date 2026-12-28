@@ -4,20 +4,20 @@ import java.util.List;
 import java.util.StringTokenizer;
 import java.util.concurrent.TimeUnit;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.enums.AttributeType;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.Spawn;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.DropGroupHolder;
-import org.emrgcore.gameserver.model.holders.DropHolder;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.HtmlUtil;
+import org.syphercore.Config;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.enums.AttributeType;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.Spawn;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.DropGroupHolder;
+import org.syphercore.gameserver.model.holders.DropHolder;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.HtmlUtil;
 
 public class NpcViewMod implements IBypassHandler {
 	private static final String[] COMMANDS = {

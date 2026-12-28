@@ -3,10 +3,10 @@ package quests.Q00659_IdRatherBeCollectingFairyBreath;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
 
 /**
  * I'd Rather Be Collecting Fairy Breath (659)

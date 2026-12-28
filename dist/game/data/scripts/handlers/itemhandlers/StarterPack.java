@@ -2,12 +2,12 @@ package handlers.itemhandlers;
 
 import java.util.List;
 
-import org.emrgcore.gameserver.model.ExtractableProduct;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.ItemTemplate;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.variables.PlayerVariables;
+import org.syphercore.gameserver.model.ExtractableProduct;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.ItemTemplate;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.variables.PlayerVariables;
 
 /**
  * @date May 3, 2026

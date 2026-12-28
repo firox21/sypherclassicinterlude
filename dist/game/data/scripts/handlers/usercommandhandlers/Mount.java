@@ -1,7 +1,7 @@
 package handlers.usercommandhandlers;
 
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
 
 /**
  * Mount user command.

@@ -1,15 +1,15 @@
 package handlers.punishmenthandlers;
 
-import org.emrgcore.gameserver.LoginServerThread;
-import org.emrgcore.gameserver.handler.IPunishmentHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.punishment.PunishmentTask;
-import org.emrgcore.gameserver.model.punishment.PunishmentType;
-import org.emrgcore.gameserver.network.GameClient;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.EtcStatusUpdate;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.gameserver.LoginServerThread;
+import org.syphercore.gameserver.handler.IPunishmentHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.punishment.PunishmentTask;
+import org.syphercore.gameserver.model.punishment.PunishmentType;
+import org.syphercore.gameserver.network.GameClient;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.EtcStatusUpdate;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
 
 /**
  * This class handles chat ban punishment.

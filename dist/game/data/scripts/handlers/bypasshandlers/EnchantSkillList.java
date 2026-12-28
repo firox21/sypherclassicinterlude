@@ -1,25 +1,25 @@
 package handlers.bypasshandlers;
 
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.data.xml.EnchantSkillGroupsData;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.data.xml.SkillRoutes;
-import org.emrgcore.gameserver.enums.SkillEnchantType;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.NpcEnchantSkillTeach;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Folk;
-import org.emrgcore.gameserver.model.holders.EnchantSkillHolder;
-import org.emrgcore.gameserver.model.holders.ItemHolder;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ExEnchantSkillInfoDetail;
-import org.emrgcore.gameserver.network.serverpackets.ExEnchantSkillList;
-import org.emrgcore.gameserver.network.serverpackets.ExEnchantSkillResult;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.data.xml.EnchantSkillGroupsData;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.data.xml.SkillRoutes;
+import org.syphercore.gameserver.enums.SkillEnchantType;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.NpcEnchantSkillTeach;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Folk;
+import org.syphercore.gameserver.model.holders.EnchantSkillHolder;
+import org.syphercore.gameserver.model.holders.ItemHolder;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ExEnchantSkillInfoDetail;
+import org.syphercore.gameserver.network.serverpackets.ExEnchantSkillList;
+import org.syphercore.gameserver.network.serverpackets.ExEnchantSkillResult;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 public class EnchantSkillList implements IBypassHandler
 {

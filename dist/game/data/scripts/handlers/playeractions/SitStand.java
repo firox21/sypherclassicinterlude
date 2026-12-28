@@ -1,16 +1,16 @@
 package handlers.playeractions;
 
-import org.emrgcore.gameserver.ai.CtrlEvent;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.ai.NextAction;
-import org.emrgcore.gameserver.enums.MountType;
-import org.emrgcore.gameserver.handler.IPlayerActionHandler;
-import org.emrgcore.gameserver.model.ActionDataHolder;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.StaticObject;
-import org.emrgcore.gameserver.model.effects.EffectFlag;
-import org.emrgcore.gameserver.network.serverpackets.ChairSit;
+import org.syphercore.gameserver.ai.CtrlEvent;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.ai.NextAction;
+import org.syphercore.gameserver.enums.MountType;
+import org.syphercore.gameserver.handler.IPlayerActionHandler;
+import org.syphercore.gameserver.model.ActionDataHolder;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.StaticObject;
+import org.syphercore.gameserver.model.effects.EffectFlag;
+import org.syphercore.gameserver.network.serverpackets.ChairSit;
 
 /**
  * Sit/Stand player action handler.

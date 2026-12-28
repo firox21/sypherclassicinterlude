@@ -1,8 +1,8 @@
 package handlers.voicedcommandhandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
 
 /**
  * This class trades Gold Bars for Adena and vice versa.

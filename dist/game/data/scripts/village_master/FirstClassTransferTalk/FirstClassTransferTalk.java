@@ -3,11 +3,11 @@ package village_master.FirstClassTransferTalk;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.VillageMasterFighter;
-import org.emrgcore.gameserver.model.actor.instance.VillageMasterPriest;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.VillageMasterFighter;
+import org.syphercore.gameserver.model.actor.instance.VillageMasterPriest;
 
 import ai.AbstractNpcAI;
 

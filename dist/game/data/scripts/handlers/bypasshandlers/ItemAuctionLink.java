@@ -5,15 +5,15 @@ import java.util.Date;
 import java.util.StringTokenizer;
 import java.util.logging.Level;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.instancemanager.ItemAuctionManager;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.itemauction.ItemAuction;
-import org.emrgcore.gameserver.model.itemauction.ItemAuctionInstance;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ExItemAuctionInfoPacket;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.instancemanager.ItemAuctionManager;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.itemauction.ItemAuction;
+import org.syphercore.gameserver.model.itemauction.ItemAuctionInstance;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ExItemAuctionInfoPacket;
 
 public class ItemAuctionLink implements IBypassHandler
 {

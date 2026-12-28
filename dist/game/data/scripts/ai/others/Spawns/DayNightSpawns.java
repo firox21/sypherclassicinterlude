@@ -3,13 +3,13 @@ package ai.others.Spawns;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.ListenerRegisterType;
-import org.emrgcore.gameserver.model.events.annotations.RegisterEvent;
-import org.emrgcore.gameserver.model.events.annotations.RegisterType;
-import org.emrgcore.gameserver.model.events.impl.OnDayNightChange;
-import org.emrgcore.gameserver.model.spawns.SpawnTemplate;
-import org.emrgcore.gameserver.taskmanager.GameTimeTaskManager;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.ListenerRegisterType;
+import org.syphercore.gameserver.model.events.annotations.RegisterEvent;
+import org.syphercore.gameserver.model.events.annotations.RegisterType;
+import org.syphercore.gameserver.model.events.impl.OnDayNightChange;
+import org.syphercore.gameserver.model.spawns.SpawnTemplate;
+import org.syphercore.gameserver.taskmanager.GameTimeTaskManager;
 
 import ai.AbstractNpcAI;
 

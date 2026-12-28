@@ -5,16 +5,16 @@ import java.time.Instant;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.handler.IChatHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
-import org.emrgcore.gameserver.network.serverpackets.ExWorldChatCnt;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.handler.IChatHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.gameserver.network.serverpackets.ExWorldChatCnt;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 /**
  * World chat handler.

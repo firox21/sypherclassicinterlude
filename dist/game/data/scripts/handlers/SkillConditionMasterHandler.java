@@ -1,6 +1,6 @@
 package handlers;
 
-import org.emrgcore.gameserver.handler.SkillConditionHandler;
+import org.syphercore.gameserver.handler.SkillConditionHandler;
 
 import handlers.skillconditionhandlers.*;
 

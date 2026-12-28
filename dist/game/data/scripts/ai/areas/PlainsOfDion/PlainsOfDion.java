@@ -1,13 +1,13 @@
 package ai.areas.PlainsOfDion;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Monster;
-import org.emrgcore.gameserver.network.NpcStringId;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Monster;
+import org.syphercore.gameserver.network.NpcStringId;
 
 import ai.AbstractNpcAI;
 

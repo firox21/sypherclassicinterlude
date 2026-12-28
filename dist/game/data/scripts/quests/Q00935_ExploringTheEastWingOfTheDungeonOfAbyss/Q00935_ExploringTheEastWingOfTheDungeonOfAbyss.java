@@ -1,12 +1,12 @@
 package quests.Q00935_ExploringTheEastWingOfTheDungeonOfAbyss;
 
-import org.emrgcore.gameserver.enums.QuestType;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.ItemHolder;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
+import org.syphercore.gameserver.enums.QuestType;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.ItemHolder;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
 
 public class Q00935_ExploringTheEastWingOfTheDungeonOfAbyss extends Quest
 {

@@ -1,14 +1,14 @@
 package handlers.targethandlers.affectobject;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IAffectObjectHandler;
-import org.emrgcore.gameserver.model.CommandChannel;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.skill.targets.AffectObject;
-import org.emrgcore.gameserver.model.zone.ZoneId;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IAffectObjectHandler;
+import org.syphercore.gameserver.model.CommandChannel;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.skill.targets.AffectObject;
+import org.syphercore.gameserver.model.zone.ZoneId;
 
 public class FriendPc implements IAffectObjectHandler
 {

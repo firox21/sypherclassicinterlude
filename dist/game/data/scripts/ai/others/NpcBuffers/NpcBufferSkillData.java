@@ -1,10 +1,10 @@
 package ai.others.NpcBuffers;
 
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.targets.AffectObject;
-import org.emrgcore.gameserver.model.skill.targets.AffectScope;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.targets.AffectObject;
+import org.syphercore.gameserver.model.skill.targets.AffectScope;
 
 public class NpcBufferSkillData
 {

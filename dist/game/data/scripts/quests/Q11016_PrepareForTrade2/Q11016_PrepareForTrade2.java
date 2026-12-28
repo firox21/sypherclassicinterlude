@@ -1,14 +1,14 @@
 package quests.Q11016_PrepareForTrade2;
 
-import org.emrgcore.gameserver.enums.QuestSound;
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.serverpackets.ExShowScreenMessage;
+import org.syphercore.gameserver.enums.QuestSound;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.serverpackets.ExShowScreenMessage;
 
 import quests.Q11015_PrepareForTrade1.Q11015_PrepareForTrade1;
 

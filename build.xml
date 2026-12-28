@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xml>
-<project name="emrgcore" default="cleanup" basedir=".">
+<project name="syphercore" default="cleanup" basedir=".">
 	<description>
 	This project dosen't have any legal value. Is made only under education propuse.
 	All rigths about game are belong NCsfot.
@@ -84,17 +84,17 @@
 			<fileset dir="${build.bin}">
 				<exclude name="**/dbinstaller/**" />
 				<exclude name="**/gameserver/**" />
-				<exclude name="org/emrgcore/tools/dashboard/**" />
+				<exclude name="org/syphercore/tools/dashboard/**" />
 			</fileset>
 			<fileset dir="${build.bin}">
-				<include name="org/emrgcore/tools/dashboard/bridge/**" />
+				<include name="org/syphercore/tools/dashboard/bridge/**" />
 			</fileset>
 			<manifest>
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
-				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
+				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
-				<attribute name="Main-Class" value="org.emrgcore.loginserver.LoginServer" />
+				<attribute name="Main-Class" value="org.syphercore.loginserver.LoginServer" />
 			</manifest>
 		</jar>
 		<jar destfile="${build.dist.libs}/GameServer.jar" level="9">
@@ -103,17 +103,17 @@
 				<exclude name="**/loginserver/**" />
 				<exclude name="**/accountmanager/**" />
 				<exclude name="**/gsregistering/**" />
-				<exclude name="org/emrgcore/tools/dashboard/**" />
+				<exclude name="org/syphercore/tools/dashboard/**" />
 			</fileset>
 			<fileset dir="${build.bin}">
-				<include name="org/emrgcore/tools/dashboard/bridge/**" />
+				<include name="org/syphercore/tools/dashboard/bridge/**" />
 			</fileset>
 			<manifest>
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
-				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
+				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
-				<attribute name="Main-Class" value="org.emrgcore.gameserver.GameServer" />
+				<attribute name="Main-Class" value="org.syphercore.gameserver.GameServer" />
 			</manifest>
 		</jar>
 		<jar destfile="${build.dist.dbinstaller}/Database_Installer_GS.jar" level="9">
@@ -128,8 +128,8 @@
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
-				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
-				<attribute name="Main-Class" value="org.emrgcore.tools.dbinstaller.LauncherGS" />
+				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
+				<attribute name="Main-Class" value="org.syphercore.tools.dbinstaller.LauncherGS" />
 			</manifest>
 		</jar>
 		<jar destfile="${build.dist.dbinstaller}/Database_Installer_LS.jar" level="9">
@@ -144,16 +144,16 @@
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
-				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
-				<attribute name="Main-Class" value="org.emrgcore.tools.dbinstaller.LauncherLS" />
+				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
+				<attribute name="Main-Class" value="org.syphercore.tools.dbinstaller.LauncherLS" />
 			</manifest>
 		</jar>
 		<jar destfile="${build.dist.libs}/Dashboard.jar" level="9">
 			<fileset dir="${build.bin}">
-				<include name="org/emrgcore/tools/dashboard/**" />
-				<include name="org/emrgcore/commons/ui/**" />
+				<include name="org/syphercore/tools/dashboard/**" />
+				<include name="org/syphercore/commons/ui/**" />
 			</fileset>
-			<zipfileset dir="${datapack}/images" prefix="org/emrgcore/tools/dashboard/ui/images">
+			<zipfileset dir="${datapack}/images" prefix="org/syphercore/tools/dashboard/ui/images">
 				<include name="classiclude_16x16.png" />
 				<include name="classiclude_32x32.png" />
 				<include name="classiclude_64x64.png" />
@@ -162,9 +162,9 @@
 			<manifest>
 				<attribute name="Build-By" value="${user.name}" />
 				<attribute name="Build-Date" value="${time.stamp}" />
-				<attribute name="Implementation-URL" value="https://www.emrgcore.org/" />
+				<attribute name="Implementation-URL" value="https://www.syphercore.org/" />
 				<attribute name="Class-Path" value="${manifest.libs}" />
-				<attribute name="Main-Class" value="org.emrgcore.tools.dashboard.ControlCenterApplication" />
+				<attribute name="Main-Class" value="org.syphercore.tools.dashboard.ControlCenterApplication" />
 			</manifest>
 		</jar>
 		<mkdir dir="${runtime.libs}" />
@@ -174,15 +174,15 @@
 	</target>
 
 	<target name="adding-core" depends="jar" description="Adding the compiled jars to the Zip file.">
-		<zip destfile="${build}/EmrgCore.zip" basedir="${build.dist}" level="9" />
+		<zip destfile="${build}/SypherCore.zip" basedir="${build.dist}" level="9" />
 	</target>
 
 	<target name="adding-datapack" depends="adding-core" description="Updating the Zip file with datapack content.">
-		<zip destfile="${build}/EmrgCore.zip" basedir="${datapack}" excludes="**/*-sources.jar" update="true" level="9" />
+		<zip destfile="${build}/SypherCore.zip" basedir="${datapack}" excludes="**/*-sources.jar" update="true" level="9" />
 	</target>
 
 	<target name="adding-readme" depends="adding-datapack" description="Adding readme.txt to the Zip file.">
-		<zip destfile="${build}/EmrgCore.zip" basedir="." includes="readme.txt" update="true" level="9" />
+		<zip destfile="${build}/SypherCore.zip" basedir="." includes="readme.txt" update="true" level="9" />
 	</target>
 
 	<target name="cleanup" depends="adding-readme" description="Cleaning the build folder.">

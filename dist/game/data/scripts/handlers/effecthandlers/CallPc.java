@@ -1,23 +1,23 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.enums.FlyType;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.holders.SummonRequestHolder;
-import org.emrgcore.gameserver.model.instancezone.Instance;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.olympiad.OlympiadManager;
-import org.emrgcore.gameserver.model.sevensigns.SevenSigns;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.targets.TargetType;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ConfirmDlg;
-import org.emrgcore.gameserver.network.serverpackets.FlyToLocation;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.enums.FlyType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.holders.SummonRequestHolder;
+import org.syphercore.gameserver.model.instancezone.Instance;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.olympiad.OlympiadManager;
+import org.syphercore.gameserver.model.sevensigns.SevenSigns;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.targets.TargetType;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ConfirmDlg;
+import org.syphercore.gameserver.network.serverpackets.FlyToLocation;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 /**
  * Call Pc effect implementation.

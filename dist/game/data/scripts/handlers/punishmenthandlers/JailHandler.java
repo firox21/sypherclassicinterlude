@@ -1,23 +1,23 @@
 package handlers.punishmenthandlers;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.LoginServerThread;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.handler.IPunishmentHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.tasks.player.TeleportTask;
-import org.emrgcore.gameserver.model.events.Containers;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
-import org.emrgcore.gameserver.model.events.listeners.ConsumerEventListener;
-import org.emrgcore.gameserver.model.olympiad.OlympiadManager;
-import org.emrgcore.gameserver.model.punishment.PunishmentTask;
-import org.emrgcore.gameserver.model.punishment.PunishmentType;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.model.zone.type.JailZone;
-import org.emrgcore.gameserver.network.GameClient;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.LoginServerThread;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.handler.IPunishmentHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.tasks.player.TeleportTask;
+import org.syphercore.gameserver.model.events.Containers;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
+import org.syphercore.gameserver.model.events.listeners.ConsumerEventListener;
+import org.syphercore.gameserver.model.olympiad.OlympiadManager;
+import org.syphercore.gameserver.model.punishment.PunishmentTask;
+import org.syphercore.gameserver.model.punishment.PunishmentType;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.model.zone.type.JailZone;
+import org.syphercore.gameserver.network.GameClient;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 /**
  * This class handles jail punishment.

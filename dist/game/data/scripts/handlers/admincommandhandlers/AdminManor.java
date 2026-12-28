@@ -1,12 +1,12 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.CastleManager;
-import org.emrgcore.gameserver.instancemanager.CastleManorManager;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.siege.Castle;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.CastleManager;
+import org.syphercore.gameserver.instancemanager.CastleManorManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.siege.Castle;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.Util;
 
 public class AdminManor implements IAdminCommandHandler
 {

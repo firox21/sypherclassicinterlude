@@ -1,8 +1,8 @@
 package ai.others.NpcBuffers;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
 
 import ai.AbstractNpcAI;
 

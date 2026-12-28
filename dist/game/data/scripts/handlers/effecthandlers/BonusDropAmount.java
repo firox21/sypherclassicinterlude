@@ -1,7 +1,7 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.stats.Stat;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.stats.Stat;
 
 public class BonusDropAmount extends AbstractStatPercentEffect
 {

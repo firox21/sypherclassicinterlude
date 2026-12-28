@@ -1,8 +1,8 @@
 package handlers.usercommandhandlers;
 
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.ExInzoneWaiting;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.ExInzoneWaiting;
 
 /**
  * Instance Zone user command.

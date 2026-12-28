@@ -1,11 +1,11 @@
 package village_master.DarkElfChange1;
 
-import org.emrgcore.gameserver.enums.ClassId;
-import org.emrgcore.gameserver.enums.QuestSound;
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.enums.ClassId;
+import org.syphercore.gameserver.enums.QuestSound;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.util.Util;
 
 import ai.AbstractNpcAI;
 

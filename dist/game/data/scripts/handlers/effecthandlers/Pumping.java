@@ -1,19 +1,19 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.data.xml.FishingRodsData;
-import org.emrgcore.gameserver.enums.ShotType;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.fishing.Fishing;
-import org.emrgcore.gameserver.model.fishing.FishingRod;
-import org.emrgcore.gameserver.model.item.Weapon;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.data.xml.FishingRodsData;
+import org.syphercore.gameserver.enums.ShotType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.fishing.Fishing;
+import org.syphercore.gameserver.model.fishing.FishingRod;
+import org.syphercore.gameserver.model.item.Weapon;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
 
 /**
  * Pumping effect implementation.

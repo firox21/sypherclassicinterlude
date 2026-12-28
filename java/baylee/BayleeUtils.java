@@ -8,9 +8,9 @@ import java.nio.file.Files;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.NpcData;
-import org.emrgcore.gameserver.model.actor.templates.NpcTemplate;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.NpcData;
+import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
 
 /**
  * @author THEWIZARDLIZ

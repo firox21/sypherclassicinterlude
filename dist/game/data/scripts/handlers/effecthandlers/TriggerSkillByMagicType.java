@@ -2,25 +2,25 @@ package handlers.effecthandlers;
 
 import java.util.logging.Level;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.enums.SkillFinishType;
-import org.emrgcore.gameserver.handler.TargetHandler;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.OnCreatureSkillFinishCast;
-import org.emrgcore.gameserver.model.events.listeners.ConsumerEventListener;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.BuffInfo;
-import org.emrgcore.gameserver.model.skill.CommonSkill;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
-import org.emrgcore.gameserver.model.skill.targets.TargetType;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.enums.SkillFinishType;
+import org.syphercore.gameserver.handler.TargetHandler;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.OnCreatureSkillFinishCast;
+import org.syphercore.gameserver.model.events.listeners.ConsumerEventListener;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.BuffInfo;
+import org.syphercore.gameserver.model.skill.CommonSkill;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.SkillCaster;
+import org.syphercore.gameserver.model.skill.targets.TargetType;
 
 /**
  * Trigger skill by isMagic type.

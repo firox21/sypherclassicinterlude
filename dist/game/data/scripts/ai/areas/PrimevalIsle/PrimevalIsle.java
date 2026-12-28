@@ -1,19 +1,19 @@
 package ai.areas.PrimevalIsle;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.util.Util;
 
 import ai.AbstractNpcAI;
 

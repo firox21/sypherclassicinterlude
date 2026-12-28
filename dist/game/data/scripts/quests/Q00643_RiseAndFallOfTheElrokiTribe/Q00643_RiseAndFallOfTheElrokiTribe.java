@@ -1,13 +1,13 @@
 package quests.Q00643_RiseAndFallOfTheElrokiTribe;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.enums.QuestSound;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
+import org.syphercore.Config;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.enums.QuestSound;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
 
 /**
  * Rise and Fall of the Elroki Tribe (643)

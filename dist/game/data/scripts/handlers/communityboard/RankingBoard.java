@@ -3,23 +3,23 @@ package handlers.communityboard;
 import java.util.List;
 import java.util.StringTokenizer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.data.xml.ClassListData;
-import org.emrgcore.gameserver.handler.CommunityBoardHandler;
-import org.emrgcore.gameserver.handler.IParseBoardHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.ClassInfoHolder;
-import org.emrgcore.gameserver.model.ranking.AbstractRankingManager;
-import org.emrgcore.gameserver.model.ranking.CastleRankingManager;
-import org.emrgcore.gameserver.model.ranking.ClanHallRankingManager;
-import org.emrgcore.gameserver.model.ranking.ClanPvPRankingManager;
-import org.emrgcore.gameserver.model.ranking.ClanRankingManager;
-import org.emrgcore.gameserver.model.ranking.LevelRankingManager;
-import org.emrgcore.gameserver.model.ranking.OlympiadRankingManager;
-import org.emrgcore.gameserver.model.ranking.PKRankingManager;
-import org.emrgcore.gameserver.model.ranking.PvPRankingManager;
-import org.emrgcore.gameserver.model.ranking.RankerTemplate;
+import org.syphercore.Config;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.data.xml.ClassListData;
+import org.syphercore.gameserver.handler.CommunityBoardHandler;
+import org.syphercore.gameserver.handler.IParseBoardHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.ClassInfoHolder;
+import org.syphercore.gameserver.model.ranking.AbstractRankingManager;
+import org.syphercore.gameserver.model.ranking.CastleRankingManager;
+import org.syphercore.gameserver.model.ranking.ClanHallRankingManager;
+import org.syphercore.gameserver.model.ranking.ClanPvPRankingManager;
+import org.syphercore.gameserver.model.ranking.ClanRankingManager;
+import org.syphercore.gameserver.model.ranking.LevelRankingManager;
+import org.syphercore.gameserver.model.ranking.OlympiadRankingManager;
+import org.syphercore.gameserver.model.ranking.PKRankingManager;
+import org.syphercore.gameserver.model.ranking.PvPRankingManager;
+import org.syphercore.gameserver.model.ranking.RankerTemplate;
 
 /**
  * @date April 15, 2026

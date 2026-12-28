@@ -1,12 +1,12 @@
 package handlers.chathandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.handler.IChatHandler;
-import org.emrgcore.gameserver.instancemanager.PetitionManager;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.handler.IChatHandler;
+import org.syphercore.gameserver.instancemanager.PetitionManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 /**
  * Petition chat handler.

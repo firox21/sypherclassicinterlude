@@ -7,21 +7,21 @@ import java.util.List;
 import java.util.StringTokenizer;
 import java.util.stream.Collectors;
 
-import org.emrgcore.gameserver.data.xml.ClanHallData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.html.PageBuilder;
-import org.emrgcore.gameserver.model.html.PageResult;
-import org.emrgcore.gameserver.model.html.formatters.BypassParserFormatter;
-import org.emrgcore.gameserver.model.html.pagehandlers.NextPrevPageHandler;
-import org.emrgcore.gameserver.model.html.styles.ButtonsStyle;
-import org.emrgcore.gameserver.model.residences.ClanHall;
-import org.emrgcore.gameserver.model.residences.ResidenceFunction;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BypassParser;
+import org.syphercore.gameserver.data.xml.ClanHallData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.html.PageBuilder;
+import org.syphercore.gameserver.model.html.PageResult;
+import org.syphercore.gameserver.model.html.formatters.BypassParserFormatter;
+import org.syphercore.gameserver.model.html.pagehandlers.NextPrevPageHandler;
+import org.syphercore.gameserver.model.html.styles.ButtonsStyle;
+import org.syphercore.gameserver.model.residences.ClanHall;
+import org.syphercore.gameserver.model.residences.ResidenceFunction;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BypassParser;
 
 /**
  * Clan Hall admin commands.

@@ -1,11 +1,11 @@
 package handlers.voicedcommandhandlers;
 
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.instancemanager.CastleManager;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Door;
-import org.emrgcore.gameserver.model.siege.Castle;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.instancemanager.CastleManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Door;
+import org.syphercore.gameserver.model.siege.Castle;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 public class CastleVCmd implements IVoicedCommandHandler
 {

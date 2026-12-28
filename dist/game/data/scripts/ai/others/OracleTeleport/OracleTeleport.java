@@ -1,14 +1,14 @@
 package ai.others.OracleTeleport;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.enums.QuestSound;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.itemcontainer.Inventory;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.enums.QuestSound;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 import ai.AbstractNpcAI;
 

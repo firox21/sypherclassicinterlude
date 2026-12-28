@@ -2,17 +2,17 @@ package ai.others.MonumentOfHeroes;
 
 import java.util.List;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.CategoryType;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.olympiad.Hero;
-import org.emrgcore.gameserver.model.olympiad.Olympiad;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ExHeroList;
-import org.emrgcore.gameserver.network.serverpackets.ExShowScreenMessage;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.CategoryType;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.olympiad.Hero;
+import org.syphercore.gameserver.model.olympiad.Olympiad;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ExHeroList;
+import org.syphercore.gameserver.network.serverpackets.ExShowScreenMessage;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
 
 import ai.AbstractNpcAI;
 

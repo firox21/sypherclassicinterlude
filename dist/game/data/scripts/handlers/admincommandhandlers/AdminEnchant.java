@@ -2,16 +2,16 @@ package handlers.admincommandhandlers;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.EnchantItemGroupsData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.ItemTemplate;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.itemcontainer.Inventory;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.InventoryUpdate;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.EnchantItemGroupsData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.ItemTemplate;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * This class handles following admin commands: - enchant_armor

@@ -1,9 +1,9 @@
 package handlers.targethandlers.affectobject;
 
-import org.emrgcore.gameserver.handler.IAffectObjectHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.skill.targets.AffectObject;
+import org.syphercore.gameserver.handler.IAffectObjectHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.skill.targets.AffectObject;
 
 public class Clan implements IAffectObjectHandler
 {
@@ -18,7 +18,7 @@ public class Clan implements IAffectObjectHandler
 		final Player player = creature.asPlayer();
 		if (player != null)
 		{
-			final org.emrgcore.gameserver.model.clan.Clan clan = player.getClan();
+			final org.syphercore.gameserver.model.clan.Clan clan = player.getClan();
 			if (clan != null)
 			{
 				return clan == target.getClan();

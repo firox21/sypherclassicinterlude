@@ -1,8 +1,8 @@
 package handlers.itemhandlers;
 
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 public class Elixir extends ItemSkills
 {

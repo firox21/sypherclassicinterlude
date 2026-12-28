@@ -4,22 +4,22 @@ import java.util.List;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.MultisellData;
-import org.emrgcore.gameserver.enums.CategoryType;
-import org.emrgcore.gameserver.handler.BypassHandler;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.olympiad.CompetitionType;
-import org.emrgcore.gameserver.model.olympiad.Olympiad;
-import org.emrgcore.gameserver.model.olympiad.OlympiadGameManager;
-import org.emrgcore.gameserver.model.olympiad.OlympiadGameTask;
-import org.emrgcore.gameserver.model.olympiad.OlympiadManager;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ExOlympiadMatchList;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.MultisellData;
+import org.syphercore.gameserver.enums.CategoryType;
+import org.syphercore.gameserver.handler.BypassHandler;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.olympiad.CompetitionType;
+import org.syphercore.gameserver.model.olympiad.Olympiad;
+import org.syphercore.gameserver.model.olympiad.OlympiadGameManager;
+import org.syphercore.gameserver.model.olympiad.OlympiadGameTask;
+import org.syphercore.gameserver.model.olympiad.OlympiadManager;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ExOlympiadMatchList;
 
 import ai.AbstractNpcAI;
 

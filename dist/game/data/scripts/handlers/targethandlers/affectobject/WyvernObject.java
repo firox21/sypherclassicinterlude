@@ -1,10 +1,10 @@
 package handlers.targethandlers.affectobject;
 
-import org.emrgcore.gameserver.data.xml.CategoryData;
-import org.emrgcore.gameserver.enums.CategoryType;
-import org.emrgcore.gameserver.handler.IAffectObjectHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.skill.targets.AffectObject;
+import org.syphercore.gameserver.data.xml.CategoryData;
+import org.syphercore.gameserver.enums.CategoryType;
+import org.syphercore.gameserver.handler.IAffectObjectHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.skill.targets.AffectObject;
 
 public class WyvernObject implements IAffectObjectHandler
 {

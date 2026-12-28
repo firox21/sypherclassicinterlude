@@ -1,10 +1,10 @@
 package ai.others.Servitors;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.Summon;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.Summon;
 
 import ai.AbstractNpcAI;
 

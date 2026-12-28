@@ -3,16 +3,16 @@ package handlers.admincommandhandlers;
 import java.util.List;
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.data.xml.NpcData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Monster;
-import org.emrgcore.gameserver.model.actor.templates.NpcTemplate;
-import org.emrgcore.gameserver.model.stats.Formulas;
-import org.emrgcore.gameserver.model.stats.Stat;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.data.xml.NpcData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Monster;
+import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
+import org.syphercore.gameserver.model.stats.Formulas;
+import org.syphercore.gameserver.model.stats.Stat;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 /**
  * This class handles following admin commands: - GM = turns GM mode on/off

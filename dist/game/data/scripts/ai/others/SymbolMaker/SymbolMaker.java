@@ -1,9 +1,9 @@
 package ai.others.SymbolMaker;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.HennaEquipList;
-import org.emrgcore.gameserver.network.serverpackets.HennaRemoveList;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.HennaEquipList;
+import org.syphercore.gameserver.network.serverpackets.HennaRemoveList;
 
 import ai.AbstractNpcAI;
 

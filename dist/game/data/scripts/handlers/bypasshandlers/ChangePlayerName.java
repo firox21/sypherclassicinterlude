@@ -1,16 +1,16 @@
 package handlers.bypasshandlers;
 
-import org.emrgcore.gameserver.data.sql.CharInfoTable;
-import org.emrgcore.gameserver.instancemanager.CharacterPremiumPointsManager;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.itemcontainer.PlayerInventory;
-import org.emrgcore.gameserver.network.serverpackets.PartySmallWindowAll;
-import org.emrgcore.gameserver.network.serverpackets.PartySmallWindowDeleteAll;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.data.sql.CharInfoTable;
+import org.syphercore.gameserver.instancemanager.CharacterPremiumPointsManager;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.itemcontainer.PlayerInventory;
+import org.syphercore.gameserver.network.serverpackets.PartySmallWindowAll;
+import org.syphercore.gameserver.network.serverpackets.PartySmallWindowDeleteAll;
+import org.syphercore.gameserver.util.Util;
 
 public class ChangePlayerName implements IBypassHandler
 {

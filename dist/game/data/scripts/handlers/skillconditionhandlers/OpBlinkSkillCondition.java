@@ -1,13 +1,13 @@
 package handlers.skillconditionhandlers;
 
-import org.emrgcore.gameserver.enums.Position;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.skill.ISkillCondition;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.enums.Position;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.skill.ISkillCondition;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.util.Util;
 
 public class OpBlinkSkillCondition implements ISkillCondition
 {

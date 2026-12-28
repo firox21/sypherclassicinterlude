@@ -2,13 +2,13 @@ package ai.others.CastleMercenaryManager;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Merchant;
-import org.emrgcore.gameserver.model.clan.ClanPrivilege;
-import org.emrgcore.gameserver.model.siege.Castle;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Merchant;
+import org.syphercore.gameserver.model.clan.ClanPrivilege;
+import org.syphercore.gameserver.model.siege.Castle;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 import ai.AbstractNpcAI;
 

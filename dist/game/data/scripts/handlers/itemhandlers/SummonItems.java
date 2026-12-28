@@ -1,12 +1,12 @@
 package handlers.itemhandlers;
 
-import org.emrgcore.gameserver.data.xml.PetDataTable;
-import org.emrgcore.gameserver.model.PetData;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.PetItemHolder;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.data.xml.PetDataTable;
+import org.syphercore.gameserver.model.PetData;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.PetItemHolder;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 public class SummonItems extends ItemSkillsTemplate
 {

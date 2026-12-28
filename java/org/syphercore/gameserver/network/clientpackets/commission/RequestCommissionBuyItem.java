@@ -1,0 +1,36 @@
+package org.syphercore.gameserver.network.clientpackets.commission;
+
+import org.syphercore.gameserver.instancemanager.ItemCommissionManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.clientpackets.ClientPacket;
+import org.syphercore.gameserver.network.serverpackets.commission.ExCloseCommission;
+
+public class RequestCommissionBuyItem extends ClientPacket
+{
+	private long _commissionId;
+	
+	@Override
+	protected void readImpl()
+	{
+		_commissionId = readLong();
+		// readInt(); // CommissionItemType
+	}
+	
+	@Override
+	protected void runImpl()
+	{
+		final Player player = getPlayer();
+		if (player == null)
+		{
+			return;
+		}
+		
+		if (!ItemCommissionManager.isPlayerAllowedToInteract(player))
+		{
+			player.sendPacket(ExCloseCommission.STATIC_PACKET);
+			return;
+		}
+		
+		ItemCommissionManager.getInstance().buyItem(player, _commissionId);
+	}
+}

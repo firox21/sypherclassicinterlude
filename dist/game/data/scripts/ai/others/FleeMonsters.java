@@ -1,13 +1,13 @@
 package ai.others;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.Summon;
-import org.emrgcore.gameserver.model.interfaces.ILocational;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.Summon;
+import org.syphercore.gameserver.model.interfaces.ILocational;
+import org.syphercore.gameserver.util.Util;
 
 import ai.AbstractNpcAI;
 

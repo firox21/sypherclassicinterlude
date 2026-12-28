@@ -1,11 +1,11 @@
 package handlers.playeractions;
 
-import org.emrgcore.gameserver.handler.IPlayerActionHandler;
-import org.emrgcore.gameserver.model.ActionDataHolder;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.Summon;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.handler.IPlayerActionHandler;
+import org.syphercore.gameserver.model.ActionDataHolder;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.Summon;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 /**
  * Unsummon Servitor player action handler.

@@ -1,13 +1,13 @@
 package handlers.bypasshandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.AutoPotionSettingsHolder;
-import org.emrgcore.gameserver.model.holders.AutoPotionSettingsHolder.PotionType;
-import org.emrgcore.gameserver.taskmanager.AutoPotionTaskManager;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.AutoPotionSettingsHolder;
+import org.syphercore.gameserver.model.holders.AutoPotionSettingsHolder.PotionType;
+import org.syphercore.gameserver.taskmanager.AutoPotionTaskManager;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Settings sent by the client's auto potions window (AutoPotionWnd), such as "autopotion cp 90 hp 0 mp 83". 0 means off.

@@ -3,17 +3,17 @@ package handlers.itemhandlers;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.emrgcore.gameserver.enums.ItemSkillType;
-import org.emrgcore.gameserver.enums.ShotType;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.Summon;
-import org.emrgcore.gameserver.model.holders.ItemSkillHolder;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.MagicSkillUse;
-import org.emrgcore.gameserver.util.Broadcast;
+import org.syphercore.gameserver.enums.ItemSkillType;
+import org.syphercore.gameserver.enums.ShotType;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.Summon;
+import org.syphercore.gameserver.model.holders.ItemSkillHolder;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.MagicSkillUse;
+import org.syphercore.gameserver.util.Broadcast;
 
 /**
  * Beast SpiritShot Handler

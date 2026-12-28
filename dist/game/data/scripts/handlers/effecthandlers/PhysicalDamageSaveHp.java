@@ -1,15 +1,15 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.ShotType;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.stats.Formulas;
-import org.emrgcore.gameserver.model.stats.Stat;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.ShotType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.stats.Formulas;
+import org.syphercore.gameserver.model.stats.Stat;
 
 /**
  * Physical damage effect implementation.<br>

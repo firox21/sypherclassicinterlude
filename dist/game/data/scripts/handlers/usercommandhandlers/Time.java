@@ -3,14 +3,14 @@ package handlers.usercommandhandlers;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.NpcData;
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.templates.NpcTemplate;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
-import org.emrgcore.gameserver.taskmanager.GameTimeTaskManager;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.NpcData;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.taskmanager.GameTimeTaskManager;
 
 import baylee.BayleeUtils;
 import baylee.SystemParserHandler;

@@ -3,13 +3,13 @@ package handlers.communityboard;
 import java.util.Arrays;
 import java.util.stream.Collectors;
 
-import org.emrgcore.gameserver.data.sql.ClanTable;
-import org.emrgcore.gameserver.handler.CommunityBoardHandler;
-import org.emrgcore.gameserver.handler.IWriteBoardHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.data.sql.ClanTable;
+import org.syphercore.gameserver.handler.CommunityBoardHandler;
+import org.syphercore.gameserver.handler.IWriteBoardHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Clan board.

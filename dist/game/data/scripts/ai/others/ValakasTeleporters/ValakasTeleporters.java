@@ -1,16 +1,16 @@
 package ai.others.ValakasTeleporters;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.DoorData;
-import org.emrgcore.gameserver.instancemanager.GrandBossManager;
-import org.emrgcore.gameserver.instancemanager.QuestManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.GrandBoss;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.zone.type.BossZone;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.DoorData;
+import org.syphercore.gameserver.instancemanager.GrandBossManager;
+import org.syphercore.gameserver.instancemanager.QuestManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.GrandBoss;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.zone.type.BossZone;
 
 import ai.AbstractNpcAI;
 import ai.bosses.Valakas.Valakas;

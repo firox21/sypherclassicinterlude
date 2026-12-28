@@ -1,16 +1,16 @@
 package handlers.actionhandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.InstanceType;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.handler.IActionHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.EventDispatcher;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.npc.OnNpcFirstTalk;
+import org.syphercore.Config;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.InstanceType;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.handler.IActionHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.EventDispatcher;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.npc.OnNpcFirstTalk;
 
 public class NpcAction implements IActionHandler
 {

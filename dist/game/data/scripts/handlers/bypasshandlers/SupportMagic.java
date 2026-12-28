@@ -1,14 +1,14 @@
 package handlers.bypasshandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.CategoryType;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.Summon;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.CategoryType;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.Summon;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.skill.SkillCaster;
 
 public class SupportMagic implements IBypassHandler
 {

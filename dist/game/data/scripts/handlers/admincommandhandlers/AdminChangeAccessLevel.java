@@ -4,17 +4,17 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
-import org.emrgcore.commons.database.DatabaseFactory;
-import org.emrgcore.gameserver.data.xml.AdminData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.AccessLevel;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.Disconnection;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.LeaveWorld;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.commons.database.DatabaseFactory;
+import org.syphercore.gameserver.data.xml.AdminData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.AccessLevel;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.Disconnection;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.LeaveWorld;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * Change access level command handler.

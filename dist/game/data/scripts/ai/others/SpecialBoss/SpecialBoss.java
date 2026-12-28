@@ -1,11 +1,11 @@
 package ai.others.SpecialBoss;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.instancemanager.SpecialBossManager;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.Config;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.instancemanager.SpecialBossManager;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
 
 import ai.AbstractNpcAI;
 

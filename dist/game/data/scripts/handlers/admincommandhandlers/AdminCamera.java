@@ -1,11 +1,11 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.AbstractScript;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.AbstractScript;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * Camera commands.

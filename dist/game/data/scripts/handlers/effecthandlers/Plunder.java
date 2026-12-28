@@ -2,18 +2,18 @@ package handlers.effecthandlers;
 
 import java.util.Collection;
 
-import org.emrgcore.gameserver.ai.CtrlEvent;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Monster;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.holders.ItemHolder;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.stats.Formulas;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.ai.CtrlEvent;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Monster;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.holders.ItemHolder;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.stats.Formulas;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 public class Plunder extends AbstractEffect
 {

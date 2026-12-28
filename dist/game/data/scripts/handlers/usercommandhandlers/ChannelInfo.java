@@ -1,10 +1,10 @@
 package handlers.usercommandhandlers;
 
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.model.CommandChannel;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.ExMultiPartyCommandChannelInfo;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.model.CommandChannel;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.ExMultiPartyCommandChannelInfo;
 
 /**
  * Channel Info user command.

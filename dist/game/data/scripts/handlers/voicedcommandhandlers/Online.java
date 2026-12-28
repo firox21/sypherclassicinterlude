@@ -1,9 +1,9 @@
 package handlers.voicedcommandhandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
 
 public class Online implements IVoicedCommandHandler
 {

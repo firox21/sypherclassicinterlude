@@ -1,16 +1,16 @@
 package ai.bosses.Sailren;
 
-import org.emrgcore.gameserver.enums.TeleportWhereType;
-import org.emrgcore.gameserver.instancemanager.GlobalVariablesManager;
-import org.emrgcore.gameserver.instancemanager.ZoneManager;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.RaidBoss;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.zone.type.NoRestartZone;
-import org.emrgcore.gameserver.network.serverpackets.SpecialCamera;
+import org.syphercore.gameserver.enums.TeleportWhereType;
+import org.syphercore.gameserver.instancemanager.GlobalVariablesManager;
+import org.syphercore.gameserver.instancemanager.ZoneManager;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.RaidBoss;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.zone.type.NoRestartZone;
+import org.syphercore.gameserver.network.serverpackets.SpecialCamera;
 
 import ai.AbstractNpcAI;
 

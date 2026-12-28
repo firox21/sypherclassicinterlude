@@ -2,15 +2,15 @@ package handlers.admincommandhandlers;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.gameserver.data.xml.BuyListData;
-import org.emrgcore.gameserver.data.xml.MultisellData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.buylist.ProductList;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.BuyList;
-import org.emrgcore.gameserver.network.serverpackets.ExBuySellList;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.data.xml.BuyListData;
+import org.syphercore.gameserver.data.xml.MultisellData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.buylist.ProductList;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.BuyList;
+import org.syphercore.gameserver.network.serverpackets.ExBuySellList;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * This class handles following admin commands:

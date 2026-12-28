@@ -1,10 +1,10 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.itemcontainer.PlayerInventory;
-import org.emrgcore.gameserver.network.serverpackets.InventoryUpdate;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.itemcontainer.PlayerInventory;
+import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
 
 public class AdminDestroyItems implements IAdminCommandHandler
 {

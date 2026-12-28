@@ -1,17 +1,17 @@
 package handlers.actionhandlers;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.data.xml.ClanHallData;
-import org.emrgcore.gameserver.enums.InstanceType;
-import org.emrgcore.gameserver.handler.IActionHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Door;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.holders.DoorRequestHolder;
-import org.emrgcore.gameserver.model.residences.ClanHall;
-import org.emrgcore.gameserver.network.serverpackets.ConfirmDlg;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.data.xml.ClanHallData;
+import org.syphercore.gameserver.enums.InstanceType;
+import org.syphercore.gameserver.handler.IActionHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Door;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.holders.DoorRequestHolder;
+import org.syphercore.gameserver.model.residences.ClanHall;
+import org.syphercore.gameserver.network.serverpackets.ConfirmDlg;
 
 public class DoorAction implements IActionHandler
 {

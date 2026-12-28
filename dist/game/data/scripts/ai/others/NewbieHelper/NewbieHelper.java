@@ -1,10 +1,10 @@
 package ai.others.NewbieHelper;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
+import org.syphercore.Config;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
 
 import ai.AbstractNpcAI;
 import quests.Q00255_Tutorial.Q00255_Tutorial;

@@ -1,11 +1,11 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.stats.Stat;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.stats.Stat;
 
 public class MaxCp extends AbstractStatEffect
 {

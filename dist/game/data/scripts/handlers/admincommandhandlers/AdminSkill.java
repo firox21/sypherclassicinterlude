@@ -10,27 +10,27 @@ import java.util.TreeMap;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-import org.emrgcore.commons.util.StringUtil;
-import org.emrgcore.gameserver.data.xml.ClassListData;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.data.xml.SkillTreeData;
-import org.emrgcore.gameserver.enums.ClassId;
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.SkillLearn;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.html.PageBuilder;
-import org.emrgcore.gameserver.model.html.PageResult;
-import org.emrgcore.gameserver.model.html.styles.ButtonsStyle;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.AcquireSkillList;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.PledgeSkillList;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.commons.util.StringUtil;
+import org.syphercore.gameserver.data.xml.ClassListData;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.data.xml.SkillTreeData;
+import org.syphercore.gameserver.enums.ClassId;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.SkillLearn;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.html.PageBuilder;
+import org.syphercore.gameserver.model.html.PageResult;
+import org.syphercore.gameserver.model.html.styles.ButtonsStyle;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.AcquireSkillList;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.PledgeSkillList;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 public class AdminSkill implements IAdminCommandHandler
 {
