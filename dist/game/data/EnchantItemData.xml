@@ -195,19 +195,16 @@
 
 	<!-- Scroll: Enchant Power Shirt -->
 	<enchant id="21581" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt -->
 	</enchant>
 
-	<!-- Blessed Scroll: Enchant Power Shirt -->
-	<enchant id="21582" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
-		<item id="21706" /> <!-- Power Shirt -->
+	<!-- Blessed Scroll: Enchant Sypher Shirt -->
+	<enchant id="21582" maxEnchant="10" scrollGroupId="1">
+		<item id="21580" /> <!-- Sypher Shirt -->
 	</enchant>
 
 	<!-- Blessed Scroll: Enchant Power Shirt -->
 	<enchant id="21707" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt -->
 	</enchant>
 
@@ -225,7 +222,6 @@
 
 	<!-- Blessed Olf's T-shirt Enchant Scroll - Event -->
 	<enchant id="21707" maxEnchant="10">
-		<item id="21580" /> <!-- Olf's T-shirt -->
 		<item id="21706" /> <!-- Olf's T-shirt (Event) -->
 	</enchant>
 
@@ -472,20 +468,16 @@
 
 	<!-- Scroll: Enchant Power Shirt -->
 	<enchant id="22904" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt (Event) -->
 		<item id="23085" /> <!-- Power Shirt (Event) -->
 		<item id="34732" /> <!-- Exchanged Power Shirt (Event) -->
-		<item id="21580" /> <!-- Shiny Elemental power Shirt -->
 	</enchant>
 
 	<!-- Scroll: Enchant Elemental Shirt -->
 	<enchant id="25792" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt (Event) -->
 		<item id="23085" /> <!-- Power Shirt (Event) -->
 		<item id="34732" /> <!-- Exchanged Power Shirt (Event) -->
-		<item id="21580" /> <!-- Shiny Elemental power Shirt -->
 		<item id="23240" /> <!-- Pa'agrio's Shirt -->
 		<item id="23241" /> <!-- Sayha's Shirt -->
 		<item id="23242" /> <!-- Eva's Shirt -->
@@ -508,11 +500,9 @@
 
 	<!-- Scroll: Enchant Elemental Shirt -->
 	<enchant id="34627" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt (Event) -->
 		<item id="23085" /> <!-- Power Shirt (Event) -->
 		<item id="34732" /> <!-- Exchanged Power Shirt (Event) -->
-		<item id="21580" /> <!-- Shiny Elemental power Shirt -->
 		<item id="23240" /> <!-- Pa'agrio's Shirt -->
 		<item id="23241" /> <!-- Sayha's Shirt -->
 		<item id="23242" /> <!-- Eva's Shirt -->
@@ -534,11 +524,9 @@
 
 	<!-- Blessed Scroll: Enchant Power Shirt -->
 	<enchant id="22905" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt (Event) -->
 		<item id="23085" /> <!-- Power Shirt (Event) -->
 		<item id="34732" /> <!-- Exchanged Power Shirt (Event) -->
-		<item id="21580" /> <!-- Shiny Elemental power Shirt -->
 		<item id="23240" /> <!-- Pa'agrio's Shirt -->
 		<item id="23241" /> <!-- Sayha's Shirt -->
 		<item id="23242" /> <!-- Eva's Shirt -->
@@ -560,11 +548,9 @@
 
 	<!-- Blessed Scroll: Enchant Elemental Shirt -->
 	<enchant id="25793" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt (Event) -->
 		<item id="23085" /> <!-- Power Shirt (Event) -->
 		<item id="34732" /> <!-- Exchanged Power Shirt (Event) -->
-		<item id="21580" /> <!-- Shiny Elemental power Shirt -->
 		<item id="23240" /> <!-- Pa'agrio's Shirt -->
 		<item id="23241" /> <!-- Sayha's Shirt -->
 		<item id="23242" /> <!-- Eva's Shirt -->
@@ -586,11 +572,9 @@
 
 	<!-- Blessed Scroll: Enchant Elemental Power Shirt -->
 	<enchant id="23241" maxEnchant="10">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt (Event) -->
 		<item id="23085" /> <!-- Power Shirt (Event) -->
 		<item id="34732" /> <!-- Exchanged Power Shirt (Event) -->
-		<item id="21580" /> <!-- Shiny Elemental power Shirt -->
 		<item id="23240" /> <!-- Pa'agrio's Shirt -->
 		<item id="23241" /> <!-- Sayha's Shirt -->
 		<item id="23242" /> <!-- Eva's Shirt -->
@@ -612,11 +596,9 @@
 
 	<!-- Shining Scroll: Enchant Elemental Shirt -->
 	<enchant id="23241" maxEnchant="8">
-		<item id="21580" /> <!-- Power Shirt -->
 		<item id="21706" /> <!-- Power Shirt (Event) -->
 		<item id="23085" /> <!-- Power Shirt (Event) -->
 		<item id="34732" /> <!-- Exchanged Power Shirt (Event) -->
-		<item id="21580" /> <!-- Shiny Elemental power Shirt -->
 		<item id="23240" /> <!-- Pa'agrio's Shirt -->
 		<item id="23241" /> <!-- Sayha's Shirt -->
 		<item id="23242" /> <!-- Eva's Shirt -->

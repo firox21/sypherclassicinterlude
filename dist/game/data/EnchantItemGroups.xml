@@ -41,6 +41,19 @@
 		<current enchant="16-65535" chance="0" />
 	</enchantRateGroup>
 
+	<!-- Sypher Shirt enchant group. -->
+	<enchantRateGroup name="SYPHER_SHIRT_GROUP">
+		<current enchant="0-2" chance="100" />
+		<current enchant="3-3" chance="75" />
+		<current enchant="4-4" chance="66" />
+		<current enchant="5-5" chance="50" />
+		<current enchant="6-6" chance="33" />
+		<current enchant="7-7" chance="25" />
+		<current enchant="8-8" chance="15" />
+		<current enchant="9-9" chance="8" />
+		<current enchant="10-65535" chance="0" />
+	</enchantRateGroup>
+
 	<!-- Default scrolls enchanting route line. -->
 	<enchantScrollGroup id="0">
 		<!-- Bind armor group to all item slots except full armor. -->
@@ -74,6 +87,12 @@
 		<enchantRate group="MAGE_WEAPON_GROUP">
 			<item slot="rhand" magicWeapon="true" /> <!-- Right hand: Weapons, Magic weapon -->
 			<item slot="lrhand" magicWeapon="true" /> <!-- Two hands: Weapons, Magic weapon -->
+		</enchantRate>
+	</enchantScrollGroup>
+	<!-- Blessed Scroll: Enchant Sypher Shirt. -->
+	<enchantScrollGroup id="1">
+		<enchantRate group="SYPHER_SHIRT_GROUP">
+			<item itemId="21580" /> <!-- Sypher Shirt -->
 		</enchantRate>
 	</enchantScrollGroup>
 </list>
