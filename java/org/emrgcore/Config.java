@@ -26,6 +26,7 @@ import java.util.Collections;
 import java.util.Enumeration;
 import java.util.HashMap;
 import java.util.HashSet;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Properties;
@@ -2785,20 +2786,20 @@ public class Config
 			AUTO_CP_PERCENTAGE = autoPotionsConfig.getInt("AutoCpPercentage", 70);
 			AUTO_HP_PERCENTAGE = autoPotionsConfig.getInt("AutoHpPercentage", 70);
 			AUTO_MP_PERCENTAGE = autoPotionsConfig.getInt("AutoMpPercentage", 70);
-			AUTO_CP_ITEM_IDS = new HashSet<>();
+			AUTO_CP_ITEM_IDS = new LinkedHashSet<>();
 			for (String s : autoPotionsConfig.getString("AutoCpItemIds", "0").split(","))
 			{
-				AUTO_CP_ITEM_IDS.add(Integer.parseInt(s));
+				AUTO_CP_ITEM_IDS.add(Integer.parseInt(s.trim()));
 			}
-			AUTO_HP_ITEM_IDS = new HashSet<>();
+			AUTO_HP_ITEM_IDS = new LinkedHashSet<>();
 			for (String s : autoPotionsConfig.getString("AutoHpItemIds", "0").split(","))
 			{
-				AUTO_HP_ITEM_IDS.add(Integer.parseInt(s));
+				AUTO_HP_ITEM_IDS.add(Integer.parseInt(s.trim()));
 			}
-			AUTO_MP_ITEM_IDS = new HashSet<>();
+			AUTO_MP_ITEM_IDS = new LinkedHashSet<>();
 			for (String s : autoPotionsConfig.getString("AutoMpItemIds", "0").split(","))
 			{
-				AUTO_MP_ITEM_IDS.add(Integer.parseInt(s));
+				AUTO_MP_ITEM_IDS.add(Integer.parseInt(s.trim()));
 			}
 			
 			// Load Banking config file (if exists)
