@@ -23,6 +23,7 @@ import org.emrgcore.gameserver.util.Util;
 public class RequestBRBuyProduct extends ClientPacket
 {
 	private static final int HERO_COINS = 23805;
+	private static final int MAX_COUNT = 100; // The most the client shop window lets a player enter.
 	
 	private int _brId;
 	private int _count;
@@ -129,11 +130,13 @@ public class RequestBRBuyProduct extends ClientPacket
 			// Update account variables.
 			if (item.getAccountDailyLimit() > 0)
 			{
-				player.getAccountVariables().set(AccountVariables.PRIME_SHOP_PRODUCT_DAILY_COUNT + item.getBrId(), player.getAccountVariables().getInt(AccountVariables.PRIME_SHOP_PRODUCT_DAILY_COUNT + item.getBrId(), 0) + (item.getCount() * _count));
+				final String dailyCountKey = AccountVariables.PRIME_SHOP_PRODUCT_DAILY_COUNT + item.getBrId();
+				player.getAccountVariables().set(dailyCountKey, player.getAccountVariables().getInt(dailyCountKey, 0) + _count);
 			}
-			else if (item.getAccountBuyLimit() > 0)
+			if (item.getAccountBuyLimit() > 0)
 			{
-				player.getAccountVariables().set(AccountVariables.PRIME_SHOP_PRODUCT_COUNT + item.getBrId(), player.getAccountVariables().getInt(AccountVariables.PRIME_SHOP_PRODUCT_COUNT + item.getBrId(), 0) + (item.getCount() * _count));
+				final String buyCountKey = AccountVariables.PRIME_SHOP_PRODUCT_COUNT + item.getBrId();
+				player.getAccountVariables().set(buyCountKey, player.getAccountVariables().getInt(buyCountKey, 0) + _count);
 			}
 			
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.SUCCESS));
@@ -154,11 +157,11 @@ public class RequestBRBuyProduct extends ClientPacket
 		final long currentTime = System.currentTimeMillis() / 1000;
 		if (item == null)
 		{
+			// Not punished: the shop may have been reloaded while the player had the window open.
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_PRODUCT));
-			Util.handleIllegalPlayerAction(player, player + " tried to buy invalid brId from Prime", Config.DEFAULT_PUNISH);
 			return false;
 		}
-		else if ((count < 1) || (count > 99))
+		else if ((count < 1) || (count > MAX_COUNT))
 		{
 			Util.handleIllegalPlayerAction(player, player + " tried to buy invalid itemcount [" + count + "] from Prime", Config.DEFAULT_PUNISH);
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER_STATE));

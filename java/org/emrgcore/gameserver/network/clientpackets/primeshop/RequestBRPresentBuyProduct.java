@@ -16,6 +16,7 @@ import org.emrgcore.gameserver.model.itemcontainer.Inventory;
 import org.emrgcore.gameserver.model.itemcontainer.Mail;
 import org.emrgcore.gameserver.model.primeshop.PrimeShopGroup;
 import org.emrgcore.gameserver.model.primeshop.PrimeShopItem;
+import org.emrgcore.gameserver.model.variables.AccountVariables;
 import org.emrgcore.gameserver.network.clientpackets.ClientPacket;
 import org.emrgcore.gameserver.network.serverpackets.primeshop.ExBRBuyProduct;
 import org.emrgcore.gameserver.network.serverpackets.primeshop.ExBRGamePoint;
@@ -24,6 +25,7 @@ import org.emrgcore.gameserver.util.Util;
 public class RequestBRPresentBuyProduct extends ClientPacket
 {
 	private static final int HERO_COINS = 23805;
+	private static final int MAX_COUNT = 100; // The most the client shop window lets a player enter.
 	
 	private int _brId;
 	private int _count;
@@ -67,15 +69,9 @@ public class RequestBRPresentBuyProduct extends ClientPacket
 		
 		final PrimeShopGroup item = PrimeShopData.getInstance().getItem(_brId);
 		
-		if (item.isVipGift())
-		{
-			player.sendMessage("You cannot gift a Vip Gift!");
-			return;
-		}
-		
 		if (validatePlayer(item, _count, player))
 		{
-			final int price = item.getPrice() * _count;
+			final long price = (long) item.getPrice() * _count;
 			if (price < 1)
 			{
 				player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.LACK_OF_POINT));
@@ -101,7 +97,7 @@ public class RequestBRPresentBuyProduct extends ClientPacket
 			}
 			else if (paymentId == 0)
 			{
-				if (!player.tryDeductPrimePoints(price))
+				if ((price > Integer.MAX_VALUE) || !player.tryDeductPrimePoints((int) price))
 				{
 					player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.LACK_OF_POINT));
 					player.removeRequest(PrimeShopRequest.class);
@@ -111,6 +107,19 @@ public class RequestBRPresentBuyProduct extends ClientPacket
 				{
 					player.updateVipPoints(price);
 				}
+			}
+			
+			// A gift counts towards the limits of the buyer, otherwise gifts bypass them.
+			final AccountVariables accountVariables = player.getAccountVariables();
+			if (item.getAccountDailyLimit() > 0)
+			{
+				final String dailyCountKey = AccountVariables.PRIME_SHOP_PRODUCT_DAILY_COUNT + item.getBrId();
+				accountVariables.set(dailyCountKey, accountVariables.getInt(dailyCountKey, 0) + _count);
+			}
+			if (item.getAccountBuyLimit() > 0)
+			{
+				final String buyCountKey = AccountVariables.PRIME_SHOP_PRODUCT_COUNT + item.getBrId();
+				accountVariables.set(buyCountKey, accountVariables.getInt(buyCountKey, 0) + _count);
 			}
 			
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.SUCCESS));
@@ -139,11 +148,11 @@ public class RequestBRPresentBuyProduct extends ClientPacket
 		final long currentTime = System.currentTimeMillis() / 1000;
 		if (item == null)
 		{
+			// Not punished: the shop may have been reloaded while the player had the window open.
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_PRODUCT));
-			Util.handleIllegalPlayerAction(player, player + " tried to buy invalid brId from Prime", Config.DEFAULT_PUNISH);
 			return false;
 		}
-		else if ((count < 1) || (count > 99))
+		else if ((count < 1) || (count > MAX_COUNT))
 		{
 			Util.handleIllegalPlayerAction(player, player + " tried to buy invalid itemcount [" + count + "] from Prime", Config.DEFAULT_PUNISH);
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER_STATE));
@@ -185,19 +194,23 @@ public class RequestBRPresentBuyProduct extends ClientPacket
 			return false;
 		}
 		
-		final int weight = item.getWeight() * count;
-		final long slots = item.getCount() * count;
-		if (player.getInventory().validateWeight(weight))
+		// The reply unlocks the gift window, the message alone leaves it waiting.
+		if (item.isVipGift())
 		{
-			if (!player.getInventory().validateCapacity(slots))
-			{
-				player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVENTORY_OVERFLOW));
-				return false;
-			}
+			player.sendMessage("You cannot gift a Vip Gift!");
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_PRODUCT));
+			return false;
 		}
-		else
+		
+		// The items go by mail, so only the limits of the buyer matter, not the inventory.
+		final AccountVariables accountVariables = player.getAccountVariables();
+		final int dailyLimit = item.getAccountDailyLimit();
+		final int buyLimit = item.getAccountBuyLimit();
+		final boolean overDailyLimit = (dailyLimit > 0) && ((count + accountVariables.getInt(AccountVariables.PRIME_SHOP_PRODUCT_DAILY_COUNT + item.getBrId(), 0)) > dailyLimit);
+		final boolean overBuyLimit = (buyLimit > 0) && ((count + accountVariables.getInt(AccountVariables.PRIME_SHOP_PRODUCT_COUNT + item.getBrId(), 0)) > buyLimit);
+		if (overDailyLimit || overBuyLimit || (item.getVipTier() > player.getVipTier()))
 		{
-			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVENTORY_OVERFLOW));
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.SOLD_OUT));
 			return false;
 		}
 		
