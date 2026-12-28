@@ -121,7 +121,10 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	@Override
 	public String onFirstTalk(Npc npc, Player player)
 	{
-		showPage(player, "main");
+		if (!isRefused(player))
+		{
+			showPage(player, "main");
+		}
 		return null;
 	}
 	
@@ -148,9 +151,8 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	@Override
 	public boolean useVoicedCommand(String command, Player player, String params)
 	{
-		if (!canReach(player))
+		if (isRefused(player))
 		{
-			player.sendMessage(NAME + " answers only in peaceful zones.");
 			return false;
 		}
 		
@@ -170,9 +172,8 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	@Override
 	public boolean useBypass(String command, Player player, Creature origin)
 	{
-		if (!canReach(player))
+		if (isRefused(player))
 		{
-			player.sendMessage(NAME + " answers only in peaceful zones or when you stand next to her.");
 			return false;
 		}
 		
@@ -212,12 +213,6 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 			}
 		}
 		
-		final String refusal = getRefusal(player);
-		if (refusal != null)
-		{
-			player.sendMessage(refusal);
-			return;
-		}
 		if (isTooFast(player))
 		{
 			player.sendMessage("Slow down a little, then click again.");
@@ -296,12 +291,28 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		return action.equals("save") || action.equals("use") || action.equals("share");
 	}
 	
-	/** @return why the player may not be buffed now, or null */
+	/** Christina works everywhere on the map, only the state of the player counts. Tells the player why when she refuses. */
+	private static boolean isRefused(Player player)
+	{
+		final String refusal = getRefusal(player);
+		if (refusal == null)
+		{
+			return false;
+		}
+		player.sendMessage(refusal);
+		return true;
+	}
+	
+	/** @return why the player may not use Christina now, or null */
 	private static String getRefusal(Player player)
 	{
 		if (player.isInOlympiadMode())
 		{
 			return NAME + " does not buff in the Olympiad.";
+		}
+		if (player.isOnEvent())
+		{
+			return NAME + " does not buff during an event.";
 		}
 		if (player.isInSiege() || player.isInsideZone(ZoneId.SIEGE))
 		{
@@ -332,12 +343,6 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		}
 		_lastClicks.put(player.getObjectId(), now);
 		return false;
-	}
-	
-	/** @return true when the player stands next to Christina or in a peaceful zone */
-	private boolean canReach(Player player)
-	{
-		return player.isInsideZone(ZoneId.PEACE) || (findNpc(player) != null);
 	}
 	
 	private Npc findNpc(Player player)
