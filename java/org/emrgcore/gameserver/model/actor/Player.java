@@ -203,6 +203,7 @@ import org.emrgcore.gameserver.model.fishing.Fish;
 import org.emrgcore.gameserver.model.fishing.Fishing;
 import org.emrgcore.gameserver.model.holders.AttendanceInfoHolder;
 import org.emrgcore.gameserver.model.holders.AutoPlaySettingsHolder;
+import org.emrgcore.gameserver.model.holders.AutoPotionSettingsHolder;
 import org.emrgcore.gameserver.model.holders.AutoUseSettingsHolder;
 import org.emrgcore.gameserver.model.holders.ItemHolder;
 import org.emrgcore.gameserver.model.holders.MovieHolder;
@@ -885,6 +886,7 @@ public class Player extends Playable {
 
 	private final AutoPlaySettingsHolder _autoPlaySettings = new AutoPlaySettingsHolder();
 	private final AutoUseSettingsHolder _autoUseSettings = new AutoUseSettingsHolder();
+	private final AutoPotionSettingsHolder _autoPotionSettings = new AutoPotionSettingsHolder();
 	private final AtomicBoolean _autoPlaying = new AtomicBoolean();
 
 	private byte _vipTier = 0;
@@ -12417,6 +12419,10 @@ public class Player extends Playable {
 
 	public AutoUseSettingsHolder getAutoUseSettings() {
 		return _autoUseSettings;
+	}
+
+	public AutoPotionSettingsHolder getAutoPotionSettings() {
+		return _autoPotionSettings;
 	}
 
 	public void setAutoPlaying(boolean value) {

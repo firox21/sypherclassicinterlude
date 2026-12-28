@@ -1,18 +1,34 @@
 package org.emrgcore.gameserver.taskmanager;
 
+import java.util.List;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.logging.Level;
+import java.util.logging.Logger;
 
 import org.emrgcore.Config;
 import org.emrgcore.commons.threads.ThreadPool;
+import org.emrgcore.gameserver.handler.IItemHandler;
 import org.emrgcore.gameserver.handler.ItemHandler;
 import org.emrgcore.gameserver.model.actor.Player;
+import org.emrgcore.gameserver.model.events.EventDispatcher;
+import org.emrgcore.gameserver.model.events.EventType;
+import org.emrgcore.gameserver.model.events.impl.item.OnItemUse;
+import org.emrgcore.gameserver.model.holders.AutoPotionSettingsHolder;
+import org.emrgcore.gameserver.model.holders.AutoPotionSettingsHolder.PotionType;
+import org.emrgcore.gameserver.model.holders.ItemSkillHolder;
 import org.emrgcore.gameserver.model.item.instance.Item;
+import org.emrgcore.gameserver.model.skill.Skill;
+import org.emrgcore.gameserver.model.zone.ZoneId;
+import org.emrgcore.gameserver.network.serverpackets.ExUseSharedGroupItem;
 
 public class AutoPotionTaskManager implements Runnable
 {
+	private static final Logger LOGGER = Logger.getLogger(AutoPotionTaskManager.class.getName());
+	
 	private static final Set<Player> PLAYERS = ConcurrentHashMap.newKeySet();
-	private static boolean _working = false;
+	private static final AtomicBoolean WORKING = new AtomicBoolean();
 	
 	protected AutoPotionTaskManager()
 	{
@@ -22,94 +38,154 @@ public class AutoPotionTaskManager implements Runnable
 	@Override
 	public void run()
 	{
-		if (_working)
+		if (!WORKING.compareAndSet(false, true))
 		{
 			return;
 		}
-		_working = true;
 		
-		if (!PLAYERS.isEmpty())
+		try
 		{
-			PLAYER: for (Player player : PLAYERS)
+			for (Player player : PLAYERS)
 			{
-				if ((player == null) || player.isAlikeDead() || (player.isOnlineInt() != 1) || (!Config.AUTO_POTIONS_IN_OLYMPIAD && player.isInOlympiadMode()))
+				try
 				{
-					remove(player);
-					continue PLAYER;
-				}
-				
-				boolean success = false;
-				if (Config.AUTO_HP_ENABLED)
-				{
-					final boolean restoreHP = ((player.getStatus().getCurrentHp() / player.getMaxHp()) * 100) < Config.AUTO_HP_PERCENTAGE;
-					HP: for (int itemId : Config.AUTO_HP_ITEM_IDS)
+					if ((player.isOnlineInt() == 0) || (player.isInOfflineMode() && !player.isOfflinePlay()))
 					{
-						final Item hpPotion = player.getInventory().getItemByItemId(itemId);
-						if ((hpPotion != null) && (hpPotion.getCount() > 0))
+						remove(player);
+					}
+					else if (canUsePotions(player))
+					{
+						for (PotionType type : PotionType.values())
 						{
-							success = true;
-							if (restoreHP)
-							{
-								ItemHandler.getInstance().getHandler(hpPotion.getEtcItem()).useItem(player, hpPotion, false);
-								player.sendMessage("Auto potion: Restored HP.");
-								break HP;
-							}
+							usePotion(player, type);
 						}
 					}
 				}
-				if (Config.AUTO_CP_ENABLED)
+				catch (Exception e)
 				{
-					final boolean restoreCP = ((player.getStatus().getCurrentCp() / player.getMaxCp()) * 100) < Config.AUTO_CP_PERCENTAGE;
-					CP: for (int itemId : Config.AUTO_CP_ITEM_IDS)
-					{
-						final Item cpPotion = player.getInventory().getItemByItemId(itemId);
-						if ((cpPotion != null) && (cpPotion.getCount() > 0))
-						{
-							success = true;
-							if (restoreCP)
-							{
-								ItemHandler.getInstance().getHandler(cpPotion.getEtcItem()).useItem(player, cpPotion, false);
-								player.sendMessage("Auto potion: Restored CP.");
-								break CP;
-							}
-						}
-					}
-				}
-				if (Config.AUTO_MP_ENABLED)
-				{
-					final boolean restoreMP = ((player.getStatus().getCurrentMp() / player.getMaxMp()) * 100) < Config.AUTO_MP_PERCENTAGE;
-					MP: for (int itemId : Config.AUTO_MP_ITEM_IDS)
-					{
-						final Item mpPotion = player.getInventory().getItemByItemId(itemId);
-						if ((mpPotion != null) && (mpPotion.getCount() > 0))
-						{
-							success = true;
-							if (restoreMP)
-							{
-								ItemHandler.getInstance().getHandler(mpPotion.getEtcItem()).useItem(player, mpPotion, false);
-								player.sendMessage("Auto potion: Restored MP.");
-								break MP;
-							}
-						}
-					}
-				}
-				
-				if (!success)
-				{
-					player.sendMessage("Auto potion: You are out of potions!");
+					LOGGER.log(Level.WARNING, "Auto potion problem for " + player, e);
 				}
 			}
 		}
+		finally
+		{
+			WORKING.set(false);
+		}
+	}
+	
+	/**
+	 * Same restrictions as using an item by hand.
+	 * @param player the player
+	 * @return {@code true} if the player can use potions now
+	 */
+	private boolean canUsePotions(Player player)
+	{
+		if (player.isAlikeDead() || player.isTeleporting() || player.hasBlockActions() || player.isControlBlocked())
+		{
+			return false;
+		}
+		if (player.isInStoreMode() || (player.getActiveTradeList() != null) || player.isFishing() || player.isInsideZone(ZoneId.JAIL))
+		{
+			return false;
+		}
+		if (player.isOnEvent() || player.isRegisteredOnEvent())
+		{
+			return false;
+		}
+		return Config.AUTO_POTIONS_IN_OLYMPIAD || !player.isInOlympiadMode();
+	}
+	
+	private void usePotion(Player player, PotionType type)
+	{
+		final AutoPotionSettingsHolder settings = player.getAutoPotionSettings();
+		if (!type.isEnabled() || (type.getCurrentPercent(player) >= settings.getPercent(type)))
+		{
+			return;
+		}
 		
-		_working = false;
+		for (int itemId : type.getItemIds())
+		{
+			if (!settings.isItemUsed(itemId))
+			{
+				continue;
+			}
+			
+			final Item item = player.getInventory().getItemByItemId(itemId);
+			if ((item == null) || !isReady(player, item))
+			{
+				continue;
+			}
+			
+			final IItemHandler handler = ItemHandler.getInstance().getHandler(item.getEtcItem());
+			if ((handler != null) && handler.useItem(player, item, false))
+			{
+				final int reuseDelay = item.getReuseDelay();
+				if (reuseDelay > 0)
+				{
+					player.addTimeStampItem(item, reuseDelay);
+					final int group = item.getSharedReuseGroup();
+					if (group > 0)
+					{
+						player.sendPacket(new ExUseSharedGroupItem(itemId, group, reuseDelay, reuseDelay));
+					}
+				}
+				
+				// Notify events.
+				if (EventDispatcher.getInstance().hasListener(EventType.ON_ITEM_USE, item.getTemplate()))
+				{
+					EventDispatcher.getInstance().notifyEventAsync(new OnItemUse(player, item), item.getTemplate());
+				}
+				return;
+			}
+		}
+	}
+	
+	/**
+	 * Checked here because the item handler sends a system message for each refused use.
+	 * @param player the player
+	 * @param item the potion
+	 * @return {@code true} if the potion can be used now and would not be wasted
+	 */
+	private boolean isReady(Player player, Item item)
+	{
+		// Olympiad restricted items send a message from checkCondition.
+		if (item.isOlyRestrictedItem() && player.isInOlympiadMode())
+		{
+			return false;
+		}
+		if ((item.getEtcItem() == null) || !player.getInventory().canManipulateWithItemId(item.getId()) || !item.getTemplate().checkCondition(player, player, false))
+		{
+			return false;
+		}
+		if ((player.getItemRemainingReuseTime(item.getObjectId()) > 0) || (player.getReuseDelayOnGroup(item.getSharedReuseGroup()) > 0))
+		{
+			return false;
+		}
+		
+		final List<ItemSkillHolder> skills = item.getTemplate().getAllSkills();
+		if (skills == null)
+		{
+			return false;
+		}
+		for (ItemSkillHolder holder : skills)
+		{
+			final Skill skill = holder.getSkill();
+			if ((skill == null) || player.isSkillDisabled(skill) || (player.getSkillRemainingReuseTime(skill.getReuseHashCode()) > 0))
+			{
+				return false;
+			}
+			// An equal or stronger regeneration potion is still working.
+			if (skill.isContinuous() && player.getEffectList().hasAbnormalType(skill.getAbnormalType(), info -> info.getSkill().getAbnormalLevel() >= skill.getAbnormalLevel()))
+			{
+				return false;
+			}
+		}
+		return true;
 	}
 	
 	public void add(Player player)
 	{
-		if (!PLAYERS.contains(player))
-		{
-			PLAYERS.add(player);
-		}
+		PLAYERS.add(player);
 	}
 	
 	public void remove(Player player)

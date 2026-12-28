@@ -46,6 +46,8 @@ public class PlayerVariables extends AbstractVariables {
 	public static final String AUTO_USE_SKILLS = "AUTO_USE_SKILLS";
 	public static final String AUTO_USE_ITEMS = "AUTO_USE_ITEMS";
 	public static final String AUTO_USE_POTION = "AUTO_USE_POTION";
+	public static final String AUTO_POTION_SETTINGS = "AUTO_POTION_SETTINGS";
+	public static final String AUTO_POTION_EXCLUDED_ITEMS = "AUTO_POTION_EXCLUDED_ITEMS";
 	public static final String NEWBIE_SHOTS = "NEWBIE_SHOTS";
 	// public static final String NEWBIE_SHOTS_RECEIVED = "NEWBIE_SHOTS_RECEIVED";
 	public static final String VIP_POINTS = "VipPoints";
