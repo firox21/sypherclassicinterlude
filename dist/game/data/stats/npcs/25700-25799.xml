@@ -108,6 +108,9 @@
 				<item id="960" min="1" max="1" chance="15.37" /> 
 				<item id="959" min="1" max="1" chance="1.479" /> 
 				<item id="6577" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -220,6 +223,9 @@
 				<item id="6579" min="1" max="1" chance="0.3" /> 
 				<item id="960" min="1" max="1" chance="7.877" /> 
 				<item id="959" min="1" max="1" chance="0.75" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -848,6 +854,9 @@
 				<item id="35322" min="1" max="1" chance="0.3" /> 
 				<item id="35321" min="1" max="1" chance="0.3" /> 
 				<item id="35320" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25715" level="84" type="Monster" name="Kechi's Subordinate">
@@ -1052,6 +1061,9 @@
 			<drop>
 				<item id="17267" min="1" max="1" chance="10.011" /> 
 				<item id="959" min="1" max="1" chance="1.529" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1113,6 +1125,9 @@
 				<item id="17267" min="1" max="1" chance="9.966" /> 
 				<item id="6578" min="1" max="1" chance="1.065" /> 
 				<item id="959" min="1" max="1" chance="0.75" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1175,6 +1190,9 @@
 				<item id="17267" min="1" max="1" chance="10.002" /> 
 				<item id="6578" min="1" max="1" chance="1.22" /> 
 				<item id="959" min="1" max="1" chance="0.991" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1231,6 +1249,9 @@
 				<item id="17267" min="1" max="1" chance="9.971" /> 
 				<item id="6578" min="1" max="1" chance="1.265" /> 
 				<item id="959" min="1" max="1" chance="1.133" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1292,6 +1313,9 @@
 				<item id="17267" min="1" max="1" chance="9.984" /> 
 				<item id="959" min="1" max="1" chance="1.283" /> 
 				<item id="6577" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1351,6 +1375,9 @@
 				<item id="17267" min="1" max="1" chance="10.06" /> 
 				<item id="959" min="1" max="1" chance="1.412" /> 
 				<item id="6577" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1408,6 +1435,9 @@
 				<item id="17267" min="1" max="1" chance="9.938" /> 
 				<item id="959" min="1" max="1" chance="1.413" /> 
 				<item id="6577" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1459,6 +1489,9 @@
 		<dropLists>
 			<drop>
 				<item id="17266" min="1" max="1" chance="20.24" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1512,6 +1545,9 @@
 		<dropLists>
 			<drop>
 				<item id="17266" min="1" max="1" chance="19.51" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1581,6 +1617,9 @@
 		<dropLists>
 			<drop>
 				<item id="17266" min="1" max="1" chance="6.68" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25728" level="85" type="Monster" name="Death Knight">
@@ -1806,6 +1845,9 @@
 		<dropLists>
 			<drop>
 				<item id="17266" min="1" max="1" chance="6.68" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25733" level="83" type="Monster" name="Gem Dragon">
@@ -2018,6 +2060,9 @@
 				<item id="2504" min="1" max="1" chance="0.75" /> 
 				<item id="7899" min="1" max="1" chance="0.75" /> 
 				<item id="6660" min="1" max="1" chance="0.03" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25739" level="75" type="RaidBoss" name="Angel Priest of Baium" title="Raid Boss">
@@ -2074,6 +2119,9 @@
 				<item id="212" min="1" max="1" chance="0.75" /> 
 				<item id="150" min="1" max="1" chance="0.75" /> 
 				<item id="98" min="1" max="1" chance="0.75" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25740" level="80" type="Folk" name="Angel Blade" title="Raid Fighter">
@@ -2168,6 +2216,9 @@
 				<item id="2504" min="1" max="1" chance="0.75" /> 
 				<item id="7899" min="1" max="1" chance="0.75" /> 
 				<item id="6662" min="1" max="1" chance="0.03" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25743" level="75" type="RaidBoss" name="Priest Orfen Lord Ipos" title="Raid Boss">
@@ -2224,6 +2275,9 @@
 				<item id="2504" min="1" max="1" chance="0.75" /> 
 				<item id="7899" min="1" max="1" chance="0.75" /> 
 				<item id="6661" min="1" max="1" chance="0.03" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25744" level="55" type="RaidBoss" name="Zombie Lord Dorkhon" title="Raid Boss">
@@ -2750,6 +2804,9 @@
 				<item id="91" min="1" max="1" chance="6.68" /> 
 				<item id="947" min="1" max="1" chance="49.59" /> 
 				<item id="948" min="1" max="1" chance="48.84" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25755" level="65" type="RaidBoss" name="Gross Salamander" title="Raid Boss">
@@ -2789,6 +2846,9 @@
 				<item id="229" min="1" max="1" chance="6.706" /> 
 				<item id="948" min="1" max="1" chance="51.09" /> 
 				<item id="947" min="1" max="1" chance="49.07" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25756" level="65" type="RaidBoss" name="Gross Dre Vanul" title="Raid Boss">
@@ -2828,6 +2888,9 @@
 				<item id="142" min="1" max="1" chance="6.7" /> 
 				<item id="947" min="1" max="1" chance="49.72" /> 
 				<item id="948" min="1" max="1" chance="48.78" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25757" level="65" type="RaidBoss" name="Gross Ifrit" title="Raid Boss">
@@ -2867,6 +2930,9 @@
 				<item id="300" min="1" max="1" chance="6.715" /> 
 				<item id="947" min="1" max="1" chance="50.65" /> 
 				<item id="948" min="1" max="1" chance="49.74" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25758" level="65" type="RaidBoss" name="Fiend Goblier" title="Raid Boss">
@@ -2906,6 +2972,9 @@
 				<item id="284" min="1" max="1" chance="6.68" /> 
 				<item id="948" min="1" max="1" chance="51.17" /> 
 				<item id="947" min="1" max="1" chance="50.22" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25759" level="65" type="RaidBoss" name="Fiend Cherkia" title="Raid Boss">
@@ -2945,6 +3014,9 @@
 				<item id="243" min="1" max="1" chance="6.686" /> 
 				<item id="947" min="1" max="1" chance="49.66" /> 
 				<item id="948" min="1" max="1" chance="49.24" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25760" level="65" type="RaidBoss" name="Fiend Harthemon" title="Raid Boss">
@@ -2984,6 +3056,9 @@
 				<item id="78" min="1" max="1" chance="6.689" /> 
 				<item id="948" min="1" max="1" chance="50.26" /> 
 				<item id="947" min="1" max="1" chance="50.01" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25761" level="65" type="RaidBoss" name="Fiend Sarboth" title="Raid Boss">
@@ -3023,6 +3098,9 @@
 				<item id="91" min="1" max="1" chance="6.694" /> 
 				<item id="947" min="1" max="1" chance="50.12" /> 
 				<item id="948" min="1" max="1" chance="50" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25762" level="65" type="RaidBoss" name="Demon Bedukel" title="Raid Boss">
@@ -3063,6 +3141,9 @@
 				<item id="91" min="1" max="1" chance="6.696" /> 
 				<item id="947" min="1" max="1" chance="50.93" /> 
 				<item id="948" min="1" max="1" chance="49.36" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25763" level="65" type="RaidBoss" name="Bloody Witch Rumilla" title="Raid Boss">
@@ -3102,6 +3183,9 @@
 				<item id="78" min="1" max="1" chance="6.693" /> 
 				<item id="948" min="1" max="1" chance="51.06" /> 
 				<item id="947" min="1" max="1" chance="48.96" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25764" level="80" type="Folk" name="Demon Collector" title="Raid Fighter">
@@ -3211,6 +3295,9 @@
 				<item id="148" min="1" max="1" chance="2.558" /> 
 				<item id="948" min="1" max="1" chance="80.9" /> 
 				<item id="947" min="1" max="1" chance="20.04" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25767" level="70" type="RaidBoss" name="Monster Bulleroth" title="Raid Boss">
@@ -3282,6 +3369,9 @@
 				<item id="91" min="1" max="1" chance="2.558" /> 
 				<item id="948" min="1" max="1" chance="80.21" /> 
 				<item id="947" min="1" max="1" chance="19.39" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25768" level="70" type="RaidBoss" name="Dorcaus" title="Raid Boss">
@@ -3353,6 +3443,9 @@
 				<item id="284" min="1" max="1" chance="2.586" /> 
 				<item id="948" min="1" max="1" chance="78.77" /> 
 				<item id="947" min="1" max="1" chance="20.58" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25769" level="70" type="RaidBoss" name="Kerfaus" title="Raid Boss">
@@ -3424,6 +3517,9 @@
 				<item id="91" min="1" max="1" chance="2.568" /> 
 				<item id="948" min="1" max="1" chance="78.11" /> 
 				<item id="947" min="1" max="1" chance="20.4" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25770" level="70" type="RaidBoss" name="Milinaus" title="Raid Boss">
@@ -3496,6 +3592,9 @@
 				<item id="92" min="1" max="1" chance="2.56" /> 
 				<item id="948" min="1" max="1" chance="81.47" /> 
 				<item id="947" min="1" max="1" chance="20.62" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25771" level="80" type="Folk" name="Centaur Thrower" title="Raid Fighter">
@@ -3586,6 +3685,9 @@
 				<item id="284" min="1" max="1" chance="2.557" /> 
 				<item id="948" min="1" max="1" chance="79.08" /> 
 				<item id="947" min="1" max="1" chance="19.25" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25773" level="70" type="RaidBoss" name="Evil Orc Tabris" title="Raid Boss">
@@ -3657,6 +3759,9 @@
 				<item id="267" min="1" max="1" chance="2.563" /> 
 				<item id="948" min="1" max="1" chance="78.95" /> 
 				<item id="947" min="1" max="1" chance="20.09" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25774" level="70" type="RaidBoss" name="Evil Orc Ravolas" title="Raid Boss">
@@ -3728,6 +3833,9 @@
 				<item id="284" min="1" max="1" chance="2.556" /> 
 				<item id="948" min="1" max="1" chance="81.52" /> 
 				<item id="947" min="1" max="1" chance="20.42" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25775" level="70" type="RaidBoss" name="Evil Orc Dephracor" title="Raid Boss">
@@ -3799,6 +3907,9 @@
 				<item id="264" min="1" max="1" chance="2.574" /> 
 				<item id="948" min="1" max="1" chance="78.54" /> 
 				<item id="947" min="1" max="1" chance="20.59" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25776" level="70" type="RaidBoss" name="Amden Orc Turahot" title="Raid Boss">
@@ -3870,6 +3981,9 @@
 				<item id="243" min="1" max="1" chance="2.568" /> 
 				<item id="948" min="1" max="1" chance="79.34" /> 
 				<item id="947" min="1" max="1" chance="20.42" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25777" level="70" type="RaidBoss" name="Amden Orc Turation" title="Raid Boss">
@@ -3942,6 +4056,9 @@
 				<item id="243" min="1" max="1" chance="2.562" /> 
 				<item id="948" min="1" max="1" chance="79.32" /> 
 				<item id="947" min="1" max="1" chance="20.37" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25778" level="80" type="Folk" name="Puppet Orc Archer" title="Raid Fighter">
@@ -4016,6 +4133,9 @@
 				<item id="7894" min="1" max="1" chance="1.254" /> 
 				<item id="150" min="1" max="1" chance="1.243" /> 
 				<item id="212" min="1" max="1" chance="1.215" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25780" level="75" type="RaidBoss" name="Varbasion" title="Raid Boss">
@@ -4071,6 +4191,9 @@
 				<item id="288" min="1" max="1" chance="1.26" /> 
 				<item id="80" min="1" max="1" chance="1.244" /> 
 				<item id="269" min="1" max="1" chance="1.22" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25781" level="75" type="RaidBoss" name="Varmoni" title="Raid Boss">
@@ -4126,6 +4249,9 @@
 				<item id="7899" min="1" max="1" chance="1.296" /> 
 				<item id="80" min="1" max="1" chance="1.279" /> 
 				<item id="235" min="1" max="1" chance="1.247" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25782" level="75" type="RaidBoss" name="Overlord Muscel" title="Raid Boss">
@@ -4181,6 +4307,9 @@
 				<item id="150" min="1" max="1" chance="1.254" /> 
 				<item id="288" min="1" max="1" chance="1.246" /> 
 				<item id="269" min="1" max="1" chance="1.213" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25783" level="75" type="RaidBoss" name="Bathus Elbogen" title="Raid Boss">
@@ -4236,6 +4365,9 @@
 				<item id="80" min="1" max="1" chance="1.233" /> 
 				<item id="235" min="1" max="1" chance="1.226" /> 
 				<item id="7894" min="1" max="1" chance="1.222" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25784" level="75" type="RaidBoss" name="Daumen Kshana" title="Raid Boss">
@@ -4291,6 +4423,9 @@
 				<item id="7884" min="1" max="1" chance="1.226" /> 
 				<item id="98" min="1" max="1" chance="1.213" /> 
 				<item id="288" min="1" max="1" chance="1.206" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25785" level="88" type="RaidBoss" name="Teredor">
@@ -4351,6 +4486,9 @@
 				<item id="17316" min="1" max="1" chance="1.906" /> 
 				<item id="17527" min="3" max="9" chance="17.66" /> 
 				<item id="17526" min="1" max="2" chance="8.39" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<status undying="false" isDeathPenalty="true" />
@@ -4613,6 +4751,9 @@
 				<item id="17527" min="1" max="1" chance="0.0075" /> 
 				<item id="17526" min="1" max="1" chance="0.0009" /> 
 				<item id="35476" min="1" max="1" chance="0.0009" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 			<spoil>
 				<item id="36533" min="1" max="1" chance="2.608" /> 
@@ -5044,6 +5185,9 @@
 				<item id="17526" min="1" max="2" chance="4.5184620282009" /> 
 				<item id="19448" min="1" max="1" chance="1.0246122206878" /> 
 				<item id="19447" min="1" max="1" chance="0.17176110091995" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<status undying="false" isDeathPenalty="true" />
@@ -5165,6 +5309,9 @@
 				<item id="35322" min="1" max="1" chance="0.3" /> 
 				<item id="35321" min="1" max="1" chance="0.3" /> 
 				<item id="35320" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -5330,6 +5477,9 @@
 				<item id="35322" min="1" max="1" chance="0.3" /> 
 				<item id="35321" min="1" max="1" chance="0.3" /> 
 				<item id="35320" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>

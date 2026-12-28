@@ -613,6 +613,9 @@
 				<item id="38053" min="1" max="1" chance="0.075" /> 
 				<item id="38051" min="1" max="1" chance="0.075" /> 
 				<item id="38049" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29213" level="99" type="RaidBoss" name="Baylor" title="Warden">
@@ -734,6 +737,9 @@
 				<item id="35462" min="1" max="1" chance="0.3" /> 
 				<item id="35354" min="1" max="1" chance="0.3" /> 
 				<item id="35353" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -985,6 +991,9 @@
 				<item id="38045" min="1" max="1" chance="0.075" /> 
 				<item id="38044" min="1" max="1" chance="0.075" /> 
 				<item id="38043" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1812,6 +1821,9 @@
 				<item id="39483" min="1" max="1" chance="0.81920670895352" /> 
 				<item id="39485" min="1" max="1" chance="0.79105861113403" /> 
 				<item id="39484" min="1" max="1" chance="0.78426424269484" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1916,6 +1928,9 @@
 				<item id="39483" min="1" max="1" chance="0.81920670895352" /> 
 				<item id="39485" min="1" max="1" chance="0.79105861113403" /> 
 				<item id="39484" min="1" max="1" chance="0.78426424269484" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -2101,6 +2116,9 @@
 				<item id="17703" min="1" max="1" chance="15.9" /> 
 				<item id="17712" min="1" max="1" chance="15.88" /> 
 				<item id="17714" min="1" max="1" chance="15.87" /> 
+				<group chance="50">
+					<item id="55030" min="5" max="15" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -2794,6 +2812,9 @@
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35453" min="1" max="1" chance="0.3" /> 
 				<item id="35461" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29261" level="104" type="RaidBoss" name="Isadora" title="Dimensional Invader">
@@ -2880,6 +2901,9 @@
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35453" min="1" max="1" chance="0.3" /> 
 				<item id="35461" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29263" level="97" type="Monster" name="Harp" title="Dimensional Invader">
@@ -3032,6 +3056,9 @@
 				<item id="35420" min="1" max="1" chance="0.075" /> 
 				<item id="35438" min="1" max="1" chance="0.075" /> 
 				<item id="35433" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29269" level="97" type="RaidBoss" name="Houpon the Warden Overseer" title="Dimensional Invader">
@@ -3123,6 +3150,9 @@
 				<item id="35420" min="1" max="1" chance="0.075" /> 
 				<item id="35438" min="1" max="1" chance="0.075" /> 
 				<item id="35433" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29270" level="97" type="RaidBoss" name="Guillotine of Death" title="Dimensional Invader">
@@ -3189,6 +3219,9 @@
 				<item id="17708" min="1" max="1" chance="16.53" /> 
 				<item id="17705" min="1" max="1" chance="16.06" /> 
 				<item id="37771" min="1" max="1" chance="5.999" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29271" level="97" type="Monster" name="Pafuron">
@@ -3319,6 +3352,9 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29274" level="98" type="RaidBoss" name="Valakas' Herald Potigia" title="Dimensional Invader">
@@ -3385,6 +3421,9 @@
 				<item id="38019" min="1" max="1" chance="0.3" /> 
 				<item id="38034" min="1" max="1" chance="0.3" /> 
 				<item id="38020" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29275" level="98" type="RaidBoss" name="Antharas' Herald Komabor" title="Dimensional Invader">
@@ -3451,6 +3490,9 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29276" level="85" type="Monster" name="Mino Muscle Bomber">
@@ -3558,6 +3600,9 @@
 				<item id="38033" min="1" max="1" chance="0.3" /> 
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38019" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29279" level="98" type="RaidBoss" name="Vengeful Oretross" title="Dimensional Invader">
@@ -3624,6 +3669,9 @@
 				<item id="38033" min="1" max="1" chance="0.3" /> 
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38019" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29280" level="98" type="RaidBoss" name="Vengeful Eligos" title="Dimensional Invader">
@@ -3690,6 +3738,9 @@
 				<item id="38033" min="1" max="1" chance="0.3" /> 
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38019" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29281" level="85" type="Monster" name="Dark Spicula">
@@ -3797,6 +3848,9 @@
 				<item id="38033" min="1" max="1" chance="0.3" /> 
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38019" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29284" level="98" type="RaidBoss" name="Vengeful Edaire" title="Dimensional Invader">
@@ -3863,6 +3917,9 @@
 				<item id="38033" min="1" max="1" chance="0.3" /> 
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38019" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29285" level="98" type="RaidBoss" name="Vengeful Agonia" title="Dimensional Invader">
@@ -3929,6 +3986,9 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29286" level="85" type="Monster" name="Dark Weiss">
@@ -4035,6 +4095,9 @@
 				<item id="37982" min="1" max="1" chance="2.219" /> 
 				<item id="37981" min="1" max="1" chance="2.217" /> 
 				<item id="37985" min="1" max="1" chance="2.205" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29289" level="92" type="RaidBoss" name="Amden Orc Turation" title="Dimensional Invader">
@@ -4102,6 +4165,9 @@
 				<item id="37988" min="1" max="1" chance="2.255" /> 
 				<item id="37991" min="1" max="1" chance="2.245" /> 
 				<item id="37984" min="1" max="1" chance="2.2285" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29290" level="99" type="RaidBoss" name="Nerva Chief Turakan" title="Dimensional Invader">
@@ -4156,6 +4222,9 @@
 				<item id="38059" min="1" max="1" chance="1.726" /> 
 				<item id="38068" min="1" max="1" chance="1.723" /> 
 				<item id="38064" min="1" max="1" chance="1.72" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29291" level="98" type="Monster" name="Nerva Orc Raider">
@@ -4273,6 +4342,9 @@
 				<item id="38068" min="1" max="1" chance="2.886" /> 
 				<item id="38061" min="1" max="1" chance="2.883" /> 
 				<item id="38056" min="1" max="1" chance="2.875" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29294" level="85" type="Monster" name="Tebird" title="Dimensional Invader">
@@ -4348,6 +4420,9 @@
 				<item id="38058" min="1" max="1" chance="2.886" /> 
 				<item id="38055" min="1" max="1" chance="2.88" /> 
 				<item id="38054" min="1" max="1" chance="2.879" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29296" level="99" type="Monster" name="Nerva Orc Assassin">
@@ -4505,6 +4580,9 @@
 				<item id="38032" min="1" max="1" chance="0.3" /> 
 				<item id="38031" min="1" max="1" chance="0.3" /> 
 				<item id="38018" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc></list>

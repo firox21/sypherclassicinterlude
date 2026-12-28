@@ -864,22 +864,24 @@
 		<set name="is_sellable" val="false" />
 		<set name="material" val="PAPER" />
 	</item>
-	<item id="37763" name="Exalted Cloak" type="Armor">
-		<!-- A cloak that symbolizes the Exalted status. STR/DEX/CON/INT/WIT/MEN/LUC/CHA +1. -->
+	<item id="37763" name="Golden Cloak" type="Armor">
+		<!-- CON/MEN +1, PvP Defense +3%, Max HP +200, Max CP +200. -->
 		<set name="icon" val="icon.cloak_noblesse2_i00" />
 		<set name="default_action" val="EQUIP" />
-		<set name="is_tradable" val="false" />
-		<set name="is_dropable" val="false" />
-		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
 		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="A" />
+		<set name="is_sellable" val="false" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55801" level="1" /> <!-- Golden Cloak -->
+		</skills>
 	</item>
 	<item id="37764" name="Superior CP Potion" type="EtcItem">
 		<!-- Restores 2000 CP. -->

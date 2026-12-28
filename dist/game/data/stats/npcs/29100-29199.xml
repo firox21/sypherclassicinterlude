@@ -693,6 +693,9 @@
 				<item id="10221" min="1" max="1" chance="5.57" /> 
 				<item id="10222" min="1" max="1" chance="5.5359" /> 
 				<item id="10223" min="1" max="1" chance="5.489" /> 
+				<group chance="50">
+					<item id="55030" min="5" max="15" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1672,6 +1675,9 @@
 				<item id="730" min="1" max="1" chance="79.2100000000002" /> 
 				<item id="729" min="1" max="1" chance="10.31" /> 
 				<item id="6569" min="1" max="1" chance="1.18000000000002" /> 
+				<group chance="50">
+					<item id="55030" min="1" max="1" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1820,6 +1826,9 @@
 				<item id="960" min="1" max="1" chance="67.2899999999998" /> 
 				<item id="959" min="1" max="1" chance="6.658" /> 
 				<item id="6577" min="1" max="1" chance="1.16300000000003" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1984,6 +1993,9 @@
 				<item id="960" min="1" max="1" chance="62.97" /> 
 				<item id="959" min="1" max="1" chance="6.35899999999998" /> 
 				<item id="6577" min="1" max="1" chance="1.07600000000003" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -2182,6 +2194,9 @@
 				<item id="38051" min="1" max="1" chance="0.075" /> 
 				<item id="38052" min="1" max="1" chance="0.075" /> 
 				<item id="38053" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="5" max="15" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -3966,6 +3981,9 @@
 				<item id="38019" min="1" max="1" chance="0.075" /> 
 				<item id="38018" min="1" max="1" chance="0.075" /> 
 				<item id="38015" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="29195" level="94" type="RaidBoss" name="Istina" title="Queen of Annihilation">
@@ -4085,6 +4103,9 @@
 				<item id="38013" min="1" max="1" chance="0.075" /> 
 				<item id="38015" min="1" max="1" chance="0.075" /> 
 				<item id="38012" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4208,6 +4229,9 @@
 				<item id="38013" min="1" max="1" chance="0.075" /> 
 				<item id="38015" min="1" max="1" chance="0.075" /> 
 				<item id="38012" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4315,6 +4339,9 @@
 				<item id="39483" min="1" max="1" chance="3.388" /> 
 				<item id="39485" min="1" max="1" chance="3.295" /> 
 				<item id="39484" min="1" max="1" chance="3.274" /> 
+				<group chance="50">
+					<item id="55030" min="5" max="15" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>

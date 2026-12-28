@@ -116,6 +116,9 @@
 				<item id="35322" min="1" max="1" chance="0.3" /> 
 				<item id="35321" min="1" max="1" chance="0.3" /> 
 				<item id="35320" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25801" level="88" type="RaidBoss" name="Teredor">
@@ -176,6 +179,9 @@
 				<item id="17316" min="1" max="1" chance="1.906" /> 
 				<item id="17527" min="3" max="9" chance="17.66" /> 
 				<item id="17526" min="1" max="2" chance="8.39" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25802" level="89" type="Monster" name="Pan Direm" title="Faithful Servant">
@@ -1162,6 +1168,9 @@
 				<item id="38024" min="1" max="1" chance="0.075" /> 
 				<item id="38033" min="1" max="1" chance="0.075" /> 
 				<item id="38029" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25825" level="97" type="RaidBoss" name="Ron" title="Raid Boss">
@@ -1245,6 +1254,9 @@
 				<item id="38024" min="1" max="1" chance="0.075" /> 
 				<item id="38033" min="1" max="1" chance="0.075" /> 
 				<item id="38029" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25826" level="95" type="Monster" name="Nameless Subject" title="Raid Fighter">
@@ -1814,6 +1826,9 @@
 				<item id="36785" min="1" max="1" chance="4.496" /> 
 				<item id="36852" min="1" max="1" chance="4.478" /> 
 				<item id="36789" min="1" max="1" chance="4.485" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1882,6 +1897,9 @@
 				<item id="36782" min="1" max="1" chance="4.1135" /> 
 				<item id="36848" min="1" max="1" chance="4.109" /> 
 				<item id="36786" min="1" max="1" chance="4.0995" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -1953,6 +1971,9 @@
 				<item id="35305" min="1" max="1" chance="0.3" /> 
 				<item id="35306" min="1" max="1" chance="0.3" /> 
 				<item id="35420" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -2030,6 +2051,9 @@
 				<item id="37993" min="1" max="1" chance="0.75" /> 
 				<item id="37992" min="1" max="1" chance="0.75" /> 
 				<item id="38008" min="1" max="1" chance="0.75" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -2110,6 +2134,9 @@
 				<item id="35322" min="1" max="1" chance="0.3" /> 
 				<item id="35323" min="1" max="1" chance="0.3" /> 
 				<item id="35431" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -2217,6 +2244,9 @@
 				<item id="35433" min="1" max="1" chance="0.75" /> 
 				<item id="35439" min="1" max="1" chance="0.75" /> 
 				<item id="35444" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25844" level="96" type="RaidBoss" name="Magical Warrior Konyar" title="Raid Boss">
@@ -2283,6 +2313,9 @@
 				<item id="35433" min="1" max="1" chance="0.75" /> 
 				<item id="35439" min="1" max="1" chance="0.75" /> 
 				<item id="35444" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25845" level="96" type="RaidBoss" name="Magical Warrior Konyar" title="Raid Boss">
@@ -2333,6 +2366,9 @@
 				<item id="35433" min="1" max="1" chance="0.75" /> 
 				<item id="35439" min="1" max="1" chance="0.75" /> 
 				<item id="35444" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<ai aggroRange="450" isAggressive="false" clanHelpRange="300" />
@@ -2406,6 +2442,9 @@
 				<item id="35315" min="1" max="1" chance="0.3" /> 
 				<item id="35314" min="1" max="1" chance="0.3" /> 
 				<item id="35432" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -2528,6 +2567,9 @@
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35453" min="1" max="1" chance="0.3" /> 
 				<item id="35461" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25856" level="104" type="RaidBoss" name="Isadora" title="Great Magus of Greed">
@@ -2647,6 +2689,9 @@
 				<item id="35460" min="1" max="1" chance="0.3" /> 
 				<item id="35453" min="1" max="1" chance="0.3" /> 
 				<item id="35461" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25857" level="104" type="Monster" name="Corrupted Captain" title="Guardian of the Altar">
@@ -2809,6 +2854,9 @@
 				<item id="17330" min="1" max="1" chance="0.3" /> 
 				<item id="17334" min="1" max="1" chance="0.3" /> 
 				<item id="17526" min="1" max="1" chance="5.631" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25867" level="98" type="RaidBoss" name="Spezion" title="Raid Boss">
@@ -3225,6 +3273,9 @@
 				<item id="17290" min="1" max="1" chance="0.3" /> 
 				<item id="17527" min="1" max="1" chance="30.33" /> 
 				<item id="17526" min="1" max="1" chance="2.327" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25876" level="105" type="RaidBoss" name="Maliss" title="Grand Priest of Blood">
@@ -3335,6 +3386,9 @@
 				<item id="35463" min="1" max="1" chance="0.3" /> 
 				<item id="35462" min="1" max="1" chance="0.3" /> 
 				<item id="35461" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25877" level="104" type="RaidBoss" name="Isadora" title="Great Magus of Greed">
@@ -3445,6 +3499,9 @@
 				<item id="35463" min="1" max="1" chance="0.3" /> 
 				<item id="35462" min="1" max="1" chance="0.3" /> 
 				<item id="35461" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25878" level="85" type="Monster" name="Arbitor of Darkness" title="Raid Fighter">
@@ -3553,6 +3610,9 @@
 				<item id="17290" min="1" max="1" chance="0.3" /> 
 				<item id="17527" min="1" max="1" chance="28.17" /> 
 				<item id="17526" min="1" max="1" chance="2.314" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25880" level="97" type="RaidBoss" name="Georgios" title="Raid Boss">
@@ -3751,6 +3811,9 @@
 				<item id="36802" min="1" max="1" chance="3.516" /> 
 				<item id="36745" min="1" max="1" chance="3.511" /> 
 				<item id="36820" min="1" max="1" chance="3.504" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<ai aggroRange="450" isAggressive="false" clanHelpRange="600">
@@ -3864,6 +3927,9 @@
 				<item id="36784" min="1" max="1" chance="3.506" /> 
 				<item id="36771" min="1" max="1" chance="3.504" /> 
 				<item id="36789" min="1" max="1" chance="3.503" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -3973,6 +4039,9 @@
 				<item id="35430" min="1" max="1" chance="0.3" /> 
 				<item id="35429" min="1" max="1" chance="0.3" /> 
 				<item id="35428" min="1" max="1" chance="0.3" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4072,6 +4141,9 @@
 				<item id="17708" min="1" max="1" chance="16.53" /> 
 				<item id="17705" min="1" max="1" chance="16.06" /> 
 				<item id="37771" min="1" max="1" chance="5.999" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25886" level="97" type="RaidBoss" name="Houpon the Warden Overseer" title="Raid Boss">
@@ -4187,6 +4259,9 @@
 				<item id="35420" min="1" max="1" chance="0.075" /> 
 				<item id="35438" min="1" max="1" chance="0.075" /> 
 				<item id="35433" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25887" level="97" type="RaidBoss" name="Crook the Mad" title="Raid Boss">
@@ -4301,6 +4376,9 @@
 				<item id="35420" min="1" max="1" chance="0.075" /> 
 				<item id="35438" min="1" max="1" chance="0.075" /> 
 				<item id="35433" min="1" max="1" chance="0.075" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25888" level="97" type="RaidBoss" name="Execution Grounds Watchman Guillotine" title="Raid Boss">
@@ -4590,6 +4668,9 @@
 				<item id="17708" min="1" max="1" chance="16.53" /> 
 				<item id="17705" min="1" max="1" chance="16.06" /> 
 				<item id="37771" min="1" max="1" chance="5.999" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 		<collision>
@@ -4707,6 +4788,9 @@
 				<item id="37993" min="1" max="1" chance="0.75" /> 
 				<item id="37992" min="1" max="1" chance="0.75" /> 
 				<item id="38008" min="1" max="1" chance="0.75" /> 
+				<group chance="50">
+					<item id="55030" min="2" max="2" chance="100" /> <!-- Cloak Fragment -->
+				</group>
 			</drop>
 		</dropLists>
 	</npc><npc id="25895" level="104" type="Monster" name="Lyn Draco">
