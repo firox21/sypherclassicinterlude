@@ -14,6 +14,8 @@ import org.emrgcore.gameserver.network.serverpackets.ServerPacket;
 
 public class ReceiveVipProductList extends ServerPacket
 {
+	private static final int REWARD_COIN_CATEGORY = 15;
+	
 	private final Player _player;
 	
 	public ReceiveVipProductList(Player player)
@@ -35,7 +37,7 @@ public class ReceiveVipProductList extends ServerPacket
 		buffer.writeLong(_player.getAdena());
 		buffer.writeLong(_player.getGoldCoin()); // Gold Coin Amount
 		buffer.writeLong(_player.getSilverCoin()); // Silver Coin Amount
-		buffer.writeByte(1); // Show Reward tab
+		buffer.writeByte(products.stream().anyMatch(product -> product.getCat() == REWARD_COIN_CATEGORY) ? 1 : 0); // Show Reward tab
 		if (gift != null)
 		{
 			buffer.writeInt(products.size() + 1);

@@ -36,6 +36,7 @@ public class PrimeShopData implements IXmlReader
 	public void load()
 	{
 		_primeItems.clear();
+		_vipGifts.clear();
 		parseDatapackFile("data/PrimeShop.xml");
 		
 		if (!_primeItems.isEmpty())
