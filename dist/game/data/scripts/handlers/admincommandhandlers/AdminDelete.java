@@ -3,21 +3,21 @@ package handlers.admincommandhandlers;
 import java.util.Collections;
 import java.util.List;
 
-import org.emrgcore.gameserver.data.SpawnTable;
-import org.emrgcore.gameserver.handler.AdminCommandHandler;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.DBSpawnManager;
-import org.emrgcore.gameserver.model.Spawn;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.spawns.NpcSpawnTemplate;
-import org.emrgcore.gameserver.model.spawns.SpawnGroup;
-import org.emrgcore.gameserver.model.spawns.SpawnTemplate;
-import org.emrgcore.gameserver.model.zone.type.SpawnTerritory;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.data.SpawnTable;
+import org.syphercore.gameserver.handler.AdminCommandHandler;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.DBSpawnManager;
+import org.syphercore.gameserver.model.Spawn;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.spawns.NpcSpawnTemplate;
+import org.syphercore.gameserver.model.spawns.SpawnGroup;
+import org.syphercore.gameserver.model.spawns.SpawnTemplate;
+import org.syphercore.gameserver.model.zone.type.SpawnTerritory;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.Util;
 
 public class AdminDelete implements IAdminCommandHandler
 {

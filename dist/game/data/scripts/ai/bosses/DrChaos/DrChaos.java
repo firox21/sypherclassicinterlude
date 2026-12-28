@@ -1,18 +1,18 @@
 package ai.bosses.DrChaos;
 
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.instancemanager.GrandBossManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.GrandBoss;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
-import org.emrgcore.gameserver.network.serverpackets.SocialAction;
-import org.emrgcore.gameserver.network.serverpackets.SpecialCamera;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.instancemanager.GrandBossManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.GrandBoss;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.gameserver.network.serverpackets.SocialAction;
+import org.syphercore.gameserver.network.serverpackets.SpecialCamera;
 
 import ai.AbstractNpcAI;
 

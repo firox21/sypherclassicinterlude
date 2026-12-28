@@ -3,12 +3,12 @@ package handlers.bypasshandlers;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Teleporter;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Teleporter;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 public class Link implements IBypassHandler
 {

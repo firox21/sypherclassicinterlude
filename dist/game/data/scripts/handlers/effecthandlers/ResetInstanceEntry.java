@@ -4,12 +4,12 @@ import java.util.Collections;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.emrgcore.gameserver.instancemanager.InstanceManager;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.instancemanager.InstanceManager;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
 
 public class ResetInstanceEntry extends AbstractEffect
 {

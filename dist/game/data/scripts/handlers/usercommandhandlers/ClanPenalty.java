@@ -2,10 +2,10 @@ package handlers.usercommandhandlers;
 
 import java.text.SimpleDateFormat;
 
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 /**
  * Clan Penalty user command.

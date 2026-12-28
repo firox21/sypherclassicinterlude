@@ -1,12 +1,12 @@
 package events.HappyHours;
 
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.LongTimeEvent;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ExShowScreenMessage;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.LongTimeEvent;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ExShowScreenMessage;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 public class HappyHours extends LongTimeEvent
 {

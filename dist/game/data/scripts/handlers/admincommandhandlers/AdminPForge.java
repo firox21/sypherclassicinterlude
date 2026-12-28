@@ -6,14 +6,14 @@ import java.util.Collection;
 import java.util.LinkedList;
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Boat;
-import org.emrgcore.gameserver.network.serverpackets.AdminForgePacket;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Boat;
+import org.syphercore.gameserver.network.serverpackets.AdminForgePacket;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * This class handles commands for GM to forge packets

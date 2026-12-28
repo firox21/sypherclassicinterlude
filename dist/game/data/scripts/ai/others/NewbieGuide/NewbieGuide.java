@@ -1,13 +1,13 @@
 package ai.others.NewbieGuide;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.ItemHolder;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.ItemHolder;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
 
 import ai.AbstractNpcAI;
 

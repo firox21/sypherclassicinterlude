@@ -2,12 +2,12 @@ package ai.others.CastleDoorManager;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.ClanPrivilege;
-import org.emrgcore.gameserver.model.siege.Castle;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.ClanPrivilege;
+import org.syphercore.gameserver.model.siege.Castle;
 
 import ai.AbstractNpcAI;
 

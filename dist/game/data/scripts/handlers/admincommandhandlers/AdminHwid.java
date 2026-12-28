@@ -1,11 +1,11 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.ClientHardwareInfoHolder;
-import org.emrgcore.gameserver.network.GameClient;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.ClientHardwareInfoHolder;
+import org.syphercore.gameserver.network.GameClient;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 public class AdminHwid implements IAdminCommandHandler
 {

@@ -6,23 +6,23 @@ import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.data.xml.ItemData;
-import org.emrgcore.gameserver.model.ExtractableProductItem;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.holders.RestorationItemHolder;
-import org.emrgcore.gameserver.model.item.ItemTemplate;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.item.type.CrystalType;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.InventoryUpdate;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.data.xml.ItemData;
+import org.syphercore.gameserver.model.ExtractableProductItem;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.holders.RestorationItemHolder;
+import org.syphercore.gameserver.model.item.ItemTemplate;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.item.type.CrystalType;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 /**
  * Restoration Random effect implementation.<br>

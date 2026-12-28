@@ -1,8 +1,8 @@
 package ai.areas.FrozenLabyrinth;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.skill.Skill;
 
 import ai.AbstractNpcAI;
 

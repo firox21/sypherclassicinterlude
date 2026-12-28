@@ -1,11 +1,11 @@
 package ai.others.OlyBuffer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.serverpackets.MagicSkillUse;
+import org.syphercore.Config;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.serverpackets.MagicSkillUse;
 
 import ai.AbstractNpcAI;
 

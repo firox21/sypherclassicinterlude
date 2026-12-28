@@ -2,11 +2,11 @@ package handlers.voicedcommandhandlers;
 
 import java.text.SimpleDateFormat;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.instancemanager.PremiumManager;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.instancemanager.PremiumManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 public class Premium implements IVoicedCommandHandler
 {

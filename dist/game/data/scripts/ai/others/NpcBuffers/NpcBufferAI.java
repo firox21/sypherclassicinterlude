@@ -1,14 +1,14 @@
 package ai.others.NpcBuffers;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.TamedBeast;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.TamedBeast;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.util.Util;
 
 public class NpcBufferAI implements Runnable
 {

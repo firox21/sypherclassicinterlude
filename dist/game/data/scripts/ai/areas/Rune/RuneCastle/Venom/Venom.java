@@ -3,20 +3,20 @@ package ai.areas.Rune.RuneCastle.Venom;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.TeleportWhereType;
-import org.emrgcore.gameserver.instancemanager.CastleManager;
-import org.emrgcore.gameserver.instancemanager.GlobalVariablesManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.impl.sieges.OnCastleSiegeFinish;
-import org.emrgcore.gameserver.model.events.impl.sieges.OnCastleSiegeStart;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.TeleportWhereType;
+import org.syphercore.gameserver.instancemanager.CastleManager;
+import org.syphercore.gameserver.instancemanager.GlobalVariablesManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.impl.sieges.OnCastleSiegeFinish;
+import org.syphercore.gameserver.model.events.impl.sieges.OnCastleSiegeStart;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.network.NpcStringId;
 
 import ai.AbstractNpcAI;
 

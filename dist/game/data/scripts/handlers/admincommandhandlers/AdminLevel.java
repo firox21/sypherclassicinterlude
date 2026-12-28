@@ -2,13 +2,13 @@ package handlers.admincommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.ExperienceData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.ExperienceData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 public class AdminLevel implements IAdminCommandHandler
 {

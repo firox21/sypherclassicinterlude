@@ -1,12 +1,12 @@
 package ai.others;
 
-import org.emrgcore.gameserver.ai.CtrlEvent;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.ai.CtrlEvent;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.NpcStringId;
 
 import ai.AbstractNpcAI;
 

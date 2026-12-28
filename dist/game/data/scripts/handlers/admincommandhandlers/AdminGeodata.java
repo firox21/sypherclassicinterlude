@@ -5,22 +5,22 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.StringTokenizer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.geoengine.geodata.Cell;
-import org.emrgcore.gameserver.geoengine.geodata.IRegion;
-import org.emrgcore.gameserver.geoengine.geodata.regions.NullRegion;
-import org.emrgcore.gameserver.handler.AdminCommandHandler;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.GeoUtils;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.geoengine.geodata.Cell;
+import org.syphercore.gameserver.geoengine.geodata.IRegion;
+import org.syphercore.gameserver.geoengine.geodata.regions.NullRegion;
+import org.syphercore.gameserver.handler.AdminCommandHandler;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.GeoUtils;
+import org.syphercore.gameserver.util.Util;
 
 public class AdminGeodata implements IAdminCommandHandler
 {

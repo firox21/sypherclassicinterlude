@@ -1,10 +1,10 @@
 package handlers.actionhandlers;
 
-import org.emrgcore.gameserver.enums.InstanceType;
-import org.emrgcore.gameserver.handler.IActionHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.enums.InstanceType;
+import org.syphercore.gameserver.handler.IActionHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 public class DecoyAction implements IActionHandler
 {

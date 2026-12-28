@@ -1,13 +1,13 @@
 package handlers.usercommandhandlers;
 
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.instancemanager.SiegeManager;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.siege.Siege;
-import org.emrgcore.gameserver.model.zone.type.SiegeZone;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.instancemanager.SiegeManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.siege.Siege;
+import org.syphercore.gameserver.model.zone.type.SiegeZone;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 public class SiegeStatus implements IUserCommandHandler
 {

@@ -1,0 +1,351 @@
+package org.syphercore.gameserver.model.fishing;
+
+import java.util.concurrent.Future;
+
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.data.xml.FishingMonstersData;
+import org.syphercore.gameserver.instancemanager.FishingChampionshipManager;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.AbstractScript;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ExFishingHpRegen;
+import org.syphercore.gameserver.network.serverpackets.ExFishingStartCombat;
+import org.syphercore.gameserver.network.serverpackets.ExSendUIEventCustom;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
+
+public class Fishing implements Runnable
+{
+	private Player _fisher;
+	private int _time;
+	private int _stop = 0;
+	private int _goodUse = 0;
+	private int _anim = 0;
+	private int _mode = 0;
+	private int _deceptiveMode = 0;
+	private Future<?> _fishAiTask;
+	private boolean _thinking;
+	// Fish datas
+	private final int _fishId;
+	private final int _fishMaxHp;
+	private int _fishCurHp;
+	private final double _regenHp;
+	private final boolean _isUpperGrade;
+	private final int _lureId;
+	
+	@Override
+	public void run()
+	{
+		if (_fisher == null)
+		{
+			return;
+		}
+		
+		if (_fishCurHp >= (_fishMaxHp * 2))
+		{
+			// The fish got away
+			_fisher.sendPacket(SystemMessageId.YOUR_BAIT_WAS_STOLEN_BY_THAT_FISH);
+			doDie(false);
+		}
+		else if (_time <= 0)
+		{
+			// Time is up, so that fish got away
+			_fisher.sendPacket(SystemMessageId.THAT_FISH_IS_MORE_DETERMINED_THAN_YOU_ARE_IT_SPIT_THE_HOOK);
+			doDie(false);
+		}
+		else
+		{
+			aiTask();
+		}
+	}
+	
+	public Fishing(Player fisher, Fish fish, boolean isNoob, boolean isUpperGrade, int lureId)
+	{
+		_fisher = fisher;
+		_fishMaxHp = fish.getFishHp();
+		_fishCurHp = _fishMaxHp;
+		_regenHp = fish.getHpRegen();
+		_fishId = fish.getItemId();
+		_time = fish.getCombatDuration();
+		_isUpperGrade = isUpperGrade;
+		_lureId = lureId;
+		final int lureType;
+		if (isUpperGrade)
+		{
+			_deceptiveMode = (Rnd.get(100) >= 90) ? 1 : 0;
+			lureType = 2;
+		}
+		else
+		{
+			_deceptiveMode = 0;
+			lureType = isNoob ? 0 : 1;
+		}
+		_mode = (Rnd.get(100) >= 80) ? 1 : 0;
+		_fisher.broadcastPacket(new ExFishingStartCombat(_fisher, _time, _fishMaxHp, _mode, lureType, _deceptiveMode));
+		_fisher.sendPacket(new ExSendUIEventCustom(ExSendUIEventCustom.INITIALIZE_FISH_STATUS, _time, _fishMaxHp, String.valueOf(_mode), "", "", "", "", ""));
+		_fisher.sendPacket(new PlaySound(1, "SF_S_01", 0, 0, 0, 0, 0));
+		// Succeeded in getting a bite
+		_fisher.sendPacket(SystemMessageId.YOU_VE_GOT_A_BITE);
+		
+		if (_fishAiTask == null)
+		{
+			_fishAiTask = ThreadPool.scheduleAtFixedRate(this, 1000, 1000);
+		}
+	}
+	
+	public void changeHp(int hp, int pen)
+	{
+		_fishCurHp -= hp;
+		if (_fishCurHp < 0)
+		{
+			_fishCurHp = 0;
+		}
+		
+		_fisher.broadcastPacket(new ExFishingHpRegen(_fisher, _time, _fishCurHp, _mode, _goodUse, _anim, pen, _deceptiveMode));
+		_fisher.broadcastPacket(new ExSendUIEventCustom(ExSendUIEventCustom.UPDATE_FISH_STATUS, _time, _fishCurHp, String.valueOf(_anim), String.valueOf(_mode), String.valueOf(_goodUse), "", String.valueOf(pen), "0"));
+		_anim = 0;
+		if (_fishCurHp > (_fishMaxHp * 2))
+		{
+			_fishCurHp = _fishMaxHp * 2;
+			doDie(false);
+		}
+		else if (_fishCurHp == 0)
+		{
+			doDie(true);
+		}
+	}
+	
+	public synchronized void doDie(boolean win)
+	{
+		if (_fishAiTask != null)
+		{
+			_fishAiTask.cancel(false);
+			_fishAiTask = null;
+		}
+		
+		if (_fisher == null)
+		{
+			return;
+		}
+		
+		if (win)
+		{
+			final FishingMonster fishingMonster = FishingMonstersData.getInstance().getFishingMonster(_fisher.getLevel());
+			if (fishingMonster != null)
+			{
+				if (Rnd.get(100) <= fishingMonster.getProbability())
+				{
+					_fisher.sendPacket(SystemMessageId.YOU_VE_WORN_THAT_FISH_OUT_IT_CAN_T_EVEN_PULL_THE_BOBBER_UNDER_THE_WATER);
+					final Npc monster = AbstractScript.addSpawn(fishingMonster.getFishingMonsterId(), _fisher);
+					monster.setTarget(_fisher);
+				}
+				else
+				{
+					_fisher.sendPacket(SystemMessageId.YOU_CAUGHT_SOMETHING);
+					_fisher.addItem("Fishing", _fishId, 1, null, true);
+					FishingChampionshipManager.getInstance().newFish(_fisher, _lureId);
+				}
+			}
+		}
+		_fisher.endFishing(win);
+		_fisher = null;
+	}
+	
+	protected void aiTask()
+	{
+		if (_thinking)
+		{
+			return;
+		}
+		_thinking = true;
+		_time--;
+		
+		try
+		{
+			if (_mode == 1)
+			{
+				if (_deceptiveMode == 0)
+				{
+					_fishCurHp += (int) _regenHp;
+				}
+			}
+			else if (_deceptiveMode == 1)
+			{
+				_fishCurHp += (int) _regenHp;
+			}
+			if (_stop == 0)
+			{
+				_stop = 1;
+				int check = Rnd.get(100);
+				if (check >= 70)
+				{
+					_mode = _mode == 0 ? 1 : 0;
+				}
+				if (_isUpperGrade)
+				{
+					check = Rnd.get(100);
+					if (check >= 90)
+					{
+						_deceptiveMode = _deceptiveMode == 0 ? 1 : 0;
+					}
+				}
+			}
+			else
+			{
+				_stop--;
+			}
+		}
+		finally
+		{
+			_thinking = false;
+			final ExFishingHpRegen efhr = new ExFishingHpRegen(_fisher, _time, _fishCurHp, _mode, 0, _anim, 0, _deceptiveMode);
+			final ExSendUIEventCustom efhr2 = new ExSendUIEventCustom(ExSendUIEventCustom.UPDATE_FISH_STATUS, _time, _fishCurHp, String.valueOf(_anim), String.valueOf(_mode), String.valueOf(_goodUse), "", "0", "0");
+			if (_anim != 0)
+			{
+				_fisher.broadcastPacket(efhr);
+				_fisher.broadcastPacket(efhr2);
+			}
+			else
+			{
+				_fisher.sendPacket(efhr);
+				_fisher.sendPacket(efhr2);
+			}
+		}
+	}
+	
+	public void useReeling(int dmg, int pen)
+	{
+		_anim = 2;
+		if (Rnd.get(100) > 90)
+		{
+			_fisher.sendPacket(SystemMessageId.THE_FISH_HAS_RESISTED_YOUR_ATTEMPT_TO_BRING_IT_IN);
+			_goodUse = 0;
+			changeHp(0, pen);
+			return;
+		}
+		if (_fisher == null)
+		{
+			return;
+		}
+		if (_mode == 1)
+		{
+			if (_deceptiveMode == 0)
+			{
+				// Reeling is successful, Damage: $s1
+				SystemMessage sm = new SystemMessage(SystemMessageId.YOU_REEL_THAT_FISH_IN_CLOSER_AND_CAUSE_S1_DAMAGE);
+				sm.addInt(dmg);
+				_fisher.sendPacket(sm);
+				if (pen > 0)
+				{
+					sm = new SystemMessage(SystemMessageId.REELING_SUCCESSFUL_MASTERY_PENALTY_S1);
+					sm.addInt(pen);
+					_fisher.sendPacket(sm);
+				}
+				_goodUse = 1;
+				changeHp(dmg, pen);
+			}
+			else
+			{
+				// Reeling failed, Damage: $s1
+				final SystemMessage sm = new SystemMessage(SystemMessageId.YOU_FAILED_TO_REEL_THAT_FISH_IN_FURTHER_AND_IT_REGAINS_S1_HP);
+				sm.addInt(dmg);
+				_fisher.sendPacket(sm);
+				_goodUse = 2;
+				changeHp(-dmg, pen);
+			}
+		}
+		else if (_deceptiveMode == 0)
+		{
+			// Reeling failed, Damage: $s1
+			final SystemMessage sm = new SystemMessage(SystemMessageId.YOU_FAILED_TO_REEL_THAT_FISH_IN_FURTHER_AND_IT_REGAINS_S1_HP);
+			sm.addInt(dmg);
+			_fisher.sendPacket(sm);
+			_goodUse = 2;
+			changeHp(-dmg, pen);
+		}
+		else
+		{
+			// Reeling is successful, Damage: $s1
+			SystemMessage sm = new SystemMessage(SystemMessageId.YOU_REEL_THAT_FISH_IN_CLOSER_AND_CAUSE_S1_DAMAGE);
+			sm.addInt(dmg);
+			_fisher.sendPacket(sm);
+			if (pen > 0)
+			{
+				sm = new SystemMessage(SystemMessageId.REELING_SUCCESSFUL_MASTERY_PENALTY_S1);
+				sm.addInt(pen);
+				_fisher.sendPacket(sm);
+			}
+			_goodUse = 1;
+			changeHp(dmg, pen);
+		}
+	}
+	
+	public void usePumping(int dmg, int pen)
+	{
+		_anim = 1;
+		if (Rnd.get(100) > 90)
+		{
+			_fisher.sendPacket(SystemMessageId.THE_FISH_HAS_RESISTED_YOUR_ATTEMPT_TO_BRING_IT_IN);
+			_goodUse = 0;
+			changeHp(0, pen);
+			return;
+		}
+		if (_fisher == null)
+		{
+			return;
+		}
+		if (_mode == 0)
+		{
+			if (_deceptiveMode == 0)
+			{
+				// Pumping is successful. Damage: $s1
+				SystemMessage sm = new SystemMessage(SystemMessageId.YOUR_PUMPING_IS_SUCCESSFUL_CAUSING_S1_DAMAGE);
+				sm.addInt(dmg);
+				_fisher.sendPacket(sm);
+				if (pen > 0)
+				{
+					sm = new SystemMessage(SystemMessageId.PUMPING_SUCCESSFUL_MASTERY_PENALTY_S1);
+					sm.addInt(pen);
+					_fisher.sendPacket(sm);
+				}
+				_goodUse = 1;
+				changeHp(dmg, pen);
+			}
+			else
+			{
+				// Pumping failed, Regained: $s1
+				final SystemMessage sm = new SystemMessage(SystemMessageId.YOU_FAILED_TO_DO_ANYTHING_WITH_THE_FISH_AND_IT_REGAINS_S1_HP);
+				sm.addInt(dmg);
+				_fisher.sendPacket(sm);
+				_goodUse = 2;
+				changeHp(-dmg, pen);
+			}
+		}
+		else if (_deceptiveMode == 0)
+		{
+			// Pumping failed, Regained: $s1
+			final SystemMessage sm = new SystemMessage(SystemMessageId.YOU_FAILED_TO_DO_ANYTHING_WITH_THE_FISH_AND_IT_REGAINS_S1_HP);
+			sm.addInt(dmg);
+			_fisher.sendPacket(sm);
+			_goodUse = 2;
+			changeHp(-dmg, pen);
+		}
+		else
+		{
+			// Pumping is successful. Damage: $s1
+			SystemMessage sm = new SystemMessage(SystemMessageId.YOUR_PUMPING_IS_SUCCESSFUL_CAUSING_S1_DAMAGE);
+			sm.addInt(dmg);
+			_fisher.sendPacket(sm);
+			if (pen > 0)
+			{
+				sm = new SystemMessage(SystemMessageId.PUMPING_SUCCESSFUL_MASTERY_PENALTY_S1);
+				sm.addInt(pen);
+				_fisher.sendPacket(sm);
+			}
+			_goodUse = 1;
+			changeHp(dmg, pen);
+		}
+	}
+}

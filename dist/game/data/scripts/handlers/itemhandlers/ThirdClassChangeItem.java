@@ -5,19 +5,19 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Set;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.CategoryData;
-import org.emrgcore.gameserver.data.xml.ClassListData;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.data.xml.SkillTreeData;
-import org.emrgcore.gameserver.enums.CategoryType;
-import org.emrgcore.gameserver.enums.ClassId;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.model.SkillLearn;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.CategoryData;
+import org.syphercore.gameserver.data.xml.ClassListData;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.data.xml.SkillTreeData;
+import org.syphercore.gameserver.enums.CategoryType;
+import org.syphercore.gameserver.enums.ClassId;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.model.SkillLearn;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
 
 /**
  * PrimeShop paid third class transfer (item 55001). Bypasses retail quest; does not use free ClassMaster.

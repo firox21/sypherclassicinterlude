@@ -2,18 +2,18 @@ package handlers.voicedcommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.data.sql.CharInfoTable;
-import org.emrgcore.gameserver.data.xml.AdminData;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.instancemanager.PunishmentManager;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.punishment.PunishmentAffect;
-import org.emrgcore.gameserver.model.punishment.PunishmentTask;
-import org.emrgcore.gameserver.model.punishment.PunishmentType;
-import org.emrgcore.gameserver.model.skill.AbnormalVisualEffect;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.data.sql.CharInfoTable;
+import org.syphercore.gameserver.data.xml.AdminData;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.instancemanager.PunishmentManager;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.punishment.PunishmentAffect;
+import org.syphercore.gameserver.model.punishment.PunishmentTask;
+import org.syphercore.gameserver.model.punishment.PunishmentType;
+import org.syphercore.gameserver.model.skill.AbnormalVisualEffect;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.Util;
 
 public class ChatAdmin implements IVoicedCommandHandler
 {

@@ -6,18 +6,18 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.concurrent.ConcurrentHashMap;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.instancemanager.GlobalVariablesManager;
-import org.emrgcore.gameserver.instancemanager.GrandBossManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.GrandBoss;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.instancemanager.GlobalVariablesManager;
+import org.syphercore.gameserver.instancemanager.GrandBossManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.GrandBoss;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
 
 import ai.AbstractNpcAI;
 

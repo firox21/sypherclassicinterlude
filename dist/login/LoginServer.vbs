@@ -36,7 +36,7 @@ Set file = Nothing
 'Generate command.
 command = path & "java " & parameters & " -jar ../libs/LoginServer.jar"
 If window = 1 Then
-	command = "cmd /c start ""EmrgCore - Login Server Console"" " & command
+	command = "cmd /c start ""SypherCore - Login Server Console"" " & command
 End If
 
 'Run the server.

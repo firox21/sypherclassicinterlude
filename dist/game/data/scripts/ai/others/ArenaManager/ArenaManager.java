@@ -1,12 +1,12 @@
 package ai.others.ArenaManager;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.itemcontainer.Inventory;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
+import org.syphercore.gameserver.model.skill.SkillCaster;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 import ai.AbstractNpcAI;
 

@@ -1,13 +1,13 @@
 package handlers.usercommandhandlers;
 
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.handler.IUserCommandHandler;
-import org.emrgcore.gameserver.instancemanager.MapRegionManager;
-import org.emrgcore.gameserver.instancemanager.ZoneManager;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.zone.type.RespawnZone;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.handler.IUserCommandHandler;
+import org.syphercore.gameserver.instancemanager.MapRegionManager;
+import org.syphercore.gameserver.instancemanager.ZoneManager;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.zone.type.RespawnZone;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 /**
  * Loc user command.

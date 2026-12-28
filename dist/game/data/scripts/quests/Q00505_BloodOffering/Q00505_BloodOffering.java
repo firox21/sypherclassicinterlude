@@ -1,12 +1,12 @@
 package quests.Q00505_BloodOffering;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.model.sevensigns.SevenSigns;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.model.sevensigns.SevenSigns;
 
 import quests.Q00635_IntoTheDimensionalRift.Q00635_IntoTheDimensionalRift;
 

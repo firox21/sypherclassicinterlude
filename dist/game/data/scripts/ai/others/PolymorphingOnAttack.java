@@ -5,14 +5,14 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
 
 import ai.AbstractNpcAI;
 

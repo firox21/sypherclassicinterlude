@@ -1,12 +1,12 @@
 package ai.others;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Chest;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Chest;
+import org.syphercore.gameserver.model.skill.Skill;
 
 import ai.AbstractNpcAI;
 

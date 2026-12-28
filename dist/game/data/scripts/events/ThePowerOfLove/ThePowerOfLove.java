@@ -1,10 +1,10 @@
 package events.ThePowerOfLove;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.quest.LongTimeEvent;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.quest.LongTimeEvent;
+import org.syphercore.gameserver.model.skill.SkillCaster;
 
 /**
  * The Power Of Love

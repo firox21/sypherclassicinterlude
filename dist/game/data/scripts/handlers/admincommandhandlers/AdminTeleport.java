@@ -7,27 +7,27 @@ import java.util.NoSuchElementException;
 import java.util.StringTokenizer;
 import java.util.logging.Logger;
 
-import org.emrgcore.commons.database.DatabaseFactory;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.data.SpawnTable;
-import org.emrgcore.gameserver.data.xml.NpcData;
-import org.emrgcore.gameserver.enums.AdminTeleportType;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.DBSpawnManager;
-import org.emrgcore.gameserver.instancemanager.MapRegionManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.Spawn;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.GrandBoss;
-import org.emrgcore.gameserver.model.actor.instance.RaidBoss;
-import org.emrgcore.gameserver.model.actor.templates.NpcTemplate;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.commons.database.DatabaseFactory;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.data.SpawnTable;
+import org.syphercore.gameserver.data.xml.NpcData;
+import org.syphercore.gameserver.enums.AdminTeleportType;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.DBSpawnManager;
+import org.syphercore.gameserver.instancemanager.MapRegionManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.Spawn;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.GrandBoss;
+import org.syphercore.gameserver.model.actor.instance.RaidBoss;
+import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * This class handles following admin commands: - show_moves - show_teleport - teleport_to_character - move_to - teleport_character

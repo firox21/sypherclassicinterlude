@@ -2,7 +2,7 @@ package handlers;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.gameserver.handler.EffectHandler;
+import org.syphercore.gameserver.handler.EffectHandler;
 
 import handlers.effecthandlers.*;
 

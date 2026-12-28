@@ -3,14 +3,14 @@ package handlers.skillconditionhandlers;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.emrgcore.gameserver.data.xml.ClanHallData;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.residences.ClanHall;
-import org.emrgcore.gameserver.model.skill.ISkillCondition;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.data.xml.ClanHallData;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.residences.ClanHall;
+import org.syphercore.gameserver.model.skill.ISkillCondition;
+import org.syphercore.gameserver.model.skill.Skill;
 
 public class OpCheckResidenceSkillCondition implements ISkillCondition
 {

@@ -2,8 +2,8 @@ package handlers.admincommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
 
 import baylee.BayleeUtils;
 

@@ -1,12 +1,12 @@
 package handlers.bypasshandlers;
 
-import org.emrgcore.gameserver.data.sql.ClanTable;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.data.sql.ClanTable;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 public class TerritoryStatus implements IBypassHandler
 {

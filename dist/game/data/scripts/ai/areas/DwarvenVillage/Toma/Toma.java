@@ -1,8 +1,8 @@
 package ai.areas.DwarvenVillage.Toma;
 
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
 
 import ai.AbstractNpcAI;
 

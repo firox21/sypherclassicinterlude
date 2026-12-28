@@ -1,13 +1,13 @@
 package handlers.bypasshandlers;
 
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.itemcontainer.PlayerFreight;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.PackageToList;
-import org.emrgcore.gameserver.network.serverpackets.WareHouseWithdrawalList;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.itemcontainer.PlayerFreight;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.PackageToList;
+import org.syphercore.gameserver.network.serverpackets.WareHouseWithdrawalList;
 
 public class Freight implements IBypassHandler
 {

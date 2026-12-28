@@ -2,14 +2,14 @@ package vehicles;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.instancemanager.BoatManager;
-import org.emrgcore.gameserver.model.VehiclePathPoint;
-import org.emrgcore.gameserver.model.actor.instance.Boat;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.instancemanager.BoatManager;
+import org.syphercore.gameserver.model.VehiclePathPoint;
+import org.syphercore.gameserver.model.actor.instance.Boat;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
 
 public class BoatInnadrilTour implements Runnable
 {

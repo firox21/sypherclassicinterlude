@@ -12,15 +12,15 @@ import java.util.HashSet;
 import java.util.Set;
 import java.util.concurrent.TimeUnit;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.GameServer;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.data.xml.AdminData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.taskmanager.GameTimeTaskManager;
+import org.syphercore.Config;
+import org.syphercore.gameserver.GameServer;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.data.xml.AdminData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.taskmanager.GameTimeTaskManager;
 
 public class AdminServerInfo implements IAdminCommandHandler
 {

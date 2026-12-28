@@ -4,15 +4,15 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Map.Entry;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.Config;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
 
 /**
  * Based on Tenkai pvpzone.

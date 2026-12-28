@@ -2,14 +2,14 @@ package handlers.effecthandlers;
 
 import java.util.List;
 
-import org.emrgcore.gameserver.enums.StatModifierType;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.conditions.ConditionUsingItemType;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.item.type.WeaponType;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.stats.Stat;
+import org.syphercore.gameserver.enums.StatModifierType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.conditions.ConditionUsingItemType;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.item.type.WeaponType;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.stats.Stat;
 
 public class Speed extends AbstractEffect
 {

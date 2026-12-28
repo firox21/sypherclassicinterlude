@@ -1,15 +1,15 @@
 package handlers.targethandlers;
 
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.handler.ITargetTypeHandler;
-import org.emrgcore.gameserver.instancemanager.ZoneManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.targets.TargetType;
-import org.emrgcore.gameserver.model.zone.ZoneRegion;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.handler.ITargetTypeHandler;
+import org.syphercore.gameserver.instancemanager.ZoneManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.targets.TargetType;
+import org.syphercore.gameserver.model.zone.ZoneRegion;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 /**
  * Target ground location. Returns yourself if your current skill's ground location meets the conditions.

@@ -2,20 +2,20 @@ package handlers.admincommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.data.sql.AnnouncementsTable;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.announce.Announcement;
-import org.emrgcore.gameserver.model.announce.AnnouncementType;
-import org.emrgcore.gameserver.model.announce.AutoAnnouncement;
-import org.emrgcore.gameserver.model.announce.IAnnouncement;
-import org.emrgcore.gameserver.model.html.PageBuilder;
-import org.emrgcore.gameserver.model.html.PageResult;
-import org.emrgcore.gameserver.util.Broadcast;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.data.sql.AnnouncementsTable;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.announce.Announcement;
+import org.syphercore.gameserver.model.announce.AnnouncementType;
+import org.syphercore.gameserver.model.announce.AutoAnnouncement;
+import org.syphercore.gameserver.model.announce.IAnnouncement;
+import org.syphercore.gameserver.model.html.PageBuilder;
+import org.syphercore.gameserver.model.html.PageResult;
+import org.syphercore.gameserver.util.Broadcast;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.Util;
 
 public class AdminAnnouncements implements IAdminCommandHandler
 {

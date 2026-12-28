@@ -3,18 +3,18 @@ package handlers.admincommandhandlers;
 import java.util.NoSuchElementException;
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.data.xml.FenceData;
-import org.emrgcore.gameserver.enums.FenceState;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Fence;
-import org.emrgcore.gameserver.model.html.PageBuilder;
-import org.emrgcore.gameserver.model.html.PageResult;
-import org.emrgcore.gameserver.model.html.styles.ButtonsStyle;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.data.xml.FenceData;
+import org.syphercore.gameserver.enums.FenceState;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Fence;
+import org.syphercore.gameserver.model.html.PageBuilder;
+import org.syphercore.gameserver.model.html.PageResult;
+import org.syphercore.gameserver.model.html.styles.ButtonsStyle;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 public class AdminFence implements IAdminCommandHandler
 {

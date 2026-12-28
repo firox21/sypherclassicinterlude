@@ -3,21 +3,21 @@ package quests.Q00230_TestOfTheSummoner;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.ClassId;
-import org.emrgcore.gameserver.enums.QuestSound;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.Summon;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.serverpackets.NpcSay;
-import org.emrgcore.gameserver.network.serverpackets.SocialAction;
-import org.emrgcore.gameserver.util.Broadcast;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.ClassId;
+import org.syphercore.gameserver.enums.QuestSound;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.Summon;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.serverpackets.NpcSay;
+import org.syphercore.gameserver.network.serverpackets.SocialAction;
+import org.syphercore.gameserver.util.Broadcast;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Test Of The Summoner (230)

@@ -3,15 +3,15 @@ package handlers.itemhandlers;
 import java.text.SimpleDateFormat;
 import java.util.concurrent.TimeUnit;
 
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.instancemanager.PremiumManager;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.InventoryUpdate;
-import org.emrgcore.gameserver.network.serverpackets.SocialAction;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.instancemanager.PremiumManager;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
+import org.syphercore.gameserver.network.serverpackets.SocialAction;
 
 public class VipItem implements IItemHandler {
 	public @Override final boolean useItem(final Playable playable, final Item item, final boolean forceUse) {

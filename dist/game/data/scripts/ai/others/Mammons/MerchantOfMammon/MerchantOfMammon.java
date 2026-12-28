@@ -2,9 +2,9 @@ package ai.others.Mammons.MerchantOfMammon;
 
 import java.util.concurrent.atomic.AtomicReference;
 
-import org.emrgcore.gameserver.model.AutoSpawnHandler;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.AutoSpawnHandler;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
 
 import ai.AbstractNpcAI;
 

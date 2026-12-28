@@ -4,10 +4,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.instancemanager.GlobalVariablesManager;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.instancemanager.GlobalVariablesManager;
+import org.syphercore.gameserver.model.actor.Player;
 
 /**
  * The own sets of a player: buffs, name, icon and the code that gives a copy to a friend.<br>

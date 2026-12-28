@@ -2,7 +2,7 @@ package handlers;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.gameserver.handler.DailyMissionHandler;
+import org.syphercore.gameserver.handler.DailyMissionHandler;
 
 import handlers.dailymissionhandlers.BossDailyMissionHandler;
 import handlers.dailymissionhandlers.FishingDailyMissionHandler;

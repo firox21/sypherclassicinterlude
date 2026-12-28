@@ -1,25 +1,25 @@
 package custom.listeners;
 
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.events.Containers;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.ListenerRegisterType;
-import org.emrgcore.gameserver.model.events.annotations.Id;
-import org.emrgcore.gameserver.model.events.annotations.NpcLevelRange;
-import org.emrgcore.gameserver.model.events.annotations.Priority;
-import org.emrgcore.gameserver.model.events.annotations.Range;
-import org.emrgcore.gameserver.model.events.annotations.RegisterEvent;
-import org.emrgcore.gameserver.model.events.annotations.RegisterType;
-import org.emrgcore.gameserver.model.events.impl.creature.OnCreatureDeath;
-import org.emrgcore.gameserver.model.events.impl.creature.npc.OnAttackableAttack;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerDlgAnswer;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
-import org.emrgcore.gameserver.model.events.impl.item.OnItemCreate;
-import org.emrgcore.gameserver.model.events.impl.sieges.OnCastleSiegeStart;
-import org.emrgcore.gameserver.model.events.listeners.ConsumerEventListener;
-import org.emrgcore.gameserver.model.events.returns.TerminateReturn;
-import org.emrgcore.gameserver.model.holders.ItemHolder;
-import org.emrgcore.gameserver.scripting.annotations.Disabled;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.events.Containers;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.ListenerRegisterType;
+import org.syphercore.gameserver.model.events.annotations.Id;
+import org.syphercore.gameserver.model.events.annotations.NpcLevelRange;
+import org.syphercore.gameserver.model.events.annotations.Priority;
+import org.syphercore.gameserver.model.events.annotations.Range;
+import org.syphercore.gameserver.model.events.annotations.RegisterEvent;
+import org.syphercore.gameserver.model.events.annotations.RegisterType;
+import org.syphercore.gameserver.model.events.impl.creature.OnCreatureDeath;
+import org.syphercore.gameserver.model.events.impl.creature.npc.OnAttackableAttack;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerDlgAnswer;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
+import org.syphercore.gameserver.model.events.impl.item.OnItemCreate;
+import org.syphercore.gameserver.model.events.impl.sieges.OnCastleSiegeStart;
+import org.syphercore.gameserver.model.events.listeners.ConsumerEventListener;
+import org.syphercore.gameserver.model.events.returns.TerminateReturn;
+import org.syphercore.gameserver.model.holders.ItemHolder;
+import org.syphercore.gameserver.scripting.annotations.Disabled;
 
 import ai.AbstractNpcAI;
 

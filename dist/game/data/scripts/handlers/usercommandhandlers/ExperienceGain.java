@@ -1,7 +1,7 @@
 package handlers.usercommandhandlers;
 
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
 
 public class ExperienceGain implements IVoicedCommandHandler
 {

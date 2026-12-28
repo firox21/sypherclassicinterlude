@@ -1,8 +1,8 @@
 package ai.areas.ForgeOfTheGods;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
 
 import ai.AbstractNpcAI;
 

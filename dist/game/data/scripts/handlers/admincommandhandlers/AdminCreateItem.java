@@ -2,18 +2,18 @@ package handlers.admincommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.data.xml.ItemData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.handler.ItemHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.ItemTemplate;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.serverpackets.ExAdenaInvenCount;
-import org.emrgcore.gameserver.network.serverpackets.GMViewItemList;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.data.xml.ItemData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.handler.ItemHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.ItemTemplate;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.serverpackets.ExAdenaInvenCount;
+import org.syphercore.gameserver.network.serverpackets.GMViewItemList;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * This class handles following admin commands: - itemcreate = show menu - create_item <id> [num] = creates num items with respective id, if num is not specified, assumes 1.

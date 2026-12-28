@@ -1,15 +1,15 @@
 package handlers.skillconditionhandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.sql.CharSummonTable;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.skill.ISkillCondition;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.taskmanager.AttackStanceTaskManager;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.sql.CharSummonTable;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.skill.ISkillCondition;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.taskmanager.AttackStanceTaskManager;
 
 public class CanSummonPetSkillCondition implements ISkillCondition
 {

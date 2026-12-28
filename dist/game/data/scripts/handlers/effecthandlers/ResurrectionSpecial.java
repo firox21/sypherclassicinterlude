@@ -4,14 +4,14 @@ import java.util.Collections;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectFlag;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.instancezone.Instance;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectFlag;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.instancezone.Instance;
+import org.syphercore.gameserver.model.skill.Skill;
 
 /**
  * Resurrection Special effect implementation.

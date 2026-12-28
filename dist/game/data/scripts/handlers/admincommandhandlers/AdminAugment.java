@@ -1,14 +1,14 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.data.xml.OptionData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.VariationInstance;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.options.Options;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.data.xml.OptionData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.VariationInstance;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.options.Options;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 public class AdminAugment implements IAdminCommandHandler
 {

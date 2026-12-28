@@ -1,17 +1,17 @@
 package ai.areas.HotSprings;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.skill.BuffInfo;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
-import org.emrgcore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.skill.BuffInfo;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.SkillCaster;
+import org.syphercore.gameserver.data.xml.SkillData;
 
 import ai.AbstractNpcAI;
 

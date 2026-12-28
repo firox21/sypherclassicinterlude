@@ -2,18 +2,18 @@ package handlers.bypasshandlers;
 
 import java.text.DateFormat;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.instancemanager.IdManager;
-import org.emrgcore.gameserver.instancemanager.games.LotteryManager;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.instancemanager.IdManager;
+import org.syphercore.gameserver.instancemanager.games.LotteryManager;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 public class Loto implements IBypassHandler
 {

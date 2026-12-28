@@ -1,16 +1,16 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.enums.TrapAction;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.instance.Trap;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.events.EventDispatcher;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnTrapAction;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.enums.TrapAction;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.instance.Trap;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.events.EventDispatcher;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnTrapAction;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 /**
  * Trap Remove effect implementation.

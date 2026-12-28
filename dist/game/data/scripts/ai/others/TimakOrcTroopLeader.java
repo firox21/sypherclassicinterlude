@@ -1,11 +1,11 @@
 package ai.others;
 
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Monster;
-import org.emrgcore.gameserver.model.holders.MinionHolder;
-import org.emrgcore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Monster;
+import org.syphercore.gameserver.model.holders.MinionHolder;
+import org.syphercore.gameserver.network.NpcStringId;
 
 import ai.AbstractNpcAI;
 

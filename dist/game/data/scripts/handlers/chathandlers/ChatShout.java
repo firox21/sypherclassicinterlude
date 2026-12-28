@@ -1,16 +1,16 @@
 package handlers.chathandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.handler.IChatHandler;
-import org.emrgcore.gameserver.instancemanager.MapRegionManager;
-import org.emrgcore.gameserver.model.BlockList;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.handler.IChatHandler;
+import org.syphercore.gameserver.instancemanager.MapRegionManager;
+import org.syphercore.gameserver.model.BlockList;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 /**
  * Shout chat handler.

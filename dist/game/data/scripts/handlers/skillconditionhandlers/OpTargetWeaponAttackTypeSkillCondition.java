@@ -4,13 +4,13 @@ import java.util.EnumSet;
 import java.util.List;
 import java.util.Set;
 
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.item.Weapon;
-import org.emrgcore.gameserver.model.item.type.WeaponType;
-import org.emrgcore.gameserver.model.skill.ISkillCondition;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.item.Weapon;
+import org.syphercore.gameserver.model.item.type.WeaponType;
+import org.syphercore.gameserver.model.skill.ISkillCondition;
+import org.syphercore.gameserver.model.skill.Skill;
 
 public class OpTargetWeaponAttackTypeSkillCondition implements ISkillCondition
 {

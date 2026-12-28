@@ -2,14 +2,14 @@ package handlers.bypasshandlers;
 
 import java.util.logging.Level;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.WareHouseDepositList;
-import org.emrgcore.gameserver.network.serverpackets.WareHouseWithdrawalList;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.WareHouseDepositList;
+import org.syphercore.gameserver.network.serverpackets.WareHouseWithdrawalList;
 
 public class PrivateWarehouse implements IBypassHandler
 {

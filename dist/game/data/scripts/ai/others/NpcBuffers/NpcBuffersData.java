@@ -11,8 +11,8 @@ import org.w3c.dom.Document;
 import org.w3c.dom.NamedNodeMap;
 import org.w3c.dom.Node;
 
-import org.emrgcore.commons.util.IXmlReader;
-import org.emrgcore.gameserver.model.StatSet;
+import org.syphercore.commons.util.IXmlReader;
+import org.syphercore.gameserver.model.StatSet;
 
 public class NpcBuffersData implements IXmlReader
 {

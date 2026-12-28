@@ -1,9 +1,9 @@
 package custom.DelevelManager;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.ExperienceData;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.ExperienceData;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
 
 import ai.AbstractNpcAI;
 

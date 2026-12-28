@@ -1,9 +1,9 @@
 package village_master.DwarfBlacksmithChange1;
 
-import org.emrgcore.gameserver.enums.CategoryType;
-import org.emrgcore.gameserver.enums.ClassId;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.enums.CategoryType;
+import org.syphercore.gameserver.enums.ClassId;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
 
 import ai.AbstractNpcAI;
 

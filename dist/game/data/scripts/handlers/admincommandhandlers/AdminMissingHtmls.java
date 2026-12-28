@@ -5,20 +5,20 @@ import java.util.Collections;
 import java.util.List;
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Fisherman;
-import org.emrgcore.gameserver.model.actor.instance.FlyTerrainObject;
-import org.emrgcore.gameserver.model.actor.instance.Guard;
-import org.emrgcore.gameserver.model.actor.instance.Merchant;
-import org.emrgcore.gameserver.model.actor.instance.BroadcastingTower;
-import org.emrgcore.gameserver.model.actor.instance.Warehouse;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Fisherman;
+import org.syphercore.gameserver.model.actor.instance.FlyTerrainObject;
+import org.syphercore.gameserver.model.actor.instance.Guard;
+import org.syphercore.gameserver.model.actor.instance.Merchant;
+import org.syphercore.gameserver.model.actor.instance.BroadcastingTower;
+import org.syphercore.gameserver.model.actor.instance.Warehouse;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 public class AdminMissingHtmls implements IAdminCommandHandler
 {

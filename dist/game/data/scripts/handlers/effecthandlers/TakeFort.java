@@ -1,12 +1,12 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.instancemanager.FortManager;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.siege.Fort;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.instancemanager.FortManager;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.siege.Fort;
+import org.syphercore.gameserver.model.skill.Skill;
 
 /**
  * Take Fort effect implementation.

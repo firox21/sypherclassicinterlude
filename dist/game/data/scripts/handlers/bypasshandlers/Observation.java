@@ -2,15 +2,15 @@ package handlers.bypasshandlers;
 
 import java.util.logging.Level;
 
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.instancemanager.SiegeManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.BroadcastingTower;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.instancemanager.SiegeManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.BroadcastingTower;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
 
 public class Observation implements IBypassHandler
 {

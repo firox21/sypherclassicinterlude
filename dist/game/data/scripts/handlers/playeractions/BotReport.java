@@ -1,10 +1,10 @@
 package handlers.playeractions;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.BotReportTable;
-import org.emrgcore.gameserver.handler.IPlayerActionHandler;
-import org.emrgcore.gameserver.model.ActionDataHolder;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.BotReportTable;
+import org.syphercore.gameserver.handler.IPlayerActionHandler;
+import org.syphercore.gameserver.model.ActionDataHolder;
+import org.syphercore.gameserver.model.actor.Player;
 
 /**
  * Bot Report button player action handler.

@@ -1,17 +1,17 @@
 package handlers.actionshifthandlers;
 
-import org.emrgcore.gameserver.data.xml.ClanHallData;
-import org.emrgcore.gameserver.enums.InstanceType;
-import org.emrgcore.gameserver.handler.IActionShiftHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.Door;
-import org.emrgcore.gameserver.model.residences.ClanHall;
-import org.emrgcore.gameserver.model.siege.Castle;
-import org.emrgcore.gameserver.model.siege.Fort;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.StaticObjectInfo;
-import org.emrgcore.gameserver.util.HtmlUtil;
+import org.syphercore.gameserver.data.xml.ClanHallData;
+import org.syphercore.gameserver.enums.InstanceType;
+import org.syphercore.gameserver.handler.IActionShiftHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.Door;
+import org.syphercore.gameserver.model.residences.ClanHall;
+import org.syphercore.gameserver.model.siege.Castle;
+import org.syphercore.gameserver.model.siege.Fort;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.StaticObjectInfo;
+import org.syphercore.gameserver.util.HtmlUtil;
 
 /**
  * This class manage shift + click on {@link Door}.

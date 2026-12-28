@@ -1,6 +1,6 @@
 package handlers.chathandlers;
 
-import org.emrgcore.commons.util.Rnd;
+import org.syphercore.commons.util.Rnd;
 
 class ChatRandomizer
 {

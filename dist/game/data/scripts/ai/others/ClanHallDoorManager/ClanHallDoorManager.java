@@ -2,10 +2,10 @@ package ai.others.ClanHallDoorManager;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.ClanPrivilege;
-import org.emrgcore.gameserver.model.residences.ClanHall;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.ClanPrivilege;
+import org.syphercore.gameserver.model.residences.ClanHall;
 
 import ai.AbstractNpcAI;
 

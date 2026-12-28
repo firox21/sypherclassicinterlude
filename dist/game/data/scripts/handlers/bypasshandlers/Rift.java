@@ -2,11 +2,11 @@ package handlers.bypasshandlers;
 
 import java.util.logging.Level;
 
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.instancemanager.DimensionalRiftManager;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.instancemanager.DimensionalRiftManager;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
 
 public class Rift implements IBypassHandler
 {

@@ -1,25 +1,25 @@
 package ai.areas.DenOfEvil;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.instancemanager.ZoneManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.zone.type.EffectZone;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
-import org.emrgcore.gameserver.scripting.annotations.Disabled;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.instancemanager.ZoneManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.zone.type.EffectZone;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.scripting.annotations.Disabled;
 
 import ai.AbstractNpcAI;
 
 /**
  * Dummy AI for spawns/respawns only for testing.
  */
-@Disabled // EmrgCore: this needs to be rewritten.
+@Disabled // SypherCore: this needs to be rewritten.
 public class DenOfEvil extends AbstractNpcAI
 {
 	// private static final int _buffer_id = 32656;

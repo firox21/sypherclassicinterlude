@@ -3,11 +3,11 @@ package handlers.conditions;
 import java.util.EnumSet;
 import java.util.Set;
 
-import org.emrgcore.gameserver.enums.CategoryType;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.conditions.ICondition;
+import org.syphercore.gameserver.enums.CategoryType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.conditions.ICondition;
 
 public class CategoryTypeCondition implements ICondition
 {

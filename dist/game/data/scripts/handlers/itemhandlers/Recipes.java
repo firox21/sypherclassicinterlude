@@ -1,14 +1,14 @@
 package handlers.itemhandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.RecipeData;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.model.RecipeList;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.RecipeData;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.model.RecipeList;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 public class Recipes implements IItemHandler
 {

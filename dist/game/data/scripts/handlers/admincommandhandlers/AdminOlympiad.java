@@ -2,20 +2,20 @@ package handlers.admincommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.olympiad.Olympiad;
-import org.emrgcore.gameserver.model.olympiad.OlympiadGameManager;
-import org.emrgcore.gameserver.model.olympiad.OlympiadGameNonClassed;
-import org.emrgcore.gameserver.model.olympiad.OlympiadGameTask;
-import org.emrgcore.gameserver.model.olympiad.OlympiadManager;
-import org.emrgcore.gameserver.model.olympiad.Participant;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.olympiad.Olympiad;
+import org.syphercore.gameserver.model.olympiad.OlympiadGameManager;
+import org.syphercore.gameserver.model.olympiad.OlympiadGameNonClassed;
+import org.syphercore.gameserver.model.olympiad.OlympiadGameTask;
+import org.syphercore.gameserver.model.olympiad.OlympiadManager;
+import org.syphercore.gameserver.model.olympiad.Participant;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.Util;
 
 public class AdminOlympiad implements IAdminCommandHandler
 {

@@ -1,10 +1,10 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
 
 public class IconOnly extends AbstractEffect
 {
-	public IconOnly(org.emrgcore.gameserver.model.StatSet params)
+	public IconOnly(org.syphercore.gameserver.model.StatSet params)
 	{
 	}
 }

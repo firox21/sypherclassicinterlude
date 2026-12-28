@@ -5,27 +5,27 @@ import java.util.Collections;
 import java.util.List;
 import java.util.function.Consumer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.enums.MacroType;
-import org.emrgcore.gameserver.enums.ShortcutType;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.model.Macro;
-import org.emrgcore.gameserver.model.MacroCmd;
-import org.emrgcore.gameserver.model.Shortcut;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.Containers;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
-import org.emrgcore.gameserver.model.events.listeners.ConsumerEventListener;
-import org.emrgcore.gameserver.model.holders.AutoPotionSettingsHolder;
-import org.emrgcore.gameserver.model.holders.AutoPotionSettingsHolder.PotionType;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.ShortCutRegister;
-import org.emrgcore.gameserver.taskmanager.AutoPotionTaskManager;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.enums.MacroType;
+import org.syphercore.gameserver.enums.ShortcutType;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.model.Macro;
+import org.syphercore.gameserver.model.MacroCmd;
+import org.syphercore.gameserver.model.Shortcut;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.Containers;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
+import org.syphercore.gameserver.model.events.listeners.ConsumerEventListener;
+import org.syphercore.gameserver.model.holders.AutoPotionSettingsHolder;
+import org.syphercore.gameserver.model.holders.AutoPotionSettingsHolder.PotionType;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.ShortCutRegister;
+import org.syphercore.gameserver.taskmanager.AutoPotionTaskManager;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Auto potions settings window (.potions) and its on / off commands.

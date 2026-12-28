@@ -1,9 +1,9 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.data.xml.AdminData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.data.xml.AdminData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * This class handles following admin commands: - GM = turns GM mode off

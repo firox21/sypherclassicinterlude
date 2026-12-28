@@ -4,8 +4,8 @@
  * this program. If not, see <http://www.gnu.org/licenses/>.
  */
 /**
- * package events.EveTheFortuneTeller; import org.emrgcore.gameserver.enums.LuckyGameType; import org.emrgcore.gameserver.model.actor.Npc; import org.emrgcore.gameserver.model.actor.Player; import org.emrgcore.gameserver.model.quest.LongTimeEvent; import
- * org.emrgcore.gameserver.network.serverpackets.luckygame.ExStartLuckyGame; Eve the Fortune Teller Returns<br>
+ * package events.EveTheFortuneTeller; import org.syphercore.gameserver.enums.LuckyGameType; import org.syphercore.gameserver.model.actor.Npc; import org.syphercore.gameserver.model.actor.Player; import org.syphercore.gameserver.model.quest.LongTimeEvent; import
+ * org.syphercore.gameserver.network.serverpackets.luckygame.ExStartLuckyGame; Eve the Fortune Teller Returns<br>
  * Info - http://www.lineage2.com/en/news/events/11182015-eve-the-fortune-teller-returns.php
  * @author EmrgCore public class EveTheFortuneTeller extends LongTimeEvent { // NPCs private static final int EVE = 31855; // Items private static final int FORTUNE_READING_TICKET = 23767; private static final int LUXURY_FORTUNE_READING_TICKET = 23768; private EveTheFortuneTeller() { addStartNpc(EVE);
  *         addFirstTalkId(EVE); addTalkId(EVE); addSpawnId(EVE); }

@@ -6,21 +6,21 @@ import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.data.xml.ItemData;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.instancemanager.DailyResetManager;
-import org.emrgcore.gameserver.model.ExtractableProduct;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.EtcItem;
-import org.emrgcore.gameserver.model.item.ItemTemplate;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.item.type.CrystalType;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.InventoryUpdate;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.Config;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.data.xml.ItemData;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.instancemanager.DailyResetManager;
+import org.syphercore.gameserver.model.ExtractableProduct;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.EtcItem;
+import org.syphercore.gameserver.model.item.ItemTemplate;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.item.type.CrystalType;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 /**
  * Extractable Items handler.

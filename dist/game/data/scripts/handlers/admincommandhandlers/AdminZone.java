@@ -2,18 +2,18 @@ package handlers.admincommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.enums.TeleportWhereType;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.MapRegionManager;
-import org.emrgcore.gameserver.instancemanager.ZoneManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.model.zone.ZoneType;
-import org.emrgcore.gameserver.model.zone.type.SpawnTerritory;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.enums.TeleportWhereType;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.MapRegionManager;
+import org.syphercore.gameserver.instancemanager.ZoneManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.model.zone.ZoneType;
+import org.syphercore.gameserver.model.zone.type.SpawnTerritory;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * Small typo fix by Zoey76 24/02/2011

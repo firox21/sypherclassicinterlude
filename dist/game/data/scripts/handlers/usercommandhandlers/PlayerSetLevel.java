@@ -2,10 +2,10 @@ package handlers.usercommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.ExperienceData;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.ExperienceData;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
 
 public class PlayerSetLevel implements IVoicedCommandHandler
 {

@@ -3,15 +3,15 @@ package handlers.effecthandlers;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.OnCreatureSkillUse;
-import org.emrgcore.gameserver.model.events.listeners.FunctionEventListener;
-import org.emrgcore.gameserver.model.events.returns.TerminateReturn;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.OnCreatureSkillUse;
+import org.syphercore.gameserver.model.events.listeners.FunctionEventListener;
+import org.syphercore.gameserver.model.events.returns.TerminateReturn;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
 
 /**
  * Block Skills by isMagic type or skill id.

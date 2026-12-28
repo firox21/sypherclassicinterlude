@@ -2,12 +2,12 @@ package handlers.admincommandhandlers;
 
 import java.util.List;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.geoengine.pathfinding.GeoLocation;
-import org.emrgcore.gameserver.geoengine.pathfinding.PathFinding;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.Config;
+import org.syphercore.gameserver.geoengine.pathfinding.GeoLocation;
+import org.syphercore.gameserver.geoengine.pathfinding.PathFinding;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 public class AdminPathNode implements IAdminCommandHandler
 {

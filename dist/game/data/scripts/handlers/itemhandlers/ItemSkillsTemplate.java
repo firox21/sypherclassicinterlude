@@ -2,21 +2,21 @@ package handlers.itemhandlers;
 
 import java.util.List;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.ItemSkillType;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.holders.ItemSkillHolder;
-import org.emrgcore.gameserver.model.holders.SkillHolder;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.SkillCaster;
-import org.emrgcore.gameserver.model.skill.targets.TargetType;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.SocialAction;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.ItemSkillType;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.holders.ItemSkillHolder;
+import org.syphercore.gameserver.model.holders.SkillHolder;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.SkillCaster;
+import org.syphercore.gameserver.model.skill.targets.TargetType;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.SocialAction;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 /**
  * Template for item skills handler.

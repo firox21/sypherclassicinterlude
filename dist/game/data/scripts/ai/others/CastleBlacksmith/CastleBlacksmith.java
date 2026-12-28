@@ -1,9 +1,9 @@
 package ai.others.CastleBlacksmith;
 
-import org.emrgcore.gameserver.enums.PlayerCondOverride;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.ClanPrivilege;
+import org.syphercore.gameserver.enums.PlayerCondOverride;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.ClanPrivilege;
 
 import ai.AbstractNpcAI;
 

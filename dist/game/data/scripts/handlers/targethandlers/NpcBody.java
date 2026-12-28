@@ -1,14 +1,14 @@
 package handlers.targethandlers;
 
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.handler.ITargetTypeHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.targets.TargetType;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.handler.ITargetTypeHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.targets.TargetType;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 /**
  * Target dead monster.

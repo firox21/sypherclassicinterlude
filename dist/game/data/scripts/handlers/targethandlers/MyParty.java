@@ -1,11 +1,11 @@
 package handlers.targethandlers;
 
-import org.emrgcore.gameserver.handler.ITargetTypeHandler;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.targets.TargetType;
+import org.syphercore.gameserver.handler.ITargetTypeHandler;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.targets.TargetType;
 
 /**
  * Something like target self, but party. Used in aura skills.

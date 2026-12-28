@@ -3,24 +3,24 @@ package handlers.admincommandhandlers;
 import java.util.StringTokenizer;
 import java.util.function.Predicate;
 
-import org.emrgcore.gameserver.data.SpawnTable;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.DBSpawnManager;
-import org.emrgcore.gameserver.model.Spawn;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.html.PageBuilder;
-import org.emrgcore.gameserver.model.html.PageResult;
-import org.emrgcore.gameserver.model.html.formatters.BypassParserFormatter;
-import org.emrgcore.gameserver.model.html.pagehandlers.NextPrevPageHandler;
-import org.emrgcore.gameserver.model.html.styles.ButtonsStyle;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.BypassBuilder;
-import org.emrgcore.gameserver.util.BypassParser;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.data.SpawnTable;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.DBSpawnManager;
+import org.syphercore.gameserver.model.Spawn;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.html.PageBuilder;
+import org.syphercore.gameserver.model.html.PageResult;
+import org.syphercore.gameserver.model.html.formatters.BypassParserFormatter;
+import org.syphercore.gameserver.model.html.pagehandlers.NextPrevPageHandler;
+import org.syphercore.gameserver.model.html.styles.ButtonsStyle;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.BypassBuilder;
+import org.syphercore.gameserver.util.BypassParser;
+import org.syphercore.gameserver.util.Util;
 
 public class AdminScan implements IAdminCommandHandler
 {

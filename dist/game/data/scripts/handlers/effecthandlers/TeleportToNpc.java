@@ -1,19 +1,19 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.FlyType;
-import org.emrgcore.gameserver.model.Party;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectType;
-import org.emrgcore.gameserver.model.interfaces.ILocational;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.serverpackets.FlyToLocation;
-import org.emrgcore.gameserver.network.serverpackets.ValidateLocation;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.FlyType;
+import org.syphercore.gameserver.model.Party;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.interfaces.ILocational;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.serverpackets.FlyToLocation;
+import org.syphercore.gameserver.network.serverpackets.ValidateLocation;
 
 /**
  * Teleport player/party to summoned npc effect implementation.

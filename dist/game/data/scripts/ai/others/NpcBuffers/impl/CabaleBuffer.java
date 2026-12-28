@@ -1,15 +1,15 @@
 package ai.others.NpcBuffers.impl;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.sevensigns.SevenSigns;
-import org.emrgcore.gameserver.model.skill.BuffInfo;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.NpcStringId;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.sevensigns.SevenSigns;
+import org.syphercore.gameserver.model.skill.BuffInfo;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.NpcStringId;
 
 import ai.AbstractNpcAI;
 

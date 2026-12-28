@@ -1,15 +1,15 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.enums.AttributeType;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.enchant.attribute.AttributeHolder;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.itemcontainer.Inventory;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.InventoryUpdate;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.enums.AttributeType;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.enchant.attribute.AttributeHolder;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 /**
  * This class handles following admin commands: - delete = deletes target

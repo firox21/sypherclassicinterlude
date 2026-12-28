@@ -2,24 +2,24 @@ package ai.bosses.Zaken;
 
 import java.util.logging.Logger;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.data.xml.DoorData;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.instancemanager.GrandBossManager;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.instance.GrandBoss;
-import org.emrgcore.gameserver.model.skill.BuffInfo;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.zone.type.BossZone;
-import org.emrgcore.gameserver.network.serverpackets.PlaySound;
-import org.emrgcore.gameserver.taskmanager.GameTimeTaskManager;
+import org.syphercore.Config;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.data.xml.DoorData;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.instancemanager.GrandBossManager;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.instance.GrandBoss;
+import org.syphercore.gameserver.model.skill.BuffInfo;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.zone.type.BossZone;
+import org.syphercore.gameserver.network.serverpackets.PlaySound;
+import org.syphercore.gameserver.taskmanager.GameTimeTaskManager;
 
 import ai.AbstractNpcAI;
 

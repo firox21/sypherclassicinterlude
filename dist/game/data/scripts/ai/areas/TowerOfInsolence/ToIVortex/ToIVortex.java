@@ -3,10 +3,10 @@ package ai.areas.TowerOfInsolence.ToIVortex;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.itemcontainer.Inventory;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
 
 import ai.AbstractNpcAI;
 

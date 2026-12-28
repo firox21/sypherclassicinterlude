@@ -1,21 +1,21 @@
 package handlers.skillconditionhandlers;
 
-import org.emrgcore.gameserver.instancemanager.CastleManager;
-import org.emrgcore.gameserver.instancemanager.FortManager;
-import org.emrgcore.gameserver.instancemanager.FortSiegeManager;
-import org.emrgcore.gameserver.instancemanager.SiegeManager;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.siege.Castle;
-import org.emrgcore.gameserver.model.siege.Fort;
-import org.emrgcore.gameserver.model.skill.ISkillCondition;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.instancemanager.CastleManager;
+import org.syphercore.gameserver.instancemanager.FortManager;
+import org.syphercore.gameserver.instancemanager.FortSiegeManager;
+import org.syphercore.gameserver.instancemanager.SiegeManager;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.siege.Castle;
+import org.syphercore.gameserver.model.siege.Fort;
+import org.syphercore.gameserver.model.skill.ISkillCondition;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 public class BuildCampSkillCondition implements ISkillCondition
 {

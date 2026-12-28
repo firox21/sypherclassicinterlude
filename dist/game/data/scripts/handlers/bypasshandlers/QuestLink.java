@@ -7,21 +7,21 @@ import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.instancemanager.QuestManager;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.listeners.AbstractEventListener;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.NpcStringId.NSLocalisation;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.instancemanager.QuestManager;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.listeners.AbstractEventListener;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.NpcStringId.NSLocalisation;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 public class QuestLink implements IBypassHandler
 {

@@ -1,15 +1,15 @@
 package handlers.skillconditionhandlers;
 
-import org.emrgcore.gameserver.data.xml.ClanHallData;
-import org.emrgcore.gameserver.enums.ResidenceType;
-import org.emrgcore.gameserver.instancemanager.CastleManager;
-import org.emrgcore.gameserver.instancemanager.FortManager;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.skill.ISkillCondition;
-import org.emrgcore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.data.xml.ClanHallData;
+import org.syphercore.gameserver.enums.ResidenceType;
+import org.syphercore.gameserver.instancemanager.CastleManager;
+import org.syphercore.gameserver.instancemanager.FortManager;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.skill.ISkillCondition;
+import org.syphercore.gameserver.model.skill.Skill;
 
 public class OpHomeSkillCondition implements ISkillCondition
 {

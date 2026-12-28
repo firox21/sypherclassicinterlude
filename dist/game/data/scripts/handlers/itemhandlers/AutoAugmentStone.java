@@ -1,20 +1,20 @@
 package handlers.itemhandlers;
 
-import org.emrgcore.gameserver.data.xml.VariationData;
-import org.emrgcore.gameserver.enums.PlayerAction;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.ListenerRegisterType;
-import org.emrgcore.gameserver.model.events.annotations.RegisterEvent;
-import org.emrgcore.gameserver.model.events.annotations.RegisterType;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerDlgAnswer;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.options.VariationFee;
-import org.emrgcore.gameserver.network.clientpackets.AbstractRefinePacket;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.ConfirmDlg;
+import org.syphercore.gameserver.data.xml.VariationData;
+import org.syphercore.gameserver.enums.PlayerAction;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.ListenerRegisterType;
+import org.syphercore.gameserver.model.events.annotations.RegisterEvent;
+import org.syphercore.gameserver.model.events.annotations.RegisterType;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerDlgAnswer;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.options.VariationFee;
+import org.syphercore.gameserver.network.clientpackets.AbstractRefinePacket;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.ConfirmDlg;
 
 import ai.AbstractNpcAI;
 

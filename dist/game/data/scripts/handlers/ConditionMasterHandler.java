@@ -1,6 +1,6 @@
 package handlers;
 
-import org.emrgcore.gameserver.handler.ConditionHandler;
+import org.syphercore.gameserver.handler.ConditionHandler;
 
 import handlers.conditions.CategoryTypeCondition;
 import handlers.conditions.NpcLevelCondition;

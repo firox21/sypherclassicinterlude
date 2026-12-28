@@ -1,21 +1,21 @@
 package handlers.playeractions;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.ai.CtrlEvent;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.ai.NextAction;
-import org.emrgcore.gameserver.data.xml.FakePlayerData;
-import org.emrgcore.gameserver.handler.IPlayerActionHandler;
-import org.emrgcore.gameserver.model.ActionDataHolder;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.EventDispatcher;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerSocialAction;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ExAskCoupleAction;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
-import org.emrgcore.gameserver.taskmanager.AttackStanceTaskManager;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.ai.CtrlEvent;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.ai.NextAction;
+import org.syphercore.gameserver.data.xml.FakePlayerData;
+import org.syphercore.gameserver.handler.IPlayerActionHandler;
+import org.syphercore.gameserver.model.ActionDataHolder;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.EventDispatcher;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerSocialAction;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ExAskCoupleAction;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.taskmanager.AttackStanceTaskManager;
 
 /**
  * Social Action player action handler.
@@ -74,7 +74,7 @@ public class SocialAction implements IPlayerActionHandler
 		
 		if (player.canMakeSocialAction())
 		{
-			player.broadcastPacket(new org.emrgcore.gameserver.network.serverpackets.SocialAction(player.getObjectId(), id));
+			player.broadcastPacket(new org.syphercore.gameserver.network.serverpackets.SocialAction(player.getObjectId(), id));
 			
 			// Notify to scripts
 			if (EventDispatcher.getInstance().hasListener(EventType.ON_PLAYER_SOCIAL_ACTION, player))

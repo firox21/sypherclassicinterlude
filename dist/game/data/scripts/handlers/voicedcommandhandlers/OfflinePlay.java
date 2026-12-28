@@ -2,21 +2,21 @@ package handlers.voicedcommandhandlers;
 
 import java.util.function.Consumer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.PlayerAction;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.Containers;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
-import org.emrgcore.gameserver.model.events.listeners.ConsumerEventListener;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.ConfirmDlg;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
-import org.emrgcore.gameserver.network.serverpackets.ExShowScreenMessage;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.PlayerAction;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.Containers;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
+import org.syphercore.gameserver.model.events.listeners.ConsumerEventListener;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.ConfirmDlg;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.gameserver.network.serverpackets.ExShowScreenMessage;
 
 public class OfflinePlay implements IVoicedCommandHandler
 {

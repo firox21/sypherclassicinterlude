@@ -1,8 +1,8 @@
 package handlers.targethandlers.affectobject;
 
-import org.emrgcore.gameserver.handler.IAffectObjectHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.skill.targets.AffectObject;
+import org.syphercore.gameserver.handler.IAffectObjectHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.skill.targets.AffectObject;
 
 public class ObjectDeadNpcBody implements IAffectObjectHandler
 {

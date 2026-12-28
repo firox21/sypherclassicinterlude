@@ -1,10 +1,10 @@
 package handlers.voicedcommandhandlers;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.VoteSite;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.instancemanager.VoteManager;
-import org.emrgcore.gameserver.model.actor.Player;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.VoteSite;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.instancemanager.VoteManager;
+import org.syphercore.gameserver.model.actor.Player;
 
 public class VoteSystem implements IVoicedCommandHandler
 {

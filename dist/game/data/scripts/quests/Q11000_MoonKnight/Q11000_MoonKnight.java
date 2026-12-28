@@ -1,22 +1,22 @@
 package quests.Q11000_MoonKnight;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.enums.QuestSound;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.EventType;
-import org.emrgcore.gameserver.model.events.ListenerRegisterType;
-import org.emrgcore.gameserver.model.events.annotations.RegisterEvent;
-import org.emrgcore.gameserver.model.events.annotations.RegisterType;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerLevelChanged;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
-import org.emrgcore.gameserver.model.events.impl.creature.player.OnPlayerPressTutorialMark;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.network.NpcStringId;
-import org.emrgcore.gameserver.network.serverpackets.TutorialShowHtml;
-import org.emrgcore.gameserver.network.serverpackets.TutorialShowQuestionMark;
+import org.syphercore.Config;
+import org.syphercore.gameserver.enums.QuestSound;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.EventType;
+import org.syphercore.gameserver.model.events.ListenerRegisterType;
+import org.syphercore.gameserver.model.events.annotations.RegisterEvent;
+import org.syphercore.gameserver.model.events.annotations.RegisterType;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerLevelChanged;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerLogin;
+import org.syphercore.gameserver.model.events.impl.creature.player.OnPlayerPressTutorialMark;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.network.serverpackets.TutorialShowHtml;
+import org.syphercore.gameserver.network.serverpackets.TutorialShowQuestionMark;
 
 /**
  * Moon Knight (11000)

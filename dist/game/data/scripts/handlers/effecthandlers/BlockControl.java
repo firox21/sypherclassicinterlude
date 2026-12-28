@@ -1,9 +1,9 @@
 package handlers.effecthandlers;
 
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.effects.EffectFlag;
-import org.emrgcore.gameserver.model.effects.EffectType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.effects.EffectFlag;
+import org.syphercore.gameserver.model.effects.EffectType;
 
 /**
  * An effect that blocks the player (NPC?) control.<br>

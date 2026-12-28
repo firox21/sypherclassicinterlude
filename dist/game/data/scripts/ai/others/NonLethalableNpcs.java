@@ -1,6 +1,6 @@
 package ai.others;
 
-import org.emrgcore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Npc;
 
 import ai.AbstractNpcAI;
 

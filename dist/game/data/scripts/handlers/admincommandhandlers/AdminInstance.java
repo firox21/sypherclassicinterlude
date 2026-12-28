@@ -7,22 +7,22 @@ import java.util.StringTokenizer;
 import java.util.concurrent.TimeUnit;
 import java.util.stream.Collectors;
 
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.InstanceManager;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.html.PageBuilder;
-import org.emrgcore.gameserver.model.html.PageResult;
-import org.emrgcore.gameserver.model.html.formatters.BypassParserFormatter;
-import org.emrgcore.gameserver.model.html.pagehandlers.NextPrevPageHandler;
-import org.emrgcore.gameserver.model.html.styles.ButtonsStyle;
-import org.emrgcore.gameserver.model.instancezone.Instance;
-import org.emrgcore.gameserver.model.instancezone.InstanceTemplate;
-import org.emrgcore.gameserver.network.serverpackets.ExShowScreenMessage;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.BypassParser;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.InstanceManager;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.html.PageBuilder;
+import org.syphercore.gameserver.model.html.PageResult;
+import org.syphercore.gameserver.model.html.formatters.BypassParserFormatter;
+import org.syphercore.gameserver.model.html.pagehandlers.NextPrevPageHandler;
+import org.syphercore.gameserver.model.html.styles.ButtonsStyle;
+import org.syphercore.gameserver.model.instancezone.Instance;
+import org.syphercore.gameserver.model.instancezone.InstanceTemplate;
+import org.syphercore.gameserver.network.serverpackets.ExShowScreenMessage;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.BypassParser;
 
 /**
  * Instance admin commands.

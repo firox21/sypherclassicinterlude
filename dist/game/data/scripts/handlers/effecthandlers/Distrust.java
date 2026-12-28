@@ -2,20 +2,20 @@ package handlers.effecthandlers;
 
 import java.util.List;
 
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.ai.AttackableAI;
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.ai.DistrustAI;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.instance.Chest;
-import org.emrgcore.gameserver.model.actor.instance.Monster;
-import org.emrgcore.gameserver.model.effects.AbstractEffect;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.ai.AttackableAI;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.ai.DistrustAI;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.instance.Chest;
+import org.syphercore.gameserver.model.actor.instance.Monster;
+import org.syphercore.gameserver.model.effects.AbstractEffect;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 public class Distrust extends AbstractEffect
 {

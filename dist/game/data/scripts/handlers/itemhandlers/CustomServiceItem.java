@@ -5,21 +5,21 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.data.xml.ClassListData;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.model.holders.ClassInfoHolder;
-import org.emrgcore.gameserver.instancemanager.QuestManager;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.holders.SubClassHolder;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.network.serverpackets.ExVoteSystemInfo;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.data.xml.ClassListData;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.model.holders.ClassInfoHolder;
+import org.syphercore.gameserver.instancemanager.QuestManager;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.holders.SubClassHolder;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.network.serverpackets.ExVoteSystemInfo;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 
 /**
  * @author Dorn
@@ -45,7 +45,7 @@ public class CustomServiceItem implements IItemHandler {
 
 	public static boolean trySwapMainWithSubclass(final Player player, final int classIndex) {
 		if (SWAP_MAIN_WITH_SUBCLASS_SLOT == null) {
-			player.sendMessage("Subclass swap needs an updated GameServer.jar from this EmrgCore tree.");
+			player.sendMessage("Subclass swap needs an updated GameServer.jar from this SypherCore tree.");
 			return false;
 		}
 		try {
@@ -204,7 +204,7 @@ public class CustomServiceItem implements IItemHandler {
 	}
 
 	private static boolean useChangeSex(final Player player, final Item item) {
-		if (player.getRace() == org.emrgcore.gameserver.enums.Race.ERTHEIA) {
+		if (player.getRace() == org.syphercore.gameserver.enums.Race.ERTHEIA) {
 			player.sendMessage("Ertheia characters cannot change sex with this item.");
 			return false;
 		}

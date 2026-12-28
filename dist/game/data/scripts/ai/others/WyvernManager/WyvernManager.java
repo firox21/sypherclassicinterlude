@@ -3,12 +3,12 @@ package ai.others.WyvernManager;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.Clan;
-import org.emrgcore.gameserver.model.siege.Fort;
+import org.syphercore.Config;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.Clan;
+import org.syphercore.gameserver.model.siege.Fort;
 
 import ai.AbstractNpcAI;
 

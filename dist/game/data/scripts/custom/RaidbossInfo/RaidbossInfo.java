@@ -3,13 +3,13 @@ package custom.RaidbossInfo;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.emrgcore.gameserver.data.SpawnTable;
-import org.emrgcore.gameserver.data.xml.NpcData;
-import org.emrgcore.gameserver.model.Spawn;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.templates.NpcTemplate;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.data.SpawnTable;
+import org.syphercore.gameserver.data.xml.NpcData;
+import org.syphercore.gameserver.model.Spawn;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
+import org.syphercore.gameserver.util.Util;
 
 import ai.AbstractNpcAI;
 

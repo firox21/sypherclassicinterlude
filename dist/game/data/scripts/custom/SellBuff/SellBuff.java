@@ -2,22 +2,22 @@ package custom.SellBuff;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.ItemData;
-import org.emrgcore.gameserver.handler.BypassHandler;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.handler.VoicedCommandHandler;
-import org.emrgcore.gameserver.instancemanager.SellBuffsManager;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.events.AbstractScript;
-import org.emrgcore.gameserver.model.holders.SellBuffHolder;
-import org.emrgcore.gameserver.model.item.ItemTemplate;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.ItemData;
+import org.syphercore.gameserver.handler.BypassHandler;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.handler.VoicedCommandHandler;
+import org.syphercore.gameserver.instancemanager.SellBuffsManager;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.events.AbstractScript;
+import org.syphercore.gameserver.model.holders.SellBuffHolder;
+import org.syphercore.gameserver.model.item.ItemTemplate;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.util.Util;
 
 /**
  * Sell Buffs voice command

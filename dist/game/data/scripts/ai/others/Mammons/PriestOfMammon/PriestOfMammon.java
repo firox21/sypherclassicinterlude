@@ -1,10 +1,10 @@
 package ai.others.Mammons.PriestOfMammon;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.util.Broadcast;
+import org.syphercore.Config;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.util.Broadcast;
 
 import ai.AbstractNpcAI;
 

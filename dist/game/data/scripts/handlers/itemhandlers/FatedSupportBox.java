@@ -1,16 +1,16 @@
 package handlers.itemhandlers;
 
-import org.emrgcore.gameserver.data.xml.CategoryData;
-import org.emrgcore.gameserver.enums.CategoryType;
-import org.emrgcore.gameserver.enums.ClassId;
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.InventoryUpdate;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.data.xml.CategoryData;
+import org.syphercore.gameserver.enums.CategoryType;
+import org.syphercore.gameserver.enums.ClassId;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.InventoryUpdate;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
 public class FatedSupportBox implements IItemHandler
 {

@@ -2,16 +2,16 @@ package handlers.voicedcommandhandlers;
 
 import java.util.StringTokenizer;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.data.xml.NpcNameLocalisationData;
-import org.emrgcore.gameserver.handler.IVoicedCommandHandler;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.network.serverpackets.DeleteObject;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.network.serverpackets.NpcInfo;
+import org.syphercore.Config;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.data.xml.NpcNameLocalisationData;
+import org.syphercore.gameserver.handler.IVoicedCommandHandler;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.network.serverpackets.DeleteObject;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.network.serverpackets.NpcInfo;
 
 public class Lang implements IVoicedCommandHandler
 {

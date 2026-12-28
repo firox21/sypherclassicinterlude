@@ -4,24 +4,24 @@ AbsorbDamage: Absorbs given amount of damage. Immune message is displayed when d
 AbstractConditionalHpEffect: Abstract class for managing conditional HP stats. Skills like Frenzy, Final Fortress, etc.
 AbstractStatAddEffect: Abstract class for managing stat adding.
 AbstractStatEffect: Abstract class for managing stats.
-AbstractStatPercentEffect: Abstract class for managing stat percentages. (EmrgCore)
+AbstractStatPercentEffect: Abstract class for managing stat percentages. (SypherCore)
 Accuracy: P. Accuracy stat.
 AddHate: Instant effect that increases target's hate towards you.
-AdditionalPotionCp: Increases the amount of CP heal gained from potions or elixirs. (EmrgCore)
-AdditionalPotionHp: Increases the amount of HP heal gained from potions or elixirs. (EmrgCore)
-AdditionalPotionMp: Increases the amount of MP heal gained from potions or elixirs. (EmrgCore)
-AddMaxMagicCriticalRate: Stat that overrides the default config MAX_MCRIT_RATE. (EmrgCore)
-AddMaxPhysicalCriticalRate: Stat that overrides the default config MAX_PCRIT_RATE. (EmrgCore)
-AddPcCafePoints: Increase PcCafe points permanently. (EmrgCore)
-AddSkillBySkill: Add skill when other skill already exists. (EmrgCore)
+AdditionalPotionCp: Increases the amount of CP heal gained from potions or elixirs. (SypherCore)
+AdditionalPotionHp: Increases the amount of HP heal gained from potions or elixirs. (SypherCore)
+AdditionalPotionMp: Increases the amount of MP heal gained from potions or elixirs. (SypherCore)
+AddMaxMagicCriticalRate: Stat that overrides the default config MAX_MCRIT_RATE. (SypherCore)
+AddMaxPhysicalCriticalRate: Stat that overrides the default config MAX_PCRIT_RATE. (SypherCore)
+AddPcCafePoints: Increase PcCafe points permanently. (SypherCore)
+AddSkillBySkill: Add skill when other skill already exists. (SypherCore)
 AddTeleportBookmarkSlot: Instant effect that increases the amount of My Teleport slots.
-AirBind: Used by airbind chain skills. (EmrgCore)
+AirBind: Used by airbind chain skills. (SypherCore)
 AreaDamage: Topography (Danger Zone) resistance stat.
 AttackAttribute: Stat that increases specific attack attribute.
 AttackAttributeAdd: Stat that increases all attack attribute.
 AttackBehind: Enables all attacks regardless of position to land towards the back.
 AttackTrait: Stat that manages all attack traits.
-AutoAttackDamageBonus: Auto attack damage modifier. (EmrgCore)
+AutoAttackDamageBonus: Auto attack damage modifier. (SypherCore)
 Backstab: Inflicts physical damage according to the backstab formula.
 Betray: Causes the target summon to attack its owner.
 Blink: Teleport to location effect.
@@ -35,19 +35,19 @@ BlockEscape: Blocks teleportation
 BlockMove: Blocks movement. Root.
 BlockParty: Party ban effect (Bot Report button stuff)
 BlockResurrection: Blocked target from getting ressurected.
-BlockSkill: Blocks usage of given skill magic types or specific skill ids. (EmrgCore)
+BlockSkill: Blocks usage of given skill magic types or specific skill ids. (SypherCore)
 BlockTarget: Causes the target to become untargetable.
 Bluff: Rotates the target so you face its back.
-BonusDropAdena: Bonus amount for dropped adena. (EmrgCore)
-BonusDropAmount: Bonus amount for dropped items. (EmrgCore)
-BonusDropRate: Bonus chance for dropping items. (EmrgCore)
-BonusSpoilRate: Bonus chance for acquiring spoil items. (EmrgCore)
+BonusDropAdena: Bonus amount for dropped adena. (SypherCore)
+BonusDropAmount: Bonus amount for dropped items. (SypherCore)
+BonusDropRate: Bonus chance for dropping items. (SypherCore)
+BonusSpoilRate: Bonus chance for acquiring spoil items. (SypherCore)
 Breath: Underwater breathing stat.
 BuffBlock: Blocks target from receiving buffs.
-CallLearnedSkill: Calls existing learned skill. (EmrgCore)
+CallLearnedSkill: Calls existing learned skill. (SypherCore)
 CallParty: Recalls whole party.
 CallPc: Recalls a Player.
-CallRandomSkill: Triggers a random skill. (EmrgCore)
+CallRandomSkill: Triggers a random skill. (SypherCore)
 CallSkill: Triggers a specified skill.
 CallSkillOnActionTime: Triggers a specified skill every given amount of time.
 CallTargetParty: Recalls the whole party of the target.
@@ -58,9 +58,9 @@ ChangeFishingMastery: Empty effect.
 ChangeHairColor: Changes the Player's hair color.
 ChangeHairStyle: Changes the Player's Hair style.
 CheapShot: Oldschool cheap shot SA effect. Has a chance to consume less soulshots during attack.
-CheatDeath: Trigger this effect instead of player dying. (EmrgCore)
+CheatDeath: Trigger this effect instead of player dying. (SypherCore)
 ClassChange: Switch to the given subclass index. Main class, Dual class, Sub-class 1, Sub-Class 2.
-Compelling: Force target to move at caster. (EmrgCore)
+Compelling: Force target to move at caster. (SypherCore)
 Confuse: Causes the target to attack random target.
 ConsumeBody: Removes target NPC's corpse.
 ConvertItem: Kamael's Change Weapon skill effect.
@@ -71,7 +71,7 @@ CpHealOverTime: Increases current CP by a given amount over time.
 CpHealPercent: Increases current CP by a given percentage amount.
 CpRegen: CP Regeneration stat.
 CraftingCritical: Crafting critical stat.
-CraftRate: Craft success rate bonus. (EmrgCore)
+CraftRate: Craft success rate bonus. (SypherCore)
 CriticalDamage: Critical Damage stat.
 CriticalDamagePosition: Critical Damage depending on position stat.
 CriticalRate: Critical Rate stat.
@@ -91,14 +91,14 @@ DefenceCriticalDamage: Critical Damage resist stat.
 DefenceCriticalRate: Critical Rate resist stat.
 DefenceMagicCriticalDamage: Magic Critical Damage resist stat.
 DefenceMagicCriticalRate: Magic Critical Rate resist stat.
-DefencePhysicalSkillCriticalDamage: Physical skill Critical Damage resist stat. (EmrgCore)
+DefencePhysicalSkillCriticalDamage: Physical skill Critical Damage resist stat. (SypherCore)
 DefenceTrait: Stat that manages all defence traits.
 DeleteHate: Has a chance to delete target's hate towards everyone.
 DeleteHateOfMe: Has a chance to delete target's hate towards you.
 DeleteTopAgro: Has a chance to delete target's most hated from the list.
 DetectHiddenObjects: Finds hidden doors
 Detection: Detects hidden creatures.
-DisableSkill: Disables effectors known skills specified by skill ID. (EmrgCore)
+DisableSkill: Disables effectors known skills specified by skill ID. (SypherCore)
 DisableTargeting: Disables your target's ability to target.
 Disarm: Removes the weapon of target player.
 Disarmor: Removes the armor of target player.
@@ -108,10 +108,10 @@ DispelBySlot: Removes given amount of target's effects by specified AbnormalType
 DispelBySlotMyself: Removes given amount of effects by specified AbnormalType
 DispelBySlotProbability: Removes given amount of effects by specified AbnormalType at a given rate.
 DoubleCast: Triggers Fire, Water, Wind, Earth stance and enables the ability to cast two skills at once.
-DragonWeaponDefence: Dragon weapon defence stat. (EmrgCore)
-DuelistFury: Synergy effect for Faceoff effect. (EmrgCore)
+DragonWeaponDefence: Dragon weapon defence stat. (SypherCore)
+DuelistFury: Synergy effect for Faceoff effect. (SypherCore)
 EnableCloak: See/unsee cloaks.
-EnchantRate: Enchant rate modifier, does not work for non grade items. (EmrgCore)
+EnchantRate: Enchant rate modifier, does not work for non grade items. (SypherCore)
 EnemyCharge: Charges towards the enemy. Rush Impact.
 EnergyDamage: Physical damage based on Momentum formula. Triple Sonic Slash, Double Sonic Slash etc.
 EnlargeAbnormalSlot: Increase the amount of buff slots.
@@ -122,10 +122,10 @@ Faceoff: Focuses attacking a given target with all other damage blocked.
 FakeDeath: Plays dead to avoid enemy NPC aggression.
 FatalBlow: Physical attack based on blow formula. Deadly Blow, Lethal Blow etc.
 FatalBlowRate: Blow land rate stat.
-FatalBlowRateDefence: Blow land rate defence stat. (EmrgCore)
+FatalBlowRateDefence: Blow land rate defence stat. (SypherCore)
 Fear: Causes the target to run away. Does not block it though.
 Feed: Gives food to pet.
-FishingExpSpBonus: Bonus Exp and SP from fishing. (EmrgCore)
+FishingExpSpBonus: Bonus Exp and SP from fishing. (SypherCore)
 Flag: Starts pvpflag.
 FlyMove: Moves towards target location.
 FocusEnergy: Max momentum stat.
@@ -135,13 +135,13 @@ FocusSouls: Increases souls by a given value.
 GetAgro: Causes enemy NPC to attack you.
 GetDamageLimit: Sets the maximum amount of damage you can receive.
 GetMomentum: Increases momentum by a given value at fixed rate.
-GiveClanReputation: Gives clan reputation points to a players clan. (EmrgCore)
-GiveExpAndSp: Gives a given amount of XP and SP. (EmrgCore)
-GiveFame: Gives a given amount of Fame. (EmrgCore)
-GiveItemByExp: Gives an item when a certain amount of EXP is gathered. (EmrgCore)
+GiveClanReputation: Gives clan reputation points to a players clan. (SypherCore)
+GiveExpAndSp: Gives a given amount of XP and SP. (SypherCore)
+GiveFame: Gives a given amount of Fame. (SypherCore)
+GiveItemByExp: Gives an item when a certain amount of EXP is gathered. (SypherCore)
 GiveRecommendation: Gives recommendations to a player. Blue name.
 GiveSp: Gives a given amount of SP.
-GiveXp: Gives a given amount of XP. (EmrgCore)
+GiveXp: Gives a given amount of XP. (SypherCore)
 Grow: Sets NPC collision to its growth collision.
 HairAccessorySet: See/Unsee hair accessory.
 Harvesting: Manor's harvesting seed.
@@ -158,12 +158,12 @@ HpByLevel: recovers certain amount of HP, but current implementation is wrong...
 HpCpHeal: Increases current HP by a given amount. If the given amount exceeds maximum HP, it increases current CP with the rest value as well.
 HpCpHealCritical: HpCp heal effects always trigger Magic Critical Hit.
 HpDrain: Magical attack that absorbs given percentage of the damage inflicted as HP.
-HpLimit: Increase a character's max hp limit (EmrgCore)
+HpLimit: Increase a character's max hp limit (SypherCore)
 HpRegen: HP Regeneration stat.
 HpToOwner: DOT effect that absorbs HP over time.
 IgnoreDeath: Become undying. Hp cannot decrease below 1.
-ImmobileDamageBonus: Bonus damage to immobile targets. (EmrgCore)
-ImmobileDamageResist: Resist damage while immobile. (EmrgCore)
+ImmobileDamageBonus: Bonus damage to immobile targets. (SypherCore)
+ImmobileDamageResist: Resist damage while immobile. (SypherCore)
 ImmobilePetBuff: Causes your pet to become immobilized.
 InstantKillResist: Resist against Lethal strike.
 KarmaCount: Sets current Karma.
@@ -186,7 +186,7 @@ MagicalDamageOverTime: Magical attack over time.
 MagicalDamageRange: Magical damage effect that is blocked by shield. Has percentage range of the amount of shield p.def to act as m.def
 MagicalDefence: M. Def stat.
 MagicalEvasion: M. Evasion stat.
-MagicalSkillPower: Magical Skill Power stat. (EmrgCore)
+MagicalSkillPower: Magical Skill Power stat. (SypherCore)
 MagicalSoulDamage: Magical damage based on souls formula.
 MagicalSuccessResistance: Magic resist stat (magic attack 50% effective or 1 damage)
 MagicCriticalDamage: Magical Critical Damage stat
@@ -208,7 +208,7 @@ MpRegen: MP Regeneration stat.
 MpShield: Transfers given percentage of damage as mana damage. Mana Shield.
 MpVampiricAttack: Absorbs given percentage of mana during attack.
 Mute: Prevents target from using magical skills. Silence.
-NightStatModify: Modify a specific stat at night time. (EmrgCore)
+NightStatModify: Modify a specific stat at night time. (SypherCore)
 NoblesseBless: Does not remove buffs upon death except itself.
 OpenChest: Opens a treasure chest.
 OpenCommonRecipeBook: Shows the common recipe book window.
@@ -229,7 +229,7 @@ PhysicalEvasion: P. Evasion stat.
 PhysicalMute: Prevents the usage of physical skills. Shield Slam.
 PhysicalShieldAngleAll: Causes the shield to block at 360 degree angle.
 PhysicalSkillCriticalDamage: Physical skill critical damage stat.
-PhysicalSkillCriticalRate: Physical skill critical rate stat. (EmrgCore)
+PhysicalSkillCriticalRate: Physical skill critical rate stat. (SypherCore)
 PhysicalSkillPower: Physical Skill Power stat.
 PhysicalSoulDamage: Physical damage depending on souls.
 PkCount: Increases PK kills.
@@ -244,11 +244,11 @@ PvePhysicalAttackDamageBonus: Autoattack damage stat against NPCs.
 PvePhysicalAttackDefenceBonus: Autoattack defence stat when taking damage from NPCs.
 PvePhysicalSkillDamageBonus: Physical skill damage stat against NPCs.
 PvePhysicalSkillDefenceBonus: Physical skill defence stat when taking damage from NPCs.
-PveRaidMagicalSkillDamageBonus: Magical skill damage stat against Raidbosses. (EmrgCore)
+PveRaidMagicalSkillDamageBonus: Magical skill damage stat against Raidbosses. (SypherCore)
 PveRaidMagicalSkillDefenceBonus: Magical skill defence stat when taking damage from Raidboss NPCs.
-PveRaidPhysicalAttackDamageBonus: Autoattack damage stat against Raidbosses. (EmrgCore)
+PveRaidPhysicalAttackDamageBonus: Autoattack damage stat against Raidbosses. (SypherCore)
 PveRaidPhysicalAttackDefenceBonus: Autoattack defence stat when taking damage from Raidboss NPCs.
-PveRaidPhysicalSkillDamageBonus: Physical skill damage stat against Raidbosses. (EmrgCore)
+PveRaidPhysicalSkillDamageBonus: Physical skill damage stat against Raidbosses. (SypherCore)
 PveRaidPhysicalSkillDefenceBonus: Physical skill defence stat when taking damage from Raidboss NPCs.
 PvpMagicalSkillDamageBonus: Magical skill damage stat against Players and Summons.
 PvpMagicalSkillDefenceBonus: Magical skill defence stat when taking damage from Players and Summons.
@@ -258,18 +258,18 @@ PvpPhysicalSkillDamageBonus: Physical skill damage stat against Players and Summ
 PvpPhysicalSkillDefenceBonus: Physical skill defence stat when taking damage from Players and Summons.
 RandomizeHate: Target NPC stops hating you and starts hating random target with your hate.
 RealDamage: Static damage.
-RealDamageResist: Resist modifier for RealDamage effect. (EmrgCore)
-RearDamage: Multiplier for damage done from behind the target. (EmrgCore)
+RealDamageResist: Resist modifier for RealDamage effect. (SypherCore)
+RearDamage: Multiplier for damage done from behind the target. (SypherCore)
 RebalanceHP: Balances targets' current HP.
 RebalanceHPSummon: Balances targets' current HP for summons.
-RecoverVitalityInPeaceZone: Recover periodically vitality when player is in a peace zone. (EmrgCore)
+RecoverVitalityInPeaceZone: Recover periodically vitality when player is in a peace zone. (SypherCore)
 ReduceCancel: Magic skill casting interruption stat.
 ReduceDropPenalty: Reduces EXP lost and death penalty chance.
 ReflectMagic: Deflects magical damage back to the attacker.
 ReflectSkill: Deflects physical/magical debuffs back to the attacker.
 RefuelAirship: Increases Airship's fuel.
 Relax: Sits down and increases HP regeneration until full.
-ResetInstanceEntry: Resets instance re-entry time. (EmrgCore)
+ResetInstanceEntry: Resets instance re-entry time. (SypherCore)
 ResistAbnormalByCategory: Buff/debuff resist stat.
 ResistDispelByCategory: Buff/Debuff cancellation resist.
 ResistSkill: Become invulnerable against given skills.
@@ -278,39 +278,39 @@ RestorationRandom: Creates items randomly from a specified list. Its multiplied 
 Resurrection: Resurrects target Player or Summon.
 ResurrectionSpecial: Resurrects target Player or Summon only in specified instance IDs.
 Reuse: Decreases skill reuse time based on its magic type.
-ReuseSkillById: Resets reuse time for the skill with the specific id. (EmrgCore)
-Ride: Ride NPC effect. (EmrgCore)
+ReuseSkillById: Resets reuse time for the skill with the specific id. (SypherCore)
+Ride: Ride NPC effect. (SypherCore)
 Root: Stops movement.
-SacrificeSummon: Sacrifices the players summon. (EmrgCore)
+SacrificeSummon: Sacrifices the players summon. (SypherCore)
 SafeFallHeight: Minimum falling height for taking damage stat.
 SendSystemMessageToClan: Sends the specified SystemMessageId to the clan.
 ServitorShare: Servitor share effect.
-SetCp: Sets current CP to the given amount. (EmrgCore)
+SetCp: Sets current CP to the given amount. (SypherCore)
 SetHp: Sets current HP to the given amount.
 SetSkill: Adds a skill to the Player and saves it in the database.
 ShieldDefence: Shield P. Def stat.
 ShieldDefenceRate: Shield block success rate stat.
-ShotsBonus: Additional shot damage bonus. (EmrgCore)
+ShotsBonus: Additional shot damage bonus. (SypherCore)
 SilentMove: Prevents aggressive mobs from attacking you when entering aggression range.
 SkillEvasion: Skill evasion stat.
 SkillMastery: Activates double debuff or cooldown reset critical based on the specified stat.
 SkillMasteryRate: Bonus chance for skill mastery stat.
-SkillPowerAdd: Adds set ammount of power to skills. (EmrgCore)
+SkillPowerAdd: Adds set ammount of power to skills. (SypherCore)
 SkillTurning: Stops target's casting.
 SkillTurningOverTime: Stops target's casting at a fixed rate.
 SoulBlow: Physical attack based on blow formula with bonus damage from souls.
 SoulEating: Absorbs souls when taking exp from mobs and sets max soul count.
 Sow: Planting a seed into NPC target. Manor stuff.
 Speed: Speed stat.
-SpeedLimit: Increase a character's max Speed limit. (EmrgCore)
+SpeedLimit: Increase a character's max Speed limit. (SypherCore)
 SphericBarrier: Blocks damage and buff/debuff incoming from outside the specified range.
 SpModify: Bonus SP stat.
 Spoil: Spoils a mob activating its extra sweep drop.
-StatAddForLevel: Adds a fixed amount of a Stat for a specific player level. (EmrgCore)
+StatAddForLevel: Adds a fixed amount of a Stat for a specific player level. (SypherCore)
 StatBonusSkillCritical: Changes skill critical rate to depend on the specified base stat.
 StatBonusSpeed: Changes Speed stat to depend on the specified base stat.
 StatByMoveType: Adds stat based on your movement type (standing, running, walking).
-StatMulForLevel: Multiplies a fixed amount of a Stat for a specific player level. (EmrgCore)
+StatMulForLevel: Multiplies a fixed amount of a Stat for a specific player level. (SypherCore)
 StatUp: Increases the specified base stat.
 StealAbnormal: Steals enemy's buffs.
 Summon: Summons a servitor.
@@ -334,7 +334,7 @@ TargetMe: Changes your enemy's target to you.
 TargetMeProbability: Changes your enemy's target to you with a given probability.
 Teleport: Teleports to a specified XYZ location.
 TeleportToNpc: Teleports to a specified Npc Id.
-TeleportToPlayer: Teleports to targeted player. (EmrgCore)
+TeleportToPlayer: Teleports to targeted player. (SypherCore)
 TeleportToSummon: Teleports to your summon.
 TeleportToTarget: Teleports to your target.
 TransferDamageToPlayer: Transfers portion of incoming damage from target to you.
@@ -343,17 +343,17 @@ TransferHate: Transfers Npc's hate from you to your target.
 Transformation: Transforms into the specified transformation id and gives its template skills.
 TrapDetect: Detects a hidden trap.
 TrapRemove: Removes a trap.
-TriggerSkill: Triggers a specified skill. (EmrgCore)
+TriggerSkill: Triggers a specified skill. (SypherCore)
 TriggerSkillByAvoid: Triggers a specified skill when you avoid autoattack damage.
 TriggerSkillByDamageDealt: Triggers a specified skill when you deal damage.
 TriggerSkillByDamageReceived: Triggers a specified skill when you receive damage.
 TriggerSkillByDeathBlow: Triggers a specified skill when you land a death blow (killing a creature).
-TriggerSkillByHpPercent: Triggers a specified skill based on effected HP percent. (EmrgCore)
+TriggerSkillByHpPercent: Triggers a specified skill based on effected HP percent. (SypherCore)
 TriggerSkillByKill: Triggers a specified skill when you kill a creature.
 TriggerSkillByMagicType: Triggers skill when you finish casting a skill with a specified magic type.
 TriggerSkillBySkill: Triggers skill when you finish casting a specified skill.
 TriggerSkillBySkillDamage: Triggers skill when you finish casting a skill that does damage.
-TriggerSkillWithDelay: Triggers specified skills with specified delay. (EmrgCore)
+TriggerSkillWithDelay: Triggers specified skills with specified delay. (SypherCore)
 TwoHandedBluntBonus: P. Atk and accuracy bonus while using Two Handed Blunt weapon.
 TwoHandedSwordBonus: P. Atk and accuracy bonus while using Two Handed Sword weapon.
 Unsummon: Unsummons a target summon.
@@ -362,7 +362,7 @@ UnsummonServitors: Unsummons target servitors.
 Untargetable: Becomes untargetable.
 VampiricAttack: Increases current HP when dealing damage.
 VampiricDefence: Resist stat towards VampiricAttack
-VitalityExpRate: Sets the vitality exp rate. (EmrgCore)
+VitalityExpRate: Sets the vitality exp rate. (SypherCore)
 VitalityPointsRate: Vitality points consume rate.
 VitalityPointUp: Increases vitality points.
 WeightLimit: Maximum weight stat.

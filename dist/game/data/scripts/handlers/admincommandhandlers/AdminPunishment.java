@@ -7,21 +7,21 @@ import java.util.Date;
 import java.util.StringTokenizer;
 import java.util.logging.Logger;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.util.CommonUtil;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.data.sql.CharInfoTable;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.PunishmentManager;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.punishment.PunishmentAffect;
-import org.emrgcore.gameserver.model.punishment.PunishmentTask;
-import org.emrgcore.gameserver.model.punishment.PunishmentType;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.BuilderUtil;
-import org.emrgcore.gameserver.util.GMAudit;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.Config;
+import org.syphercore.commons.util.CommonUtil;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.data.sql.CharInfoTable;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.PunishmentManager;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.punishment.PunishmentAffect;
+import org.syphercore.gameserver.model.punishment.PunishmentTask;
+import org.syphercore.gameserver.model.punishment.PunishmentType;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.util.GMAudit;
+import org.syphercore.gameserver.util.Util;
 
 public class AdminPunishment implements IAdminCommandHandler
 {

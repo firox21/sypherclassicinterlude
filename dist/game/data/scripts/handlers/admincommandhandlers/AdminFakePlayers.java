@@ -1,11 +1,11 @@
 package handlers.admincommandhandlers;
 
-import org.emrgcore.gameserver.data.xml.FakePlayerData;
-import org.emrgcore.gameserver.handler.IAdminCommandHandler;
-import org.emrgcore.gameserver.instancemanager.FakePlayerChatManager;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.util.BuilderUtil;
+import org.syphercore.gameserver.data.xml.FakePlayerData;
+import org.syphercore.gameserver.handler.IAdminCommandHandler;
+import org.syphercore.gameserver.instancemanager.FakePlayerChatManager;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.util.BuilderUtil;
 
 public class AdminFakePlayers implements IAdminCommandHandler
 {

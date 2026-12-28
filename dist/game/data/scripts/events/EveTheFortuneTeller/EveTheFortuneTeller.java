@@ -1,8 +1,8 @@
 package events.EveTheFortuneTeller;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.LongTimeEvent;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.LongTimeEvent;
 
 /**
  * Eve the Fortune Teller Returns<br>

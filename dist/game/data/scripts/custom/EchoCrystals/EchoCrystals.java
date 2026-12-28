@@ -3,9 +3,9 @@ package custom.EchoCrystals;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.util.Util;
 
 import ai.AbstractNpcAI;
 

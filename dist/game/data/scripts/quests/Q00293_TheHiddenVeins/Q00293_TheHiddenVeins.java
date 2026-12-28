@@ -1,12 +1,12 @@
 package quests.Q00293_TheHiddenVeins;
 
-import org.emrgcore.gameserver.enums.QuestSound;
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
+import org.syphercore.gameserver.enums.QuestSound;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
 
 import quests.Q00281_HeadForTheHills.Q00281_HeadForTheHills;
 

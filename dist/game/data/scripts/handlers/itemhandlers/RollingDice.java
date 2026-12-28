@@ -1,18 +1,18 @@
 package handlers.itemhandlers;
 
-import org.emrgcore.commons.util.Rnd;
-import org.emrgcore.gameserver.geoengine.GeoEngine;
-import org.emrgcore.gameserver.handler.IItemHandler;
-import org.emrgcore.gameserver.model.Location;
-import org.emrgcore.gameserver.model.actor.Playable;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.item.instance.Item;
-import org.emrgcore.gameserver.model.zone.ZoneId;
-import org.emrgcore.gameserver.network.SystemMessageId;
-import org.emrgcore.gameserver.network.serverpackets.Dice;
-import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
-import org.emrgcore.gameserver.util.Broadcast;
-import org.emrgcore.gameserver.util.Util;
+import org.syphercore.commons.util.Rnd;
+import org.syphercore.gameserver.geoengine.GeoEngine;
+import org.syphercore.gameserver.handler.IItemHandler;
+import org.syphercore.gameserver.model.Location;
+import org.syphercore.gameserver.model.actor.Playable;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.item.instance.Item;
+import org.syphercore.gameserver.model.zone.ZoneId;
+import org.syphercore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.network.serverpackets.Dice;
+import org.syphercore.gameserver.network.serverpackets.SystemMessage;
+import org.syphercore.gameserver.util.Broadcast;
+import org.syphercore.gameserver.util.Util;
 
 public class RollingDice implements IItemHandler
 {
@@ -40,7 +40,7 @@ public class RollingDice implements IItemHandler
 			return false;
 		}
 		
-		// EmrgCore: Retail dice position land calculation.
+		// SypherCore: Retail dice position land calculation.
 		final double angle = Util.convertHeadingToDegree(player.getHeading());
 		final double radian = Math.toRadians(angle);
 		final double course = Math.toRadians(180);

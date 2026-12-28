@@ -2,11 +2,11 @@ package ai.areas.ImperialTomb.FourSepulchers;
 
 import java.util.Calendar;
 
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.model.World;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.model.World;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
 
 public class HourlyShout
 {

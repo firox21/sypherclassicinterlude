@@ -8,21 +8,21 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 
-import org.emrgcore.commons.database.DatabaseFactory;
-import org.emrgcore.gameserver.cache.HtmCache;
-import org.emrgcore.gameserver.data.xml.NpcData;
-import org.emrgcore.gameserver.handler.CommunityBoardHandler;
-import org.emrgcore.gameserver.handler.IParseBoardHandler;
-import org.emrgcore.gameserver.instancemanager.DBSpawnManager;
-import org.emrgcore.gameserver.instancemanager.GrandBossManager;
-import org.emrgcore.gameserver.instancemanager.SpecialBossManager;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Attackable;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.actor.templates.NpcTemplate;
-import org.emrgcore.gameserver.network.serverpackets.ShowMiniMap;
-import org.emrgcore.gameserver.util.Broadcast;
+import org.syphercore.commons.database.DatabaseFactory;
+import org.syphercore.gameserver.cache.HtmCache;
+import org.syphercore.gameserver.data.xml.NpcData;
+import org.syphercore.gameserver.handler.CommunityBoardHandler;
+import org.syphercore.gameserver.handler.IParseBoardHandler;
+import org.syphercore.gameserver.instancemanager.DBSpawnManager;
+import org.syphercore.gameserver.instancemanager.GrandBossManager;
+import org.syphercore.gameserver.instancemanager.SpecialBossManager;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Attackable;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
+import org.syphercore.gameserver.network.serverpackets.ShowMiniMap;
+import org.syphercore.gameserver.util.Broadcast;
 
 /**
  * @date April 19, 2026

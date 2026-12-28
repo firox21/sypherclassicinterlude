@@ -3,14 +3,14 @@ package handlers.bypasshandlers;
 import java.util.StringTokenizer;
 import java.util.logging.Level;
 
-import org.emrgcore.Config;
-import org.emrgcore.gameserver.data.xml.BuyListData;
-import org.emrgcore.gameserver.handler.IBypassHandler;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.buylist.ProductList;
-import org.emrgcore.gameserver.network.serverpackets.ActionFailed;
-import org.emrgcore.gameserver.network.serverpackets.ShopPreviewList;
+import org.syphercore.Config;
+import org.syphercore.gameserver.data.xml.BuyListData;
+import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.buylist.ProductList;
+import org.syphercore.gameserver.network.serverpackets.ActionFailed;
+import org.syphercore.gameserver.network.serverpackets.ShopPreviewList;
 
 public class Wear implements IBypassHandler {
 	private static final String[] COMMANDS = {

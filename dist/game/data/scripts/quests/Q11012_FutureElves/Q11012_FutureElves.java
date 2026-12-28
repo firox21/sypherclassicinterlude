@@ -1,13 +1,13 @@
 package quests.Q11012_FutureElves;
 
-import org.emrgcore.gameserver.enums.ClassId;
-import org.emrgcore.gameserver.enums.Race;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Quest;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.quest.State;
-import org.emrgcore.gameserver.network.NpcStringId;
+import org.syphercore.gameserver.enums.ClassId;
+import org.syphercore.gameserver.enums.Race;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Quest;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.quest.State;
+import org.syphercore.gameserver.network.NpcStringId;
 
 import quests.Q11011_NewPotionDevelopment3.Q11011_NewPotionDevelopment3;
 

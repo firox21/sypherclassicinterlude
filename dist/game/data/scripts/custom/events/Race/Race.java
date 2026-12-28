@@ -11,24 +11,24 @@ import java.util.concurrent.atomic.AtomicInteger;
 import org.w3c.dom.Document;
 import org.w3c.dom.Node;
 
-import org.emrgcore.Config;
-import org.emrgcore.commons.threads.ThreadPool;
-import org.emrgcore.commons.time.SchedulingPattern;
-import org.emrgcore.commons.time.TimeUtil;
-import org.emrgcore.commons.util.IXmlReader;
-import org.emrgcore.gameserver.data.xml.SkillData;
-import org.emrgcore.gameserver.enums.ChatType;
-import org.emrgcore.gameserver.enums.SkillFinishType;
-import org.emrgcore.gameserver.model.StatSet;
-import org.emrgcore.gameserver.model.actor.Npc;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.quest.Event;
-import org.emrgcore.gameserver.model.quest.QuestState;
-import org.emrgcore.gameserver.model.skill.AbnormalType;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.network.serverpackets.CreatureSay;
-import org.emrgcore.gameserver.network.serverpackets.NpcHtmlMessage;
-import org.emrgcore.gameserver.util.Broadcast;
+import org.syphercore.Config;
+import org.syphercore.commons.threads.ThreadPool;
+import org.syphercore.commons.time.SchedulingPattern;
+import org.syphercore.commons.time.TimeUtil;
+import org.syphercore.commons.util.IXmlReader;
+import org.syphercore.gameserver.data.xml.SkillData;
+import org.syphercore.gameserver.enums.ChatType;
+import org.syphercore.gameserver.enums.SkillFinishType;
+import org.syphercore.gameserver.model.StatSet;
+import org.syphercore.gameserver.model.actor.Npc;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.quest.Event;
+import org.syphercore.gameserver.model.quest.QuestState;
+import org.syphercore.gameserver.model.skill.AbnormalType;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.network.serverpackets.CreatureSay;
+import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
+import org.syphercore.gameserver.util.Broadcast;
 
 public class Race extends Event
 {

@@ -2,11 +2,11 @@ package handlers.targethandlers.affectscope;
 
 import java.util.function.Consumer;
 
-import org.emrgcore.gameserver.handler.IAffectScopeHandler;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Creature;
-import org.emrgcore.gameserver.model.skill.Skill;
-import org.emrgcore.gameserver.model.skill.targets.AffectScope;
+import org.syphercore.gameserver.handler.IAffectScopeHandler;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Creature;
+import org.syphercore.gameserver.model.skill.Skill;
+import org.syphercore.gameserver.model.skill.targets.AffectScope;
 
 /**
  * TODO: Wyvern affect scope.

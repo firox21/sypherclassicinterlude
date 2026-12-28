@@ -1,15 +1,15 @@
 package handlers.actionhandlers;
 
-import org.emrgcore.gameserver.ai.CtrlIntention;
-import org.emrgcore.gameserver.enums.InstanceType;
-import org.emrgcore.gameserver.handler.IActionHandler;
-import org.emrgcore.gameserver.instancemanager.CastleManager;
-import org.emrgcore.gameserver.instancemanager.SiegeGuardManager;
-import org.emrgcore.gameserver.model.WorldObject;
-import org.emrgcore.gameserver.model.actor.Player;
-import org.emrgcore.gameserver.model.clan.ClanPrivilege;
-import org.emrgcore.gameserver.model.siege.Castle;
-import org.emrgcore.gameserver.network.SystemMessageId;
+import org.syphercore.gameserver.ai.CtrlIntention;
+import org.syphercore.gameserver.enums.InstanceType;
+import org.syphercore.gameserver.handler.IActionHandler;
+import org.syphercore.gameserver.instancemanager.CastleManager;
+import org.syphercore.gameserver.instancemanager.SiegeGuardManager;
+import org.syphercore.gameserver.model.WorldObject;
+import org.syphercore.gameserver.model.actor.Player;
+import org.syphercore.gameserver.model.clan.ClanPrivilege;
+import org.syphercore.gameserver.model.siege.Castle;
+import org.syphercore.gameserver.network.SystemMessageId;
 
 public class ItemAction implements IActionHandler
 {

@@ -15,4 +15,4 @@ Else
 End If
 
 'Run the installer.
-shell.Run "cmd /c start ""EmrgCore - Register Game Server"" " & path & "java -Djava.util.logging.config.file=console.cfg -cp ./../libs/* org.emrgcore.tools.gsregistering.BaseGameServerRegister -c", 1, False
+shell.Run "cmd /c start ""SypherCore - Register Game Server"" " & path & "java -Djava.util.logging.config.file=console.cfg -cp ./../libs/* org.syphercore.tools.gsregistering.BaseGameServerRegister -c", 1, False
