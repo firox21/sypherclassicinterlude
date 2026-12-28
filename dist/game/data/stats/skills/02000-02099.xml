@@ -577,7 +577,7 @@
 		<affectScope>SINGLE</affectScope>
 		<effects>
 			<effect name="HealOverTime">
-				<power>50</power>
+				<power>71.5</power> <!-- 7 ticks x 143 = 1000 HP -->
 				<ticks>3</ticks>
 			</effect>
 		</effects>
