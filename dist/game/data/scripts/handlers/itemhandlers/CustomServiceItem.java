@@ -156,6 +156,8 @@ public class CustomServiceItem implements IItemHandler {
 		return true;
 	}
 
+	private static final int MAX_MALE_HAIR_STYLE = 4;
+
 	public static final int CHANGE_SEX = 55002;
 	public static final int RECOMMENDATIONS_200 = 55003;
 	public static final int CHANGE_ALLIANCE_NAME = 55004;
@@ -210,6 +212,10 @@ public class CustomServiceItem implements IItemHandler {
 		}
 		if (player.getAppearance().isFemale()) {
 			player.getAppearance().setMale();
+			// Male characters have fewer hair styles than female ones.
+			if (player.getAppearance().getHairStyle() > MAX_MALE_HAIR_STYLE) {
+				player.getAppearance().setHairStyle(0);
+			}
 		} else {
 			player.getAppearance().setFemale();
 		}
@@ -221,6 +227,10 @@ public class CustomServiceItem implements IItemHandler {
 	}
 
 	private static boolean useRecommendations(final Player player, final Item item) {
+		if (player.getRecomHave() >= 255) {
+			player.sendMessage("You already have the maximum of 255 recommendations.");
+			return false;
+		}
 		final int next = Math.min(255, player.getRecomHave() + 200);
 		player.setRecomHave(next);
 		player.storeRecommendations();
@@ -382,6 +392,10 @@ public class CustomServiceItem implements IItemHandler {
 		QuestState st = player.getQuestState(q.getName());
 		if ((st != null) && st.isCompleted()) {
 			player.sendMessage("You have already completed this Noblesse quest chain.");
+			return false;
+		}
+		if ((st != null) && (st.getCond() >= 4)) {
+			player.sendMessage("You have already reached the Barakiel step of the Noblesse quest.");
 			return false;
 		}
 		st = q.getQuestState(player, true);

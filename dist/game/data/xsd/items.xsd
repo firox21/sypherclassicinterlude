@@ -133,6 +133,8 @@
 					<!--Custom-->
 					<xs:enumeration value="premiumTime" />
 					<xs:enumeration value="premiumTimeUnit" />
+					<xs:enumeration value="vipTime" />
+					<xs:enumeration value="vipTimeUnit" />
 					<xs:enumeration value="starterpack_onetime" />
 					<xs:enumeration value="starterpack_var" />
 					<xs:enumeration value="starterpack_min_level" />

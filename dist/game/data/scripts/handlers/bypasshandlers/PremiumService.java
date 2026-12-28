@@ -2,6 +2,8 @@ package handlers.bypasshandlers;
 
 import org.syphercore.Config;
 import org.syphercore.gameserver.data.sql.CharInfoTable;
+import org.syphercore.gameserver.data.sql.PetNameTable;
+import org.syphercore.gameserver.data.xml.FakePlayerData;
 import org.syphercore.gameserver.instancemanager.CharacterPremiumPointsManager;
 import org.syphercore.gameserver.handler.IBypassHandler;
 import org.syphercore.gameserver.model.Party;
@@ -32,6 +34,15 @@ public class PremiumService implements IBypassHandler {
 	private static final String[] COMMANDS = {
 		"PremiumService"
 	};
+
+	private static boolean isForbiddenName(final String name) {
+		for (final String forbidden : Config.FORBIDDEN_NAMES) {
+			if (!forbidden.isEmpty() && name.toLowerCase().contains(forbidden.toLowerCase())) {
+				return true;
+			}
+		}
+		return false;
+	}
 
 	private static String escapeItemHtml(final String text) {
 		if (text == null) {
@@ -69,12 +80,16 @@ public class PremiumService implements IBypassHandler {
 					return false;
 				}
 				final String newName = parts[3].trim();
-				if ((newName.length() < 1) || (newName.length() > 24)) {
+				if ((newName.length() < 1) || (newName.length() > 16)) {
 					player.sendMessage("Invalid name length.");
 					return false;
 				}
 				if (!Util.isAlphaNumeric(newName)) {
 					player.sendMessage("Name must only contain alphanumeric characters.");
+					return false;
+				}
+				if (!Config.CHARNAME_TEMPLATE_PATTERN.matcher(newName).matches() || isForbiddenName(newName) || (FakePlayerData.getInstance().getProperName(newName) != null)) {
+					player.sendMessage("That name is not allowed.");
 					return false;
 				}
 				if (!player.validateItemManipulation(itemObjectId, "premium_char_rename")) {
@@ -138,6 +153,14 @@ public class PremiumService implements IBypassHandler {
 				final Pet pet = player.getPet();
 				if (pet == null) {
 					player.sendMessage("Summon your pet (wolf, hatchling, strider, etc.) before using this.");
+					return false;
+				}
+				if (!PetNameTable.getInstance().isValidPetName(petName)) {
+					player.sendPacket(SystemMessageId.AN_INVALID_CHARACTER_IS_INCLUDED_IN_THE_PET_S_NAME);
+					return false;
+				}
+				if (PetNameTable.getInstance().doesPetNameExist(petName, pet.getTemplate().getId())) {
+					player.sendPacket(SystemMessageId.THIS_IS_ALREADY_IN_USE_BY_ANOTHER_PET);
 					return false;
 				}
 				player.destroyItem("PremiumPetRename", scroll, 1, player, true);

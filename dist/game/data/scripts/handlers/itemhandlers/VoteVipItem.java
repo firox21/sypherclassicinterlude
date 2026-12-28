@@ -1,5 +1,6 @@
 package handlers.itemhandlers;
 
+import java.text.SimpleDateFormat;
 import java.util.concurrent.TimeUnit;
 
 import org.syphercore.Config;
@@ -54,6 +55,7 @@ public class VoteVipItem implements IItemHandler {
 			VipManager.getInstance().manageTier(player);
 			player.getVariables().storeMe();
 			player.sendPacket(new ReceiveVipInfo(player));
+			player.sendMessage("Your VIP status is active until " + new SimpleDateFormat("dd.MM.yyyy HH:mm").format(newExpiration) + ".");
 			player.broadcastPacket(new SocialAction(player.getObjectId(), SocialAction.GIVE_HERO));
 			return true;
 		} catch (final Exception e) {

@@ -171,4 +171,64 @@
 		<set name="is_premium" val="true" />
 		<set name="handler" val="CustomServiceItem" />
 	</item>
+	<item id="55013" name="VIP Scroll - 1 Day" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_vip_potion_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="1" />
+		<set name="vipTimeUnit" val="DAYS" />
+	</item>
+	<item id="55014" name="VIP Scroll - 3 Days" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_vip_potion_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="3" />
+		<set name="vipTimeUnit" val="DAYS" />
+	</item>
+	<item id="55015" name="VIP Scroll - 1 Week" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_vip_potion_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="7" />
+		<set name="vipTimeUnit" val="DAYS" />
+	</item>
+	<item id="55016" name="VIP Scroll - 1 Month" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_vip_potion_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_premium" val="true" />
+		<set name="handler" val="VoteVipItem" />
+		<set name="vipTime" val="30" />
+		<set name="vipTimeUnit" val="DAYS" />
+	</item>
 </list>

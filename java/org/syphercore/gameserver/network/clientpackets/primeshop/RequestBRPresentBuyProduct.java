@@ -16,6 +16,7 @@ import org.syphercore.gameserver.model.itemcontainer.Inventory;
 import org.syphercore.gameserver.model.itemcontainer.Mail;
 import org.syphercore.gameserver.model.primeshop.PrimeShopGroup;
 import org.syphercore.gameserver.model.primeshop.PrimeShopItem;
+import org.syphercore.gameserver.model.primeshop.PrimeShopService;
 import org.syphercore.gameserver.model.variables.AccountVariables;
 import org.syphercore.gameserver.network.clientpackets.ClientPacket;
 import org.syphercore.gameserver.network.serverpackets.primeshop.ExBRBuyProduct;
@@ -198,6 +199,13 @@ public class RequestBRPresentBuyProduct extends ClientPacket
 		if (item.isVipGift())
 		{
 			player.sendMessage("You cannot gift a Vip Gift!");
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_PRODUCT));
+			return false;
+		}
+		
+		if (PrimeShopService.isPersonal(item))
+		{
+			player.sendMessage("This service depends on the character that uses it, so it cannot be sent as a gift.");
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_PRODUCT));
 			return false;
 		}

@@ -14,6 +14,7 @@ import org.syphercore.gameserver.model.holders.ItemHolder;
 import org.syphercore.gameserver.model.itemcontainer.Inventory;
 import org.syphercore.gameserver.model.primeshop.PrimeShopGroup;
 import org.syphercore.gameserver.model.primeshop.PrimeShopItem;
+import org.syphercore.gameserver.model.primeshop.PrimeShopService;
 import org.syphercore.gameserver.model.variables.AccountVariables;
 import org.syphercore.gameserver.network.clientpackets.ClientPacket;
 import org.syphercore.gameserver.network.serverpackets.primeshop.ExBRBuyProduct;
@@ -216,6 +217,14 @@ public class RequestBRBuyProduct extends ClientPacket
 		if ((item.getVipTier() > player.getVipTier()) || (item.isVipGift() && !canReceiveGift(player, item)))
 		{
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.SOLD_OUT));
+			return false;
+		}
+		
+		final String refusal = PrimeShopService.getRefusal(player, item, count);
+		if (refusal != null)
+		{
+			player.sendMessage(refusal);
+			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVALID_USER_STATE));
 			return false;
 		}
 		
