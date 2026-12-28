@@ -135,6 +135,14 @@ public class HomeBoard implements IParseBoardHandler {
 	}
 
 	public @Override final boolean parseCommunityBoardCommand(final String command, final Player player) {
+		if (command.startsWith("_bbsteleport") || command.startsWith("_bbstop;gatekeeper/")) {
+			final String refusal = getGatekeeperRefusal(player);
+			if (refusal != null) {
+				player.sendMessage(refusal);
+				return false;
+			}
+		}
+
 		// Old custom conditions check move to here
 		if ((Config.COMMUNITYBOARD_COMBAT_DISABLED || SERVICE_COMMANDS.stream().anyMatch(command::startsWith)) && COMBAT_CHECK.test(command, player)) {
 			player.sendMessage("You can't use the Community Board right now.");
@@ -321,17 +329,11 @@ public class HomeBoard implements IParseBoardHandler {
 	/** Takes the menu rows of services that are switched off in CommunityBoard.ini out of the menu. */
 	private static final String hideDisabledServices(final String navigation) {
 		String result = navigation;
-		if (!Config.COMMUNITYBOARD_ENABLE_BUFFS) {
-			result = hideRow(result, "buffer/main.html");
-		}
 		if (!Config.COMMUNITYBOARD_ENABLE_MULTISELLS) {
 			result = hideRow(result, "merchant/main.html");
 		}
 		if (!Config.COMMUNITYBOARD_ENABLE_TELEPORTS) {
 			result = hideRow(result, "gatekeeper/main.html");
-		}
-		if (!Config.COMMUNITYBOARD_ENABLE_DELEVEL) {
-			result = hideRow(result, "delevel/main.html");
 		}
 		return result;
 	}
@@ -357,6 +359,23 @@ public class HomeBoard implements IParseBoardHandler {
 			return false;
 		}
 		return player.destroyItemByItemId(process, Config.COMMUNITYBOARD_CURRENCY, price, player, true);
+	}
+
+	/** @return why the player may not use the gatekeeper pages and their teleports now, or null */
+	private static final String getGatekeeperRefusal(final Player player) {
+		if (player.isInOlympiadMode()) {
+			return "You can't use the Gatekeeper in the Olympiad.";
+		}
+		if (player.isInSiege() || player.isInsideZone(ZoneId.SIEGE)) {
+			return "You can't use the Gatekeeper during a siege.";
+		}
+		if (player.getPvpFlag() > 0) {
+			return "You can't use the Gatekeeper while you are flagged.";
+		}
+		if (player.isInCombat() || player.isInDuel()) {
+			return "You can't use the Gatekeeper while you are fighting.";
+		}
+		return null;
 	}
 
 	private static final void teleport(final Player player, final String name) {
