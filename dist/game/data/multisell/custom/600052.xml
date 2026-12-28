@@ -3,24 +3,6 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
 	<item>
 		<!-- Adena -->
-		<ingredient count="2590000" id="57" />
-		<!-- Majestic Earring -->
-		<production count="1" id="862" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="1730000" id="57" />
-		<!-- Majestic Ring -->
-		<production count="1" id="893" />
-	</item>
-	<item>
-		<!-- Adena -->
-		<ingredient count="3450000" id="57" />
-		<!-- Majestic Necklace -->
-		<production count="1" id="924" />
-	</item>
-	<item>
-		<!-- Adena -->
 		<ingredient count="924000" id="57" />
 		<!-- Earring of Holy Spirit -->
 		<production count="1" id="870" />

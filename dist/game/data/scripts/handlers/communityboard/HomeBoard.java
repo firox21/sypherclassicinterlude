@@ -234,7 +234,9 @@ public class HomeBoard implements IParseBoardHandler {
 				final int multisellId = Integer.parseInt(buypassOptions[0]);
 				final String page = buypassOptions[1];
 				returnHtml = HtmCache.getInstance().getHtm(player, "data/html/CommunityBoard/Custom/" + page + ".html");
-				MultisellData.getInstance().separateAndSend(multisellId, player, null, false);
+				if (isBoardMultisell(multisellId)) {
+					MultisellData.getInstance().separateAndSend(multisellId, player, null, false);
+				}
 			}
 			else if (command.startsWith("_bbsexcmultisell")) {
 				final String fullBypass = command.replace("_bbsexcmultisell;", "");
@@ -242,7 +244,9 @@ public class HomeBoard implements IParseBoardHandler {
 				final int multisellId = Integer.parseInt(buypassOptions[0]);
 				final String page = buypassOptions[1];
 				returnHtml = HtmCache.getInstance().getHtm(player, "data/html/CommunityBoard/Custom/" + page + ".html");
-				MultisellData.getInstance().separateAndSend(multisellId, player, null, true);
+				if (isBoardMultisell(multisellId)) {
+					MultisellData.getInstance().separateAndSend(multisellId, player, null, true);
+				}
 			}
 			else if (command.startsWith("_bbssell")) {
 				final String page = command.replace("_bbssell;", "");
@@ -359,6 +363,11 @@ public class HomeBoard implements IParseBoardHandler {
 			return false;
 		}
 		return player.destroyItemByItemId(process, Config.COMMUNITYBOARD_CURRENCY, price, player, true);
+	}
+
+	/** Board commands are not checked against the page the player has open, so only the board's own shop lists may be opened with them. */
+	private static boolean isBoardMultisell(int multisellId) {
+		return multisellId >= 600000 && multisellId <= 600099;
 	}
 
 	/** @return why the player may not use the gatekeeper pages and their teleports now, or null */
