@@ -12,6 +12,7 @@ import org.syphercore.gameserver.model.actor.Player;
 import org.syphercore.gameserver.model.actor.request.PrimeShopRequest;
 import org.syphercore.gameserver.model.holders.ItemHolder;
 import org.syphercore.gameserver.model.itemcontainer.Inventory;
+import org.syphercore.gameserver.model.primeshop.PrimeShopBinder;
 import org.syphercore.gameserver.model.primeshop.PrimeShopGroup;
 import org.syphercore.gameserver.model.primeshop.PrimeShopItem;
 import org.syphercore.gameserver.model.primeshop.PrimeShopService;
@@ -121,7 +122,7 @@ public class RequestBRBuyProduct extends ClientPacket
 			
 			for (PrimeShopItem subItem : item.getItems())
 			{
-				player.addItem("PrimeShop", subItem.getId(), subItem.getCount() * _count, player, true);
+				PrimeShopBinder.deliver(subItem, _count, (itemId, count) -> player.addItem("PrimeShop", itemId, count, player, true));
 			}
 			if (item.isVipGift())
 			{

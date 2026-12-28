@@ -14,6 +14,7 @@ import org.syphercore.gameserver.model.actor.Player;
 import org.syphercore.gameserver.model.actor.request.PrimeShopRequest;
 import org.syphercore.gameserver.model.itemcontainer.Inventory;
 import org.syphercore.gameserver.model.itemcontainer.Mail;
+import org.syphercore.gameserver.model.primeshop.PrimeShopBinder;
 import org.syphercore.gameserver.model.primeshop.PrimeShopGroup;
 import org.syphercore.gameserver.model.primeshop.PrimeShopItem;
 import org.syphercore.gameserver.model.primeshop.PrimeShopService;
@@ -130,7 +131,7 @@ public class RequestBRPresentBuyProduct extends ClientPacket
 			final Mail attachement = mail.createAttachments();
 			for (PrimeShopItem subItem : item.getItems())
 			{
-				attachement.addItem("Prime Shop Gift", subItem.getId(), subItem.getCount() * _count, player, this);
+				PrimeShopBinder.deliver(subItem, _count, (itemId, count) -> attachement.addItem("Prime Shop Gift", itemId, count, player, this));
 			}
 			MailManager.getInstance().sendMessage(mail);
 		}

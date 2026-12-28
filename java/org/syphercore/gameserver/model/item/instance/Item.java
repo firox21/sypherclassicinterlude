@@ -827,6 +827,11 @@ public class Item extends WorldObject
 	 */
 	public boolean isDropable()
 	{
+		if (isShopBound())
+		{
+			return false;
+		}
+		
 		if (!_itemTemplate.isDropable())
 		{
 			return false;
@@ -870,6 +875,11 @@ public class Item extends WorldObject
 	 */
 	public boolean isTradeable()
 	{
+		if (isShopBound())
+		{
+			return false;
+		}
+		
 		if (!_itemTemplate.isTradeable())
 		{
 			return false;
@@ -894,6 +904,11 @@ public class Item extends WorldObject
 	 */
 	public boolean isSellable()
 	{
+		if (isShopBound())
+		{
+			return false;
+		}
+		
 		if (getVariables().getBoolean(ItemVariables.STARTER_NO_SELL, false))
 		{
 			return false;
@@ -2014,7 +2029,7 @@ public class Item extends WorldObject
 	
 	public boolean isFreightable()
 	{
-		return _itemTemplate.isFreightable();
+		return _itemTemplate.isFreightable() && !isShopBound();
 	}
 	
 	public int useSkillDisTime()
@@ -2235,6 +2250,14 @@ public class Item extends WorldObject
 	{
 		ItemLifeTimeTaskManager.getInstance().remove(this);
 		ItemAppearanceTaskManager.getInstance().remove(this);
+	}
+	
+	/**
+	 * @return {@code true} if this copy was bought in the Sypher Shop, copies from elsewhere are not affected
+	 */
+	public boolean isShopBound()
+	{
+		return isEquipable() && getVariables().getBoolean(ItemVariables.SHOP_BOUND, false);
 	}
 	
 	public ItemVariables getVariables()

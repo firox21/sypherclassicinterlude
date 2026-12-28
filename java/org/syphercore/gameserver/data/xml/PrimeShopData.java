@@ -91,7 +91,7 @@ public class PrimeShopData implements IXmlReader
 										break;
 									}
 									
-									items.add(new PrimeShopItem(itemId, count, item.getWeight(), item.isTradeable() ? 1 : 0));
+									items.add(new PrimeShopItem(itemId, count, item.getWeight(), 0));
 								}
 							}
 							if (skipGroup || items.isEmpty())

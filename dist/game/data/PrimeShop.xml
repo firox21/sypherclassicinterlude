@@ -9,6 +9,8 @@
 		cat (tab of the shop window): -1 = only under All, 11 = Premium Services, 12 = Misc,
 		13 = Accessories, 14 = Costumes, 15 = Reward Coins (tab is hidden while it is empty).
 		Every product is shown under All as well.
+		Bought items cannot be traded, dropped or sold: PrimeShopBinder.java locks equipment, one by one.
+		A stackable item needs an id of its own with is_tradable, is_dropable and is_sellable false.
 		PrimeShopService.java checks if a service can help the buyer before it takes any coins.
 		paymentType: 0 = Emerge Coin, 1 = Adena, 2 = Hero Coin (the window always shows the price as coins).
 		panelType: 0 = None, 5 = Hot, 6 = New -->
@@ -150,45 +152,45 @@
 	<!-- ========================= -->
 	<!-- Misc (cat 12) -->
 	<!-- ========================= -->
-	<item id="2000728" cat="12" paymentType="0" price="2" panelType="4"
+	<item id="2055017" cat="12" paymentType="0" price="2" panelType="4"
 		recommended="0" startSale="315558000" endSale="2127452400"
 		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
 		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
 		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
 		accountBuyLimit="0">
-		<item itemId="728" count="1000" /> <!-- Mana Potion -->
+		<item itemId="55017" count="1000" /> <!-- Mana Potion (Shop) -->
 	</item>
-	<item id="2001539" cat="12" paymentType="0" price="2" panelType="4"
+	<item id="2055018" cat="12" paymentType="0" price="2" panelType="4"
 		recommended="0" startSale="315558000" endSale="2127452400"
 		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
 		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
 		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
 		accountBuyLimit="0">
-		<item itemId="1539" count="1000" /> <!-- Major Healing Potion -->
+		<item itemId="55018" count="1000" /> <!-- Major Healing Potion (Shop) -->
 	</item>
-	<item id="2005592" cat="12" paymentType="0" price="2" panelType="4"
+	<item id="2055019" cat="12" paymentType="0" price="2" panelType="4"
 		recommended="0" startSale="315558000" endSale="2127452400"
 		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
 		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
 		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
 		accountBuyLimit="0">
-		<item itemId="5592" count="1000" /> <!-- Greater CP Potion -->
+		<item itemId="55019" count="1000" /> <!-- Greater CP Potion (Shop) -->
 	</item>
-	<item id="2008762" cat="12" paymentType="0" price="3" panelType="4"
+	<item id="2055020" cat="12" paymentType="0" price="3" panelType="4"
 		recommended="0" startSale="315558000" endSale="2127452400"
 		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
 		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
 		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
 		accountBuyLimit="0">
-		<item itemId="8762" count="5" /> <!-- Top-grade Life Stone - Lv. 76 -->
+		<item itemId="55020" count="5" /> <!-- Top-grade Life Stone - Lv. 76 (Shop) -->
 	</item>
-	<item id="2008752" cat="12" paymentType="0" price="2" panelType="4"
+	<item id="2055021" cat="12" paymentType="0" price="2" panelType="4"
 		recommended="0" startSale="315558000" endSale="2127452400"
 		dayOfWeek="127" startHour="0" startMinute="0" stopHour="23"
 		stopMinute="59" stock="-1" maxStock="-1" salePercent="0" minLevel="0"
 		maxLevel="0" minBirthday="0" maxBirthday="0" accountDailyLimit="0"
 		accountBuyLimit="0">
-		<item itemId="8752" count="10" /> <!-- High-grade Life Stone - Lv. 76 -->
+		<item itemId="55021" count="10" /> <!-- High-grade Life Stone - Lv. 76 (Shop) -->
 	</item>
 
 	<!-- ========================= -->
