@@ -66,22 +66,8 @@ public class UseItem extends ClientPacket
 			return;
 		}
 		
-		if (player.isInsideZone(ZoneId.JAIL))
+		if (!canUseItems(player))
 		{
-			player.sendMessage("You cannot use items while jailed.");
-			return;
-		}
-		
-		if (player.getActiveTradeList() != null)
-		{
-			player.sendPacket(SystemMessageId.YOU_CANNOT_PICK_UP_OR_USE_ITEMS_WHILE_TRADING);
-			return;
-		}
-		
-		if (player.isInStoreMode())
-		{
-			player.sendPacket(SystemMessageId.YOU_MAY_NOT_USE_ITEMS_IN_A_PRIVATE_STORE_OR_PRIVATE_WORKSHOP);
-			player.sendPacket(ActionFailed.STATIC_PACKET);
 			return;
 		}
 		
@@ -100,48 +86,12 @@ public class UseItem extends ClientPacket
 			return;
 		}
 		
-		if (item.isQuestItem() && (item.getTemplate().getDefaultAction() != ActionType.NONE))
-		{
-			player.sendPacket(SystemMessageId.YOU_CANNOT_USE_QUEST_ITEMS);
-			return;
-		}
-		
-		// No UseItem is allowed while the player is in special conditions
-		if (player.hasBlockActions() || player.isControlBlocked() || player.isAlikeDead())
-		{
-			return;
-		}
-		
-		// Char cannot use item when dead
-		if (player.isDead() || !player.getInventory().canManipulateWithItemId(item.getId()))
-		{
-			final SystemMessage sm = new SystemMessage(SystemMessageId.S1_CANNOT_BE_USED_DUE_TO_UNSUITABLE_TERMS);
-			sm.addItemName(item);
-			player.sendPacket(sm);
-			return;
-		}
-		
-		// Auto PvP events: block HP/MP/CP etc. potions while registered or in the instance fight.
-		if ((player.isOnEvent() || player.isRegisteredOnEvent()) && item.isPotion())
-		{
-			player.sendMessage("HP, MP, and CP potions cannot be used during this event.");
-			player.sendPacket(ActionFailed.STATIC_PACKET);
-			return;
-		}
-		
-		if (!item.isEquipped() && !item.getTemplate().checkCondition(player, player, true))
+		if (!canUse(player, item))
 		{
 			return;
 		}
 		
 		_itemId = item.getId();
-		if (player.isFishing() && ((_itemId < 6535) || (_itemId > 6540)))
-		{
-			// You cannot do anything else while fishing
-			player.sendPacket(SystemMessageId.YOU_CANNOT_DO_THAT_WHILE_FISHING_3);
-			return;
-		}
-		
 		if (!Config.ALT_GAME_KARMA_PLAYER_CAN_TELEPORT && (player.getReputation() < 0))
 		{
 			final List<ItemSkillHolder> skills = item.getTemplate().getSkills(ItemSkillType.NORMAL);
@@ -184,99 +134,8 @@ public class UseItem extends ClientPacket
 		
 		if (item.isEquipable())
 		{
-			// Max equipable item grade configuration.
-			final int itemCrystalLevel = item.getTemplate().getCrystalType().getLevel();
-			if (!player.isGM() && (itemCrystalLevel > Config.MAX_EQUIPABLE_ITEM_GRADE.getLevel()) && (itemCrystalLevel < CrystalType.EVENT.getLevel()))
+			if (!canEquip(player, item))
 			{
-				return;
-			}
-			
-			// Don't allow to put formal wear while a cursed weapon is equipped.
-			if (player.isCursedWeaponEquipped() && (_itemId == 6408))
-			{
-				return;
-			}
-			
-			// Equip or unEquip
-			if (FortSiegeManager.getInstance().isCombat(_itemId))
-			{
-				return; // no message
-			}
-			
-			if (player.isCombatFlagEquipped())
-			{
-				return;
-			}
-			
-			if (player.getInventory().isItemSlotBlocked(item.getTemplate().getBodyPart()))
-			{
-				player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
-				return;
-			}
-			
-			switch (item.getTemplate().getBodyPart())
-			{
-				case ItemTemplate.SLOT_LR_HAND:
-				case ItemTemplate.SLOT_L_HAND:
-				case ItemTemplate.SLOT_R_HAND:
-				{
-					// Prevent players to equip weapon while wearing combat flag
-					if ((player.getActiveWeaponItem() != null) && (player.getActiveWeaponItem().getId() == 9819))
-					{
-						player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
-						return;
-					}
-					
-					if (player.isMounted() || player.isDisarmed())
-					{
-						player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
-						return;
-					}
-					
-					// Don't allow weapon/shield equipment if a cursed weapon is equipped.
-					if (player.isCursedWeaponEquipped())
-					{
-						return;
-					}
-					break;
-				}
-				case ItemTemplate.SLOT_DECO:
-				{
-					if (!item.isEquipped() && (player.getInventory().getTalismanSlots() == 0))
-					{
-						player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
-						return;
-					}
-					break;
-				}
-				case ItemTemplate.SLOT_BROOCH_JEWEL:
-				{
-					if (!item.isEquipped() && (player.getInventory().getBroochJewelSlots() == 0))
-					{
-						final SystemMessage sm = new SystemMessage(SystemMessageId.YOU_CANNOT_EQUIP_S1_WITHOUT_EQUIPPING_A_BROOCH);
-						sm.addItemName(item);
-						player.sendPacket(sm);
-						return;
-					}
-					break;
-				}
-			}
-			
-			// Over-enchant protection.
-			if (Config.OVER_ENCHANT_PROTECTION && !player.isGM() //
-				&& ((item.isWeapon() && (item.getEnchantLevel() > EnchantItemGroupsData.getInstance().getMaxWeaponEnchant())) //
-					|| ((item.getTemplate().getType2() == ItemTemplate.TYPE2_ACCESSORY) && (item.getEnchantLevel() > EnchantItemGroupsData.getInstance().getMaxAccessoryEnchant())) //
-					|| (item.isArmor() && (item.getTemplate().getType2() != ItemTemplate.TYPE2_ACCESSORY) && (item.getEnchantLevel() > EnchantItemGroupsData.getInstance().getMaxArmorEnchant()))))
-			{
-				PacketLogger.info("Over-enchanted (+" + item.getEnchantLevel() + ") " + item + " has been removed from " + player);
-				player.getInventory().destroyItem("Over-enchant protection", item, player, null);
-				if (Config.OVER_ENCHANT_PUNISHMENT != IllegalActionPunishmentType.NONE)
-				{
-					player.sendMessage("[Server]: You have over-enchanted items!");
-					player.sendMessage("[Server]: Respect our server rules.");
-					player.sendPacket(new ExShowScreenMessage("You have over-enchanted items!", 6000));
-					Util.handleIllegalPlayerAction(player, player.getName() + " has over-enchanted items.", Config.OVER_ENCHANT_PUNISHMENT);
-				}
 				return;
 			}
 			
@@ -332,6 +191,190 @@ public class UseItem extends ClientPacket
 				}
 			}
 		}
+	}
+	
+	/**
+	 * @param player the player
+	 * @return {@code true} if nothing about the player's state, such as jail, a trade or a store, forbids using items
+	 */
+	public static boolean canUseItems(Player player)
+	{
+		if (player.isInsideZone(ZoneId.JAIL))
+		{
+			player.sendMessage("You cannot use items while jailed.");
+			return false;
+		}
+		
+		if (player.getActiveTradeList() != null)
+		{
+			player.sendPacket(SystemMessageId.YOU_CANNOT_PICK_UP_OR_USE_ITEMS_WHILE_TRADING);
+			return false;
+		}
+		
+		if (player.isInStoreMode())
+		{
+			player.sendPacket(SystemMessageId.YOU_MAY_NOT_USE_ITEMS_IN_A_PRIVATE_STORE_OR_PRIVATE_WORKSHOP);
+			player.sendPacket(ActionFailed.STATIC_PACKET);
+			return false;
+		}
+		return true;
+	}
+	
+	/**
+	 * @param player the player
+	 * @param item an item of the player
+	 * @return {@code true} if the player can use or equip this item now, without looking at its reuse time
+	 */
+	public static boolean canUse(Player player, Item item)
+	{
+		if (item.isQuestItem() && (item.getTemplate().getDefaultAction() != ActionType.NONE))
+		{
+			player.sendPacket(SystemMessageId.YOU_CANNOT_USE_QUEST_ITEMS);
+			return false;
+		}
+		
+		// No UseItem is allowed while the player is in special conditions
+		if (player.hasBlockActions() || player.isControlBlocked() || player.isAlikeDead())
+		{
+			return false;
+		}
+		
+		// Char cannot use item when dead
+		if (player.isDead() || !player.getInventory().canManipulateWithItemId(item.getId()))
+		{
+			final SystemMessage sm = new SystemMessage(SystemMessageId.S1_CANNOT_BE_USED_DUE_TO_UNSUITABLE_TERMS);
+			sm.addItemName(item);
+			player.sendPacket(sm);
+			return false;
+		}
+		
+		// Auto PvP events: block HP/MP/CP etc. potions while registered or in the instance fight.
+		if ((player.isOnEvent() || player.isRegisteredOnEvent()) && item.isPotion())
+		{
+			player.sendMessage("HP, MP, and CP potions cannot be used during this event.");
+			player.sendPacket(ActionFailed.STATIC_PACKET);
+			return false;
+		}
+		
+		if (!item.isEquipped() && !item.getTemplate().checkCondition(player, player, true))
+		{
+			return false;
+		}
+		
+		final int itemId = item.getId();
+		if (player.isFishing() && ((itemId < 6535) || (itemId > 6540)))
+		{
+			// You cannot do anything else while fishing
+			player.sendPacket(SystemMessageId.YOU_CANNOT_DO_THAT_WHILE_FISHING_3);
+			return false;
+		}
+		return true;
+	}
+	
+	/**
+	 * Restrictions of equipable items, on top of {@link #canUse(Player, Item)}.
+	 * @param player the player
+	 * @param item an equipable item of the player
+	 * @return {@code true} if the player can put on or take off this item now
+	 */
+	public static boolean canEquip(Player player, Item item)
+	{
+		// Max equipable item grade configuration.
+		final int itemCrystalLevel = item.getTemplate().getCrystalType().getLevel();
+		if (!player.isGM() && (itemCrystalLevel > Config.MAX_EQUIPABLE_ITEM_GRADE.getLevel()) && (itemCrystalLevel < CrystalType.EVENT.getLevel()))
+		{
+			return false;
+		}
+		
+		// Don't allow to put formal wear while a cursed weapon is equipped.
+		if (player.isCursedWeaponEquipped() && (item.getId() == 6408))
+		{
+			return false;
+		}
+		
+		// Equip or unEquip
+		if (FortSiegeManager.getInstance().isCombat(item.getId()))
+		{
+			return false; // no message
+		}
+		
+		if (player.isCombatFlagEquipped())
+		{
+			return false;
+		}
+		
+		if (player.getInventory().isItemSlotBlocked(item.getTemplate().getBodyPart()))
+		{
+			player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
+			return false;
+		}
+		
+		switch (item.getTemplate().getBodyPart())
+		{
+			case ItemTemplate.SLOT_LR_HAND:
+			case ItemTemplate.SLOT_L_HAND:
+			case ItemTemplate.SLOT_R_HAND:
+			{
+				// Prevent players to equip weapon while wearing combat flag
+				if ((player.getActiveWeaponItem() != null) && (player.getActiveWeaponItem().getId() == 9819))
+				{
+					player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
+					return false;
+				}
+				
+				if (player.isMounted() || player.isDisarmed())
+				{
+					player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
+					return false;
+				}
+				
+				// Don't allow weapon/shield equipment if a cursed weapon is equipped.
+				if (player.isCursedWeaponEquipped())
+				{
+					return false;
+				}
+				break;
+			}
+			case ItemTemplate.SLOT_DECO:
+			{
+				if (!item.isEquipped() && (player.getInventory().getTalismanSlots() == 0))
+				{
+					player.sendPacket(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM);
+					return false;
+				}
+				break;
+			}
+			case ItemTemplate.SLOT_BROOCH_JEWEL:
+			{
+				if (!item.isEquipped() && (player.getInventory().getBroochJewelSlots() == 0))
+				{
+					final SystemMessage sm = new SystemMessage(SystemMessageId.YOU_CANNOT_EQUIP_S1_WITHOUT_EQUIPPING_A_BROOCH);
+					sm.addItemName(item);
+					player.sendPacket(sm);
+					return false;
+				}
+				break;
+			}
+		}
+		
+		// Over-enchant protection.
+		if (Config.OVER_ENCHANT_PROTECTION && !player.isGM() //
+			&& ((item.isWeapon() && (item.getEnchantLevel() > EnchantItemGroupsData.getInstance().getMaxWeaponEnchant())) //
+				|| ((item.getTemplate().getType2() == ItemTemplate.TYPE2_ACCESSORY) && (item.getEnchantLevel() > EnchantItemGroupsData.getInstance().getMaxAccessoryEnchant())) //
+				|| (item.isArmor() && (item.getTemplate().getType2() != ItemTemplate.TYPE2_ACCESSORY) && (item.getEnchantLevel() > EnchantItemGroupsData.getInstance().getMaxArmorEnchant()))))
+		{
+			PacketLogger.info("Over-enchanted (+" + item.getEnchantLevel() + ") " + item + " has been removed from " + player);
+			player.getInventory().destroyItem("Over-enchant protection", item, player, null);
+			if (Config.OVER_ENCHANT_PUNISHMENT != IllegalActionPunishmentType.NONE)
+			{
+				player.sendMessage("[Server]: You have over-enchanted items!");
+				player.sendMessage("[Server]: Respect our server rules.");
+				player.sendPacket(new ExShowScreenMessage("You have over-enchanted items!", 6000));
+				Util.handleIllegalPlayerAction(player, player.getName() + " has over-enchanted items.", Config.OVER_ENCHANT_PUNISHMENT);
+			}
+			return false;
+		}
+		return true;
 	}
 	
 	private void reuseData(Player player, Item item, long remainingTime)
