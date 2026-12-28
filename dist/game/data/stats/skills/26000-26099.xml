@@ -827,14 +827,14 @@
 		<isMagic>2</isMagic>
 		<magicLevel>1</magicLevel>
 		<operateType>A2</operateType>
-		<reuseDelay>9000</reuseDelay>
+		<reuseDelay>10000</reuseDelay>
 		<magicCriticalRate>5</magicCriticalRate>
 		<hitCancelTime>0</hitCancelTime>
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
 			<effect name="ManaHealOnStart">
-				<power>500</power>
+				<power>1000</power>
 			</effect>
 			<effect name="IconOnly" />
 		</effects>

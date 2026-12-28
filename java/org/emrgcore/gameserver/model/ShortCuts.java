@@ -106,7 +106,7 @@ public class ShortCuts implements IRestorable
 			final Item item = _owner.getInventory().getItemByObjectId(old.getId());
 			if ((item != null) && (item.getItemType() == EtcItemType.SOULSHOT) && _owner.removeAutoSoulShot(item.getId()))
 			{
-				_owner.sendPacket(new ExAutoSoulShot(item.getId(), false, 0));
+				_owner.sendPacket(new ExAutoSoulShot(item.getId(), false));
 			}
 		}
 		
@@ -114,7 +114,7 @@ public class ShortCuts implements IRestorable
 		
 		for (int shotId : _owner.getAutoSoulShot())
 		{
-			_owner.sendPacket(new ExAutoSoulShot(shotId, true, 0));
+			_owner.sendPacket(new ExAutoSoulShot(shotId, true));
 		}
 	}
 	

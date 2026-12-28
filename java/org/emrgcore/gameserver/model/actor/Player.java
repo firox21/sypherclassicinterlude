@@ -7793,6 +7793,21 @@ public class Player extends Playable {
 		return _activeSoulShots.remove(itemId);
 	}
 
+	/**
+	 * Cancel all other autoshots that use the same client slot, because each slot shows only one shot.
+	 *
+	 * @param itemId int id of the shot that takes the slot
+	 */
+	public void removeOtherAutoSoulShots(int itemId) {
+		final int slot = ExAutoSoulShot.getSlot(itemId);
+		for (int otherId : _activeSoulShots) {
+			if ((otherId != itemId) && (ExAutoSoulShot.getSlot(otherId) == slot)) {
+				removeAutoSoulShot(otherId);
+				sendPacket(new ExAutoSoulShot(otherId, false));
+			}
+		}
+	}
+
 	public void disableAutoBlessedShots() {
 		Set<Integer> blessedShotIds = Set.of(3947, 3948, 3949, 3950, 3951, 3952);
 
@@ -7849,7 +7864,7 @@ public class Player extends Playable {
 	public boolean disableAutoShot(int itemId) {
 		if (_activeSoulShots.contains(itemId)) {
 			removeAutoSoulShot(itemId);
-			sendPacket(new ExAutoSoulShot(itemId, false, 0));
+			sendPacket(new ExAutoSoulShot(itemId, false));
 
 			final SystemMessage sm = new SystemMessage(SystemMessageId.THE_AUTOMATIC_USE_OF_S1_HAS_BEEN_DEACTIVATED);
 			sm.addItemName(itemId);
@@ -7864,7 +7879,7 @@ public class Player extends Playable {
 	 */
 	public void disableAutoShotsAll() {
 		for (int itemId : _activeSoulShots) {
-			sendPacket(new ExAutoSoulShot(itemId, false, 0));
+			sendPacket(new ExAutoSoulShot(itemId, false));
 			final SystemMessage sm = new SystemMessage(SystemMessageId.THE_AUTOMATIC_USE_OF_S1_HAS_BEEN_DEACTIVATED);
 			sm.addItemName(itemId);
 			sendPacket(sm);

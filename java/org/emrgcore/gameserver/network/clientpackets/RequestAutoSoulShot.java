@@ -15,16 +15,15 @@ import org.emrgcore.gameserver.network.serverpackets.SystemMessage;
 public class RequestAutoSoulShot extends ClientPacket
 {
 	private int _itemId;
-	private boolean _enable;
-	private int _type;
+	private int _enable;
 	private static final Set<Integer> BLESSED_SPIRIT_SHOT_IDS = Set.of(3947, 3948, 3949, 3950, 3951, 3952);
 	
 	@Override
 	protected void readImpl()
 	{
 		_itemId = readInt();
-		_enable = readInt() == 1;
-		_type = readInt();
+		_enable = readInt(); // 0: off, 1: on, 2: off and 3: on for a shot the player picked by hand.
+		readInt(); // Shot slot, known from the item.
 	}
 	
 	@Override
@@ -49,7 +48,7 @@ public class RequestAutoSoulShot extends ClientPacket
 				return;
 			}
 			
-			if (_enable)
+			if ((_enable == 1) || (_enable == 3))
 			{
 				if (!player.getInventory().canManipulateWithItemId(item.getId()))
 				{
@@ -101,8 +100,9 @@ public class RequestAutoSoulShot extends ClientPacket
 						}
 						
 						// Activate shots
+						player.removeOtherAutoSoulShots(_itemId);
 						player.addAutoSoulShot(_itemId);
-						player.sendPacket(new ExAutoSoulShot(_itemId, _enable, _type));
+						player.sendPacket(new ExAutoSoulShot(_itemId, _enable, ExAutoSoulShot.getSlot(_itemId)));
 						
 						// Recharge summon's shots
 						final Summon pet = player.getPet();
@@ -148,8 +148,9 @@ public class RequestAutoSoulShot extends ClientPacket
 					}
 					
 					// Activate shots
+					player.removeOtherAutoSoulShots(_itemId);
 					player.addAutoSoulShot(_itemId);
-					player.sendPacket(new ExAutoSoulShot(_itemId, _enable, _type));
+					player.sendPacket(new ExAutoSoulShot(_itemId, _enable, ExAutoSoulShot.getSlot(_itemId)));
 					
 					// Send message
 					final SystemMessage sm = new SystemMessage(SystemMessageId.THE_AUTOMATIC_USE_OF_S1_HAS_BEEN_ACTIVATED);
@@ -164,7 +165,7 @@ public class RequestAutoSoulShot extends ClientPacket
 			{
 				// Cancel auto shots
 				player.removeAutoSoulShot(_itemId);
-				player.sendPacket(new ExAutoSoulShot(_itemId, _enable, _type));
+				player.sendPacket(new ExAutoSoulShot(_itemId, _enable, ExAutoSoulShot.getSlot(_itemId)));
 				
 				// Send message
 				final SystemMessage sm = new SystemMessage(SystemMessageId.THE_AUTOMATIC_USE_OF_S1_HAS_BEEN_DEACTIVATED);
