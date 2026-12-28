@@ -60,15 +60,6 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	private static final int WARNING_CHECK = 15000;
 	private static final int WARNING_SHOWN = 6000;
 	
-	// Visual show the NPC performs while players are nearby: Prophecy of Fire, Water, Wind.
-	private static final int[] SHOW_SKILLS =
-	{
-		1356,
-		1355,
-		1357
-	};
-	private static final int SHOW_INTERVAL = 25000;
-	private static final int SHOW_RANGE = 1200;
 	private static final int CAST_TIME = 1000;
 	private static final int SET_SKILL = 1363;
 	
@@ -87,7 +78,6 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	private final Set<Integer> _summonTargets = ConcurrentHashMap.newKeySet();
 	private final Map<Integer, Long> _lastClicks = new ConcurrentHashMap<>();
 	private final Map<Integer, Long> _lastWarnings = new ConcurrentHashMap<>();
-	private int _showIndex = 0;
 	
 	/** Counts of one round of buffing. */
 	private static class Result
@@ -107,7 +97,6 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		addSpawnId(BUFFER);
 		BypassHandler.getInstance().registerHandler(this);
 		VoicedCommandHandler.getInstance().registerHandler(this);
-		ThreadPool.scheduleAtFixedRate(this::playShow, SHOW_INTERVAL, SHOW_INTERVAL);
 		ThreadPool.scheduleAtFixedRate(this::warnPlayers, WARNING_CHECK, WARNING_CHECK);
 		if (!SEPARATE_LIMITS)
 		{
@@ -368,8 +357,13 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		return npc == null ? player : npc;
 	}
 	
+	/** Shows the cast of a player who takes buffs from afar. Christina herself never moves or casts. */
 	private static void playCast(Creature caster, Creature target, int skillId, int level)
 	{
+		if (caster.isNpc())
+		{
+			return;
+		}
 		caster.broadcastPacket(new MagicSkillUse(caster, target, skillId, level, CAST_TIME, 0));
 	}
 	
@@ -711,6 +705,7 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	private void warnPlayers()
 	{
 		final long now = System.currentTimeMillis();
+		_npcs.removeIf(npc -> !npc.isSpawned());
 		_lastClicks.values().removeIf(time -> (now - time) > CLICK_PAUSE);
 		_lastWarnings.values().removeIf(time -> (now - time) > (WARNING_SECONDS * 1000L));
 		for (Player player : World.getInstance().getPlayers())
@@ -730,19 +725,6 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	{
 		final int secondsPassed = WARNING_SECONDS - info.getTime();
 		return BufferSets.isAllowed(info.getSkill().getId()) && (secondsPassed >= 0) && (secondsPassed < ((2 * WARNING_CHECK) / 1000));
-	}
-	
-	private void playShow()
-	{
-		final int skillId = SHOW_SKILLS[_showIndex++ % SHOW_SKILLS.length];
-		_npcs.removeIf(npc -> !npc.isSpawned());
-		for (Npc npc : _npcs)
-		{
-			if (!World.getInstance().getVisibleObjectsInRange(npc, Player.class, SHOW_RANGE).isEmpty())
-			{
-				npc.broadcastPacket(new MagicSkillUse(npc, npc, skillId, 1, CAST_TIME, 0));
-			}
-		}
 	}
 	
 	public static void main(String[] args)
