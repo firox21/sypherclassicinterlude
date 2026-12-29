@@ -4,11 +4,14 @@ import java.text.SimpleDateFormat;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Collections;
 import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Objects;
+import java.util.Set;
+import java.util.WeakHashMap;
 import java.util.concurrent.TimeUnit;
 import java.util.function.BiPredicate;
 import java.util.function.Predicate;
@@ -16,14 +19,18 @@ import java.util.function.Predicate;
 import org.syphercore.Config;
 import org.syphercore.gameserver.cache.HtmCache;
 import org.syphercore.gameserver.data.sql.ClanTable;
-import org.syphercore.gameserver.data.xml.BuyListData;
+import org.syphercore.gameserver.data.xml.ClassListData;
 import org.syphercore.gameserver.data.xml.ExperienceData;
 import org.syphercore.gameserver.data.xml.ItemData;
 import org.syphercore.gameserver.data.xml.MultisellData;
+import org.syphercore.gameserver.data.xml.NpcData;
 import org.syphercore.gameserver.data.xml.SkillData;
 import org.syphercore.gameserver.data.xml.VoteSiteData;
+import org.syphercore.gameserver.enums.ClassId;
 import org.syphercore.gameserver.enums.VoteSite;
+import org.syphercore.gameserver.handler.BypassHandler;
 import org.syphercore.gameserver.handler.CommunityBoardHandler;
+import org.syphercore.gameserver.handler.IBypassHandler;
 import org.syphercore.gameserver.handler.IParseBoardHandler;
 import org.syphercore.gameserver.instancemanager.PcCafePointsManager;
 import org.syphercore.gameserver.instancemanager.PremiumManager;
@@ -33,6 +40,9 @@ import org.syphercore.gameserver.model.Location;
 import org.syphercore.gameserver.model.actor.Creature;
 import org.syphercore.gameserver.model.actor.Player;
 import org.syphercore.gameserver.model.actor.instance.Pet;
+import org.syphercore.gameserver.model.actor.instance.VillageMaster;
+import org.syphercore.gameserver.model.actor.instance.Warehouse;
+import org.syphercore.gameserver.model.buylist.ProductList;
 import org.syphercore.gameserver.model.item.ItemTemplate;
 import org.syphercore.gameserver.model.siege.Siege;
 import org.syphercore.gameserver.model.skill.Skill;
@@ -41,6 +51,10 @@ import org.syphercore.gameserver.model.votesystem.VoteSiteDef;
 import org.syphercore.gameserver.model.zone.ZoneId;
 import org.syphercore.gameserver.network.serverpackets.BuyList;
 import org.syphercore.gameserver.network.serverpackets.ExBuySellList;
+import org.syphercore.gameserver.network.serverpackets.ExShowVariationCancelWindow;
+import org.syphercore.gameserver.network.serverpackets.ExShowVariationMakeWindow;
+import org.syphercore.gameserver.network.serverpackets.HennaEquipList;
+import org.syphercore.gameserver.network.serverpackets.HennaRemoveList;
 import org.syphercore.gameserver.network.serverpackets.MagicSkillUse;
 import org.syphercore.gameserver.network.serverpackets.ShowBoard;
 import org.syphercore.gameserver.taskmanager.GameTimeTaskManager;
@@ -54,7 +68,7 @@ import org.syphercore.gameserver.model.quest.Quest;
  */
 public class HomeBoard implements IParseBoardHandler {
 	private static final String[] COMMANDS = {
-		"_bbshome", "_bbstop",
+		"_bbshome", "_bbstop", "_bbsmenu",
 	};
 
 	private static final String[] CUSTOM_COMMANDS = {
@@ -66,6 +80,7 @@ public class HomeBoard implements IParseBoardHandler {
 		Config.COMMUNITYBOARD_ENABLE_BUFFS ? "_bbsbuff" : null,
 		Config.COMMUNITYBOARD_ENABLE_HEAL ? "_bbsheal" : null,
 		Config.COMMUNITYBOARD_ENABLE_DELEVEL ? "_bbsdelevel" : null,
+		"_bbsservice",
 		"_bbsvote",
 		"_bbsvoteclaim",
 		"_bbsvoucher",
@@ -74,10 +89,20 @@ public class HomeBoard implements IParseBoardHandler {
 	};
 
 	/** Never usable in combat, whatever CommunityCombatDisabled says. */
-	private static final List<String> SERVICE_COMMANDS = List.of("_bbsteleport", "_bbsbuff", "_bbsheal", "_bbsdelevel");
+	private static final List<String> SERVICE_COMMANDS = List.of("_bbsteleport", "_bbsbuff", "_bbsheal", "_bbsdelevel", "_bbsservice", "_bbssell");
 
 	private static final String CUSTOM_PATH = "data/html/CommunityBoard/Custom/";
 	private static final int BUFF_SECONDS = 3600;
+	private static final int SELL_LIST = 423; // The list id that RequestSellItem accepts without a merchant.
+
+	/** What each player looks at, to show it again when the menu is opened or closed. */
+	private static final Map<Player, String> LAST_PAGES = Collections.synchronizedMap(new WeakHashMap<>());
+	/** Players who opened the Useful Info list. It is closed at first. */
+	private static final Set<Player> OPEN_MENUS = Collections.newSetFromMap(Collections.synchronizedMap(new WeakHashMap<>()));
+
+	/** Village master functions of the Services pages. All of them check the player's rights themselves. */
+	private static final Set<String> CLAN_COMMANDS = Set.of("create_clan", "increase_clan_level", "learn_clan_skills", "change_clan_leader", "cancel_clan_leader_change", "dissolve_clan", "recover_clan", "create_ally",
+		"dissolve_ally", "create_academy", "create_royal", "create_knight", "rename_pledge", "assign_subpl_leader");
 
 	// Buff sets of the buffer page, as skill id and level. Levels are the highest ones the client knows. They must fit MaxBuffAmount and MaxDanceAmount.
 	// Every skill must also be in CommunityAvailableBuffs of CommunityBoard.ini.
@@ -158,6 +183,14 @@ public class HomeBoard implements IParseBoardHandler {
 			player.sendMessage("Community Board cannot be used out of peace zone.");
 			return false;
 		}
+
+		if ("_bbsmenu".equals(command)) {
+			if (!OPEN_MENUS.remove(player)) {
+				OPEN_MENUS.add(player);
+			}
+			return parseCommunityBoardCommand(LAST_PAGES.getOrDefault(player, "_bbshome"), player);
+		}
+		LAST_PAGES.put(player, getPageCommand(command));
 
 		String returnHtml = null;
 		final String customPath = Config.CUSTOM_CB_ENABLED ? "Custom/" : "";
@@ -251,8 +284,11 @@ public class HomeBoard implements IParseBoardHandler {
 			else if (command.startsWith("_bbssell")) {
 				final String page = command.replace("_bbssell;", "");
 				returnHtml = HtmCache.getInstance().getHtm(player, "data/html/CommunityBoard/Custom/" + page + ".html");
-				player.sendPacket(new BuyList(BuyListData.getInstance().getBuyList(423), player, 0));
+				player.sendPacket(new BuyList(new ProductList(SELL_LIST), player, 0)); // Nothing to buy here.
 				player.sendPacket(new ExBuySellList(player, false));
+			}
+			else if (command.startsWith("_bbsservice;")) {
+				returnHtml = useService(player, command.substring("_bbsservice;".length()).trim());
 			}
 			else if (command.startsWith("_bbsteleport;")) {
 				teleport(player, command.substring("_bbsteleport;".length()).trim());
@@ -322,6 +358,8 @@ public class HomeBoard implements IParseBoardHandler {
 		if (result.contains("%navigation%")) {
 			final String navigation = HtmCache.getInstance().getHtm(player, CUSTOM_PATH + "navigation.html");
 			result = result.replace("%navigation%", navigation == null ? "" : hideDisabledServices(navigation));
+			final String list = OPEN_MENUS.contains(player) ? HtmCache.getInstance().getHtm(player, CUSTOM_PATH + "navigation_list.html") : null;
+			result = result.replace("%menu_list%", list == null ? "" : list);
 		}
 		if (result.contains("_price%")) {
 			result = result.replace("%delevel_price%", String.format(Locale.ENGLISH, "%,d", Config.COMMUNITYBOARD_DELEVEL_PRICE)).replace("%currency%", getItemName(Config.COMMUNITYBOARD_CURRENCY));
@@ -368,6 +406,136 @@ public class HomeBoard implements IParseBoardHandler {
 	/** Board commands are not checked against the page the player has open, so only the board's own shop lists may be opened with them. */
 	private static boolean isBoardMultisell(int multisellId) {
 		return multisellId >= 600000 && multisellId <= 600099;
+	}
+
+	/** @return the command that shows the page of the given command again, without doing its action a second time */
+	private static final String getPageCommand(final String command) {
+		if (command.startsWith("_bbstop") || command.startsWith("_bbsvote")) {
+			return "_bbsvoteclaim".equals(command) ? "_bbsvote" : command;
+		}
+		if (command.startsWith("_bbsmultisell;") || command.startsWith("_bbsexcmultisell;")) {
+			final int comma = command.indexOf(',');
+			return comma < 0 ? "_bbshome" : "_bbstop;" + command.substring(comma + 1) + ".html";
+		}
+		if (command.startsWith("_bbssell;")) {
+			return "_bbstop;" + command.substring("_bbssell;".length()) + ".html";
+		}
+		if (command.startsWith("_bbsservice;")) {
+			final String service = command.substring("_bbsservice;".length()).trim();
+			return service.equals("class") || service.startsWith("setclass;") ? "_bbsservice;class" : service.startsWith("clan;") ? "_bbstop;services/clan.html" : "_bbstop;services/main.html";
+		}
+		return "_bbshome";
+	}
+
+	/** @return true if the player may use the services that NPCs normally give */
+	private static final boolean canUseServices(final Player player) {
+		return !(COMBAT_CHECK.test("_bbsservice", player) || KARMA_CHECK.test(player) || player.isJailed() || player.hasItemRequest() || player.isProcessingTransaction() || (player.getActiveTradeList() != null));
+	}
+
+	/**
+	 * The warehouse and clan packets only work with the NPC the player talked to last. These two stand nowhere in the world, they
+	 * answer from the board. Every later packet asks canInteract again, so they refuse in combat, in the Olympiad and so on.
+	 */
+	private static final class Keepers {
+		static final Warehouse WAREHOUSE = new Warehouse(NpcData.getInstance().getTemplate(30005)) { // Warehouse Keeper Wilford
+			@Override
+			public boolean canInteract(final Player player) {
+				return canUseServices(player);
+			}
+		};
+		static final VillageMaster CLAN = new VillageMaster(NpcData.getInstance().getTemplate(30026)) { // Grand Master Bitz
+			@Override
+			public boolean canInteract(final Player player) {
+				return canUseServices(player);
+			}
+		};
+	}
+
+	/** Board commands are not checked against the open page, so everything the player sends is checked here or in the called function. */
+	private static final String useService(final Player player, final String service) {
+		String page = "services/main.html";
+		if (!canUseServices(player)) {
+			player.sendMessage("You can't use the services right now.");
+		}
+		else if (service.startsWith("clan;")) {
+			page = "services/clan.html";
+			useClanService(player, service.substring("clan;".length()).trim());
+		}
+		else if (service.startsWith("setclass;")) {
+			changeClass(player, service.substring("setclass;".length()).trim());
+			return getClassPage(player);
+		}
+		else {
+			switch (service) {
+				case "depositp", "withdrawp", "depositc", "withdrawc" -> {
+					final IBypassHandler handler = BypassHandler.getInstance().getHandler(service);
+					if (handler != null) {
+						player.setLastFolkNPC(Keepers.WAREHOUSE);
+						handler.useBypass(service, player, Keepers.WAREHOUSE);
+					}
+				}
+				case "dyedraw" -> player.sendPacket(new HennaEquipList(player));
+				case "dyeremove" -> player.sendPacket(new HennaRemoveList(player));
+				case "augment" -> player.sendPacket(ExShowVariationMakeWindow.STATIC_PACKET);
+				case "unaugment" -> player.sendPacket(ExShowVariationCancelWindow.STATIC_PACKET);
+				case "class" -> {
+					return getClassPage(player);
+				}
+			}
+		}
+		return HtmCache.getInstance().getHtm(player, CUSTOM_PATH + page);
+	}
+
+	private static final void useClanService(final Player player, final String command) {
+		final String name = command.split(" ")[0];
+		if (!CLAN_COMMANDS.contains(name)) {
+			return;
+		}
+		if (!name.equals("create_clan") && !player.isClanLeader()) {
+			player.sendMessage("Only a clan leader can do this.");
+			return;
+		}
+		player.setLastFolkNPC(Keepers.CLAN);
+		Keepers.CLAN.onBypassFeedback(player, command);
+	}
+
+	/** @return the classes the player can take now: the next step of the own class only */
+	private static final List<ClassId> getNextClasses(final Player player) {
+		final ClassId current = player.getClassId();
+		final int minLevel = current.level() == 0 ? 20 : current.level() == 1 ? 40 : Integer.MAX_VALUE; // The third class comes from its quest.
+		return player.getLevel() < minLevel ? List.of() : Arrays.stream(ClassId.values()).filter(c -> c.getParent() == current).toList();
+	}
+
+	private static final String getClassPage(final Player player) {
+		final String html = HtmCache.getInstance().getHtm(player, CUSTOM_PATH + "services/class.html");
+		if (html == null) {
+			return null;
+		}
+		final int step = player.getClassId().level();
+		final List<ClassId> classes = getNextClasses(player);
+		final String text = !classes.isEmpty() ? "Choose carefully, the change can't be undone." : step == 0 ? "The first class change needs level 20." : step == 1 ? "The second class change needs level 40."
+			: step == 2 ? "The third class change is made through its quest, from level 76." : "You have already finished every class change.";
+		final StringBuilder list = new StringBuilder();
+		for (final ClassId next : classes) {
+			list.append("<tr><td align=center><button value=\"").append(ClassListData.getInstance().getClass(next).getClassName()).append("\" action=\"bypass _bbsservice;setclass;").append(next.getId())
+				.append("\" width=165 height=27 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\"></td></tr>");
+		}
+		if (classes.isEmpty()) {
+			list.append("<tr><td height=10></td></tr>");
+		}
+		return html.replace("%class_text%", "Your class: <font color=\"LEVEL\">" + ClassListData.getInstance().getClass(player.getClassId()).getClassName() + "</font><br1>" + text).replace("%class_list%", list.toString());
+	}
+
+	private static final void changeClass(final Player player, final String id) {
+		final Quest classMaster = QuestManager.getInstance().getQuest("ClassMaster");
+		if ((classMaster == null) || getNextClasses(player).stream().noneMatch(c -> Integer.toString(c.getId()).equals(id))) {
+			return;
+		}
+		if (player.isTransformed() || player.isSubclassLocked() || player.isMounted()) {
+			player.sendMessage("You cannot change class right now.");
+			return;
+		}
+		classMaster.showResult(player, classMaster.onEvent("setclass " + id, null, player)); // Costs and rewards are in config/ClassMaster.xml.
 	}
 
 	/** @return why the player may not use the gatekeeper pages and their teleports now, or null */
