@@ -190,5 +190,7 @@
 		<npc id="31748" x="85940" y="-76536" z="-3475" heading="8000" respawnTime="60sec" /> 
 		<npc id="31509" x="97264" y="-90784" z="-2786" heading="23000" respawnTime="60sec" /> 
 		<npc id="31317" x="45136" y="-48624" z="-800" heading="16383" respawnTime="60sec" /> <!-- Lombert - Head Blacksmith -->
+		<npc id="31113" x="38165" y="-38803" z="-3584" heading="18205" respawnTime="60sec" /> <!-- Merchant of Mammon -->
+		<npc id="31126" x="37886" y="-38811" z="-3584" heading="19816" respawnTime="60sec" /> <!-- Blacksmith of Mammon -->
 	</spawn>
 </list>
