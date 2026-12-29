@@ -1,6 +1,11 @@
 package handlers.communityboard;
 
+import java.sql.PreparedStatement;
+import java.sql.Connection;
 import java.text.SimpleDateFormat;
+import java.util.logging.Level;
+import java.util.logging.Logger;
+import java.util.Comparator;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -14,9 +19,11 @@ import java.util.Set;
 import java.util.WeakHashMap;
 import java.util.concurrent.TimeUnit;
 import java.util.function.BiPredicate;
-import java.util.function.Predicate;
 
 import org.syphercore.Config;
+import org.syphercore.commons.database.DatabaseFactory;
+import org.syphercore.gameserver.model.holders.SubClassHolder;
+import org.syphercore.gameserver.model.quest.QuestState;
 import org.syphercore.gameserver.cache.HtmCache;
 import org.syphercore.gameserver.data.sql.ClanTable;
 import org.syphercore.gameserver.data.xml.ClassListData;
@@ -67,6 +74,8 @@ import org.syphercore.gameserver.model.quest.Quest;
  * @author Dorn (_bbsevent / _bbseventreg Auto PvP CB hooks)
  */
 public class HomeBoard implements IParseBoardHandler {
+	private static final Logger LOGGER = Logger.getLogger(HomeBoard.class.getName());
+
 	private static final String[] COMMANDS = {
 		"_bbshome", "_bbstop", "_bbsmenu",
 	};
@@ -150,7 +159,9 @@ public class HomeBoard implements IParseBoardHandler {
 			|| player.getPvpFlag() > 0 || player.isAlikeDead() || player.isOnEvent() || player.isInStoreMode());
 	};
 
-	private static final Predicate<Player> KARMA_CHECK = player -> Config.COMMUNITYBOARD_KARMA_DISABLED && player.getReputation() < 0;
+	/** Players with karma may use everything on the board except buffs and heals (CommunityKarmaDisabled). */
+	private static final BiPredicate<String, Player> KARMA_CHECK = (command, player) -> Config.COMMUNITYBOARD_KARMA_DISABLED && (player.getReputation() < 0)
+		&& (command.startsWith("_bbsbuff") || command.startsWith("_bbsheal") || command.startsWith("_bbstop;buffer/"));
 
 	public @Override final String[] getCommunityBoardCommands() {
 		final List<String> commands = new ArrayList<>();
@@ -174,8 +185,8 @@ public class HomeBoard implements IParseBoardHandler {
 			return false;
 		}
 
-		if (KARMA_CHECK.test(player)) {
-			player.sendMessage("Players with Karma cannot use the Community Board.");
+		if (KARMA_CHECK.test(command, player)) {
+			player.sendMessage("Players with karma cannot use the buffer.");
 			return false;
 		}
 
@@ -422,6 +433,9 @@ public class HomeBoard implements IParseBoardHandler {
 		}
 		if (command.startsWith("_bbsservice;")) {
 			final String service = command.substring("_bbsservice;".length()).trim();
+			if (service.startsWith("sub")) {
+				return "_bbsservice;" + (service.equals("subadd") || service.equals("subswitch") || service.equals("subdelete") ? service : "sub");
+			}
 			return service.equals("class") || service.startsWith("setclass;") ? "_bbsservice;class" : service.startsWith("clan;") ? "_bbstop;services/clan.html" : "_bbstop;services/main.html";
 		}
 		return "_bbshome";
@@ -429,7 +443,7 @@ public class HomeBoard implements IParseBoardHandler {
 
 	/** @return true if the player may use the services that NPCs normally give */
 	private static final boolean canUseServices(final Player player) {
-		return !(COMBAT_CHECK.test("_bbsservice", player) || KARMA_CHECK.test(player) || player.isJailed() || player.hasItemRequest() || player.isProcessingTransaction() || (player.getActiveTradeList() != null));
+		return !(COMBAT_CHECK.test("_bbsservice", player) || player.isJailed() || player.hasItemRequest() || player.isProcessingTransaction() || (player.getActiveTradeList() != null));
 	}
 
 	/**
@@ -464,6 +478,9 @@ public class HomeBoard implements IParseBoardHandler {
 		else if (service.startsWith("setclass;")) {
 			changeClass(player, service.substring("setclass;".length()).trim());
 			return getClassPage(player);
+		}
+		else if (service.startsWith("sub")) {
+			return useSubclassService(player, service.split(";"));
 		}
 		else {
 			switch (service) {
@@ -536,6 +553,240 @@ public class HomeBoard implements IParseBoardHandler {
 			return;
 		}
 		classMaster.showResult(player, classMaster.onEvent("setclass " + id, null, player)); // Costs and rewards are in config/ClassMaster.xml.
+	}
+
+	/** Everything a subclass owns in the database, as table, character column and class index column. */
+	private static final String[][] SUBCLASS_TABLES = {
+		{ "character_hennas", "charId", "class_index" }, { "character_shortcuts", "charId", "class_index" }, { "character_skills_save", "charId", "class_index" }, { "character_skills", "charId", "class_index" },
+		{ "character_recipebook", "charId", "classIndex" }, { "character_summon_skills_save", "ownerId", "ownerClassIndex" }, { "character_subclasses", "charId", "class_index" }
+	};
+
+	/** The Change Class page: sub, subadd[;class], subswitch[;index], subdelete[;index;class[;yes]]. The rules are those of the village masters. */
+	private static final String useSubclassService(final Player player, final String[] args) {
+		final int first = getNumber(args, 1);
+		final int second = getNumber(args, 2);
+		switch (args[0]) {
+			case "subadd" -> {
+				if (args.length > 1) {
+					addSubclass(player, first);
+					return getSubclassPage(player, "");
+				}
+				final String refusal = getAddRefusal(player);
+				final List<String> buttons = new ArrayList<>();
+				if (refusal == null) {
+					for (final ClassId id : getAvailableSubclasses(player)) {
+						buttons.add(getServiceButton(getClassName(id.getId()), "subadd;" + id.getId(), 165));
+					}
+				}
+				return getSubclassPage(player, "Add Subclass", refusal != null ? refusal : buttons.isEmpty() ? "There is no class you can add." : "Choose your new subclass. It starts at level " + Config.BASE_SUBCLASS_LEVEL + ".", buttons, 3, "sub");
+			}
+			case "subswitch" -> {
+				if (args.length > 1) {
+					switchClass(player, first);
+					return getSubclassPage(player, "");
+				}
+				final List<String> buttons = new ArrayList<>();
+				if (player.getClassIndex() != 0) {
+					buttons.add(getServiceButton(getClassName(player.getBaseClass()) + " (Main)", "subswitch;0", 220));
+				}
+				for (final SubClassHolder sub : getSubclasses(player)) {
+					if (sub.getClassIndex() != player.getClassIndex()) {
+						buttons.add(getServiceButton(getClassName(sub.getClassId()) + " (" + sub.getLevel() + ")", "subswitch;" + sub.getClassIndex(), 220));
+					}
+				}
+				return getSubclassPage(player, "Switch Class", buttons.isEmpty() ? "You have no subclass yet." : "Choose the class you want to play now.", buttons, 1, "sub");
+			}
+			case "subdelete" -> {
+				final SubClassHolder chosen = args.length > 2 ? player.getSubClasses().get(first) : null;
+				if ((chosen != null) && (chosen.getClassId() == second)) {
+					if ((args.length > 3) && args[3].equals("yes")) {
+						deleteSubclass(player, chosen);
+						return getSubclassPage(player, "");
+					}
+					return getSubclassPage(player, "Delete Subclass", "Delete <font color=\"LEVEL\">" + getClassName(second) + "</font>, level " + chosen.getLevel() + "?<br1><font color=\"FF6666\">Its level, skills and dyes are lost for good.</font>",
+						List.of(getServiceButton("Yes, delete it", "subdelete;" + first + ";" + second + ";yes", 220)), 1, "subdelete");
+				}
+				final List<String> buttons = new ArrayList<>();
+				for (final SubClassHolder sub : getSubclasses(player)) {
+					buttons.add(getServiceButton(getClassName(sub.getClassId()) + " (" + sub.getLevel() + ")", "subdelete;" + sub.getClassIndex() + ";" + sub.getClassId(), 220));
+				}
+				return getSubclassPage(player, "Delete Subclass", buttons.isEmpty() ? "You have no subclass yet." : "Choose the subclass to delete. You will be asked once more.", buttons, 1, "sub");
+			}
+		}
+		return getSubclassPage(player, "");
+	}
+
+	private static final int getNumber(final String[] args, final int index) {
+		return (args.length > index) && args[index].matches("\\d{1,4}") ? Integer.parseInt(args[index]) : -1;
+	}
+
+	private static final String getClassName(final int classId) {
+		return ClassListData.getInstance().getClass(classId).getClassName();
+	}
+
+	private static final String getServiceButton(final String name, final String service, final int width) {
+		return "<button value=\"" + name + "\" action=\"bypass _bbsservice;" + service + "\" width=" + width + " height=" + (width < 200 ? 24 : 27) + " back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\">";
+	}
+
+	private static final List<SubClassHolder> getSubclasses(final Player player) {
+		return player.getSubClasses().values().stream().sorted(Comparator.comparingInt(SubClassHolder::getClassIndex)).toList();
+	}
+
+	/** The first page of Change Class. */
+	private static final String getSubclassPage(final Player player, final String text) {
+		final StringBuilder info = new StringBuilder("Main class: <font color=\"LEVEL\">").append(getClassName(player.getBaseClass())).append("</font>");
+		for (final SubClassHolder sub : getSubclasses(player)) {
+			info.append("<br1>Subclass ").append(sub.getClassIndex()).append(": <font color=\"LEVEL\">").append(getClassName(sub.getClassId())).append("</font>, level ").append(sub.getLevel());
+		}
+		return getSubclassPage(player, "Change Class", info + text,
+			List.of(getServiceButton("Add Subclass", "subadd", 220), getServiceButton("Switch Class", "subswitch", 220), getServiceButton("Delete Subclass", "subdelete", 220)), 1, null);
+	}
+
+	private static final String getSubclassPage(final Player player, final String title, final String text, final List<String> buttons, final int columns, final String back) {
+		final String html = HtmCache.getInstance().getHtm(player, CUSTOM_PATH + "services/subclass.html");
+		if (html == null) {
+			return null;
+		}
+		final StringBuilder list = new StringBuilder();
+		for (int i = 0; i < buttons.size(); i++) {
+			list.append(i % columns == 0 ? "<tr>" : "").append("<td align=center>").append(buttons.get(i)).append("</td>").append((i % columns == columns - 1) || (i == buttons.size() - 1) ? "</tr>" : "");
+		}
+		if (buttons.isEmpty()) {
+			list.append("<tr><td height=10></td></tr>");
+		}
+		final String logo = buttons.size() > 12 ? "" : "<tr><td align=center><img src=\"L2Sypher.EmblemSmall\" width=105 height=108></td></tr>"; // The long class list needs the space.
+		return html.replace("%sub_logo%", logo).replace("%sub_title%", title).replace("%sub_text%", "You play now: <font color=\"LEVEL\">" + getClassName(player.getClassId().getId()) + "</font><br1>" + text).replace("%sub_list%", list.toString())
+			.replace("%sub_back%", back == null ? "_bbstop;services/main.html" : "_bbsservice;" + back);
+	}
+
+	/** @return the classes the player may add, by the rules of the village masters, without Kamael and other later races */
+	private static final List<ClassId> getAvailableSubclasses(final Player player) {
+		final ClassId base = ClassId.getClassId(player.getBaseClass());
+		final Set<ClassId> classes = Keepers.CLAN.getSubclasses(player, base.level() > 2 ? base.getParent().getId() : base.getId());
+		return classes == null ? List.of() : classes.stream().filter(c -> switch (c.getRace()) {
+			case HUMAN, ELF, DARK_ELF, ORC, DWARF -> true;
+			default -> false;
+		}).filter(c -> player.getSubClasses().values().stream().noneMatch(sub -> ClassId.getClassId(sub.getClassId()).equalsOrChildOf(c))).toList();
+	}
+
+	private static final boolean hasFinished(final Player player, final String quest) {
+		final QuestState state = player.getQuestState(quest);
+		return (state != null) && state.isCompleted();
+	}
+
+	/** @return why the player may not add a subclass now, or null */
+	private static final String getAddRefusal(final Player player) {
+		if (player.getTotalSubClasses() >= Config.MAX_SUBCLASS) {
+			return "You already have " + Config.MAX_SUBCLASS + " subclasses.";
+		}
+		if ((player.getLevel() < 75) || player.getSubClasses().values().stream().anyMatch(sub -> sub.getLevel() < 75)) {
+			return "Your class and all your subclasses must be level 75 or higher.";
+		}
+		if (!Config.ALT_GAME_SUBCLASS_WITHOUT_QUESTS && !player.isNoble() && !(hasFinished(player, "Q00234_FatesWhisper") && hasFinished(player, "Q00235_MimirsElixir"))) {
+			return "First finish the quests Fate's Whisper and Mimir's Elixir.";
+		}
+		return null;
+	}
+
+	/** Checks what every subclass change needs, and tells the player what is wrong. */
+	private static final boolean canChangeSubclass(final Player player) {
+		String refusal = null;
+		if (player.isCastingNow() || player.isAllSkillsDisabled()) {
+			refusal = "You can't do this while you use a skill.";
+		}
+		else if (player.isTransformed() || player.isMounted() || player.isSubclassLocked()) {
+			refusal = "You can't do this right now.";
+		}
+		else if (player.hasSummon()) {
+			refusal = "Send your summon or pet away first.";
+		}
+		else if (!player.isInventoryUnder90(true) || (player.getWeightPenalty() >= 2)) {
+			refusal = "Your inventory is too full or too heavy.";
+		}
+		else if (!player.getClient().getFloodProtectors().canChangeSubclass()) {
+			refusal = "Wait a moment and try again.";
+		}
+		if (refusal != null) {
+			player.sendMessage(refusal);
+		}
+		return refusal == null;
+	}
+
+	private static final void addSubclass(final Player player, final int classId) {
+		if ((getAddRefusal(player) != null) || getAvailableSubclasses(player).stream().noneMatch(c -> c.getId() == classId) || !canChangeSubclass(player)) {
+			return;
+		}
+		final int index = player.getTotalSubClasses() + 1;
+		if (player.addSubClass(classId, index, false)) {
+			player.setActiveClass(index);
+			player.sendMessage("You are now " + getClassName(classId) + ".");
+			player.broadcastUserInfo();
+		}
+	}
+
+	private static final void switchClass(final Player player, final int index) {
+		if ((index == player.getClassIndex()) || ((index != 0) && !player.getSubClasses().containsKey(index)) || !canChangeSubclass(player)) {
+			return;
+		}
+		player.setActiveClass(index);
+		player.sendMessage("You are now " + getClassName(player.getClassId().getId()) + ".");
+		player.broadcastUserInfo();
+	}
+
+	/** Deletes a subclass. The later ones move one place down, because new subclasses always take the place after the last one. */
+	private static final void deleteSubclass(final Player player, final SubClassHolder subclass) {
+		if (!canChangeSubclass(player)) {
+			return;
+		}
+		if (player.getClassIndex() != 0) {
+			player.setActiveClass(0); // Saves the played class, so the database is up to date.
+			if (player.getClassIndex() != 0) {
+				return;
+			}
+		}
+		final int index = subclass.getClassIndex();
+		final List<SubClassHolder> later = getSubclasses(player).stream().filter(sub -> sub.getClassIndex() > index).toList();
+		try (Connection con = DatabaseFactory.getConnection()) {
+			con.setAutoCommit(false);
+			try {
+				for (final String[] table : SUBCLASS_TABLES) {
+					try (PreparedStatement delete = con.prepareStatement("DELETE FROM " + table[0] + " WHERE " + table[1] + "=? AND " + table[2] + "=?")) {
+						delete.setInt(1, player.getObjectId());
+						delete.setInt(2, index);
+						delete.executeUpdate();
+					}
+					for (final SubClassHolder sub : later) {
+						try (PreparedStatement move = con.prepareStatement("UPDATE " + table[0] + " SET " + table[2] + "=? WHERE " + table[1] + "=? AND " + table[2] + "=?")) {
+							move.setInt(1, sub.getClassIndex() - 1);
+							move.setInt(2, player.getObjectId());
+							move.setInt(3, sub.getClassIndex());
+							move.executeUpdate();
+						}
+					}
+				}
+				con.commit();
+			}
+			catch (Exception e) {
+				con.rollback();
+				throw e;
+			}
+			finally {
+				con.setAutoCommit(true);
+			}
+		}
+		catch (Exception e) {
+			LOGGER.log(Level.WARNING, "Could not delete subclass " + index + " of " + player, e);
+			player.sendMessage("The subclass could not be deleted.");
+			return;
+		}
+		player.getSubClasses().remove(index);
+		for (final SubClassHolder sub : later) {
+			player.getSubClasses().remove(sub.getClassIndex());
+			sub.setClassIndex(sub.getClassIndex() - 1);
+			player.getSubClasses().put(sub.getClassIndex(), sub);
+		}
+		player.sendMessage(getClassName(subclass.getClassId()) + " was deleted.");
+		player.broadcastUserInfo();
 	}
 
 	/** @return why the player may not use the gatekeeper pages and their teleports now, or null */
