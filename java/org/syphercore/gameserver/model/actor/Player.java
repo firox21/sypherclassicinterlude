@@ -6605,6 +6605,20 @@ public class Player extends Playable {
 	 * 
 	 * @return {@code true} if the player is in offline mode, {@code false} otherwise
 	 */
+	/** Set by the client while one of its auto macros is running. Not saved. */
+	private volatile boolean _autoMacroActive;
+	
+	public boolean isAutoMacroActive() {
+		return _autoMacroActive;
+	}
+	
+	public void setAutoMacroActive(boolean active) {
+		if (_autoMacroActive != active) {
+			_autoMacroActive = active;
+			broadcastUserInfo();
+		}
+	}
+	
 	public boolean isInOfflineMode() {
 		return (_client == null) || _client.isDetached();
 	}

@@ -59,6 +59,13 @@ public class RequestBypassToServer extends ClientPacket {
 			return;
 		}
 
+		// The client reports when its auto macro starts and stops (yellow name). Handled ahead of the flood protector, so a stop is never dropped.
+		if (_command.startsWith("automacro "))
+		{
+			player.setAutoMacroActive(_command.endsWith(" 1"));
+			return;
+		}
+		
 		boolean requiresBypassValidation = true;
 		for (final String possibleNonHtmlCommand : _possibleNonHtmlCommands) {
 			if (_command.startsWith(possibleNonHtmlCommand)) {
