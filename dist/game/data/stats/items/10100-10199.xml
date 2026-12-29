@@ -186,6 +186,8 @@
 		<set name="price" val="262000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1034" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="10117" name="Foundation Sealed Dynasty Sigil" type="EtcItem">
 		<!-- Rare Sealed Dynasty Sigil that requires a thorough varnishing. It can be varnished by the Blacksmith of Mammon. -->
