@@ -1556,7 +1556,7 @@
 	</item>
 	<item id="9991" name="Sealed Dynasty Earring Gemstone" type="EtcItem">
 		<!-- Key material that Dwarves use to make Sealed Dynasty Earring. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_crystal_ball_gold_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_crystal_ball_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1567,7 +1567,7 @@
 	</item>
 	<item id="9992" name="Sealed Dynasty Necklace Gemstone" type="EtcItem">
 		<!-- Key material that Dwarves use to make Sealed Dynasty Necklace. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_jewel_box_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_jewel_box_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -1578,7 +1578,7 @@
 	</item>
 	<item id="9993" name="Sealed Dynasty Ring Gemstone" type="EtcItem">
 		<!-- Key material that Dwarves use to make Sealed Dynasty Ring. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_jewel_box_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_jewel_box_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
