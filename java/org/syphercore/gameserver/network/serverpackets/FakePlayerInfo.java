@@ -9,6 +9,7 @@ import org.syphercore.gameserver.enums.Sex;
 import org.syphercore.gameserver.model.actor.Npc;
 import org.syphercore.gameserver.model.clan.Clan;
 import org.syphercore.gameserver.model.holders.FakePlayerHolder;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
 import org.syphercore.gameserver.model.skill.AbnormalVisualEffect;
 import org.syphercore.gameserver.model.zone.ZoneId;
 import org.syphercore.gameserver.network.GameClient;
@@ -90,10 +91,9 @@ public class FakePlayerInfo extends ServerPacket
 			buffer.writeInt(0);
 		}
 		buffer.writeByte(_fpcHolder.getArmorEnchantLevel());
-		for (@SuppressWarnings("unused")
-		final int slot : getPaperdollOrderVisualId())
+		for (final int slot : getPaperdollOrderVisualId())
 		{
-			buffer.writeInt(0);
+			buffer.writeInt(slot == Inventory.PAPERDOLL_CHEST ? _fpcHolder.getVisualChest() : 0);
 		}
 		buffer.writeByte(_npc.getScriptValue()); // getPvpFlag()
 		buffer.writeInt(_npc.getReputation());

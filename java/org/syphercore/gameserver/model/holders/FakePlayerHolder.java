@@ -15,6 +15,7 @@ public class FakePlayerHolder
 	private final int _equipLHand;
 	private final int _equipGloves;
 	private final int _equipChest;
+	private final int _visualChest;
 	private final int _equipLegs;
 	private final int _equipFeet;
 	private final int _equipCloak;
@@ -46,6 +47,7 @@ public class FakePlayerHolder
 		_equipLHand = set.getInt("equipLHand", 0);
 		_equipGloves = set.getInt("equipGloves", 0);
 		_equipChest = set.getInt("equipChest", 0);
+		_visualChest = set.getInt("visualChest", 0); // appearance item shown over the armor
 		_equipLegs = set.getInt("equipLegs", 0);
 		_equipFeet = set.getInt("equipFeet", 0);
 		_equipCloak = set.getInt("equipCloak", 0);
@@ -118,6 +120,11 @@ public class FakePlayerHolder
 	public int getEquipChest()
 	{
 		return _equipChest;
+	}
+	
+	public int getVisualChest()
+	{
+		return _visualChest;
 	}
 	
 	public int getEquipLegs()
