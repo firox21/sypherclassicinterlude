@@ -235,7 +235,7 @@ import handlers.playeractions.ServitorSkillUse;
 import handlers.playeractions.ServitorStop;
 import handlers.playeractions.SitStand;
 import handlers.playeractions.SocialAction;
-import handlers.playeractions.TargetNextRange;
+import handlers.playeractions.NextTargetMode;
 import handlers.playeractions.TacticalSignTarget;
 import handlers.playeractions.TacticalSignUse;
 import handlers.playeractions.TeleportBookmark;
@@ -318,7 +318,6 @@ import handlers.usercommandhandlers.Unstuck;
 import handlers.voicedcommandhandlers.AutoPlay;
 import handlers.voicedcommandhandlers.AutoPotion;
 import handlers.voicedcommandhandlers.Banking;
-import handlers.voicedcommandhandlers.NextTarget;
 import handlers.voicedcommandhandlers.ChangePassword;
 import handlers.voicedcommandhandlers.ChatAdmin;
 import handlers.voicedcommandhandlers.EventRegistration;
@@ -604,7 +603,6 @@ public class MasterHandler
 			// SetVCmd.class,
 			Config.ENABLE_AUTO_PLAY ? AutoPlay.class : null,
 			Config.BANKING_SYSTEM_ENABLED ? Banking.class : null,
-			NextTarget.class,
 			Config.CHAT_ADMIN ? ChatAdmin.class : null,
 			Config.MULTILANG_ENABLE && Config.MULTILANG_VOICED_ALLOW ? Lang.class : null,
 			Config.ALLOW_CHANGE_PASSWORD ? ChangePassword.class : null,
@@ -697,7 +695,7 @@ public class MasterHandler
 			ServitorStop.class,
 			SitStand.class,
 			SocialAction.class,
-			TargetNextRange.class,
+			NextTargetMode.class,
 			TacticalSignTarget.class,
 			TacticalSignUse.class,
 			TeleportBookmark.class,
