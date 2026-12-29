@@ -290,7 +290,7 @@
 	</item>
 	<item id="9616" name="Dynasty Sword Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Sword. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -301,7 +301,7 @@
 	</item>
 	<item id="9617" name="Dynasty Blade Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Blade. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -312,7 +312,7 @@
 	</item>
 	<item id="9618" name="Dynasty Phantom Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Phantom. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -323,7 +323,7 @@
 	</item>
 	<item id="9619" name="Dynasty Bow Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Bow. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_branch_gold_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_branch_gold_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -334,7 +334,7 @@
 	</item>
 	<item id="9620" name="Dynasty Knife Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Knife. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_sword_body_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_sword_body_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -345,7 +345,7 @@
 	</item>
 	<item id="9621" name="Dynasty Halberd Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Halberd. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_silver_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_squares_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -356,7 +356,7 @@
 	</item>
 	<item id="9622" name="Dynasty Cudgel Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Cudgel. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_silver_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_squares_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -367,7 +367,7 @@
 	</item>
 	<item id="9623" name="Dynasty Mace Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Mace. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_silver_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_squares_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -378,7 +378,7 @@
 	</item>
 	<item id="9624" name="Dynasty Bagh-Nakh Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Bagh-Nakh. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_squares_silver_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_squares_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />

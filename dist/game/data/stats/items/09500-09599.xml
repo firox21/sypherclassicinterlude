@@ -509,7 +509,7 @@
 	</item>
 	<item id="9530" name="Sealed Dynasty Breastplate Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Breastplate. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -520,7 +520,7 @@
 	</item>
 	<item id="9531" name="Sealed Dynasty Gaiters Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Gaitor. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -531,7 +531,7 @@
 	</item>
 	<item id="9532" name="Sealed Dynasty Helmet Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Helmet. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -542,7 +542,7 @@
 	</item>
 	<item id="9533" name="Sealed Dynasty Gauntlets Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Gauntlets. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -553,7 +553,7 @@
 	</item>
 	<item id="9534" name="Sealed Dynasty Boots Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Boots. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -564,7 +564,7 @@
 	</item>
 	<item id="9535" name="Sealed Dynasty Leather Armor Fragment" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Leather Armor. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -575,7 +575,7 @@
 	</item>
 	<item id="9536" name="Sealed Dynasty Leather Leggings Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Leather Leggings. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -586,7 +586,7 @@
 	</item>
 	<item id="9537" name="Sealed Dynasty Leather Helmet Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Leather Helmet. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -597,7 +597,7 @@
 	</item>
 	<item id="9538" name="Sealed Dynasty Leather Gloves Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Leather Gloves. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -608,7 +608,7 @@
 	</item>
 	<item id="9539" name="Sealed Dynasty Leather Boots Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Leather Boots. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -619,7 +619,7 @@
 	</item>
 	<item id="9540" name="Sealed Dynasty Tunic Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Tunic. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -630,7 +630,7 @@
 	</item>
 	<item id="9541" name="Sealed Dynasty Stockings Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Stockings. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -641,7 +641,7 @@
 	</item>
 	<item id="9542" name="Sealed Dynasty Circlet Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Circlet. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -652,7 +652,7 @@
 	</item>
 	<item id="9543" name="Sealed Dynasty Gloves Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Gloves. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_pouch_brown_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_pouch_brown_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -663,7 +663,7 @@
 	</item>
 	<item id="9544" name="Sealed Dynasty Shoes Piece" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Shoes. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_leather_gray_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_leather_gray_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
@@ -674,7 +674,7 @@
 	</item>
 	<item id="9545" name="Sealed Dynasty Shield Fragment" type="EtcItem">
 		<!-- Key material that Dwarves use to make Dynasty Shield. Can be sold in any shop. -->
-		<set name="icon" val="icon.etc_plate_silver_i00" />
+		<set name="icon" val="SypherIcons.part_s_etc_plate_silver_i00" />
 		<set name="etcitem_type" val="MATERIAL" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="LIQUID" />
