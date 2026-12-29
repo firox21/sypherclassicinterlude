@@ -1227,7 +1227,7 @@
 		<set name="material" val="LIQUID" />
 		<set name="weight" val="30" />
 		<set name="price" val="1493000" />
-		<set name="recipe_id" val="872" />
+		<set name="recipe_id" val="1000" />
 		<set name="is_stackable" val="true" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="handler" val="Recipes" />
@@ -1241,7 +1241,7 @@
 		<set name="material" val="LIQUID" />
 		<set name="weight" val="30" />
 		<set name="price" val="1493000" />
-		<set name="recipe_id" val="873" />
+		<set name="recipe_id" val="1002" />
 		<set name="is_stackable" val="true" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="handler" val="Recipes" />
@@ -1255,7 +1255,7 @@
 		<set name="material" val="LIQUID" />
 		<set name="weight" val="30" />
 		<set name="price" val="1493000" />
-		<set name="recipe_id" val="874" />
+		<set name="recipe_id" val="1004" />
 		<set name="is_stackable" val="true" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="handler" val="Recipes" />
@@ -1269,7 +1269,7 @@
 		<set name="material" val="LIQUID" />
 		<set name="weight" val="30" />
 		<set name="price" val="1493000" />
-		<set name="recipe_id" val="875" />
+		<set name="recipe_id" val="1006" />
 		<set name="is_stackable" val="true" />
 		<set name="handler" val="Recipes" />
 		<set name="commissionItemType" val="RECIPE" />
@@ -1283,7 +1283,7 @@
 		<set name="material" val="LIQUID" />
 		<set name="weight" val="30" />
 		<set name="price" val="1493000" />
-		<set name="recipe_id" val="876" />
+		<set name="recipe_id" val="1008" />
 		<set name="is_stackable" val="true" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="handler" val="Recipes" />
@@ -1297,7 +1297,7 @@
 		<set name="material" val="LIQUID" />
 		<set name="weight" val="30" />
 		<set name="price" val="1493000" />
-		<set name="recipe_id" val="877" />
+		<set name="recipe_id" val="1010" />
 		<set name="is_stackable" val="true" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="handler" val="Recipes" />
@@ -1355,6 +1355,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1001" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9977" name="Recipe: Dynasty Blade" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Dynasty Blade. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1367,6 +1369,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1003" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9978" name="Recipe: Dynasty Phantom" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Dynasty Phantom. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1379,6 +1383,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1005" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9979" name="Recipe: Dynasty Bow" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Dynasty Bow. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1391,6 +1397,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1007" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9980" name="Recipe: Dynasty Knife" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Dynasty Knife. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1403,6 +1411,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1009" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9981" name="Recipe: Dynasty Halberd" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Dynasty Halberd. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1415,6 +1425,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1011" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9982" name="Recipe: Dynasty Cudgel" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Dynasty Cudgel. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1427,6 +1439,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1012" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9983" name="Recipe: Dynasty Mace" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Dynasty Mace. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1439,6 +1453,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1013" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9984" name="Recipe: Dynasty Bagh-Nakh" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Dynasty Bagh-Nakh. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1451,6 +1467,8 @@
 		<set name="price" val="1493000" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1014" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9985" name="Recipe: Sealed Dynasty Earring (70%)" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Sealed Dynasty Earring. Requires Create Item Skill (Lv. 9). 70% success rate. -->
@@ -1505,6 +1523,8 @@
 		<set name="price" val="243700" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1031" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9989" name="Recipe: Sealed Dynasty Necklace" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Sealed Dynasty Necklace. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1517,6 +1537,8 @@
 		<set name="price" val="324920" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1032" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9990" name="Recipe: Sealed Dynasty Ring" type="EtcItem">
 		<!-- For Dwarves only. Recipe for the Sealed Dynasty Ring. Requires Create Item Skill (Lv. 9). 100% success rate. -->
@@ -1529,6 +1551,8 @@
 		<set name="price" val="162460" />
 		<set name="commissionItemType" val="RECIPE" />
 		<set name="is_stackable" val="true" />
+		<set name="recipe_id" val="1033" />
+		<set name="handler" val="Recipes" />
 	</item>
 	<item id="9991" name="Sealed Dynasty Earring Gemstone" type="EtcItem">
 		<!-- Key material that Dwarves use to make Sealed Dynasty Earring. Can be sold in any shop. -->
