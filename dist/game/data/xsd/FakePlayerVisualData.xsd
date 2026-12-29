@@ -18,6 +18,7 @@
 								<xs:attribute type="xs:int" name="equipRHand"/>
 								<xs:attribute type="xs:int" name="equipGloves"/>
 								<xs:attribute type="xs:int" name="equipChest"/>
+								<xs:attribute type="xs:int" name="visualChest"/>
 								<xs:attribute type="xs:int" name="equipLegs"/>
 								<xs:attribute type="xs:int" name="equipFeet"/>
 								<xs:attribute type="xs:int" name="equipCloak"/>

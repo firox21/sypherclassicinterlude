@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Values that can be set:
 int classId, int hair, int hairColor, int face, int nameColor, int titleColor, int equipRHand, int equipLHand, int equipHead,
-int equipGloves, int equipChest, int equipLegs, int equipFeet, int equipCloak, int equipHair, int equipHair2, int agathionId,
+int equipGloves, int equipChest, int visualChest, int equipLegs, int equipFeet, int equipCloak, int equipHair, int equipHair2, int agathionId,
 int weaponEnchantLevel, int armorEnchantLevel, boolean fishing, int baitLocationX, int baitLocationY, int baitLocationZ,
 int recommends, int nobleLevel, boolean hero, int clanId, int pledgeStatus -->
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/FakePlayerVisualData.xsd">
 	<fakePlayer npcId="80000" classId="107" hair="1" hairColor="0" face="0" equipRHand="5706" equipHead="2419" equipGloves="5774" equipChest="2383" equipFeet="5786" />
-	<!-- Christina, custom buffer (data/scripts/custom/Buffer): Infinity Scepter +16, Majestic Robe set, Wings of Destiny Circlet, Cloak of Light, hero glow -->
-	<fakePlayer npcId="50100" classId="30" hair="3" hairColor="0" face="0" nameColor="65535" titleColor="16776960" equipRHand="6616" equipGloves="5776" equipChest="2409" equipFeet="5788" equipCloak="28590" equipHair="6842" weaponEnchantLevel="16" hero="true" nobleLevel="1" />
+	<!-- Christina, custom buffer (data/scripts/custom/Buffer): School Uniform A over the Dynasty robe set +10 (set glow), Infinity Retributer, Wings of Destiny Circlet, Hero's Cloak -->
+	<fakePlayer npcId="50100" classId="17" hair="1" hairColor="0" face="0" nameColor="65535" titleColor="16776960" equipRHand="30402" equipHead="9438" equipGloves="9439" equipChest="9432" visualChest="26328" equipLegs="9437" equipFeet="9440" equipCloak="30372" equipHair="6842" armorEnchantLevel="10" nobleLevel="1" />
 </list>

@@ -2,7 +2,7 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/npcs.xsd">
 	<!-- Custom buffer: script data/scripts/custom/Buffer, pages data/html/CommunityBoard/Custom/christina, look in data/FakePlayerVisualData.xml -->
 	<npc id="50100" level="80" type="Folk" name="Christina" title="Buffer">
-		<race>ELF</race>
+		<race>HUMAN</race>
 		<sex>FEMALE</sex>
 		<stats str="40" int="21" dex="30" wit="20" con="43" men="10">
 			<vitals hp="5000" hpRegen="7.5" mp="5000" mpRegen="2.7" />
