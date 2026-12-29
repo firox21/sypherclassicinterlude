@@ -246,4 +246,5 @@
 	<action id="5014" handler="PetSkillUse" option="6053" /> <!-- Raises one's own abilities. -->
 	<action id="5015" handler="PetSkillUse" option="6054" /> <!-- Switches between attack mode and support mode. -->
 	<action id="5016" handler="PetSkillUse" option="23318" /> <!-- Instantly restores the master's HP by 10%. Increases the master's Debuff Resistance by 80%, Buff-canceling Attack Resistance by 40%, Speed by 10, P. Def. by 20%, and M. Def. by 20%, and decreases MP consumption for all skills by 50% for 1 minute. -->
+	<action id="2000" handler="TargetNextRange" /> <!-- Next Target (Range): the nearest attackable target within 1400. (.targetnext2) -->
 </list>
