@@ -15,7 +15,7 @@ import org.syphercore.gameserver.network.serverpackets.ExShowScreenMessage;
 /**
  * Ranged Next Target.<br>
  * .targetnext2 selects the nearest attackable target within {@value #RANGE}, the next nearest one when pressed again.<br>
- * .nexttarget switches what it looks for, monsters or players (the client sends it on Alt+T).
+ * .nexttarget switches what it looks for, monsters or players (the client sends it on Ctrl+T).
  */
 public class NextTarget implements IVoicedCommandHandler
 {
