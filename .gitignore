@@ -8,3 +8,4 @@
 *.csv
 dist/game/data/spawns/Others/22_22.xml
 /bin/
+updater/out/
