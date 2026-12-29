@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Empty on purpose: spawns listed here only appear from Friday 18:00 to Monday 18:00.
+     The Merchant and Blacksmith of Mammon always stand in Rune Harbor, see data/spawns/Rune/RuneNPCs.xml. -->
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/MammonGiranSpawns.xsd">
-	<spawn npcId="31113">
-		<loc x="38165" y="-38803" z="-3584" heading="18205" />
-	</spawn>
-	<spawn npcId="31126">
-		<loc x="37886" y="-38811" z="-3584" heading="19816" />
-	</spawn>
 </list>
