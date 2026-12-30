@@ -110,7 +110,8 @@ public class RequestEnchantItem extends ClientPacket
 		// fast auto-enchant cheat check
 		if ((request.getTimestamp() == 0) || ((System.currentTimeMillis() - request.getTimestamp()) < 2000))
 		{
-			Util.handleIllegalPlayerAction(player, player + " use autoenchant program ", Config.DEFAULT_PUNISH);
+			// The client has its own auto enchant, so a too fast attempt is only refused, never punished.
+			LOGGER_ENCHANT.info(player + " tried to enchant again in less than 2 seconds.");
 			player.removeRequest(request.getClass());
 			player.sendPacket(new EnchantResult(EnchantResult.ERROR, 0, 0));
 			return;
