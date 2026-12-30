@@ -20,6 +20,7 @@
 		<npc id="31608" x="146560" y="-53632" z="-2736" heading="16000" respawnTime="60sec" /> 
 		<npc id="31284" x="147840" y="-53872" z="-2731" heading="17000" respawnTime="60sec" /> 
 		<npc id="31275" x="147966" y="-55228" z="-2728" heading="48000" respawnTime="60sec" /> 
+		<npc id="50100" x="147901" y="-55221" z="-2728" heading="48000" respawnTime="60sec" /> <!-- Christina - Buffer -->
 		<npc id="31688" x="147472" y="-55232" z="-2736" heading="49000" respawnTime="60sec" /> 
 		<npc id="31690" x="147408" y="-55232" z="-2736" heading="49000" respawnTime="60sec" /> 
 		<npc id="31692" x="148256" y="-55504" z="-2779" heading="60000" respawnTime="60sec" /> 
