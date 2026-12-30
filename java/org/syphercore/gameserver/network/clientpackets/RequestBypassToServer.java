@@ -39,7 +39,7 @@ import org.syphercore.gameserver.util.Util;
 public class RequestBypassToServer extends ClientPacket {
 	// FIXME: This is for compatibility, will be changed when bypass functionality got an overhaul by NosBit
 	private static final String[] _possibleNonHtmlCommands = {
-		"_bbs", "bypass _bbs", "bbs", "_mail", "_friend", "_match", "_diary", "_olympiad?command", "menu_select", "manor_menu_select", "pccafe", "report", "interface_fishing_ranking", "autopotion ", "panel "
+		"_bbs", "bypass _bbs", "bbs", "_mail", "_friend", "_match", "_diary", "_olympiad?command", "menu_select", "manor_menu_select", "pccafe", "report", "interface_fishing_ranking", "autopotion ", "autoaugment ", "panel "
 	};
 
 	// S

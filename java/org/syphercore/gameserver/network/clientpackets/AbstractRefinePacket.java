@@ -1,6 +1,7 @@
 package org.syphercore.gameserver.network.clientpackets;
 
 import java.util.Arrays;
+import java.util.function.Predicate;
 
 import org.syphercore.Config;
 import org.syphercore.gameserver.data.xml.VariationData;
@@ -33,11 +34,16 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 	}
 
 	public static final boolean isValid(final Player player, final Item item, final Item mineralItem) {
-		return isValid(player, item) && mineralItem.getOwnerId() == player.getObjectId() && mineralItem.getItemLocation() == ItemLocation.INVENTORY;
+		return isValidToAugmentAgain(player, item) && mineralItem.getOwnerId() == player.getObjectId() && mineralItem.getItemLocation() == ItemLocation.INVENTORY;
 	}
 
 	public static final boolean isValid(final Player player, final Item item) {
-		if (!isValid(player) || (item.getOwnerId() != player.getObjectId()) || item.isAugmented() || item.isHeroItem())
+		return !item.isAugmented() && isValidToAugmentAgain(player, item);
+	}
+
+	/** Like {@link #isValid(Player, Item)}, but an augmented item passes too: the Augment window removes the old augmentation itself. */
+	public static final boolean isValidToAugmentAgain(final Player player, final Item item) {
+		if (!isValid(player) || (item.getOwnerId() != player.getObjectId()) || item.isHeroItem())
 			return false;
 		if (item.isShadowItem() || item.isCommonItem() || item.isEtcItem() || item.isTimeLimitedItem())
 			return false;
@@ -88,7 +94,14 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 		return true;
 	}
 
+	/** Added to the first option id of the result when the server augments again right after: the window then plays the next animation. */
+	public static final int MORE_TO_COME = 1000000;
+
 	public static final boolean doAugment(final Player player, final int targetItemObjId, final int mineralItemObjId, final int feeItemObjId, final long feeCount, final boolean unequip) {
+		return doAugment(player, targetItemObjId, mineralItemObjId, feeItemObjId, feeCount, unequip, augment -> false);
+	}
+
+	public static final boolean doAugment(final Player player, final int targetItemObjId, final int mineralItemObjId, final int feeItemObjId, final long feeCount, final boolean unequip, final Predicate<VariationInstance> moreToCome) {
 		final Item targetItem = player.getInventory().getItemByObjectId(targetItemObjId);
 		if (targetItem == null)
 			return false;
@@ -99,7 +112,7 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 		if (feeItem == null)
 			return false;
 		final VariationFee fee = VariationData.getInstance().getFee(targetItem.getId(), mineralItem.getId());
-		if (!isValid(player, targetItem, mineralItem, feeItem, fee) || (feeCount != fee.getItemCount())) {
+		if (targetItem.isAugmented() || !isValid(player, targetItem, mineralItem, feeItem, fee) || (feeCount != fee.getItemCount())) {
 			player.sendPacket(new ExVariationResult(0, 0, false));
 			player.sendPacket(SystemMessageId.AUGMENTATION_FAILED_DUE_TO_INAPPROPRIATE_CONDITIONS);
 			return false;
@@ -131,7 +144,7 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 		if (!player.destroyItem("RequestRefine", feeItem, feeCount, null, false))
 			return false;
 		targetItem.setAugmentation(augment, true);
-		player.sendPacket(new ExVariationResult(augment.getOption1Id(), augment.getOption2Id(), true));
+		player.sendPacket(new ExVariationResult(augment.getOption1Id() + (moreToCome.test(augment) ? MORE_TO_COME : 0), augment.getOption2Id(), true));
 		iu.addModifiedItem(targetItem);
 		player.sendInventoryUpdate(iu);
 		return true;
