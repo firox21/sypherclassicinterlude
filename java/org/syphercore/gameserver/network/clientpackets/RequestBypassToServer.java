@@ -26,6 +26,7 @@ import org.syphercore.gameserver.model.item.instance.Item;
 import org.syphercore.gameserver.model.olympiad.Hero;
 import org.syphercore.gameserver.network.Disconnection;
 import org.syphercore.gameserver.network.PacketLogger;
+import org.syphercore.gameserver.network.serverpackets.ExShowScreenMessage;
 import org.syphercore.gameserver.network.serverpackets.ActionFailed;
 import org.syphercore.gameserver.network.serverpackets.LeaveWorld;
 import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
@@ -59,6 +60,19 @@ public class RequestBypassToServer extends ClientPacket {
 			return;
 		}
 
+		// The client reports when its auto macro starts and stops (yellow name). Handled ahead of the flood protector, so a stop is never dropped.
+		if (_command.startsWith("automacro "))
+		{
+			// "pvp": the client refused to turn one on because the player is flagged or red.
+			if (_command.endsWith(" pvp"))
+			{
+				player.sendPacket(new ExShowScreenMessage("You can not use Automacros while engaged in PvP.", ExShowScreenMessage.TOP_CENTER, 3000, 1, true, false));
+				return;
+			}
+			player.setAutoMacroActive(_command.endsWith(" 1"));
+			return;
+		}
+		
 		boolean requiresBypassValidation = true;
 		for (final String possibleNonHtmlCommand : _possibleNonHtmlCommands) {
 			if (_command.startsWith(possibleNonHtmlCommand)) {

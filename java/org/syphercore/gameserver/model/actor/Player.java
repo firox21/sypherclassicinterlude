@@ -295,6 +295,7 @@ import org.syphercore.gameserver.network.serverpackets.ExPrivateStoreSetWholeMsg
 import org.syphercore.gameserver.network.serverpackets.ExQuestItemList;
 import org.syphercore.gameserver.network.serverpackets.ExSendUIEventCustom;
 import org.syphercore.gameserver.network.serverpackets.ExSetCompassZoneCode;
+import org.syphercore.gameserver.network.serverpackets.ExShowScreenMessage;
 import org.syphercore.gameserver.network.serverpackets.ExStartScenePlayer;
 import org.syphercore.gameserver.network.serverpackets.ExStopScenePlayer;
 import org.syphercore.gameserver.network.serverpackets.ExStorageMaxCount;
@@ -6605,6 +6606,22 @@ public class Player extends Playable {
 	 * 
 	 * @return {@code true} if the player is in offline mode, {@code false} otherwise
 	 */
+	/** Set by the client while one of its auto macros is running. Not saved. */
+	private volatile boolean _autoMacroActive;
+	
+	public boolean isAutoMacroActive() {
+		return _autoMacroActive;
+	}
+	
+	public void setAutoMacroActive(boolean active) {
+		if (_autoMacroActive != active) {
+			_autoMacroActive = active;
+			broadcastUserInfo();
+			// Small text at the top of the screen (size 1).
+			sendPacket(new ExShowScreenMessage(active ? "Automacro ON" : "Automacro OFF", ExShowScreenMessage.TOP_CENTER, 3000, 1, true, false));
+		}
+	}
+	
 	public boolean isInOfflineMode() {
 		return (_client == null) || _client.isDetached();
 	}

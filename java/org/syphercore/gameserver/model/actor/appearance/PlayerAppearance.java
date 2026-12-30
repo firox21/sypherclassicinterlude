@@ -99,7 +99,10 @@ public class PlayerAppearance {
 	}
 
 	public int getNameColor() {
-		return _owner.isInCustomPvpZone() ? CustomPvpZone.COMBAT_NAME_GREEN : _nameColor;
+		if (_owner.isInCustomPvpZone())
+			return CustomPvpZone.COMBAT_NAME_GREEN;
+		// Yellow while the auto macro runs. Colors are 0xBBGGRR.
+		return _owner.isAutoMacroActive() && !_owner.isInOfflineMode() ? 0x00FFFF : _nameColor;
 	}
 
 	public void setNameColor(final int nameColor) {
