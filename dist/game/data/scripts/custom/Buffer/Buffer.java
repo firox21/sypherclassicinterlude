@@ -413,7 +413,7 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	private static String fillSlot(String html, Player player, int slot, boolean renamed)
 	{
 		final int count = BufferSlots.read(player, slot).size();
-		final String name = renamed ? "<edit var=\"setname\" width=100 height=12>" : "<a action=\"bypass " + BYPASS + " rename " + slot + "\"><font color=\"F1F3F8\">" + BufferSlots.getName(player, slot) + "</font></a>";
+		final String name = renamed ? "<edit var=\"setname\" width=78 height=12>" : "<a action=\"bypass " + BYPASS + " rename " + slot + "\"><font color=\"F1F3F8\">" + BufferSlots.getName(player, slot) + "</font></a>";
 		final String info = renamed ? "<a action=\"bypass " + BYPASS + " name " + slot + " $setname\">OK</a>" : "<font color=\"9AA3B8\">" + (count == 0 ? "Empty" : count + " buffs") + "</font>";
 		return html.replace("%name" + slot + "%", name) //
 			.replace("%slot" + slot + "%", info) //
