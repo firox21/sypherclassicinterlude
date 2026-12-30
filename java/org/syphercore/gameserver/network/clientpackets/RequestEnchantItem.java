@@ -107,10 +107,9 @@ public class RequestEnchantItem extends ClientPacket
 			return;
 		}
 		
-		// fast auto-enchant cheat check
-		if ((request.getTimestamp() == 0) || ((System.currentTimeMillis() - request.getTimestamp()) < 2000))
+		// no target item or scroll was put in the window
+		if (request.getTimestamp() == 0)
 		{
-			Util.handleIllegalPlayerAction(player, player + " use autoenchant program ", Config.DEFAULT_PUNISH);
 			player.removeRequest(request.getClass());
 			player.sendPacket(new EnchantResult(EnchantResult.ERROR, 0, 0));
 			return;
