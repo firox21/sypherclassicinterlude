@@ -14,7 +14,6 @@
 		<npc id="31996" x="88470" y="-145080" z="-1293" heading="49730" respawnTime="60sec" /> 
 		<npc id="31971" x="88374" y="-145081" z="-1293" heading="40960" respawnTime="60sec" /> 
 		<npc id="31973" x="87238" y="-144817" z="-1291" heading="49538" respawnTime="60sec" /> 
-		<npc id="30994" x="87091" y="-143443" z="-1293" heading="13029" respawnTime="60sec" /> 
 		<npc id="31964" x="87048" y="-143448" z="-1293" heading="15584" respawnTime="60sec" /> 
 		<npc id="31688" x="87597" y="-143439" z="-1293" heading="16384" respawnTime="60sec" /> 
 		<npc id="31690" x="87669" y="-143451" z="-1293" heading="16211" respawnTime="60sec" /> 
