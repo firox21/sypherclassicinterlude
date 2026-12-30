@@ -40,15 +40,8 @@ public class RequestConfirmTargetItem extends AbstractRefinePacket
 			return;
 		}
 		
-		if (!isValid(player, item))
+		if (!isValidToAugmentAgain(player, item))
 		{
-			// Different system message here
-			if (item.isAugmented())
-			{
-				player.sendPacket(SystemMessageId.ONCE_AN_ITEM_IS_AUGMENTED_IT_CANNOT_BE_AUGMENTED_AGAIN);
-				return;
-			}
-			
 			player.sendPacket(SystemMessageId.THIS_IS_NOT_A_SUITABLE_ITEM);
 			return;
 		}

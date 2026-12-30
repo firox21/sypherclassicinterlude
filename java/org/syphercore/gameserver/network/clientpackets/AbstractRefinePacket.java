@@ -33,11 +33,16 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 	}
 
 	public static final boolean isValid(final Player player, final Item item, final Item mineralItem) {
-		return isValid(player, item) && mineralItem.getOwnerId() == player.getObjectId() && mineralItem.getItemLocation() == ItemLocation.INVENTORY;
+		return isValidToAugmentAgain(player, item) && mineralItem.getOwnerId() == player.getObjectId() && mineralItem.getItemLocation() == ItemLocation.INVENTORY;
 	}
 
 	public static final boolean isValid(final Player player, final Item item) {
-		if (!isValid(player) || (item.getOwnerId() != player.getObjectId()) || item.isAugmented() || item.isHeroItem())
+		return !item.isAugmented() && isValidToAugmentAgain(player, item);
+	}
+
+	/** Like {@link #isValid(Player, Item)}, but an augmented item passes too: the Augment window removes the old augmentation itself. */
+	public static final boolean isValidToAugmentAgain(final Player player, final Item item) {
+		if (!isValid(player) || (item.getOwnerId() != player.getObjectId()) || item.isHeroItem())
 			return false;
 		if (item.isShadowItem() || item.isCommonItem() || item.isEtcItem() || item.isTimeLimitedItem())
 			return false;
@@ -99,7 +104,7 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 		if (feeItem == null)
 			return false;
 		final VariationFee fee = VariationData.getInstance().getFee(targetItem.getId(), mineralItem.getId());
-		if (!isValid(player, targetItem, mineralItem, feeItem, fee) || (feeCount != fee.getItemCount())) {
+		if (targetItem.isAugmented() || !isValid(player, targetItem, mineralItem, feeItem, fee) || (feeCount != fee.getItemCount())) {
 			player.sendPacket(new ExVariationResult(0, 0, false));
 			player.sendPacket(SystemMessageId.AUGMENTATION_FAILED_DUE_TO_INAPPROPRIATE_CONDITIONS);
 			return false;
