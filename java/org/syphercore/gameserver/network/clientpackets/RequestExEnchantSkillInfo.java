@@ -59,7 +59,7 @@ public class RequestExEnchantSkillInfo extends ClientPacket
 		}
 		
 		final Skill playerSkill = player.getKnownSkill(_skillId);
-		if ((playerSkill.getLevel() != _skillLevel) || (playerSkill.getSubLevel() != _skillSubLevel))
+		if ((playerSkill == null) || (playerSkill.getLevel() != _skillLevel) || (playerSkill.getSubLevel() != _skillSubLevel))
 		{
 			return;
 		}

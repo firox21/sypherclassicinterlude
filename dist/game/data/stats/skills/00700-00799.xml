@@ -10,7 +10,8 @@
 		<affectRange>1000</affectRange>
 		<effectPoint>661</effectPoint>
 		<hitTime>7000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>252</mpConsume>
 		<operateType>A2</operateType>
@@ -37,7 +38,8 @@
 		<effectPoint>661</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>252</mpConsume>
 		<operateType>A1</operateType>
@@ -46,7 +48,7 @@
 		<targetType>PC_BODY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="OpResurrection" />
+			<condition name="OpResurrection"/>
 		</conditions>
 		<effects>
 			<effect name="Resurrection">
@@ -61,7 +63,8 @@
 		<effectPoint>676</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
 		<operateType>A1</operateType>
@@ -83,7 +86,8 @@
 		<affectRange>300</affectRange>
 		<effectPoint>676</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<operateType>A1</operateType>
 		<reuseDelay>1800000</reuseDelay>
@@ -108,7 +112,8 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
+				<!-- Transform Sacrifice -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
@@ -123,9 +128,11 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>73</mpConsume>
 		<operateType>A2</operateType>
@@ -197,9 +204,11 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>73</mpConsume>
 		<operateType>A2</operateType>
@@ -278,9 +287,11 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>73</mpConsume>
 		<operateType>A2</operateType>
@@ -355,9 +366,11 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>73</mpConsume>
 		<operateType>A2</operateType>
@@ -436,7 +449,8 @@
 		<effectPoint>-676</effectPoint>
 		<hitTime>4000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>30</lvlBonusRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>109</mpConsume>
@@ -448,7 +462,7 @@
 		<affectScope>POINT_BLANK</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<effects>
-			<effect name="Root" />
+			<effect name="Root"/>
 			<effect name="DefenceTrait">
 				<HOLD>100</HOLD>
 			</effect>
@@ -463,7 +477,8 @@
 		<affectRange>300</affectRange>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<operateType>A2</operateType>
 		<reuseDelay>1800000</reuseDelay>
@@ -523,7 +538,8 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
+				<!-- Transform Sacrifice -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
@@ -532,9 +548,11 @@
 		<!-- Summons a Holy Wild Beat. Requires 2 A-grade Crystals. -->
 		<icon>icon.skill_transform_etc</icon>
 		<hitTime>15000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>2</itemConsumeCount>
-		<itemConsumeId>1461</itemConsumeId> <!-- Crystal (A-Grade) -->
+		<itemConsumeId>1461</itemConsumeId>
+		<!-- Crystal (A-Grade) -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>117</mpConsume>
 		<mpInitialConsume>28</mpInitialConsume>
@@ -544,13 +562,15 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="CanSummon" />
+			<condition name="CanSummon"/>
 		</conditions>
 		<effects>
 			<effect name="Summon">
-				<npcId>14870</npcId> <!-- Divine Beast -->
+				<npcId>14870</npcId>
+				<!-- Divine Beast -->
 				<lifeTime>3600</lifeTime>
-				<consumeItemId>1461</consumeItemId> <!-- Crystal (A-grade) -->
+				<consumeItemId>1461</consumeItemId>
+				<!-- Crystal (A-grade) -->
 				<consumeItemCount>1</consumeItemCount>
 				<expMultiplier>0.7</expMultiplier>
 			</effect>
@@ -584,9 +604,11 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>20</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>57</mpConsume>
 		<mpInitialConsume>15</mpInitialConsume>
@@ -655,7 +677,8 @@
 		<effectPoint>1</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>127</mpConsume>
 		<operateType>A1</operateType>
@@ -678,7 +701,8 @@
 		<affectRange>300</affectRange>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<operateType>A2</operateType>
 		<reuseDelay>1800000</reuseDelay>
@@ -706,7 +730,8 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
+				<!-- Transform Sacrifice -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
@@ -727,7 +752,8 @@
 		<attributeType>DARK</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">65</value>
 			<value level="2">70</value>
@@ -806,7 +832,7 @@
 		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="Root" />
+			<effect name="Root"/>
 		</effects>
 	</skill>
 	<skill id="717" toLevel="4" name="Zaken Concentrated Attack">
@@ -909,7 +935,8 @@
 		<effectPoint>604</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>65</magicLevel>
 		<mpConsume>48</mpConsume>
 		<mpInitialConsume>12</mpInitialConsume>
@@ -978,7 +1005,8 @@
 		<attributeType>HOLY</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">75</value>
 			<value level="2">80</value>
@@ -1016,7 +1044,8 @@
 		<attributeType>HOLY</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">75</value>
 			<value level="2">80</value>
@@ -1046,7 +1075,8 @@
 		<affectRange>1000</affectRange>
 		<effectPoint>789</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>75</magicLevel>
 		<mpConsume>20</mpConsume>
 		<mpInitialConsume>5</mpInitialConsume>
@@ -1068,7 +1098,8 @@
 		<icon>icon.skill_transform_etc</icon>
 		<effectPoint>659</effectPoint>
 		<hitTime>1500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>75</magicLevel>
 		<mpConsume>20</mpConsume>
 		<mpInitialConsume>5</mpInitialConsume>
@@ -1151,7 +1182,8 @@
 		<abnormalType>PA_UP</abnormalType>
 		<effectPoint>138</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>75</magicLevel>
 		<mpConsume>28</mpConsume>
 		<mpInitialConsume>7</mpInitialConsume>
@@ -1226,7 +1258,8 @@
 		<effectPoint>-1</effectPoint>
 		<hitTime>1500</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>87</mpConsume>
@@ -1262,7 +1295,8 @@
 		<attributeType>DARK</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>3300</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>112</mpConsume>
 		<operateType>A1</operateType>
@@ -1363,7 +1397,8 @@
 		<attributeType>DARK</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>3300</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>87</mpConsume>
 		<mpInitialConsume>22</mpInitialConsume>
@@ -1396,7 +1431,8 @@
 		<attributeValue>20</attributeValue>
 		<hitTime>3300</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>30</lvlBonusRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>82</mpConsume>
@@ -1414,7 +1450,8 @@
 		</effects>
 		<endEffects>
 			<effect name="CallSkill">
-				<skillId>5248</skillId> <!-- Seed Explosion -->
+				<skillId>5248</skillId>
+				<!-- Seed Explosion -->
 				<skillLevel>9</skillLevel>
 			</effect>
 		</endEffects>
@@ -1436,7 +1473,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="BlockMove" />
+			<effect name="BlockMove"/>
 			<effect name="MagicalDefence">
 				<amount>1350</amount>
 				<mode>DIFF</mode>
@@ -1460,7 +1497,8 @@
 		<effectPoint>575</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>5000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
@@ -1496,7 +1534,8 @@
 		</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
@@ -1540,7 +1579,8 @@
 		</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
@@ -1564,7 +1604,7 @@
 		<targetType>PC_BODY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="OpResurrection" />
+			<condition name="OpResurrection"/>
 		</conditions>
 		<effects>
 			<effect name="Resurrection">
@@ -1595,7 +1635,8 @@
 		<effectRange>1100</effectRange>
 		<hitTime>4000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicLevel>
 			<value level="1">70</value>
@@ -1636,7 +1677,8 @@
 		<attributeType>DARK</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>1200</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
@@ -1685,7 +1727,8 @@
 		<attributeType>DARK</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>1800</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
@@ -1729,7 +1772,8 @@
 		<attributeValue>20</attributeValue>
 		<hitTime>1800</hitTime>
 		<hitTime>1800</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
@@ -1772,7 +1816,8 @@
 		</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
@@ -1885,8 +1930,8 @@
 				</power>
 				<overHit>true</overHit>
 			</effect>
-			<effect name="BlockControl" />
-			<effect name="Fear" />
+			<effect name="BlockControl"/>
+			<effect name="Fear"/>
 		</effects>
 	</skill>
 	<skill id="748" toLevel="1" name="Saber Tooth Tiger Sprint">
@@ -1897,7 +1942,8 @@
 		<abnormalType>SPEED_UP</abnormalType>
 		<effectPoint>495</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>70</magicLevel>
 		<mpConsume>19</mpConsume>
 		<mpInitialConsume>5</mpInitialConsume>
@@ -1984,7 +2030,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="BlockMove" />
+			<effect name="BlockMove"/>
 			<effect name="MagicalDefence">
 				<amount>1350</amount>
 				<mode>DIFF</mode>
@@ -2149,7 +2195,8 @@
 		<effectPoint>635</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>70</magicLevel>
 		<mpConsume>52</mpConsume>
 		<mpInitialConsume>13</mpInitialConsume>
@@ -2179,7 +2226,8 @@
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>300</minDamage>
-				<skillId>5556</skillId> <!-- Protection Power -->
+				<skillId>5556</skillId>
+				<!-- Protection Power -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="MagicalDefence">
@@ -2201,7 +2249,8 @@
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>100</minDamage>
-				<skillId>5556</skillId> <!-- Protection Power -->
+				<skillId>5556</skillId>
+				<!-- Protection Power -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="DefenceAttribute">
@@ -2235,7 +2284,8 @@
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>100</minDamage>
-				<skillId>5556</skillId> <!-- Protection Power -->
+				<skillId>5556</skillId>
+				<!-- Protection Power -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="DefenceAttribute">
@@ -2263,7 +2313,8 @@
 				<targetType>SELF</targetType>
 				<isCritical>false</isCritical>
 				<allowWeapons>SWORD,BLUNT,DUAL,DUALFIST,DAGGER,DUALDAGGER,POLE,ANCIENTSWORD,RAPIER</allowWeapons>
-				<skillId>5559</skillId> <!-- Physical Pose -->
+				<skillId>5559</skillId>
+				<!-- Physical Pose -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="PhysicalAttack">
@@ -2313,7 +2364,8 @@
 				<targetType>SELF</targetType>
 				<isCritical>false</isCritical>
 				<allowWeapons>CROSSBOW,BOW</allowWeapons>
-				<skillId>5559</skillId> <!-- Physical Pose -->
+				<skillId>5559</skillId>
+				<!-- Physical Pose -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="Accuracy">
@@ -2366,7 +2418,8 @@
 		<abnormalType>SEED_OF_KNIGHT</abnormalType>
 		<effectPoint>679</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>81</magicLevel>
 		<mpConsume>29</mpConsume>
 		<mpInitialConsume>8</mpInitialConsume>
@@ -2383,7 +2436,8 @@
 				<chance>8</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5561</skillId> <!-- Seed of Revenge -->
+				<skillId>5561</skillId>
+				<!-- Seed of Revenge -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="PhysicalAttack">
@@ -2481,7 +2535,7 @@
 		<affectScope>POINT_BLANK</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<effects>
-			<effect name="BlockControl" />
+			<effect name="BlockControl"/>
 			<effect name="Fear">
 			</effect>
 			<effect name="Speed">
@@ -2498,7 +2552,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="764" toLevel="1" name="Windstorm Song">
+	<skill id="764" toLevel="1" name="Windstorm Song" enchantGroup1="5" enchantGroup2="5">
 		<!-- For 2 minutes, increases a party member's Bow Resistance by 10 and Crossbow Resistance by 5. Increases the additional MP Consumption when singing while sing/dance effect lasts. -->
 		<!-- Level 1 - SubLevel 1001 (+ 8 seconds Time): For 2 minutes 8 seconds, increases a party member's Bow Resistance by 10 and Crossbow Resistance by 5. Increases the additional MP Consumption when singing while sing/dance effect lasts. -->
 		<!-- Level 1 - SubLevel 1002 (+ 8 seconds Time): For 2 minutes 16 seconds, increases a party member's Bow Resistance by 10 and Crossbow Resistance by 5. Increases the additional MP Consumption when singing while sing/dance effect lasts. -->
@@ -2537,7 +2591,8 @@
 		<affectRange>1000</affectRange>
 		<effectPoint>662</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>3</isMagic> <!-- Dance Skill -->
+		<isMagic>3</isMagic>
+		<!-- Dance Skill -->
 		<magicLevel>76</magicLevel>
 		<mpConsume>60</mpConsume>
 		<operateType>A2</operateType>
@@ -2553,8 +2608,28 @@
 				<CROSSBOW>5</CROSSBOW>
 			</effect>
 		</effects>
+		<abnormalTime>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1015">{120 + (subIndex * 8)}</value>
+		</abnormalTime>
+		<effectPoint>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">666</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">669</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1005">{670 + (subIndex * 3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1006" toSubLevel="1008">{678 + (subIndex * 3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1009" toSubLevel="1009">689</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1015">{690 + (subIndex * 2)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2001" toSubLevel="2001">704</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2002" toSubLevel="2002">706</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2003" toSubLevel="2003">707</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2004" toSubLevel="2006">{708 + (subIndex * 1)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2007" toSubLevel="2009">{712 + (subIndex * 1)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2010" toSubLevel="2015">1</value>
+		</effectPoint>
+		<mpConsume>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2001" toSubLevel="2015">{60 + (subIndex * -1)}</value>
+		</mpConsume>
 	</skill>
-	<skill id="765" toLevel="1" name="Dance of Blade Storm">
+	<skill id="765" toLevel="1" name="Dance of Blade Storm" enchantGroup1="5" enchantGroup2="5">
 		<!-- For 15 seconds, increases a party member's Bow Resistance by 45 and Crossbow Resistance by 25. Decreases M. Atk. by 99%. Additionally increases MP Consumption when singing while song/dance is in effect. Requires a dualsword. -->
 		<!-- Level 1 - SubLevel 1001 (+ 1 second Time): For 16 seconds, increases a party member's Bow Resistance by 45 and Crossbow Resistance by 25. Decreases M. Atk. by 99%. Additionally increases MP Consumption when singing while song/dance is in effect. Requires a dualsword. -->
 		<!-- Level 1 - SubLevel 1002 (+ 1 second Time): For 17 seconds, increases a party member's Bow Resistance by 45 and Crossbow Resistance by 25. Decreases M. Atk. by 99%. Additionally increases MP Consumption when singing while song/dance is in effect. Requires a dualsword. -->
@@ -2593,7 +2668,8 @@
 		<affectRange>1000</affectRange>
 		<effectPoint>662</effectPoint>
 		<hitTime>1500</hitTime>
-		<isMagic>3</isMagic> <!-- Dance Skill -->
+		<isMagic>3</isMagic>
+		<!-- Dance Skill -->
 		<magicLevel>76</magicLevel>
 		<mpConsume>60</mpConsume>
 		<operateType>A2</operateType>
@@ -2621,6 +2697,26 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
+		<abnormalTime>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1015">{15 + (subIndex * 3)}</value>
+		</abnormalTime>
+		<effectPoint>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">666</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">669</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1005">{670 + (subIndex * 3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1006" toSubLevel="1008">{678 + (subIndex * 3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1009" toSubLevel="1009">689</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1015">{690 + (subIndex * 2)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2001" toSubLevel="2001">704</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2002" toSubLevel="2002">706</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2003" toSubLevel="2003">707</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2004" toSubLevel="2006">{708 + (subIndex * 1)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2007" toSubLevel="2009">{712 + (subIndex * 1)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2010" toSubLevel="2015">1</value>
+		</effectPoint>
+		<mpConsume>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2001" toSubLevel="2015">{60 + (subIndex * -1)}</value>
+		</mpConsume>
 	</skill>
 	<skill id="766" toLevel="1" name="Sixth Sense">
 		<!-- When stamina is at its limit, sensation reaches its peak to increase Evasion by 15 when HP is below 30%. -->
@@ -2649,7 +2745,8 @@
 				<chance>5</chance>
 				<targetType>TARGET</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5565</skillId> <!-- Expose Vulnerability -->
+				<skillId>5565</skillId>
+				<!-- Expose Vulnerability -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -2807,7 +2904,8 @@
 				<criticalChance>15</criticalChance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>23298</skillId> <!-- Flame Hawk -->
+				<skillId>23298</skillId>
+				<!-- Flame Hawk -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -2844,7 +2942,8 @@
 				<criticalChance>15</criticalChance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>23299</skillId> <!-- Arrow Rain -->
+				<skillId>23299</skillId>
+				<!-- Arrow Rain -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -2882,7 +2981,8 @@
 				<criticalChance>15</criticalChance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>23300</skillId> <!-- Ghost Piercing -->
+				<skillId>23300</skillId>
+				<!-- Ghost Piercing -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -2912,7 +3012,7 @@
 		<affectScope>POINT_BLANK</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<effects>
-			<effect name="BlockControl" />
+			<effect name="BlockControl"/>
 			<effect name="Fear">
 			</effect>
 			<effect name="Speed">
@@ -3058,7 +3158,8 @@
 		<abnormalType>TRANSFORM</abnormalType>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>44</mpConsume>
 		<operateType>A2</operateType>
@@ -3086,9 +3187,11 @@
 		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<icon>icon.skill0779</icon>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
 		<mpInitialConsume>14</mpInitialConsume>
@@ -3098,7 +3201,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="CanSummonCubic" />
+			<condition name="CanSummonCubic"/>
 		</conditions>
 		<effects>
 			<effect name="SummonCubic">
@@ -3111,9 +3214,11 @@
 		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<icon>icon.skill0779</icon>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
 		<mpInitialConsume>14</mpInitialConsume>
@@ -3123,7 +3228,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="CanSummonCubic" />
+			<condition name="CanSummonCubic"/>
 		</conditions>
 		<effects>
 			<effect name="SummonCubic">
@@ -3136,9 +3241,11 @@
 		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<icon>icon.skill0779</icon>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
 		<mpInitialConsume>14</mpInitialConsume>
@@ -3148,7 +3255,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="CanSummonCubic" />
+			<condition name="CanSummonCubic"/>
 		</conditions>
 		<effects>
 			<effect name="SummonCubic">
@@ -3161,9 +3268,11 @@
 		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<icon>icon.skill0779</icon>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
 		<mpInitialConsume>14</mpInitialConsume>
@@ -3173,7 +3282,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="CanSummonCubic" />
+			<condition name="CanSummonCubic"/>
 		</conditions>
 		<effects>
 			<effect name="SummonCubic">
@@ -3186,9 +3295,11 @@
 		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<icon>icon.skill0779</icon>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
 		<mpInitialConsume>14</mpInitialConsume>
@@ -3198,7 +3309,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="CanSummonCubic" />
+			<condition name="CanSummonCubic"/>
 		</conditions>
 		<effects>
 			<effect name="SummonCubic">
@@ -3215,7 +3326,8 @@
 		<abnormalType>SEED_OF_KNIGHT</abnormalType>
 		<effectPoint>138</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>81</magicLevel>
 		<mpConsume>29</mpConsume>
 		<mpInitialConsume>8</mpInitialConsume>
@@ -3232,7 +3344,8 @@
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5562</skillId> <!-- Spirit of the Phoenix -->
+				<skillId>5562</skillId>
+				<!-- Spirit of the Phoenix -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="PhysicalDefence">
@@ -3323,7 +3436,8 @@
 		<abnormalType>SEED_OF_KNIGHT</abnormalType>
 		<effectPoint>138</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>81</magicLevel>
 		<mpConsume>29</mpConsume>
 		<mpInitialConsume>8</mpInitialConsume>
@@ -3340,7 +3454,8 @@
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5563</skillId> <!-- Eva's Will -->
+				<skillId>5563</skillId>
+				<!-- Eva's Will -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="MagicalDefence">
@@ -3408,7 +3523,8 @@
 		<abnormalType>SEED_OF_KNIGHT</abnormalType>
 		<effectPoint>138</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>81</magicLevel>
 		<mpConsume>29</mpConsume>
 		<mpInitialConsume>8</mpInitialConsume>
@@ -3425,7 +3541,8 @@
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5564</skillId> <!-- Pain of Shilen -->
+				<skillId>5564</skillId>
+				<!-- Pain of Shilen -->
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CriticalDamage">
@@ -3762,7 +3879,8 @@
 		<effectPoint>-1</effectPoint>
 		<hitTime>1080</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicLevel>
 			<value level="1">81</value>
@@ -3829,7 +3947,8 @@
 		</effects>
 		<endEffects>
 			<effect name="CallSkill">
-				<skillId>6092</skillId> <!-- Lightning Shock -->
+				<skillId>6092</skillId>
+				<!-- Lightning Shock -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</endEffects>
@@ -3847,7 +3966,8 @@
 		<effectPoint>-1</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>1200</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicLevel>78</magicLevel>
 		<mpConsume>29</mpConsume>
@@ -3865,7 +3985,8 @@
 				<chance>10</chance>
 				<targetType>MY_PARTY</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5600</skillId> <!-- Betrayal Mark -->
+				<skillId>5600</skillId>
+				<!-- Betrayal Mark -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -4358,7 +4479,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="794" toLevel="1" name="Mass Disarm">
+	<skill id="794" toLevel="1" name="Mass Disarm" enchantGroup1="6" enchantGroup2="6">
 		<!-- Disarms nearby enemies for 5 seconds. -->
 		<!-- Level 1 - SubLevel 1001 (+ Chance): Disarms nearby enemies for 5 seconds. -->
 		<!-- Level 1 - SubLevel 1002 (+ Chance): Disarms nearby enemies for 5 seconds. -->
@@ -4420,6 +4541,24 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
+		<activateRate>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1015">{70 + (subIndex * 1)}</value>
+		</activateRate>
+		<magicLevel>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1003">81</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1004" toSubLevel="1006">82</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1007" toSubLevel="1009">83</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1012">84</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1013" toSubLevel="1015">85</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2001" toSubLevel="2003">81</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2004" toSubLevel="2006">82</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2007" toSubLevel="2009">83</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2010" toSubLevel="2012">84</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2013" toSubLevel="2015">85</value>
+		</magicLevel>
+		<reuseDelay>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2001" toSubLevel="2015">{150000 + (subIndex * -5000)}</value>
+		</reuseDelay>
 	</skill>
 	<skill id="795" toLevel="1" name="Divine Knight Brandish">
 		<!-- Attacks the enemies in front by flourishing an ax. Over-hit. Power 2322. -->

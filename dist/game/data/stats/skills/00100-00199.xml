@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
-	<skill id="100" toLevel="15" name="Stun Attack">
+	<skill id="100" toLevel="15" name="Stun Attack" enchantGroup1="2">
 		<!-- Level 1: Attacks the enemy with 36 Power added to P. Atk., inflicting Stun for 9 seconds. Requires a blunt weapon. Over-hit. -->
 		<!-- Level 2: Attacks the enemy with 39 Power added to P. Atk., inflicting Stun for 9 seconds. Requires a blunt weapon. Over-hit. -->
 		<!-- Level 3: Attacks the enemy with 42 Power added to P. Atk., inflicting Stun for 9 seconds. Requires a blunt weapon. Over-hit. -->
@@ -143,13 +143,57 @@
 					<value level="15">109</value>
 				</power>
 				<overHit>true</overHit>
+				<power>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1001" toSubLevel="1001">661</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1002" toSubLevel="1002">665</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1003" toSubLevel="1003">668</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1004" toSubLevel="1004">672</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1005" toSubLevel="1005">676</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1006" toSubLevel="1006">680</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1007" toSubLevel="1007">684</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1008" toSubLevel="1008">688</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1009" toSubLevel="1009">691</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1010" toSubLevel="1010">696</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1011" toSubLevel="1011">699</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1012" toSubLevel="1012">703</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1013" toSubLevel="1013">707</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1014" toSubLevel="1014">711</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1015" toSubLevel="1015">715</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1016" toSubLevel="1016">719</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1017" toSubLevel="1017">722</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1018" toSubLevel="1018">726</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1019" toSubLevel="1019">731</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1020" toSubLevel="1020">734</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1021" toSubLevel="1021">738</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1022" toSubLevel="1022">741</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1023" toSubLevel="1023">746</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1024" toSubLevel="1024">750</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1025" toSubLevel="1025">753</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1026" toSubLevel="1026">757</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1027" toSubLevel="1027">761</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1028" toSubLevel="1028">765</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1029" toSubLevel="1029">769</value>
+					<value fromLevel="15" toLevel="15" fromSubLevel="1030" toSubLevel="1030">772</value>
+				</power>
 			</effect>
 			<effect name="BlockActions">
 				<allowedSkills>10279;10517;10025;10776;11770;1904;11264;11093;13314;1912</allowedSkills>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1028" toSubLevel="1030">85</value>
+		</magicLevel>
 	</skill>
-	<skill id="101" toLevel="40" name="Stun Shot">
+	<skill id="101" toLevel="40" name="Stun Shot" enchantGroup1="2" enchantGroup2="2" enchantGroup3="2" enchantGroup4="2">
 		<!-- Level 1: Fires arrows with 344 power added to P. Atk.. Inflicts Stun on the enemy for 9 seconds. Requires a bow weapon. Over-hit. Cancels target. -->
 		<!-- Level 2: Fires arrows with 367 power added to P. Atk.. Inflicts Stun on the enemy for 9 seconds. Requires a bow weapon. Over-hit. Cancels target. -->
 		<!-- Level 3: Fires arrows with 391 power added to P. Atk.. Inflicts Stun on the enemy for 9 seconds. Requires a bow weapon. Over-hit. Cancels target. -->
@@ -317,21 +361,6 @@
 		<abnormalVisualEffect>STUN</abnormalVisualEffect>
 		<activateRate>
 			<value fromLevel="1" toLevel="40">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1001" toSubLevel="1001">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1002" toSubLevel="1002">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1003" toSubLevel="1003">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1004" toSubLevel="1004">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1005" toSubLevel="1005">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1006" toSubLevel="1006">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1007" toSubLevel="1007">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1008" toSubLevel="1008">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1009" toSubLevel="1009">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1010" toSubLevel="1010">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1011" toSubLevel="1011">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1012" toSubLevel="1012">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1013" toSubLevel="1013">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1014" toSubLevel="1014">50</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="1015" toSubLevel="1015">50</value>
 		</activateRate>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>900</castRange>
@@ -464,21 +493,6 @@
 			<value level="38">114</value>
 			<value level="39">116</value>
 			<value level="40">117</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2001" toSubLevel="2001">116</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2002" toSubLevel="2002">114</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2003" toSubLevel="2003">113</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2004" toSubLevel="2004">111</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2005" toSubLevel="2005">110</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2006" toSubLevel="2006">108</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2007" toSubLevel="2007">107</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2008" toSubLevel="2008">105</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2009" toSubLevel="2009">103</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2010" toSubLevel="2010">102</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2011" toSubLevel="2011">100</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2012" toSubLevel="2012">99</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2013" toSubLevel="2013">97</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2014" toSubLevel="2014">96</value>
-			<value fromLevel="40" toLevel="40" fromSubLevel="2015" toSubLevel="2015">94</value>
 		</mpConsume>
 		<operateType>A2</operateType>
 		<reuseDelay>10000</reuseDelay>
@@ -538,6 +552,16 @@
 					<value level="40">2192</value>
 				</power>
 				<overHit>true</overHit>
+				<power>
+					<value fromLevel="40" toLevel="40" fromSubLevel="2001" toSubLevel="2003">{2191 + (subIndex * 20)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="2004" toSubLevel="2007">{2250 + (subIndex * 20)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="2008" toSubLevel="2011">{2329 + (subIndex * 20)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="2012" toSubLevel="2015">{2408 + (subIndex * 20)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="2016" toSubLevel="2018">{2487 + (subIndex * 20)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="2019" toSubLevel="2022">{2546 + (subIndex * 20)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="2023" toSubLevel="2026">{2625 + (subIndex * 20)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="2027" toSubLevel="2030">{2704 + (subIndex * 20)}</value>
+				</power>
 			</effect>
 			<effect name="BlockActions">
 				<allowedSkills>10279;10517;10025;10776;11770;1904;11264;11093;13314;1912</allowedSkills>
@@ -545,9 +569,102 @@
 			<effect name="TargetCancel">
 				<chance>40</chance>
 			</effect>
+			<effect name="PhysicalDefence" fromLevel="40" toLevel="40" fromSubLevel="3001" toSubLevel="3030">
+				<amount>
+					<value fromLevel="40" toLevel="40" fromSubLevel="3001" toSubLevel="3025">{0 + (subIndex * -1)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="3026" toSubLevel="3027">-27</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="3028" toSubLevel="3030">{-27 + (subIndex * -1)}</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence" fromLevel="40" toLevel="40" fromSubLevel="4001" toSubLevel="4030">
+				<amount>
+					<value fromLevel="40" toLevel="40" fromSubLevel="4001" toSubLevel="4025">{0 + (subIndex * -1)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="4026" toSubLevel="4027">-27</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="4028" toSubLevel="4030">{-27 + (subIndex * -1)}</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 		</effects>
+		<activateRate>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1001" toSubLevel="1030">{50 + (subIndex * 1)}</value>
+		</activateRate>
+		<magicLevel>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3028" toSubLevel="3030">85</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4001" toSubLevel="4003">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4004" toSubLevel="4006">77</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4007" toSubLevel="4009">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4010" toSubLevel="4012">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4013" toSubLevel="4015">80</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4016" toSubLevel="4018">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4019" toSubLevel="4021">82</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4022" toSubLevel="4024">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4025" toSubLevel="4027">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4028" toSubLevel="4030">85</value>
+		</magicLevel>
+		<mpConsume>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2001" toSubLevel="2001">115</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2002" toSubLevel="2002">114</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2003" toSubLevel="2003">112</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2004" toSubLevel="2004">111</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2005" toSubLevel="2005">108</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2006" toSubLevel="2006">107</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2007" toSubLevel="2007">105</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2008" toSubLevel="2008">104</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2009" toSubLevel="2009">103</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2010" toSubLevel="2010">101</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2011" toSubLevel="2011">100</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2012" toSubLevel="2012">98</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2013" toSubLevel="2013">97</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2014" toSubLevel="2014">94</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2015" toSubLevel="2015">93</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2016" toSubLevel="2016">91</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2017" toSubLevel="2017">90</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2018" toSubLevel="2018">89</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2019" toSubLevel="2019">87</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2020" toSubLevel="2020">86</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2021" toSubLevel="2021">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2022" toSubLevel="2022">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2023" toSubLevel="2023">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2024" toSubLevel="2024">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2025" toSubLevel="2025">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2026" toSubLevel="2026">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2027" toSubLevel="2027">75</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2028" toSubLevel="2028">73</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2029" toSubLevel="2029">72</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2030" toSubLevel="2030">70</value>
+		</mpConsume>
 	</skill>
-	<skill id="102" toLevel="16" name="Entangle">
+	<skill id="102" toLevel="16" name="Entangle" enchantGroup1="1" enchantGroup2="1" enchantGroup3="1">
 		<!-- Level 1: Decreases the enemy's Speed by 20% for 1 minute. -->
 		<!-- Level 2: Decreases the enemy's Speed by 30% for 1 minute. -->
 		<!-- Level 3: Decreases the enemy's Speed by 30% for 1 minute. -->
@@ -692,21 +809,6 @@
 			<value level="14">80</value>
 			<value level="15">80</value>
 			<value level="16">80</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2001" toSubLevel="2001">80</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2002" toSubLevel="2002">81</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2003" toSubLevel="2003">82</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2004" toSubLevel="2004">82</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2005" toSubLevel="2005">83</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2006" toSubLevel="2006">84</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2007" toSubLevel="2007">84</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2008" toSubLevel="2008">85</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2009" toSubLevel="2009">86</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2010" toSubLevel="2010">86</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2011" toSubLevel="2011">87</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2012" toSubLevel="2012">88</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2013" toSubLevel="2013">88</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2014" toSubLevel="2014">89</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="2015" toSubLevel="2015">90</value>
 		</activateRate>
 		<basicProperty>MAGIC</basicProperty>
 		<castRange>600</castRange>
@@ -731,7 +833,8 @@
 		<effectRange>1100</effectRange>
 		<hitTime>3000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">36</value>
 			<value level="2">40</value>
@@ -767,21 +870,6 @@
 			<value level="14">26</value>
 			<value level="15">27</value>
 			<value level="16">28</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1001" toSubLevel="1001">27</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1002" toSubLevel="1002">27</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1003" toSubLevel="1003">27</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1004" toSubLevel="1004">26</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1005" toSubLevel="1005">26</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1006" toSubLevel="1006">26</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1007" toSubLevel="1007">26</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1008" toSubLevel="1008">25</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1009" toSubLevel="1009">25</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1010" toSubLevel="1010">25</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1011" toSubLevel="1011">25</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1012" toSubLevel="1012">24</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1013" toSubLevel="1013">24</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1014" toSubLevel="1014">24</value>
-			<value fromLevel="16" toLevel="16" fromSubLevel="1015" toSubLevel="1015">24</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">4</value>
@@ -827,8 +915,107 @@
 					<value level="16">-50</value>
 				</amount>
 				<mode>PER</mode>
+				<amount>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3001" toSubLevel="3001">-50</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3002" toSubLevel="3002">-51.667</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3003" toSubLevel="3004">-53.333</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3005" toSubLevel="3005">-55</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3006" toSubLevel="3007">-56.667</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3008" toSubLevel="3008">-58.333</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3009" toSubLevel="3010">-60</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3011" toSubLevel="3011">-61.667</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3012" toSubLevel="3013">-63.333</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3014" toSubLevel="3014">-65</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3015" toSubLevel="3016">-66.667</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3017" toSubLevel="3017">-68.333</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3018" toSubLevel="3019">-70</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3020" toSubLevel="3020">-71.667</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3021" toSubLevel="3022">-73.333</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3023" toSubLevel="3023">-75</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3024" toSubLevel="3025">-76.667</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3026" toSubLevel="3026">-78.333</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3027" toSubLevel="3028">-80</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3029" toSubLevel="3029">-81.667</value>
+					<value fromLevel="16" toLevel="16" fromSubLevel="3030" toSubLevel="3030">-83.333</value>
+				</amount>
 			</effect>
 		</effects>
+		<activateRate>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1001" toSubLevel="1003">{79 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1004" toSubLevel="1006">{81 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1007" toSubLevel="1009">{83 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1010" toSubLevel="1012">{85 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1013" toSubLevel="1015">{87 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1016" toSubLevel="1018">{89 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1019" toSubLevel="1021">{91 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1022" toSubLevel="1024">{93 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1025" toSubLevel="1027">{95 + (subIndex * 1)}</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1028" toSubLevel="1030">{97 + (subIndex * 1)}</value>
+		</activateRate>
+		<magicLevel>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="3028" toSubLevel="3030">85</value>
+		</magicLevel>
+		<abnormalTime>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2001" toSubLevel="2001">31</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2002" toSubLevel="2002">32</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2003" toSubLevel="2003">33</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2004" toSubLevel="2004">34</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2005" toSubLevel="2005">35</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2006" toSubLevel="2006">36</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2007" toSubLevel="2007">37</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2008" toSubLevel="2008">38</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2009" toSubLevel="2009">39</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2010" toSubLevel="2010">40</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2011" toSubLevel="2011">41</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2012" toSubLevel="2012">42</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2013" toSubLevel="2013">43</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2014" toSubLevel="2014">44</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2015" toSubLevel="2015">45</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2016" toSubLevel="2016">46</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2017" toSubLevel="2017">47</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2018" toSubLevel="2018">48</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2019" toSubLevel="2019">49</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2020" toSubLevel="2020">50</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2021" toSubLevel="2021">51</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2022" toSubLevel="2022">52</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2023" toSubLevel="2023">53</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2024" toSubLevel="2024">54</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2025" toSubLevel="2025">55</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2026" toSubLevel="2026">56</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2027" toSubLevel="2027">57</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2028" toSubLevel="2028">58</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2029" toSubLevel="2029">59</value>
+			<value fromLevel="16" toLevel="16" fromSubLevel="2030" toSubLevel="2030">60</value>
+		</abnormalTime>
 	</skill>
 	<skill id="103" toLevel="4" name="Corpse Plague">
 		<!-- Level 1: Causes a poison cloud to pour out of a corpse. Inflicts poison on enemies near the corpse for 30 seconds, and makes them consume 41 HP every second. -->
@@ -860,7 +1047,8 @@
 		<effectRange>900</effectRange>
 		<hitTime>1500</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">46</value>
 			<value level="2">58</value>
@@ -881,7 +1069,7 @@
 		<affectScope>RANGE</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<conditions>
-			<condition name="ConsumeBody" />
+			<condition name="ConsumeBody"/>
 		</conditions>
 		<effects>
 			<effect name="DamOverTime">
@@ -893,7 +1081,7 @@
 				</power>
 				<ticks>5</ticks>
 			</effect>
-			<effect name="ConsumeBody" />
+			<effect name="ConsumeBody"/>
 		</effects>
 	</skill>
 	<skill id="104" toLevel="1" name="Detect Plant Weakness">
@@ -918,7 +1106,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="105" toLevel="24" name="Freezing Strike">
+	<skill id="105" toLevel="24" name="Freezing Strike" enchantGroup1="2" enchantGroup2="2" enchantGroup3="2" enchantGroup4="2">
 		<!-- Level 1: Momentarily freezes the surrounding air, inflicting Water damage on the enemy with 26 Power and decreasing their Speed by 20% for 1 minute. -->
 		<!-- Level 2: Momentarily freezes the surrounding air, inflicting Water damage on the enemy with 28 Power and decreasing their Speed by 20% for 1 minute. -->
 		<!-- Level 3: Momentarily freezes the surrounding air, inflicting Water damage on the enemy with 30 Power and decreasing their Speed by 20% for 1 minute. -->
@@ -1101,7 +1289,8 @@
 		<attributeValue>20</attributeValue>
 		<hitTime>3000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">34</value>
 			<value level="2">36</value>
@@ -1153,21 +1342,6 @@
 			<value level="22">51</value>
 			<value level="23">53</value>
 			<value level="24">55</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2001" toSubLevel="2001">54</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2002" toSubLevel="2002">53</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2003" toSubLevel="2003">52</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2004" toSubLevel="2004">50</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2005" toSubLevel="2005">50</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2006" toSubLevel="2006">50</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2007" toSubLevel="2007">49</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2008" toSubLevel="2008">48</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2009" toSubLevel="2009">48</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2010" toSubLevel="2010">46</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2011" toSubLevel="2011">46</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2012" toSubLevel="2012">45</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2013" toSubLevel="2013">44</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2014" toSubLevel="2014">44</value>
-			<value fromLevel="24" toLevel="24" fromSubLevel="2015" toSubLevel="2015">42</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">6</value>
@@ -1227,21 +1401,21 @@
 					<value level="22">61</value>
 					<value level="23">63</value>
 					<value level="24">65</value>
+				</power>
+				<power>
 					<value fromLevel="24" toLevel="24" fromSubLevel="1001" toSubLevel="1001">65</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1002" toSubLevel="1002">66</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1003" toSubLevel="1003">66</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1004" toSubLevel="1004">67</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1005" toSubLevel="1005">67</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1006" toSubLevel="1006">67</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1007" toSubLevel="1007">68</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1008" toSubLevel="1008">68</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1009" toSubLevel="1009">69</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1010" toSubLevel="1010">69</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1011" toSubLevel="1011">69</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1012" toSubLevel="1012">70</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1013" toSubLevel="1013">70</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1014" toSubLevel="1014">70</value>
-					<value fromLevel="24" toLevel="24" fromSubLevel="1015" toSubLevel="1015">71</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1002" toSubLevel="1003">66</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1004" toSubLevel="1006">67</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1007" toSubLevel="1008">68</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1009" toSubLevel="1011">69</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1012" toSubLevel="1014">70</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1015" toSubLevel="1016">71</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1017" toSubLevel="1019">72</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1020" toSubLevel="1021">73</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1022" toSubLevel="1024">74</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1025" toSubLevel="1027">75</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1028" toSubLevel="1029">76</value>
+					<value fromLevel="24" toLevel="24" fromSubLevel="1030" toSubLevel="1030">77</value>
 				</power>
 			</effect>
 			<effect name="Speed">
@@ -1249,6 +1423,72 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
+		<attributeValue>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4001" toSubLevel="4030">{20 + (subIndex * 1)}</value>
+		</attributeValue>
+		<magicLevel>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3028" toSubLevel="3030">85</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4001" toSubLevel="4003">76</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4004" toSubLevel="4006">77</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4007" toSubLevel="4009">78</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4010" toSubLevel="4012">79</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4013" toSubLevel="4015">80</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4016" toSubLevel="4018">81</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4019" toSubLevel="4021">82</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4022" toSubLevel="4024">83</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4025" toSubLevel="4027">84</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="4028" toSubLevel="4030">85</value>
+		</magicLevel>
+		<mpConsume>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2001" toSubLevel="2002">{55 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2003" toSubLevel="2004">{53 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2005" toSubLevel="2007">{51 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2008" toSubLevel="2010">{48 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2011" toSubLevel="2012">{45 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2016" toSubLevel="2017">{41 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2018" toSubLevel="2020">{39 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2021" toSubLevel="2023">{36 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2024" toSubLevel="2025">{33 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2029" toSubLevel="2030">{29 + (subIndex * -1)}</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2013" toSubLevel="2013">42</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2014" toSubLevel="2014">42</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2015" toSubLevel="2015">41</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2026" toSubLevel="2026">30</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2027" toSubLevel="2027">30</value>
+			<value fromLevel="24" toLevel="24" fromSubLevel="2028" toSubLevel="2028">29</value>
+		</mpConsume>
+		<activateRate>
+			<value fromLevel="24" toLevel="24" fromSubLevel="3001" toSubLevel="3030">{60 + (subIndex * 1)}</value>
+		</activateRate>
 	</skill>
 	<skill id="106" toLevel="14" name="Veil">
 		<!-- Creates an illusion of nearby monsters for 2 minutes. -->
@@ -1301,10 +1541,10 @@
 		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="Passive" />
+			<effect name="Passive"/>
 		</effects>
 	</skill>
-	<skill id="107" toLevel="9" name="Holy Aura">
+	<skill id="107" toLevel="9" name="Holy Aura" enchantGroup1="1" enchantGroup2="1" enchantGroup3="1">
 		<!-- Holds nearby undead monsters for 10 seconds. -->
 		<!-- Level 9 - SubLevel 1001 (+ Chance) -->
 		<!-- Level 9 - SubLevel 1002 (+ Chance) -->
@@ -1411,21 +1651,6 @@
 			<value level="7">40</value>
 			<value level="8">40</value>
 			<value level="9">40</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1001" toSubLevel="1001">40</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1002" toSubLevel="1002">40</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1003" toSubLevel="1003">41</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1004" toSubLevel="1004">41</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1005" toSubLevel="1005">41</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1006" toSubLevel="1006">42</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1007" toSubLevel="1007">42</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1008" toSubLevel="1008">42</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1009" toSubLevel="1009">43</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1010" toSubLevel="1010">43</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1011" toSubLevel="1011">43</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1012" toSubLevel="1012">44</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1013" toSubLevel="1013">44</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1014" toSubLevel="1014">44</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="1015" toSubLevel="1015">45</value>
 		</activateRate>
 		<affectLimit>10-10</affectLimit>
 		<affectRange>200</affectRange>
@@ -1464,21 +1689,6 @@
 			<value level="7">49</value>
 			<value level="8">50</value>
 			<value level="9">51</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2001" toSubLevel="2001">51</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2002" toSubLevel="2002">50</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2003" toSubLevel="2003">50</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2004" toSubLevel="2004">49</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2005" toSubLevel="2005">48</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2006" toSubLevel="2006">48</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2007" toSubLevel="2007">47</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2008" toSubLevel="2008">47</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2009" toSubLevel="2009">46</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2010" toSubLevel="2010">45</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2011" toSubLevel="2011">45</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2012" toSubLevel="2012">44</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2013" toSubLevel="2013">44</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2014" toSubLevel="2014">43</value>
-			<value fromLevel="9" toLevel="9" fromSubLevel="2015" toSubLevel="2015">42</value>
 		</mpConsume>
 		<operateType>A2</operateType>
 		<reuseDelay>40000</reuseDelay>
@@ -1488,11 +1698,80 @@
 		<affectScope>POINT_BLANK</affectScope>
 		<affectObject>UNDEAD_REAL_ENEMY</affectObject>
 		<effects>
-			<effect name="Root" />
+			<effect name="Root"/>
 			<effect name="DefenceTrait">
 				<HOLD>100</HOLD>
 			</effect>
+			<effect name="DefenceCriticalRate" fromLevel="9" toLevel="9" fromSubLevel="3001" toSubLevel="3030">
+				<amount>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3001" toSubLevel="3003">{9 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3004" toSubLevel="3006">{11 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3007" toSubLevel="3009">{13 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3010" toSubLevel="3012">{15 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3013" toSubLevel="3015">{17 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3016" toSubLevel="3018">{19 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3019" toSubLevel="3021">{21 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3022" toSubLevel="3024">{23 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3025" toSubLevel="3027">{25 + (subIndex * 1)}</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="3028" toSubLevel="3030">{27 + (subIndex * 1)}</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 		</effects>
+		<activateRate>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1001" toSubLevel="1001">41</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1002" toSubLevel="1002">42</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1003" toSubLevel="1005">{43 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1006" toSubLevel="1008">{47 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1009" toSubLevel="1011">{51 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1012" toSubLevel="1014">{55 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1015" toSubLevel="1017">{59 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1018" toSubLevel="1020">{63 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1021" toSubLevel="1023">{67 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1024" toSubLevel="1026">{71 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1027" toSubLevel="1029">{75 + (subIndex * 1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1030" toSubLevel="1030">80</value>
+		</activateRate>
+		<magicLevel>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="3028" toSubLevel="3030">85</value>
+		</magicLevel>
+		<mpConsume>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2001" toSubLevel="2002">50</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2003" toSubLevel="2008">{50 + (subIndex * -1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2009" toSubLevel="2015">{45 + (subIndex * -1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2016" toSubLevel="2022">{39 + (subIndex * -1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2023" toSubLevel="2029">{33 + (subIndex * -1)}</value>
+			<value fromLevel="9" toLevel="9" fromSubLevel="2030" toSubLevel="2030">26</value>
+		</mpConsume>
 	</skill>
 	<skill id="109" toLevel="1" name="Ogre Spirit Totem">
 		<!-- Becomes possessed by an Ogre's soul. Increases one's own P. Atk./P. Def./M. Def. by 30% and Critical Damage by 10% for 5 minutes. Requires a fist weapon. -->
@@ -1536,7 +1815,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="110" toLevel="2" name="Ultimate Defense">
+	<skill id="110" toLevel="2" name="Ultimate Defense" enchantGroup1="1" enchantGroup2="1" enchantGroup3="1">
 		<!-- Level 1: For 30 seconds., increases P. Def. by 1800, M. Def. by 1620, and Buff-canceling Attack Resistance by 80%, and restricts movement. -->
 		<!-- Level 2: For 30 seconds., increases P. Def. by 3600, M. Def. by 3240, and Buff-canceling Attack Resistance by 80%, and restricts movement. -->
 		<!-- Level 2 - SubLevel 1001 (+ 1 second Time) -->
@@ -1637,21 +1916,6 @@
 		<abnormalTime>
 			<value level="1">30</value>
 			<value level="2">30</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">30</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">31</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">32</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1004" toSubLevel="1004">32</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1005" toSubLevel="1005">33</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1006" toSubLevel="1006">34</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1007" toSubLevel="1007">35</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1008" toSubLevel="1008">35</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1009" toSubLevel="1009">36</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1010">37</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1011" toSubLevel="1011">38</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1012" toSubLevel="1012">38</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1013" toSubLevel="1013">39</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1014" toSubLevel="1014">40</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1015" toSubLevel="1015">41</value>
 		</abnormalTime>
 		<abnormalType>PD_UP_SPECIAL</abnormalType>
 		<abnormalVisualEffect>ULTIMATE_DEFENCE</abnormalVisualEffect>
@@ -1672,34 +1936,115 @@
 		<reuseDelay>
 			<value level="1">1800000</value>
 			<value level="2">1800000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2001" toSubLevel="2001">1780000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2002" toSubLevel="2002">1760000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2003" toSubLevel="2003">1740000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2004" toSubLevel="2004">1720000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2005" toSubLevel="2005">1700000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2006" toSubLevel="2006">1680000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2007" toSubLevel="2007">1660000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2008" toSubLevel="2008">1640000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2009" toSubLevel="2009">1620000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2010" toSubLevel="2010">1600000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2011" toSubLevel="2011">1580000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2012" toSubLevel="2012">1560000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2013" toSubLevel="2013">1540000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2014" toSubLevel="2014">1520000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2015" toSubLevel="2015">1500000</value>
 		</reuseDelay>
 		<basicProperty>NONE</basicProperty>
 		<magicCriticalRate>5</magicCriticalRate>
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="BlockMove" />
+			<effect name="BlockMove"/>
 			<effect name="MagicalDefence">
 				<amount>
 					<value level="1">1350</value>
 					<value level="2">2700</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2732</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">2764</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">2797</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1004" toSubLevel="1004">2829</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1005" toSubLevel="1005">2862</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1006" toSubLevel="1006">2894</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1007" toSubLevel="1007">2926</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1008" toSubLevel="1008">2959</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1009" toSubLevel="1009">2991</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1010">3024</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1011" toSubLevel="1011">3056</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1012" toSubLevel="1012">3088</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1013" toSubLevel="1013">3121</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1014" toSubLevel="1014">3153</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1015" toSubLevel="1015">3186</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1016" toSubLevel="1016">3218</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1017" toSubLevel="1017">3250</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1018" toSubLevel="1018">3283</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1019" toSubLevel="1019">3315</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1020" toSubLevel="1020">3348</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1021" toSubLevel="1021">3380</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1022" toSubLevel="1022">3412</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1023" toSubLevel="1023">3445</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1024" toSubLevel="1024">3477</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1025" toSubLevel="1025">3510</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1026" toSubLevel="1026">3542</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1027" toSubLevel="1027">3574</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1028" toSubLevel="1028">3607</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1029" toSubLevel="1029">3639</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1030" toSubLevel="1030">3672</value>
+				</amount>
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2001" toSubLevel="2001">2732</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2002" toSubLevel="2002">2764</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2003" toSubLevel="2003">2797</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2004" toSubLevel="2004">2829</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2005" toSubLevel="2005">2862</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2006" toSubLevel="2006">2894</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2007" toSubLevel="2007">2926</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2008" toSubLevel="2008">2959</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2009" toSubLevel="2009">2991</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2010" toSubLevel="2010">3024</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2011" toSubLevel="2011">3056</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2012" toSubLevel="2012">3088</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2013" toSubLevel="2013">3121</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2014" toSubLevel="2014">3153</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2015" toSubLevel="2015">3186</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2016" toSubLevel="2016">3218</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2017" toSubLevel="2017">3250</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2018" toSubLevel="2018">3283</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2019" toSubLevel="2019">3315</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2020" toSubLevel="2020">3348</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2021" toSubLevel="2021">3380</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2022" toSubLevel="2022">3412</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2023" toSubLevel="2023">3445</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2024" toSubLevel="2024">3477</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2025" toSubLevel="2025">3510</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2026" toSubLevel="2026">3542</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2027" toSubLevel="2027">3574</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2028" toSubLevel="2028">3607</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2029" toSubLevel="2029">3639</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2030" toSubLevel="2030">3672</value>
+				</amount>
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3001" toSubLevel="3001">2732</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3002" toSubLevel="3002">2764</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3003" toSubLevel="3003">2797</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3004" toSubLevel="3004">2829</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3005" toSubLevel="3005">2862</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3006" toSubLevel="3006">2894</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3007" toSubLevel="3007">2926</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3008" toSubLevel="3008">2959</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3009" toSubLevel="3009">2991</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3010" toSubLevel="3010">3024</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3011" toSubLevel="3011">3056</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3012" toSubLevel="3012">3088</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3013" toSubLevel="3013">3121</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3014" toSubLevel="3014">3153</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3015" toSubLevel="3015">3186</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3016" toSubLevel="3016">3218</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3017" toSubLevel="3017">3250</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3018" toSubLevel="3018">3283</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3019" toSubLevel="3019">3315</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3020" toSubLevel="3020">3348</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3021" toSubLevel="3021">3380</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3022" toSubLevel="3022">3412</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3023" toSubLevel="3023">3445</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3024" toSubLevel="3024">3477</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3025" toSubLevel="3025">3510</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3026" toSubLevel="3026">3542</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3027" toSubLevel="3027">3574</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3028" toSubLevel="3028">3607</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3029" toSubLevel="3029">3639</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3030" toSubLevel="3030">3672</value>
+				</amount>
 			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
@@ -1707,14 +2052,96 @@
 					<value level="2">3600</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1030">{3600 + (subIndex * 36)}</value>
+				</amount>
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="2001" toSubLevel="2030">{3600 + (subIndex * 36)}</value>
+				</amount>
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3001" toSubLevel="3030">{3600 + (subIndex * 36)}</value>
+				</amount>
 			</effect>
 			<effect name="ResistDispelByCategory">
 				<amount>-80</amount>
 				<slot>BUFF</slot>
 			</effect>
+			<effect name="Speed" fromLevel="2" toLevel="2" fromSubLevel="3001" toSubLevel="3030">
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="3001" toSubLevel="3030">{-81 + (subIndex * 1)}</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 		</effects>
+		<abnormalTime>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1030">{30 + (subIndex * 1)}</value>
+		</abnormalTime>
+		<magicLevel>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="3028" toSubLevel="3030">85</value>
+		</magicLevel>
+		<reuseDelay>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2001" toSubLevel="2001">1770000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2002" toSubLevel="2002">1740000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2003" toSubLevel="2003">1710000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2004" toSubLevel="2004">1680000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2005" toSubLevel="2005">1650000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2006" toSubLevel="2006">1620000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2007" toSubLevel="2007">1590000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2008" toSubLevel="2008">1560000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2009" toSubLevel="2009">1530000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2010" toSubLevel="2010">1500000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2011" toSubLevel="2011">1470000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2012" toSubLevel="2012">1440000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2013" toSubLevel="2013">1410000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2014" toSubLevel="2014">1380000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2015" toSubLevel="2015">1350000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2016" toSubLevel="2016">1320000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2017" toSubLevel="2017">1290000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2018" toSubLevel="2018">1260000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2019" toSubLevel="2019">1230000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2020" toSubLevel="2020">1200000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2021" toSubLevel="2021">1170000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2022" toSubLevel="2022">1140000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2023" toSubLevel="2023">1110000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2024" toSubLevel="2024">1080000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2025" toSubLevel="2025">1050000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2026" toSubLevel="2026">1020000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2027" toSubLevel="2027">990000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2028" toSubLevel="2028">960000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2029" toSubLevel="2029">930000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2030" toSubLevel="2030">900000</value>
+		</reuseDelay>
 	</skill>
-	<skill id="111" toLevel="2" name="Ultimate Evasion">
+	<skill id="111" toLevel="2" name="Ultimate Evasion" enchantGroup1="1" enchantGroup2="1">
 		<!-- Level 1: For 30 seconds, increases Evasion by 20, physical attack skill Evasion Rate by 25%, and Buff-canceling Attack Resistance by 80. -->
 		<!-- Level 2: For 30 seconds, increases Evasion by 25, physical attack skill Evasion Rate by 40%, and Buff-canceling Attack Resistance by 80. -->
 		<!-- Level 2 - SubLevel 1001 (+ 1 second Time) -->
@@ -1785,21 +2212,6 @@
 		<abnormalTime>
 			<value level="1">30</value>
 			<value level="2">30</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">30</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">31</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">32</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1004" toSubLevel="1004">32</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1005" toSubLevel="1005">33</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1006" toSubLevel="1006">34</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1007" toSubLevel="1007">35</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1008" toSubLevel="1008">35</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1009" toSubLevel="1009">36</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1010">37</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1011" toSubLevel="1011">38</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1012" toSubLevel="1012">39</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1013" toSubLevel="1013">40</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1014" toSubLevel="1014">41</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="1015" toSubLevel="1015">41</value>
 		</abnormalTime>
 		<abnormalType>AVOID_UP_SPECIAL</abnormalType>
 		<effectPoint>
@@ -1819,21 +2231,6 @@
 		<reuseDelay>
 			<value level="1">1800000</value>
 			<value level="2">1800000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2001" toSubLevel="2001">1780000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2002" toSubLevel="2002">1760000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2003" toSubLevel="2003">1740000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2004" toSubLevel="2004">1720000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2005" toSubLevel="2005">1700000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2006" toSubLevel="2006">1680000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2007" toSubLevel="2007">1660000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2008" toSubLevel="2008">1640000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2009" toSubLevel="2009">1620000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2010" toSubLevel="2010">1600000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2011" toSubLevel="2011">1580000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2012" toSubLevel="2012">1560000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2013" toSubLevel="2013">1540000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2014" toSubLevel="2014">1520000</value>
-			<value fromLevel="2" toLevel="2" fromSubLevel="2015" toSubLevel="2015">1500000</value>
 		</reuseDelay>
 		<basicProperty>NONE</basicProperty>
 		<magicCriticalRate>5</magicCriticalRate>
@@ -1859,8 +2256,65 @@
 				<slot>BUFF</slot>
 			</effect>
 		</effects>
+		<abnormalTime>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1030">{30 + (subIndex * 1)}</value>
+		</abnormalTime>
+		<magicLevel>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
+		<reuseDelay>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2001" toSubLevel="2001">1770000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2002" toSubLevel="2002">1740000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2003" toSubLevel="2003">1710000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2004" toSubLevel="2004">1680000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2005" toSubLevel="2005">1650000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2006" toSubLevel="2006">1620000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2007" toSubLevel="2007">1590000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2008" toSubLevel="2008">1560000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2009" toSubLevel="2009">1530000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2010" toSubLevel="2010">1500000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2011" toSubLevel="2011">1470000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2012" toSubLevel="2012">1440000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2013" toSubLevel="2013">1410000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2014" toSubLevel="2014">1380000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2015" toSubLevel="2015">1350000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2016" toSubLevel="2016">1320000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2017" toSubLevel="2017">1290000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2018" toSubLevel="2018">1260000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2019" toSubLevel="2019">1230000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2020" toSubLevel="2020">1200000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2021" toSubLevel="2021">1170000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2022" toSubLevel="2022">1140000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2023" toSubLevel="2023">1110000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2024" toSubLevel="2024">1080000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2025" toSubLevel="2025">1050000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2026" toSubLevel="2026">1020000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2027" toSubLevel="2027">990000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2028" toSubLevel="2028">960000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2029" toSubLevel="2029">930000</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="2030" toSubLevel="2030">900000</value>
+		</reuseDelay>
 	</skill>
-	<skill id="112" toLevel="4" name="Deflect Arrow">
+	<skill id="112" toLevel="4" name="Deflect Arrow" enchantGroup1="1" enchantGroup2="1">
 		<!-- Level 1: Increases Bow Resistance by 16% and Crossbow Resistance by 8% for 20 minutes. -->
 		<!-- Level 2: Increases Bow Resistance by 24% and Crossbow Resistance by 12% for 20 minutes. -->
 		<!-- Level 3: Increases Bow Resistance by 32% and Crossbow Resistance by 16% for 20 minutes. -->
@@ -1937,21 +2391,6 @@
 			<value level="2">1200</value>
 			<value level="3">1200</value>
 			<value level="4">1200</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1001" toSubLevel="1001">1240</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1002" toSubLevel="1002">1280</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1003" toSubLevel="1003">1320</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1004" toSubLevel="1004">1360</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1005" toSubLevel="1005">1400</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1006" toSubLevel="1006">1440</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1007" toSubLevel="1007">1480</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1008" toSubLevel="1008">1520</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1009" toSubLevel="1009">1560</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1010" toSubLevel="1010">1600</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1011" toSubLevel="1011">1640</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1012" toSubLevel="1012">1680</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1013" toSubLevel="1013">1720</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1014" toSubLevel="1014">1760</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="1015" toSubLevel="1015">1800</value>
 		</abnormalTime>
 		<abnormalType>PD_UP_BOW</abnormalType>
 		<effectPoint>
@@ -1972,21 +2411,6 @@
 			<value level="2">14</value>
 			<value level="3">19</value>
 			<value level="4">22</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2001" toSubLevel="2001">21</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2002" toSubLevel="2002">21</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2003" toSubLevel="2003">20</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2004" toSubLevel="2004">20</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2005" toSubLevel="2005">19</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2006" toSubLevel="2006">19</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2007" toSubLevel="2007">18</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2008" toSubLevel="2008">18</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2009" toSubLevel="2009">17</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2010" toSubLevel="2010">17</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2011" toSubLevel="2011">16</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2012" toSubLevel="2012">16</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2013" toSubLevel="2013">16</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2014" toSubLevel="2014">15</value>
-			<value fromLevel="4" toLevel="4" fromSubLevel="2015" toSubLevel="2015">15</value>
 		</mpConsume>
 		<operateType>A2</operateType>
 		<reuseDelay>10000</reuseDelay>
@@ -2009,7 +2433,68 @@
 					<value level="4">20</value>
 				</CROSSBOW>
 			</effect>
+			<effect name="ShieldDefence" fromLevel="4" toLevel="4" fromSubLevel="2001" toSubLevel="2030">
+				<amount>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2001" toSubLevel="2003">1</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2004" toSubLevel="2006">2</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2007" toSubLevel="2009">3</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2010" toSubLevel="2013">4</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2014" toSubLevel="2016">5</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2017" toSubLevel="2019">6</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2020" toSubLevel="2023">7</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2024" toSubLevel="2026">8</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2027" toSubLevel="2029">9</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2030" toSubLevel="2030">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 		</effects>
+		<abnormalTime>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1001" toSubLevel="1030">{1200 + (subIndex * 40)}</value>
+		</abnormalTime>
+		<magicLevel>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
+		<mpConsume>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2001" toSubLevel="2002">21</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2003" toSubLevel="2004">20</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2005" toSubLevel="2006">{21 + (subIndex * -1)}</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2007" toSubLevel="2008">19</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2009" toSubLevel="2010">18</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2011" toSubLevel="2013">17</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2014" toSubLevel="2015">16</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2019" toSubLevel="2020">{16 + (subIndex * -1)}</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2024" toSubLevel="2025">{14 + (subIndex * -1)}</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2029" toSubLevel="2030">11</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2016" toSubLevel="2016">16</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2017" toSubLevel="2017">16</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2018" toSubLevel="2018">15</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2021" toSubLevel="2021">14</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2022" toSubLevel="2022">14</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2023" toSubLevel="2023">13</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2026" toSubLevel="2026">12</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2027" toSubLevel="2027">12</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2028" toSubLevel="2028">11</value>
+		</mpConsume>
 	</skill>
 	<skill id="113" toLevel="2" name="Long Shot">
 		<!-- Level 1: Increases the bow's range by 200. -->
@@ -2034,7 +2519,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="115" toLevel="17" name="Power Break">
+	<skill id="115" toLevel="17" name="Power Break" enchantGroup1="1" enchantGroup2="1" enchantGroup3="1">
 		<!-- Level 1: Decreases the enemy's P. Atk. by 20% for 30 seconds. -->
 		<!-- Level 2: Decreases the enemy's P. Atk. by 20% for 30 seconds. -->
 		<!-- Level 3: Decreases the enemy's P. Atk. by 23% for 30 seconds. -->
@@ -2182,21 +2667,6 @@
 			<value level="15">80</value>
 			<value level="16">80</value>
 			<value level="17">80</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1001" toSubLevel="1001">80</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1002" toSubLevel="1002">81</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1003" toSubLevel="1003">82</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1004" toSubLevel="1004">82</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1005" toSubLevel="1005">83</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1006" toSubLevel="1006">84</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1007" toSubLevel="1007">84</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1008" toSubLevel="1008">85</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1009" toSubLevel="1009">86</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1010" toSubLevel="1010">86</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1011" toSubLevel="1011">87</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1012" toSubLevel="1012">88</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1013" toSubLevel="1013">88</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1014" toSubLevel="1014">89</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="1015" toSubLevel="1015">90</value>
 		</activateRate>
 		<basicProperty>MAGIC</basicProperty>
 		<castRange>600</castRange>
@@ -2222,7 +2692,8 @@
 		<effectRange>1100</effectRange>
 		<hitTime>1200</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">32</value>
 			<value level="2">36</value>
@@ -2260,21 +2731,6 @@
 			<value level="15">26</value>
 			<value level="16">27</value>
 			<value level="17">28</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2001" toSubLevel="2001">27</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2002" toSubLevel="2002">27</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2003" toSubLevel="2003">27</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2004" toSubLevel="2004">26</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2005" toSubLevel="2005">26</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2006" toSubLevel="2006">26</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2007" toSubLevel="2007">25</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2008" toSubLevel="2008">25</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2009" toSubLevel="2009">25</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2010" toSubLevel="2010">25</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2011" toSubLevel="2011">25</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2012" toSubLevel="2012">24</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2013" toSubLevel="2013">24</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2014" toSubLevel="2014">24</value>
-			<value fromLevel="17" toLevel="17" fromSubLevel="2015" toSubLevel="2015">24</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">3</value>
@@ -2323,9 +2779,94 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PhysicalDamage" fromLevel="17" toLevel="17" fromSubLevel="3001" toSubLevel="3030">
+			</effect>
 		</effects>
+		<activateRate>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1001" toSubLevel="1003">{79 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1004" toSubLevel="1006">{81 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1007" toSubLevel="1009">{83 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1010" toSubLevel="1012">{85 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1013" toSubLevel="1015">{87 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1016" toSubLevel="1018">{89 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1019" toSubLevel="1021">{91 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1022" toSubLevel="1024">{93 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1025" toSubLevel="1027">{95 + (subIndex * 1)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1028" toSubLevel="1030">{97 + (subIndex * 1)}</value>
+		</activateRate>
+		<magicLevel>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3028" toSubLevel="3030">85</value>
+		</magicLevel>
+		<abnormalTime>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2001" toSubLevel="2001">16</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2002" toSubLevel="2002">18</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2003" toSubLevel="2003">20</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2004" toSubLevel="2004">21</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2005" toSubLevel="2005">22</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2006" toSubLevel="2006">24</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2007" toSubLevel="2007">26</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2008" toSubLevel="2008">27</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2009" toSubLevel="2009">28</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2010" toSubLevel="2010">30</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2011" toSubLevel="2011">32</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2012" toSubLevel="2012">33</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2013" toSubLevel="2013">34</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2014" toSubLevel="2014">36</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2015" toSubLevel="2015">38</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2016" toSubLevel="2016">39</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2017" toSubLevel="2017">40</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2018" toSubLevel="2018">42</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2019" toSubLevel="2019">44</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2020" toSubLevel="2020">45</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2021" toSubLevel="2021">46</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2022" toSubLevel="2022">48</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2023" toSubLevel="2023">50</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2024" toSubLevel="2024">51</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2025" toSubLevel="2025">52</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2026" toSubLevel="2026">54</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2027" toSubLevel="2027">56</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2028" toSubLevel="2028">57</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2029" toSubLevel="2029">58</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="2030" toSubLevel="2030">60</value>
+		</abnormalTime>
+		<power>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3001" toSubLevel="3007">{186 + (subIndex * 5)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3008" toSubLevel="3014">{222 + (subIndex * 5)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3015" toSubLevel="3022">{258 + (subIndex * 5)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3023" toSubLevel="3029">{299 + (subIndex * 5)}</value>
+			<value fromLevel="17" toLevel="17" fromSubLevel="3030" toSubLevel="3030">340</value>
+		</power>
 	</skill>
-	<skill id="116" toLevel="14" name="Howl">
+	<skill id="116" toLevel="14" name="Howl" enchantGroup1="1" enchantGroup2="1">
 		<!-- Decreases nearby enemies' P. Atk. by 23% for 30 seconds. -->
 		<!-- Level 14 - SubLevel 1001 (+ Chance) -->
 		<!-- Level 14 - SubLevel 1002 (+ Chance) -->
@@ -2406,21 +2947,6 @@
 			<value level="12">40</value>
 			<value level="13">40</value>
 			<value level="14">40</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1001">40</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1002" toSubLevel="1002">40</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1003" toSubLevel="1003">41</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1004" toSubLevel="1004">41</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1005" toSubLevel="1005">41</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1006" toSubLevel="1006">42</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1007" toSubLevel="1007">42</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1008" toSubLevel="1008">42</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1009" toSubLevel="1009">43</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1010" toSubLevel="1010">43</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1011" toSubLevel="1011">43</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1012" toSubLevel="1012">44</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1013" toSubLevel="1013">44</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1014" toSubLevel="1014">44</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1015" toSubLevel="1015">45</value>
 		</activateRate>
 		<affectLimit>10-10</affectLimit>
 		<affectRange>200</affectRange>
@@ -2475,21 +3001,6 @@
 			<value level="12">50</value>
 			<value level="13">51</value>
 			<value level="14">53</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2001" toSubLevel="2001">51</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2002" toSubLevel="2002">50</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2003" toSubLevel="2003">50</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2004" toSubLevel="2004">49</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2005" toSubLevel="2005">48</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2006" toSubLevel="2006">48</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2007" toSubLevel="2007">47</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2008" toSubLevel="2008">47</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2009" toSubLevel="2009">46</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2010" toSubLevel="2010">45</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2011" toSubLevel="2011">45</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2012" toSubLevel="2012">44</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2013" toSubLevel="2013">44</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2014" toSubLevel="2014">43</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2015" toSubLevel="2015">42</value>
 		</mpConsume>
 		<operateType>A2</operateType>
 		<reuseDelay>8000</reuseDelay>
@@ -2503,6 +3014,63 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
+		<activateRate>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1030">{40 + (subIndex * 1)}</value>
+		</activateRate>
+		<magicLevel>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
+		<abnormalTime>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2001" toSubLevel="2001">16</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2002" toSubLevel="2002">18</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2003" toSubLevel="2003">20</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2004" toSubLevel="2004">21</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2005" toSubLevel="2005">22</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2006" toSubLevel="2006">24</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2007" toSubLevel="2007">26</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2008" toSubLevel="2008">27</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2009" toSubLevel="2009">28</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2010" toSubLevel="2010">30</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2011" toSubLevel="2011">32</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2012" toSubLevel="2012">33</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2013" toSubLevel="2013">34</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2014" toSubLevel="2014">36</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2015" toSubLevel="2015">38</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2016" toSubLevel="2016">39</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2017" toSubLevel="2017">40</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2018" toSubLevel="2018">42</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2019" toSubLevel="2019">44</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2020" toSubLevel="2020">45</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2021" toSubLevel="2021">46</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2022" toSubLevel="2022">48</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2023" toSubLevel="2023">50</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2024" toSubLevel="2024">51</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2025" toSubLevel="2025">52</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2026" toSubLevel="2026">54</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2027" toSubLevel="2027">56</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2028" toSubLevel="2028">57</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2029" toSubLevel="2029">58</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2030" toSubLevel="2030">60</value>
+		</abnormalTime>
 	</skill>
 	<skill id="118" toLevel="1" name="Magician's Movement">
 		<!-- Increases Atk. Spd. when equipped with a robe jacket and robe pants. -->
@@ -2641,7 +3209,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="121" toLevel="6" name="Battle Roar">
+	<skill id="121" toLevel="6" name="Battle Roar" enchantGroup1="1" enchantGroup2="1">
 		<!-- Level 1: Instantly recovers 10% of Max HP and increases Max HP by 10% for 10 minutes. -->
 		<!-- Level 2: Instantly recovers 15% of Max HP and increases Max HP by 15% for 10 minutes. -->
 		<!-- Level 3: Instantly recovers 20% of Max HP and increases Max HP by 20% for 10 minutes. -->
@@ -2752,21 +3320,6 @@
 			<value level="4">600000</value>
 			<value level="5">600000</value>
 			<value level="6">600000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1001" toSubLevel="1001">590000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1002" toSubLevel="1002">580000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1003" toSubLevel="1003">570000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1004" toSubLevel="1004">560000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1005" toSubLevel="1005">550000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1006" toSubLevel="1006">540000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1007" toSubLevel="1007">530000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1008" toSubLevel="1008">520000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1009" toSubLevel="1009">510000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1010" toSubLevel="1010">500000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1011" toSubLevel="1011">490000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1012" toSubLevel="1012">480000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1013" toSubLevel="1013">470000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1014" toSubLevel="1014">460000</value>
-			<value fromLevel="6" toLevel="6" fromSubLevel="1015" toSubLevel="1015">450000</value>
 		</reuseDelay>
 		<basicProperty>NONE</basicProperty>
 		<magicCriticalRate>5</magicCriticalRate>
@@ -2785,9 +3338,78 @@
 				<mode>PER</mode>
 				<heal>true</heal>
 			</effect>
+			<effect name="PhysicalAttack" fromLevel="6" toLevel="6" fromSubLevel="2001" toSubLevel="2030">
+				<amount>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2001" toSubLevel="2003">1</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2004" toSubLevel="2006">2</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2007" toSubLevel="2009">3</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2010" toSubLevel="2013">4</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2014" toSubLevel="2016">5</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2017" toSubLevel="2019">6</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2020" toSubLevel="2023">7</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2024" toSubLevel="2026">8</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2027" toSubLevel="2029">9</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="2030" toSubLevel="2030">10</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
+		<reuseDelay>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1001" toSubLevel="1001">592000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1002" toSubLevel="1002">580000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1003" toSubLevel="1003">572000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1004" toSubLevel="1004">560000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1005" toSubLevel="1005">552000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1006" toSubLevel="1006">540000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1007" toSubLevel="1007">532000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1008" toSubLevel="1008">520000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1009" toSubLevel="1009">512000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1010" toSubLevel="1010">500000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1011" toSubLevel="1011">492000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1012" toSubLevel="1012">480000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1013" toSubLevel="1013">472000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1014" toSubLevel="1014">460000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1015" toSubLevel="1015">452000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1016" toSubLevel="1016">440000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1017" toSubLevel="1017">432000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1018" toSubLevel="1018">420000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1019" toSubLevel="1019">412000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1020" toSubLevel="1020">400000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1021" toSubLevel="1021">392000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1022" toSubLevel="1022">380000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1023" toSubLevel="1023">372000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1024" toSubLevel="1024">360000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1025" toSubLevel="1025">352000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1026" toSubLevel="1026">340000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1027" toSubLevel="1027">332000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1028" toSubLevel="1028">320000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1029" toSubLevel="1029">312000</value>
+			<value fromLevel="6" toLevel="6" fromSubLevel="1030" toSubLevel="1030">300000</value>
+		</reuseDelay>
 	</skill>
-	<skill id="122" toLevel="15" name="Hex">
+	<skill id="122" toLevel="15" name="Hex" enchantGroup1="1" enchantGroup2="1" enchantGroup3="1">
 		<!-- Decreases the enemy's P. Def. by 23% for 30 seconds. -->
 		<!-- Level 15 - SubLevel 1001 (+ Chance) -->
 		<!-- Level 15 - SubLevel 1002 (+ Chance) -->
@@ -2899,21 +3521,6 @@
 			<value level="13">80</value>
 			<value level="14">80</value>
 			<value level="15">80</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1001" toSubLevel="1001">80</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1002" toSubLevel="1002">81</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1003" toSubLevel="1003">82</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1004" toSubLevel="1004">82</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1005" toSubLevel="1005">83</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1006" toSubLevel="1006">84</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1007" toSubLevel="1007">84</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1008" toSubLevel="1008">85</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1009" toSubLevel="1009">86</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1010" toSubLevel="1010">86</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1011" toSubLevel="1011">87</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1012" toSubLevel="1012">88</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1013" toSubLevel="1013">88</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1014" toSubLevel="1014">89</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="1015" toSubLevel="1015">90</value>
 		</activateRate>
 		<basicProperty>MAGIC</basicProperty>
 		<castRange>600</castRange>
@@ -2937,7 +3544,8 @@
 		<effectRange>1100</effectRange>
 		<hitTime>1200</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">40</value>
 			<value level="2">43</value>
@@ -2971,21 +3579,6 @@
 			<value level="13">33</value>
 			<value level="14">34</value>
 			<value level="15">35</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2001" toSubLevel="2001">33</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2002" toSubLevel="2002">33</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2003" toSubLevel="2003">33</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2004" toSubLevel="2004">32</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2005" toSubLevel="2005">32</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2006" toSubLevel="2006">32</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2007" toSubLevel="2007">32</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2008" toSubLevel="2008">31</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2009" toSubLevel="2009">31</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2010" toSubLevel="2010">31</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2011" toSubLevel="2011">31</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2012" toSubLevel="2012">30</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2013" toSubLevel="2013">30</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2014" toSubLevel="2014">30</value>
-			<value fromLevel="15" toLevel="15" fromSubLevel="2015" toSubLevel="2015">30</value>
 		</mpConsume>
 		<operateType>A2</operateType>
 		<reuseDelay>6000</reuseDelay>
@@ -2997,9 +3590,65 @@
 				<amount>-23</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PhysicalDamage" fromLevel="15" toLevel="15" fromSubLevel="3001" toSubLevel="3030">
+			</effect>
 		</effects>
+		<activateRate>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1001" toSubLevel="1003">{79 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1004" toSubLevel="1006">{81 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1007" toSubLevel="1009">{83 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1010" toSubLevel="1012">{85 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1013" toSubLevel="1015">{87 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1016" toSubLevel="1018">{89 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1019" toSubLevel="1021">{91 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1022" toSubLevel="1024">{93 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1025" toSubLevel="1027">{95 + (subIndex * 1)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1028" toSubLevel="1030">{97 + (subIndex * 1)}</value>
+		</activateRate>
+		<magicLevel>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3028" toSubLevel="3030">85</value>
+		</magicLevel>
+		<abnormalTime>
+			<value fromLevel="15" toLevel="15" fromSubLevel="2001" toSubLevel="2030">{30 + (subIndex * 3)}</value>
+		</abnormalTime>
+		<power>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3001" toSubLevel="3007">{186 + (subIndex * 5)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3008" toSubLevel="3014">{222 + (subIndex * 5)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3015" toSubLevel="3022">{258 + (subIndex * 5)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3023" toSubLevel="3029">{299 + (subIndex * 5)}</value>
+			<value fromLevel="15" toLevel="15" fromSubLevel="3030" toSubLevel="3030">340</value>
+		</power>
 	</skill>
-	<skill id="123" toLevel="3" name="Spirit Barrier">
+	<skill id="123" toLevel="3" name="Spirit Barrier" enchantGroup1="1" enchantGroup2="1">
 		<!-- Level 1: Increases M. Def. by 15% for 20 minutes. -->
 		<!-- Level 2: Increases M. Def. by 23% for 20 minutes. -->
 		<!-- Level 3: Increases M. Def. by 30% for 20 minutes. -->
@@ -3073,21 +3722,6 @@
 			<value level="1">1200</value>
 			<value level="2">1200</value>
 			<value level="3">1200</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1001">1240</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1002" toSubLevel="1002">1280</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1003" toSubLevel="1003">1320</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1004" toSubLevel="1004">1360</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1005" toSubLevel="1005">1400</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1006" toSubLevel="1006">1440</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1007" toSubLevel="1007">1480</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1008" toSubLevel="1008">1520</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1009" toSubLevel="1009">1560</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1010" toSubLevel="1010">1600</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1011" toSubLevel="1011">1640</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1012" toSubLevel="1012">1680</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1013" toSubLevel="1013">1720</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1014" toSubLevel="1014">1760</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1015" toSubLevel="1015">1800</value>
 		</abnormalTime>
 		<abnormalType>MD_UP</abnormalType>
 		<effectPoint>
@@ -3096,7 +3730,8 @@
 			<value level="3">549</value>
 		</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">40</value>
 			<value level="2">49</value>
@@ -3106,21 +3741,6 @@
 			<value level="1">14</value>
 			<value level="2">18</value>
 			<value level="3">22</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2001" toSubLevel="2001">21</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2002" toSubLevel="2002">21</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2003" toSubLevel="2003">20</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2004" toSubLevel="2004">20</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2005" toSubLevel="2005">20</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2006" toSubLevel="2006">19</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2007" toSubLevel="2007">19</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2008" toSubLevel="2008">19</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2009" toSubLevel="2009">18</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2010" toSubLevel="2010">18</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2011" toSubLevel="2011">17</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2012" toSubLevel="2012">17</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2013" toSubLevel="2013">17</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2014" toSubLevel="2014">16</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="2015" toSubLevel="2015">16</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">4</value>
@@ -3141,10 +3761,42 @@
 					<value level="3">30</value>
 				</amount>
 				<mode>PER</mode>
+				<amount>
+					<value fromLevel="3" toLevel="3" fromSubLevel="2001" toSubLevel="2007">31</value>
+					<value fromLevel="3" toLevel="3" fromSubLevel="2008" toSubLevel="2014">32</value>
+					<value fromLevel="3" toLevel="3" fromSubLevel="2015" toSubLevel="2022">33</value>
+					<value fromLevel="3" toLevel="3" fromSubLevel="2023" toSubLevel="2029">34</value>
+					<value fromLevel="3" toLevel="3" fromSubLevel="2030" toSubLevel="2030">35</value>
+				</amount>
 			</effect>
 		</effects>
+		<abnormalTime>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1030">{1200 + (subIndex * 40)}</value>
+		</abnormalTime>
+		<magicLevel>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
 	</skill>
-	<skill id="127" toLevel="14" name="Hamstring">
+	<skill id="127" toLevel="14" name="Hamstring" enchantGroup1="1" enchantGroup2="1">
 		<!-- Decreases the enemy's Speed by 30% for 1 minute. -->
 		<!-- Level 14 - SubLevel 1001 (+ Chance) -->
 		<!-- Level 14 - SubLevel 1002 (+ Chance) -->
@@ -3225,21 +3877,6 @@
 			<value level="12">80</value>
 			<value level="13">80</value>
 			<value level="14">80</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1001">80</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1002" toSubLevel="1002">81</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1003" toSubLevel="1003">82</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1004" toSubLevel="1004">82</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1005" toSubLevel="1005">83</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1006" toSubLevel="1006">84</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1007" toSubLevel="1007">84</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1008" toSubLevel="1008">85</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1009" toSubLevel="1009">86</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1010" toSubLevel="1010">86</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1011" toSubLevel="1011">87</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1012" toSubLevel="1012">88</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1013" toSubLevel="1013">88</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1014" toSubLevel="1014">89</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="1015" toSubLevel="1015">90</value>
 		</activateRate>
 		<basicProperty>MAGIC</basicProperty>
 		<castRange>600</castRange>
@@ -3293,21 +3930,6 @@
 			<value level="12">26</value>
 			<value level="13">27</value>
 			<value level="14">28</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2001" toSubLevel="2001">26</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2002" toSubLevel="2002">26</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2003" toSubLevel="2003">26</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2004" toSubLevel="2004">26</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2005" toSubLevel="2005">26</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2006" toSubLevel="2006">26</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2007" toSubLevel="2007">26</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2008" toSubLevel="2008">25</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2009" toSubLevel="2009">25</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2010" toSubLevel="2010">25</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2011" toSubLevel="2011">25</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2012" toSubLevel="2012">24</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2013" toSubLevel="2013">24</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2014" toSubLevel="2014">24</value>
-			<value fromLevel="14" toLevel="14" fromSubLevel="2015" toSubLevel="2015">24</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">4</value>
@@ -3336,6 +3958,72 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
+		<activateRate>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1003">{79 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1004" toSubLevel="1006">{81 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1007" toSubLevel="1009">{83 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1010" toSubLevel="1012">{85 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1013" toSubLevel="1015">{87 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1016" toSubLevel="1018">{89 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1019" toSubLevel="1021">{91 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1022" toSubLevel="1024">{93 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1025" toSubLevel="1027">{95 + (subIndex * 1)}</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1028" toSubLevel="1030">{97 + (subIndex * 1)}</value>
+		</activateRate>
+		<magicLevel>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
+		<abnormalTime>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2001" toSubLevel="2001">31</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2002" toSubLevel="2002">32</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2003" toSubLevel="2003">33</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2004" toSubLevel="2004">34</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2005" toSubLevel="2005">35</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2006" toSubLevel="2006">36</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2007" toSubLevel="2007">37</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2008" toSubLevel="2008">38</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2009" toSubLevel="2009">39</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2010" toSubLevel="2010">40</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2011" toSubLevel="2011">41</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2012" toSubLevel="2012">42</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2013" toSubLevel="2013">43</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2014" toSubLevel="2014">44</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2015" toSubLevel="2015">45</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2016" toSubLevel="2016">46</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2017" toSubLevel="2017">47</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2018" toSubLevel="2018">48</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2019" toSubLevel="2019">49</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2020" toSubLevel="2020">50</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2021" toSubLevel="2021">51</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2022" toSubLevel="2022">52</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2023" toSubLevel="2023">53</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2024" toSubLevel="2024">54</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2025" toSubLevel="2025">55</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2026" toSubLevel="2026">56</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2027" toSubLevel="2027">57</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2028" toSubLevel="2028">58</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2029" toSubLevel="2029">59</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="2030" toSubLevel="2030">60</value>
+		</abnormalTime>
 	</skill>
 	<skill id="129" toLevel="5" name="Poison">
 		<!-- Level 1: Poisons the target, causing loss of 24 HP per second for 30 seconds. -->
@@ -3368,7 +4056,8 @@
 		<effectRange>1100</effectRange>
 		<hitTime>3000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">20</value>
 			<value level="2">49</value>
@@ -3409,7 +4098,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="130" toLevel="2" name="Thrill Fight">
+	<skill id="130" toLevel="2" name="Thrill Fight" enchantGroup1="1">
 		<!-- Level 1: Decreases Speed by 20% and increases Atk. Spd. by 5% for 5 minutes. -->
 		<!-- Level 2: Decreases Speed by 20% and increases Atk. Spd. by 10% for 5 minutes. -->
 		<!-- Level 2 - SubLevel 1001 (+ 1% Decrease Penalty) -->
@@ -3474,23 +4163,30 @@
 				<amount>
 					<value level="1">-20</value>
 					<value level="2">-20</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">-19</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">-18</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">-18</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1004" toSubLevel="1004">-17</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1005" toSubLevel="1005">-16</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1006" toSubLevel="1006">-16</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1007" toSubLevel="1007">-15</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1008" toSubLevel="1008">-14</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1009" toSubLevel="1009">-14</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1010">-13</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1011" toSubLevel="1011">-12</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1012" toSubLevel="1012">-12</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1013" toSubLevel="1013">-11</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1014" toSubLevel="1014">-10</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1015" toSubLevel="1015">-10</value>
 				</amount>
 				<mode>PER</mode>
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">-19</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1003">-18</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1004" toSubLevel="1004">-17</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1005" toSubLevel="1006">-16</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1007" toSubLevel="1007">-15</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1008" toSubLevel="1009">-14</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1011">-13</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1012" toSubLevel="1012">-12</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1013" toSubLevel="1014">-11</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1015" toSubLevel="1015">-10</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1016" toSubLevel="1017">-9</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1018" toSubLevel="1018">-8</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1019" toSubLevel="1020">-7</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1021" toSubLevel="1022">-6</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1023" toSubLevel="1023">-5</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1024" toSubLevel="1025">-4</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1026" toSubLevel="1026">-3</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1027" toSubLevel="1028">-2</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1029" toSubLevel="1029">-1</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1030" toSubLevel="1030">0</value>
+				</amount>
 			</effect>
 			<effect name="PhysicalAttackSpeed">
 				<amount>
@@ -3500,8 +4196,20 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="2" toLevel="2" fromSubLevel="1028" toSubLevel="1030">85</value>
+		</magicLevel>
 	</skill>
-	<skill id="131" toLevel="3" name="Hawk Eye">
+	<skill id="131" toLevel="3" name="Hawk Eye" enchantGroup1="1">
 		<!-- Level 1: Decreases P. Def. by 10% and increases Accuracy by 6 for 5 minutes. -->
 		<!-- Level 2: Decreases P. Def. by 10% and increases Accuracy by 8 for 5 minutes. -->
 		<!-- Level 3: Decreases P. Def. by 10% and increases Accuracy by 10 for 5 minutes. -->
@@ -3545,21 +4253,6 @@
 			<value level="1">300</value>
 			<value level="2">300</value>
 			<value level="3">300</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1001">310</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1002" toSubLevel="1002">320</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1003" toSubLevel="1003">330</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1004" toSubLevel="1004">340</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1005" toSubLevel="1005">350</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1006" toSubLevel="1006">360</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1007" toSubLevel="1007">370</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1008" toSubLevel="1008">380</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1009" toSubLevel="1009">390</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1010" toSubLevel="1010">400</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1011" toSubLevel="1011">410</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1012" toSubLevel="1012">420</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1013" toSubLevel="1013">430</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1014" toSubLevel="1014">440</value>
-			<value fromLevel="3" toLevel="3" fromSubLevel="1015" toSubLevel="1015">450</value>
 		</abnormalTime>
 		<abnormalType>AB_HAWK_EYE</abnormalType>
 		<effectPoint>
@@ -3599,8 +4292,23 @@
 				<mode>DIFF</mode>
 			</effect>
 		</effects>
+		<abnormalTime>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1030">{300 + (subIndex * 10)}</value>
+		</abnormalTime>
+		<magicLevel>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="3" toLevel="3" fromSubLevel="1028" toSubLevel="1030">85</value>
+		</magicLevel>
 	</skill>
-	<skill id="134" toLevel="1" name="Toughness">
+	<skill id="134" toLevel="1" name="Toughness" enchantGroup1="1">
 		<!-- Increases Sleep/Hold/Poison Resistance by 20. -->
 		<!-- Level 1 - SubLevel 1001 (+ 1 Power): Increases Sleep/Hold/Poison Resistance by 21. -->
 		<!-- Level 1 - SubLevel 1002 (+ Power): Increases Sleep/Hold/Poison Resistance by 21. -->
@@ -3641,8 +4349,56 @@
 				<HOLD>20</HOLD>
 				<POISON>20</POISON>
 				<SLEEP>20</SLEEP>
+				<HOLD>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1003">21</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1004" toSubLevel="1006">22</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1007" toSubLevel="1009">23</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1013">24</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1014" toSubLevel="1016">25</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1017" toSubLevel="1019">26</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1020" toSubLevel="1023">27</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1024" toSubLevel="1026">28</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1027" toSubLevel="1029">29</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1030" toSubLevel="1030">30</value>
+				</HOLD>
+				<SLEEP>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1003">21</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1004" toSubLevel="1006">22</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1007" toSubLevel="1009">23</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1013">24</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1014" toSubLevel="1016">25</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1017" toSubLevel="1019">26</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1020" toSubLevel="1023">27</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1024" toSubLevel="1026">28</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1027" toSubLevel="1029">29</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1030" toSubLevel="1030">30</value>
+				</SLEEP>
+				<POISON>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1003">21</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1004" toSubLevel="1006">22</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1007" toSubLevel="1009">23</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1013">24</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1014" toSubLevel="1016">25</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1017" toSubLevel="1019">26</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1020" toSubLevel="1023">27</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1024" toSubLevel="1026">28</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1027" toSubLevel="1029">29</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1030" toSubLevel="1030">30</value>
+				</POISON>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1028" toSubLevel="1030">85</value>
+		</magicLevel>
 	</skill>
 	<skill id="137" toLevel="3" name="Critical Chance">
 		<!-- Level 1: Increases Critical Rate by 20%. -->
@@ -3928,7 +4684,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="144" toLevel="37" name="Dual Weapon Mastery">
+	<skill id="144" toLevel="37" name="Dual Weapon Mastery" enchantGroup1="1" enchantGroup2="1">
 		<!-- Level 1: Increases P. Atk. by 23.7 when using a dualsword. -->
 		<!-- Level 2: Increases P. Atk. by 25.4 when using a dualsword. -->
 		<!-- Level 3: Increases P. Atk. by 27.1 when using a dualsword. -->
@@ -4113,10 +4869,102 @@
 				<weaponType>
 					<item>DUAL</item>
 				</weaponType>
+				<amount>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1001" toSubLevel="1001">137</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1002" toSubLevel="1002">138</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1003" toSubLevel="1003">139</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1004" toSubLevel="1004">140</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1005" toSubLevel="1005">141</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1006" toSubLevel="1006">142</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1007" toSubLevel="1007">143</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1008" toSubLevel="1008">144</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1009" toSubLevel="1009">145</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1010" toSubLevel="1010">146</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1011" toSubLevel="1011">147</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1012" toSubLevel="1012">148</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1013" toSubLevel="1013">150</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1014" toSubLevel="1014">151</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1015" toSubLevel="1015">152</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1016" toSubLevel="1016">153</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1017" toSubLevel="1017">154</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1018" toSubLevel="1018">155</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1019" toSubLevel="1019">156</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1020" toSubLevel="1020">157</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1021" toSubLevel="1021">158</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1022" toSubLevel="1022">159</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1023" toSubLevel="1023">160</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1024" toSubLevel="1024">161</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1025" toSubLevel="1025">162</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1026" toSubLevel="1026">163</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1027" toSubLevel="1027">164</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1028" toSubLevel="1028">165</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1029" toSubLevel="1029">166</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1030" toSubLevel="1030">167</value>
+				</amount>
+			</effect>
+			<effect name="PhysicalAttackSpeed" fromLevel="37" toLevel="37" fromSubLevel="2001" toSubLevel="2030">
+				<amount>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2001" toSubLevel="2001">1.1</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2002" toSubLevel="2002">1.2</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2003" toSubLevel="2003">1.4</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2004" toSubLevel="2004">1.5</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2005" toSubLevel="2005">1.6</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2006" toSubLevel="2006">1.8</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2007" toSubLevel="2007">1.9</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2008" toSubLevel="2008">2</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2009" toSubLevel="2009">2.2</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2010" toSubLevel="2010">2.3</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2011" toSubLevel="2011">2.4</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2012" toSubLevel="2012">2.6</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2013" toSubLevel="2013">2.7</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2014" toSubLevel="2014">2.8</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2015" toSubLevel="2015">3</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2016" toSubLevel="2016">3.1</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2017" toSubLevel="2017">3.2</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2018" toSubLevel="2018">3.4</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2019" toSubLevel="2019">3.5</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2020" toSubLevel="2020">3.6</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2021" toSubLevel="2021">3.8</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2022" toSubLevel="2022">3.9</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2023" toSubLevel="2023">4</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2024" toSubLevel="2024">4.2</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2025" toSubLevel="2025">4.3</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2026" toSubLevel="2026">4.4</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2027" toSubLevel="2027">4.6</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2028" toSubLevel="2028">4.7</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2029" toSubLevel="2029">4.8</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="2030" toSubLevel="2030">5</value>
+				</amount>
+				<mode>PER</mode>
+				<weaponType>
+					<item>DUAL</item>
+				</weaponType>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
 	</skill>
-	<skill id="146" toLevel="45" name="Anti Magic">
+	<skill id="146" toLevel="45" name="Anti Magic" enchantGroup1="1">
 		<!-- Level 1: Increases M. Def. by 10. -->
 		<!-- Level 2: Increases M. Def. by 12. -->
 		<!-- Level 3: Increases M. Def. by 14 and Magic Damage Resistance by 5%. -->
@@ -4292,10 +5140,34 @@
 					<value level="45">108</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1001" toSubLevel="1003">{112 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1004" toSubLevel="1006">{114 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1007" toSubLevel="1009">{116 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1010" toSubLevel="1012">{118 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1013" toSubLevel="1015">{120 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1016" toSubLevel="1018">{122 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1019" toSubLevel="1021">{124 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1022" toSubLevel="1024">{126 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1025" toSubLevel="1027">{128 + (subIndex * 1)}</value>
+					<value fromLevel="45" toLevel="45" fromSubLevel="1028" toSubLevel="1030">{130 + (subIndex * 1)}</value>
+				</amount>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="45" toLevel="45" fromSubLevel="1028" toSubLevel="1030">85</value>
+		</magicLevel>
 	</skill>
-	<skill id="147" toLevel="51" name="Magic Resistance">
+	<skill id="147" toLevel="51" name="Magic Resistance" enchantGroup1="1">
 		<!-- Level 1: Increases M. Def. by 22. -->
 		<!-- Level 2: Increases M. Def. by 24. -->
 		<!-- Level 3: Increases M. Def. by 26. -->
@@ -4489,8 +5361,43 @@
 					<value level="51">108</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1001" toSubLevel="1001">109</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1002" toSubLevel="1002">110</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1003" toSubLevel="1004">111</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1005" toSubLevel="1005">112</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1006" toSubLevel="1007">113</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1008" toSubLevel="1008">114</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1009" toSubLevel="1010">115</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1011" toSubLevel="1011">116</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1012" toSubLevel="1013">117</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1014" toSubLevel="1014">118</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1015" toSubLevel="1016">119</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1017" toSubLevel="1017">120</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1018" toSubLevel="1019">121</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1020" toSubLevel="1020">122</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1021" toSubLevel="1022">123</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1023" toSubLevel="1023">124</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1024" toSubLevel="1025">125</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1026" toSubLevel="1026">126</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1027" toSubLevel="1028">127</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1029" toSubLevel="1029">128</value>
+					<value fromLevel="51" toLevel="51" fromSubLevel="1030" toSubLevel="1030">129</value>
+				</amount>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="51" toLevel="51" fromSubLevel="1028" toSubLevel="1030">85</value>
+		</magicLevel>
 	</skill>
 	<skill id="148" toLevel="8" name="Vital Force">
 		<!-- Level 1: Increases HP Recovery Bonus by 1.9 and MP Recovery Bonus by 1.9 when sitting. -->
@@ -4568,7 +5475,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="153" toLevel="4" name="Shield Mastery">
+	<skill id="153" toLevel="4" name="Shield Mastery" enchantGroup1="1">
 		<!-- Level 1: Increases Shield Defense by 30% and Defense Rate by 50%. -->
 		<!-- Level 2: Increases Shield Defense by 40% and Defense Rate by 70%. -->
 		<!-- Level 3: Shield Defense + 50% and Defense Rate + 85%. Additional P. Def. + 81 when equipped with Heavy Armor. -->
@@ -4623,6 +5530,18 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1028" toSubLevel="1030">85</value>
+		</magicLevel>
 	</skill>
 	<skill id="163" toLevel="1" name="Spellcraft">
 		<!-- Increases Casting Spd. when equipped with a robe jacket and robe pants. -->
@@ -4683,7 +5602,7 @@
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 	</skill>
-	<skill id="168" toLevel="3" name="Boost Atk. Spd.">
+	<skill id="168" toLevel="3" name="Boost Atk. Spd." enchantGroup1="1">
 		<!-- Level 1: Increases Atk. Spd. by 5%. -->
 		<!-- Level 2: Increases Atk. Spd. by 7%. -->
 		<!-- Level 3: Increases Atk. Spd. by 10%. -->
@@ -4733,10 +5652,13 @@
 					<value level="3">10</value>
 				</amount>
 				<mode>PER</mode>
+				<amount>
+					<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1030">{10 + (subIndex * 0.1)}</value>
+				</amount>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="169" toLevel="2" name="Quick Step">
+	<skill id="169" toLevel="2" name="Quick Step" enchantGroup1="1">
 		<!-- Level 1: Increases Speed by 7. -->
 		<!-- Level 2: Increases Speed by 11. -->
 		<!-- Level 2 - SubLevel 1001 (+ 1 Power) -->
@@ -4783,6 +5705,12 @@
 					<value level="2">11</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1009">12</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1010" toSubLevel="1019">13</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1020" toSubLevel="1029">14</value>
+					<value fromLevel="2" toLevel="2" fromSubLevel="1030" toSubLevel="1030">15</value>
+				</amount>
 			</effect>
 		</effects>
 	</skill>
@@ -5243,7 +6171,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="190" toLevel="37" name="Fatal Strike">
+	<skill id="190" toLevel="37" name="Fatal Strike" enchantGroup1="2" enchantGroup2="2" enchantGroup3="2" enchantGroup4="2" enchantGroup5="2" enchantGroup6="2">
 		<!-- Level 1: Attacks the enemy with 738 Power added to P. Atk. Requires a sword or blunt weapon. Over-hit. Critical. Ignores Shield Defense. -->
 		<!-- Level 2: Attacks the enemy with 784 Power added to P. Atk. Requires a sword or blunt weapon. Over-hit. Critical. Ignores Shield Defense. -->
 		<!-- Level 3: Attacks the enemy with 833 Power added to P. Atk. Requires a sword or blunt weapon. Over-hit. Critical. Ignores Shield Defense. -->
@@ -5582,21 +6510,6 @@
 			<value level="35">81</value>
 			<value level="36">82</value>
 			<value level="37">83</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2001" toSubLevel="2001">82</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2002" toSubLevel="2002">81</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2003" toSubLevel="2003">80</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2004" toSubLevel="2004">79</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2005" toSubLevel="2005">77</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2006" toSubLevel="2006">76</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2007" toSubLevel="2007">75</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2008" toSubLevel="2008">74</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2009" toSubLevel="2009">73</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2010" toSubLevel="2010">72</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2011" toSubLevel="2011">70</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2012" toSubLevel="2012">69</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2013" toSubLevel="2013">68</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2014" toSubLevel="2014">67</value>
-			<value fromLevel="37" toLevel="37" fromSubLevel="2015" toSubLevel="2015">66</value>
 		</mpConsume>
 		<nextAction>ATTACK</nextAction>
 		<operateType>A1</operateType>
@@ -5652,9 +6565,14 @@
 					<value level="35">2878</value>
 					<value level="36">2961</value>
 					<value level="37">3044</value>
-					<value fromLevel="37" toLevel="37" fromSubLevel="1001" toSubLevel="1001">3077</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<criticalChance>15</criticalChance>
+				<overHit>true</overHit>
+				<power>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1001" toSubLevel="1001">3076</value>
 					<value fromLevel="37" toLevel="37" fromSubLevel="1002" toSubLevel="1002">3109</value>
-					<value fromLevel="37" toLevel="37" fromSubLevel="1003" toSubLevel="1003">3142</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1003" toSubLevel="1003">3141</value>
 					<value fromLevel="37" toLevel="37" fromSubLevel="1004" toSubLevel="1004">3175</value>
 					<value fromLevel="37" toLevel="37" fromSubLevel="1005" toSubLevel="1005">3207</value>
 					<value fromLevel="37" toLevel="37" fromSubLevel="1006" toSubLevel="1006">3240</value>
@@ -5662,19 +6580,146 @@
 					<value fromLevel="37" toLevel="37" fromSubLevel="1008" toSubLevel="1008">3305</value>
 					<value fromLevel="37" toLevel="37" fromSubLevel="1009" toSubLevel="1009">3337</value>
 					<value fromLevel="37" toLevel="37" fromSubLevel="1010" toSubLevel="1010">3370</value>
-					<value fromLevel="37" toLevel="37" fromSubLevel="1011" toSubLevel="1011">3403</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1011" toSubLevel="1011">3402</value>
 					<value fromLevel="37" toLevel="37" fromSubLevel="1012" toSubLevel="1012">3435</value>
-					<value fromLevel="37" toLevel="37" fromSubLevel="1013" toSubLevel="1013">3468</value>
-					<value fromLevel="37" toLevel="37" fromSubLevel="1014" toSubLevel="1014">3500</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1013" toSubLevel="1013">3467</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1014" toSubLevel="1014">3501</value>
 					<value fromLevel="37" toLevel="37" fromSubLevel="1015" toSubLevel="1015">3533</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1016" toSubLevel="1016">3566</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1017" toSubLevel="1017">3598</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1018" toSubLevel="1018">3631</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1019" toSubLevel="1019">3663</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1020" toSubLevel="1020">3696</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1021" toSubLevel="1021">3728</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1022" toSubLevel="1022">3761</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1023" toSubLevel="1023">3794</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1024" toSubLevel="1024">3826</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1025" toSubLevel="1025">3859</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1026" toSubLevel="1026">3891</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1027" toSubLevel="1027">3924</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1028" toSubLevel="1028">3956</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1029" toSubLevel="1029">3989</value>
+					<value fromLevel="37" toLevel="37" fromSubLevel="1030" toSubLevel="1030">4021</value>
 				</power>
-				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<criticalChance>15</criticalChance>
-				<overHit>true</overHit>
 			</effect>
 		</effects>
+		<attributeType>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3001" toSubLevel="3030">FIRE</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4001" toSubLevel="4030">WATER</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5001" toSubLevel="5030">WIND</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6001" toSubLevel="6030">EARTH</value>
+		</attributeType>
+		<attributeValue>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3001" toSubLevel="3003">{-1 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3004" toSubLevel="3006">{4 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3007" toSubLevel="3009">{9 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3010" toSubLevel="3012">{14 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3013" toSubLevel="3015">{19 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3016" toSubLevel="3018">{24 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3019" toSubLevel="3021">{29 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3022" toSubLevel="3024">{34 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3025" toSubLevel="3027">{39 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3028" toSubLevel="3030">{44 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4001" toSubLevel="4003">{-1 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4004" toSubLevel="4006">{4 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4007" toSubLevel="4009">{9 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4010" toSubLevel="4012">{14 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4013" toSubLevel="4015">{19 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4016" toSubLevel="4018">{24 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4019" toSubLevel="4021">{29 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4022" toSubLevel="4024">{34 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4025" toSubLevel="4027">{39 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4028" toSubLevel="4030">{44 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5001" toSubLevel="5003">{-1 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5004" toSubLevel="5006">{4 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5007" toSubLevel="5009">{9 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5010" toSubLevel="5012">{14 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5013" toSubLevel="5015">{19 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5016" toSubLevel="5018">{24 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5019" toSubLevel="5021">{29 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5022" toSubLevel="5024">{34 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5025" toSubLevel="5027">{39 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5028" toSubLevel="5030">{44 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6001" toSubLevel="6003">{-1 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6004" toSubLevel="6006">{4 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6007" toSubLevel="6009">{9 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6010" toSubLevel="6012">{14 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6013" toSubLevel="6015">{19 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6016" toSubLevel="6018">{24 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6019" toSubLevel="6021">{29 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6022" toSubLevel="6024">{34 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6025" toSubLevel="6027">{39 + (subIndex * 2)}</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6028" toSubLevel="6030">{44 + (subIndex * 2)}</value>
+		</attributeValue>
+		<magicLevel>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="3028" toSubLevel="3030">85</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4001" toSubLevel="4003">76</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4004" toSubLevel="4006">77</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4007" toSubLevel="4009">78</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4010" toSubLevel="4012">79</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4013" toSubLevel="4015">80</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4016" toSubLevel="4018">81</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4019" toSubLevel="4021">82</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4022" toSubLevel="4024">83</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4025" toSubLevel="4027">84</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="4028" toSubLevel="4030">85</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5001" toSubLevel="5003">76</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5004" toSubLevel="5006">77</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5007" toSubLevel="5009">78</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5010" toSubLevel="5012">79</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5013" toSubLevel="5015">80</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5016" toSubLevel="5018">81</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5019" toSubLevel="5021">82</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5022" toSubLevel="5024">83</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5025" toSubLevel="5027">84</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="5028" toSubLevel="5030">85</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6001" toSubLevel="6003">76</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6004" toSubLevel="6006">77</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6007" toSubLevel="6009">78</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6010" toSubLevel="6012">79</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6013" toSubLevel="6015">80</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6016" toSubLevel="6018">81</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6019" toSubLevel="6021">82</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6022" toSubLevel="6024">83</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6025" toSubLevel="6027">84</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="6028" toSubLevel="6030">85</value>
+		</magicLevel>
+		<mpConsume>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2028" toSubLevel="2028">38</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2029" toSubLevel="2029">37</value>
+			<value fromLevel="37" toLevel="37" fromSubLevel="2030" toSubLevel="2030">35</value>
+		</mpConsume>
 	</skill>
-	<skill id="191" toLevel="6" name="Focus Mind">
+	<skill id="191" toLevel="6" name="Focus Mind" enchantGroup1="1">
 		<!-- Level 1: Increases MP Recovery Bonus by 3.1. -->
 		<!-- Level 2: Increases MP Recovery Bonus by 3.5. -->
 		<!-- Level 3: Increases MP Recovery Bonus by 3.9. -->
@@ -5733,10 +6778,37 @@
 					<value level="6">3.1</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1001" toSubLevel="1001">3.6</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1002" toSubLevel="1002">3.7</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1003" toSubLevel="1004">3.8</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1005" toSubLevel="1005">3.9</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1006" toSubLevel="1006">4</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1007" toSubLevel="1007">4.1</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1008" toSubLevel="1008">4.2</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1009" toSubLevel="1010">4.3</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1011" toSubLevel="1011">4.4</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1012" toSubLevel="1012">4.5</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1013" toSubLevel="1013">4.6</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1014" toSubLevel="1014">4.7</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1015" toSubLevel="1016">4.8</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1017" toSubLevel="1017">4.9</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1018" toSubLevel="1018">5</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1019" toSubLevel="1019">5.1</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1020" toSubLevel="1020">5.2</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1021" toSubLevel="1022">5.3</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1023" toSubLevel="1023">5.4</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1024" toSubLevel="1024">5.5</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1025" toSubLevel="1025">5.6</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1026" toSubLevel="1026">5.7</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1027" toSubLevel="1028">5.8</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1029" toSubLevel="1029">5.9</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1030" toSubLevel="1030">6</value>
+				</amount>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="193" toLevel="7" name="Critical Damage">
+	<skill id="193" toLevel="7" name="Critical Damage" enchantGroup1="1">
 		<!-- Level 1: Increases Critical Damage by 32. -->
 		<!-- Level 2: Increases Critical Damage by 56. -->
 		<!-- Level 3: Increases Critical Damage by 93. -->
@@ -5794,8 +6866,13 @@
 					<value level="4">177</value>
 					<value level="5">295</value>
 					<value level="6">384</value>
+					<value level="7">406</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="7" toLevel="7" fromSubLevel="1001" toSubLevel="1015">{427 + (subIndex * 3)}</value>
+					<value fromLevel="7" toLevel="7" fromSubLevel="1016" toSubLevel="1030">{471 + (subIndex * 3)}</value>
+				</amount>
 			</effect>
 		</effects>
 	</skill>
@@ -5806,7 +6883,7 @@
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<effects>
-			<effect name="Lucky" />
+			<effect name="Lucky"/>
 		</effects>
 	</skill>
 	<skill id="195" toLevel="2" name="Boost Breath">
@@ -5869,7 +6946,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="198" toLevel="3" name="Boost Evasion">
+	<skill id="198" toLevel="3" name="Boost Evasion" enchantGroup1="1">
 		<!-- Level 1: Increases Evasion by 2. -->
 		<!-- Level 2: Increases Evasion by 3. -->
 		<!-- Level 3: Increases Evasion by 4. -->
@@ -5919,6 +6996,12 @@
 					<value level="3">4</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="3" toLevel="3" fromSubLevel="1001" toSubLevel="1009">5</value>
+					<value fromLevel="3" toLevel="3" fromSubLevel="1010" toSubLevel="1019">6</value>
+					<value fromLevel="3" toLevel="3" fromSubLevel="1020" toSubLevel="1029">7</value>
+					<value fromLevel="3" toLevel="3" fromSubLevel="1030" toSubLevel="1030">8</value>
+				</amount>
 			</effect>
 		</effects>
 	</skill>
