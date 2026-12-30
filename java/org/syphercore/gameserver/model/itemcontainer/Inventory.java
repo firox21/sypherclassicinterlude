@@ -595,7 +595,7 @@ public abstract class Inventory extends ItemContainer
 						
 						if (skill.isActive())
 						{
-							if (!player.hasSkillReuse(skill.getReuseHashCode()))
+							if (player.hasEnteredWorld() && !player.hasSkillReuse(skill.getReuseHashCode()))
 							{
 								final int equipDelay = item.getEquipReuseDelay();
 								if (equipDelay > 0)
@@ -778,7 +778,7 @@ public abstract class Inventory extends ItemContainer
 						player.addSkill(itemSkill, false);
 						if (itemSkill.isActive())
 						{
-							if ((item != null) && !player.hasSkillReuse(itemSkill.getReuseHashCode()))
+							if ((item != null) && player.hasEnteredWorld() && !player.hasSkillReuse(itemSkill.getReuseHashCode()))
 							{
 								final int equipDelay = item.getEquipReuseDelay();
 								if (equipDelay > 0)
@@ -2348,6 +2348,32 @@ public abstract class Inventory extends ItemContainer
 		if (getOwner().isPlayer())
 		{
 			getOwner().sendPacket(new ExUserInfoEquipSlot(getOwner().asPlayer()));
+		}
+	}
+	
+	/**
+	 * Gives the skills, armor set bonuses and augmentations of the equipped items to a player that is being loaded.<br>
+	 * The items are restored before the character skills, so at that moment the Expertise level is still unknown and graded items give nothing.
+	 */
+	public void applyEquippedItemSkillsOnLoad()
+	{
+		final Player player = getOwner().asPlayer();
+		for (Item item : _paperdoll)
+		{
+			if (item == null)
+			{
+				continue;
+			}
+			
+			// No grade items got their augmentation during the restore already, do not add it twice.
+			if (item.isAugmented())
+			{
+				item.getAugmentation().removeBonus(player);
+			}
+			
+			final int slot = item.getLocationSlot();
+			ItemSkillsListener.getInstance().notifyEquiped(slot, item, this);
+			ArmorSetListener.getInstance().notifyEquiped(slot, item, this);
 		}
 	}
 	

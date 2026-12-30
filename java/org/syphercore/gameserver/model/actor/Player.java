@@ -6025,6 +6025,9 @@ public class Player extends Playable {
 			// Reward auto-get skills and all available skills if auto-learn skills is true.
 			player.rewardSkills();
 
+			// Skills from worn items, needs the Expertise level restored above and must run before the shortcuts.
+			player.getInventory().applyEquippedItemSkillsOnLoad();
+
 			// Restore player shortcuts
 			player.restoreShortCuts();
 
