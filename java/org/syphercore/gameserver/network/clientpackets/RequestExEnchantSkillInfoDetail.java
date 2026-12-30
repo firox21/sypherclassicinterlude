@@ -14,7 +14,8 @@ public class RequestExEnchantSkillInfoDetail extends ClientPacket
 	@Override
 	protected void readImpl()
 	{
-		_type = SkillEnchantType.values()[readInt()];
+		final int type = readInt();
+		_type = (type >= 0) && (type < SkillEnchantType.values().length) ? SkillEnchantType.values()[type] : null;
 		_skillId = readInt();
 		_skillLevel = readShort();
 		_skillSubLevel = readShort();
@@ -23,7 +24,7 @@ public class RequestExEnchantSkillInfoDetail extends ClientPacket
 	@Override
 	protected void runImpl()
 	{
-		if ((_skillId <= 0) || (_skillLevel <= 0) || (_skillSubLevel < 0))
+		if ((_type == null) || (_skillId <= 0) || (_skillLevel <= 0) || (_skillSubLevel < 0))
 		{
 			return;
 		}

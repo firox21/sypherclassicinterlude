@@ -9,8 +9,7 @@ import org.syphercore.gameserver.data.xml.SkillData;
 import org.syphercore.gameserver.enums.CategoryType;
 import org.syphercore.gameserver.enums.SkillEnchantType;
 import org.syphercore.gameserver.model.actor.Player;
-import org.syphercore.gameserver.model.holders.EnchantSkillHolder;
-import org.syphercore.gameserver.model.holders.ItemHolder;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
 import org.syphercore.gameserver.model.skill.Skill;
 import org.syphercore.gameserver.network.PacketLogger;
 import org.syphercore.gameserver.network.SystemMessageId;
@@ -54,13 +53,10 @@ public class RequestExEnchantSkill extends ClientPacket
 		}
 		
 		final Player player = getPlayer();
-		
-		if (player == null)
+		if ((player == null) || (_type == null))
 		{
 			return;
 		}
-		
-		int playerLevel = player.getLevel();
 		
 		if ((_skillId <= 0) || (_skillLevel <= 0) || (_skillSubLevel < 0))
 		{
@@ -68,243 +64,163 @@ public class RequestExEnchantSkill extends ClientPacket
 			return;
 		}
 		
+		if ((_type != SkillEnchantType.NORMAL) && (_type != SkillEnchantType.BLESSED) && (_type != SkillEnchantType.CHANGE))
+		{
+			return;
+		}
+		
 		if (!player.isInCategory(CategoryType.FOURTH_CLASS_GROUP))
 		{
+			player.sendPacket(SystemMessageId.YOU_CANNOT_USE_THE_SKILL_ENHANCING_FUNCTION_IN_THIS_CLASS_YOU_CAN_USE_CORRESPONDING_FUNCTION_WHEN_COMPLETING_THE_THIRD_CLASS_CHANGE);
 			return;
 		}
 		
-		if (!player.isAllowedToEnchantSkills())
+		if (player.getLevel() < 76)
+		{
+			player.sendPacket(SystemMessageId.YOU_CANNOT_USE_THE_SKILL_ENHANCING_FUNCTION_ON_THIS_LEVEL_YOU_CAN_USE_THE_CORRESPONDING_FUNCTION_ON_LEVELS_HIGHER_THAN_LV_76);
+			return;
+		}
+		
+		if (!player.isAllowedToEnchantSkills() || player.isSellingBuffs() || player.isInOlympiadMode() || player.isInStoreMode())
+		{
+			player.sendPacket(SystemMessageId.YOU_CANNOT_USE_THE_SKILL_ENHANCING_FUNCTION_IN_THIS_STATE_YOU_CAN_ENHANCE_SKILLS_WHEN_NOT_IN_BATTLE_AND_CANNOT_USE_THE_FUNCTION_WHILE_TRANSFORMED_IN_BATTLE_ON_A_MOUNT_OR_WHILE_THE_SKILL_IS_ON_COOLDOWN);
+			return;
+		}
+		
+		final Skill skill = player.getKnownSkill(_skillId);
+		if ((skill == null) || (skill.getLevel() != _skillLevel) || !skill.isEnchantable())
 		{
 			return;
 		}
 		
-		if (player.isSellingBuffs())
+		final int current = skill.getSubLevel();
+		final int route = _skillSubLevel / 1000;
+		final int target = _skillSubLevel % 1000;
+		if (_type == SkillEnchantType.CHANGE)
 		{
-			return;
-		}
-		
-		if (player.isInOlympiadMode())
-		{
-			return;
-		}
-		
-		if (player.isInStoreMode())
-		{
-			return;
-		}
-		
-		Skill skill = player.getKnownSkill(_skillId);
-		if (skill == null)
-		{
-			return;
-		}
-		
-		if (!skill.isEnchantable())
-		{
-			return;
-		}
-		
-		if (skill.getLevel() != _skillLevel)
-		{
-			return;
-		}
-		
-		if (skill.getSubLevel() > 0)
-		{
-			if (_type == SkillEnchantType.CHANGE)
+			// Same enchant level on another route.
+			if ((current == 0) || (route == (current / 1000)) || (target != (current % 1000)))
 			{
-				final int group1 = (_skillSubLevel % 1000);
-				final int group2 = (skill.getSubLevel() % 1000);
-				if (group1 != group2)
-				{
-					LOGGER.warning(getClass().getSimpleName() + ": Client: " + getClient() + " send incorrect sub level group: " + group1 + " expected: " + group2 + " for skill " + _skillId);
-					return;
-				}
-			}
-			else if ((skill.getSubLevel() + 1) != _skillSubLevel)
-			{
-				LOGGER.warning(getClass().getSimpleName() + ": Client: " + getClient() + " send incorrect sub level: " + _skillSubLevel + " expected: " + (skill.getSubLevel() + 1) + " for skill " + _skillId);
 				return;
 			}
 		}
-		
-		final EnchantSkillHolder enchantSkillHolder = EnchantSkillGroupsData.getInstance().getEnchantSkillHolder(_skillSubLevel % 1000);
-		
-		// Verify if player has all the ingredients.
-		for (ItemHolder holder : enchantSkillHolder.getRequiredItems(_type))
+		else if (_skillSubLevel != (current == 0 ? (route * 1000) + 1 : current + 1))
 		{
-			if (skill.getSubLevel() <= 1001)
-			{
-				if (player.getInventory().getInventoryItemCount(holder.getId(), 0) < holder.getCount())
-				{
-					player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ALL_OF_THE_ITEMS_NEEDED_TO_ENCHANT_THAT_SKILL);
-					return;
-				}
-			}
-		}
-		
-		// Logic for consume of EXP
-		long requiredExp = enchantSkillHolder.getRequiredExp(_type);
-		if (player.getExp() < requiredExp)
-		{
-			player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_XP_TO_ENCHANT_THAT_SKILL);
 			return;
 		}
 		
-		long remainingExp = player.getExp() - requiredExp;
-		
-		if (remainingExp < player.getStat().getExpForLevel(player.getLevel()))
+		final EnchantSkillGroupsData.Entry entry = EnchantSkillGroupsData.getInstance().getEntry(_skillId, _skillLevel, _skillSubLevel);
+		if ((entry == null) || (SkillData.getInstance().getSkill(_skillId, _skillLevel, _skillSubLevel) == null))
 		{
-			player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_XP_TO_ENCHANT_THAT_SKILL);
 			return;
 		}
 		
-		// Consume all ingredients.
-		if ((skill.getSubLevel() + 1) >= 1002)
+		final int multiplier = _type == SkillEnchantType.BLESSED ? EnchantSkillGroupsData.SAFE_ENCHANT_COST_MULTIPLIER : 1;
+		final long sp = entry.getSp() * multiplier;
+		final long adena = entry.getAdena() * multiplier;
+		
+		// Normal enchanting needs the codex only for the first level.
+		int book = 0;
+		if (_type == SkillEnchantType.BLESSED)
 		{
-			for (ItemHolder holder : enchantSkillHolder.getRequiredItems(_type))
-			{
-				if (!player.destroyItemByItemId("Skill enchanting", 57, holder.getCount(), player, true))
-				{
-					return;
-				}
-			}
+			book = EnchantSkillGroupsData.SAFE_ENCHANT_BOOK;
 		}
-		else
+		else if (_type == SkillEnchantType.CHANGE)
 		{
-			for (ItemHolder holder : enchantSkillHolder.getRequiredItems(_type))
-			{
-				if (!player.destroyItemByItemId("Skill enchanting", holder.getId(), holder.getCount(), player, true))
-				{
-					return;
-				}
-			}
+			book = EnchantSkillGroupsData.CHANGE_ENCHANT_BOOK;
+		}
+		else if (target == 1)
+		{
+			book = EnchantSkillGroupsData.NORMAL_ENCHANT_BOOK;
 		}
 		
-		if (player.getSp() < enchantSkillHolder.getSp(_type))
+		if (player.getSp() < sp)
 		{
 			player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_SP_TO_ENCHANT_THAT_SKILL);
 			return;
 		}
 		
-		player.getStat().removeExpAndSp(enchantSkillHolder.getRequiredExp(_type), enchantSkillHolder.getSp(_type), false);
+		if ((player.getInventory().getAdena() < adena) || ((book != 0) && (player.getInventory().getInventoryItemCount(book, -1) < 1)))
+		{
+			player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ALL_OF_THE_ITEMS_NEEDED_TO_ENCHANT_THAT_SKILL);
+			return;
+		}
 		
-		int successChance = enchantSkillHolder.getLevelChance(_type, playerLevel);
-		
-		if (successChance <= 0)
+		if ((book != 0) && !player.destroyItemByItemId("Skill enchanting", book, 1, player, true))
 		{
 			return;
 		}
 		
-		switch (_type)
+		if (!player.destroyItemByItemId("Skill enchanting", Inventory.ADENA_ID, adena, player, true))
 		{
-			case BLESSED:
-			case NORMAL:
-			case IMMORTAL:
+			return;
+		}
+		
+		player.getStat().removeExpAndSp(0, sp, false);
+		
+		final int chance = entry.getChance(player.getLevel());
+		boolean success = true;
+		int newSubLevel = _skillSubLevel;
+		if (_type == SkillEnchantType.CHANGE)
+		{
+			// Changing the route can cost up to three enchant levels.
+			final int penalty = Rnd.get(Math.min(4, target));
+			newSubLevel -= penalty;
+			final SystemMessage sm = new SystemMessage(penalty == 0 ? SystemMessageId.ENCHANT_SKILL_ROUTE_CHANGE_WAS_SUCCESSFUL_LV_OF_ENCHANT_SKILL_S1_WILL_REMAIN : SystemMessageId.ENCHANT_SKILL_ROUTE_CHANGE_WAS_SUCCESSFUL_LV_OF_ENCHANT_SKILL_S1_HAS_BEEN_DECREASED_BY_S2);
+			sm.addSkillName(_skillId);
+			if (penalty != 0)
 			{
-				if (Rnd.get(100) <= successChance)
-				{
-					final Skill enchantedSkill = SkillData.getInstance().getSkill(_skillId, _skillLevel, _skillSubLevel);
-					if (Config.LOG_SKILL_ENCHANTS)
-					{
-						final StringBuilder sb = new StringBuilder();
-						LOGGER_ENCHANT.info(sb.append("Success, Character:").append(player.getName()).append(" [").append(player.getObjectId()).append("] Account:").append(player.getAccountName()).append(" IP:").append(player.getIPAddress()).append(", +").append(enchantedSkill.getLevel()).append(" ").append(enchantedSkill.getSubLevel()).append(" - ").append(enchantedSkill.getName()).append(" (").append(enchantedSkill.getId()).append("), ").append(enchantSkillHolder.getChance(_type)).toString());
-					}
-					
-					final long reuse = player.getSkillRemainingReuseTime(skill.getReuseHashCode());
-					if (reuse > 0)
-					{
-						player.addTimeStamp(enchantedSkill, reuse);
-					}
-					player.addSkill(enchantedSkill, true);
-					
-					final SystemMessage sm = new SystemMessage(SystemMessageId.SKILL_ENCHANT_WAS_SUCCESSFUL_S1_HAS_BEEN_ENCHANTED);
-					sm.addSkillName(_skillId);
-					player.sendPacket(sm);
-					
-					player.sendPacket(ExEnchantSkillResult.STATIC_PACKET_TRUE);
-				}
-				else
-				{
-					final int newSubLevel = ((skill.getSubLevel() > 0) && (enchantSkillHolder.getEnchantFailLevel() > 0)) ? ((skill.getSubLevel() - (skill.getSubLevel() % 1000)) + enchantSkillHolder.getEnchantFailLevel()) : 0;
-					final Skill enchantedSkill = SkillData.getInstance().getSkill(_skillId, _skillLevel, _type == SkillEnchantType.NORMAL ? newSubLevel : skill.getSubLevel());
-					if (_type == SkillEnchantType.NORMAL)
-					{
-						final long reuse = player.getSkillRemainingReuseTime(skill.getReuseHashCode());
-						if (reuse > 0)
-						{
-							player.addTimeStamp(enchantedSkill, reuse);
-						}
-						player.addSkill(enchantedSkill, true);
-						
-						player.sendPacket(SystemMessageId.SKILL_ENCHANT_FAILED_THE_SKILL_WILL_BE_INITIALIZED);
-					}
-					else if (_type == SkillEnchantType.BLESSED)
-					{
-						player.sendPacket(new SystemMessage(SystemMessageId.SKILL_ENCHANT_FAILED_CURRENT_LEVEL_OF_ENCHANT_SKILL_S1_WILL_REMAIN_UNCHANGED).addSkillName(skill));
-					}
-					player.sendPacket(ExEnchantSkillResult.STATIC_PACKET_FALSE);
-					
-					if (Config.LOG_SKILL_ENCHANTS)
-					{
-						final StringBuilder sb = new StringBuilder();
-						LOGGER_ENCHANT.info(sb.append("Failed, Character:").append(player.getName()).append(" [").append(player.getObjectId()).append("] Account:").append(player.getAccountName()).append(" IP:").append(player.getIPAddress()).append(", +").append(enchantedSkill.getLevel()).append(" ").append(enchantedSkill.getSubLevel()).append(" - ").append(enchantedSkill.getName()).append(" (").append(enchantedSkill.getId()).append("), ").append(enchantSkillHolder.getChance(_type)).toString());
-					}
-				}
-				break;
+				sm.addInt(penalty);
 			}
-			case CHANGE:
+			player.sendPacket(sm);
+		}
+		else if (Rnd.get(100) < chance)
+		{
+			player.sendPacket(new SystemMessage(SystemMessageId.SKILL_ENCHANT_WAS_SUCCESSFUL_S1_HAS_BEEN_ENCHANTED).addSkillName(_skillId));
+		}
+		else
+		{
+			success = false;
+			if (_type == SkillEnchantType.BLESSED)
 			{
-				if (Rnd.get(100) <= enchantSkillHolder.getChance(_type))
-				{
-					final Skill enchantedSkill = SkillData.getInstance().getSkill(_skillId, _skillLevel, _skillSubLevel);
-					if (Config.LOG_SKILL_ENCHANTS)
-					{
-						final StringBuilder sb = new StringBuilder();
-						LOGGER_ENCHANT.info(sb.append("Success, Character:").append(player.getName()).append(" [").append(player.getObjectId()).append("] Account:").append(player.getAccountName()).append(" IP:").append(player.getIPAddress()).append(", +").append(enchantedSkill.getLevel()).append(" ").append(enchantedSkill.getSubLevel()).append(" - ").append(enchantedSkill.getName()).append(" (").append(enchantedSkill.getId()).append("), ").append(enchantSkillHolder.getChance(_type)).toString());
-					}
-					
-					final long reuse = player.getSkillRemainingReuseTime(skill.getReuseHashCode());
-					if (reuse > 0)
-					{
-						player.addTimeStamp(enchantedSkill, reuse);
-					}
-					player.addSkill(enchantedSkill, true);
-					
-					final SystemMessage sm = new SystemMessage(SystemMessageId.ENCHANT_SKILL_ROUTE_CHANGE_WAS_SUCCESSFUL_LV_OF_ENCHANT_SKILL_S1_WILL_REMAIN);
-					sm.addSkillName(_skillId);
-					player.sendPacket(sm);
-					player.sendPacket(ExEnchantSkillResult.STATIC_PACKET_TRUE);
-				}
-				else
-				{
-					final Skill enchantedSkill = SkillData.getInstance().getSkill(_skillId, _skillLevel, enchantSkillHolder.getEnchantFailLevel());
-					final long reuse = player.getSkillRemainingReuseTime(skill.getReuseHashCode());
-					if (reuse > 0)
-					{
-						player.addTimeStamp(enchantedSkill, reuse);
-					}
-					player.addSkill(enchantedSkill, true);
-					
-					player.sendPacket(SystemMessageId.SKILL_ENCHANT_FAILED_THE_SKILL_WILL_BE_INITIALIZED);
-					player.sendPacket(ExEnchantSkillResult.STATIC_PACKET_FALSE);
-					
-					if (Config.LOG_SKILL_ENCHANTS)
-					{
-						final StringBuilder sb = new StringBuilder();
-						LOGGER_ENCHANT.info(sb.append("Failed, Character:").append(player.getName()).append(" [").append(player.getObjectId()).append("] Account:").append(player.getAccountName()).append(" IP:").append(player.getIPAddress()).append(", +").append(enchantedSkill.getLevel()).append(" ").append(enchantedSkill.getSubLevel()).append(" - ").append(enchantedSkill.getName()).append(" (").append(enchantedSkill.getId()).append("), ").append(enchantSkillHolder.getChance(_type)).toString());
-					}
-				}
-				break;
+				newSubLevel = current;
+				player.sendPacket(new SystemMessage(SystemMessageId.SKILL_ENCHANT_FAILED_CURRENT_LEVEL_OF_ENCHANT_SKILL_S1_WILL_REMAIN_UNCHANGED).addSkillName(skill));
+			}
+			else
+			{
+				newSubLevel = 0;
+				player.sendPacket(SystemMessageId.SKILL_ENCHANT_FAILED_THE_SKILL_WILL_BE_INITIALIZED);
 			}
 		}
 		
+		if (newSubLevel != current)
+		{
+			final Skill newSkill = SkillData.getInstance().getSkill(_skillId, _skillLevel, newSubLevel);
+			final long reuse = player.getSkillRemainingReuseTime(skill.getReuseHashCode());
+			if (reuse > 0)
+			{
+				player.addTimeStamp(newSkill, reuse);
+			}
+			player.addSkill(newSkill, true);
+		}
+		
+		if (Config.LOG_SKILL_ENCHANTS)
+		{
+			LOGGER_ENCHANT.info((success ? "Success" : "Failed") + ", Character:" + player.getName() + " [" + player.getObjectId() + "] Account:" + player.getAccountName() + " IP:" + player.getIPAddress() + ", Skill:" + _skillId + " level " + _skillLevel + ", type " + _type + ", sub level " + current + " -> " + newSubLevel + ", chance " + chance);
+		}
+		
+		player.sendPacket(success ? ExEnchantSkillResult.STATIC_PACKET_TRUE : ExEnchantSkillResult.STATIC_PACKET_FALSE);
 		player.broadcastUserInfo();
 		player.sendSkillList();
 		
-		skill = player.getKnownSkill(_skillId);
-		player.sendPacket(new ExEnchantSkillInfo(skill.getId(), skill.getLevel(), skill.getSubLevel(), skill.getSubLevel()));
-		player.sendPacket(new ExEnchantSkillInfoDetail(_type, skill.getId(), skill.getLevel(), Math.min(skill.getSubLevel() + 1, EnchantSkillGroupsData.MAX_ENCHANT_LEVEL), player));
-		player.updateShortCuts(skill.getId(), skill.getLevel(), skill.getSubLevel());
+		// Show the next level of the route that was used.
+		int next = (route * 1000) + 1;
+		if (newSubLevel > 0)
+		{
+			next = Math.min(newSubLevel + 1, (route * 1000) + EnchantSkillGroupsData.getInstance().getMaxEnchantLevel(_skillId, _skillLevel, route));
+		}
+		player.sendPacket(new ExEnchantSkillInfo(_skillId, _skillLevel, newSubLevel, newSubLevel));
+		player.sendPacket(new ExEnchantSkillInfoDetail(_type == SkillEnchantType.CHANGE ? SkillEnchantType.NORMAL : _type, _skillId, _skillLevel, next, player));
+		player.updateShortCuts(_skillId, _skillLevel, newSubLevel);
 	}
 }

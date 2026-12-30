@@ -24,11 +24,13 @@ public class SummonCubic extends AbstractEffect
 	
 	private final int _cubicId;
 	private final int _cubicLvl;
+	private final double _powerRate;
 	
 	public SummonCubic(StatSet params)
 	{
 		_cubicId = params.getInt("cubicId", -1);
 		_cubicLvl = params.getInt("cubicLvl", 0);
+		_powerRate = params.getDouble("powerRate", 1);
 	}
 	
 	@Override
@@ -96,7 +98,7 @@ public class SummonCubic extends AbstractEffect
 		}
 		
 		// Adding a new cubic.
-		player.addCubic(new Cubic(player, effector.asPlayer(), template));
+		player.addCubic(new Cubic(player, effector.asPlayer(), template, _powerRate));
 		player.sendPacket(new ExUserInfoCubic(player));
 		player.broadcastCharInfo();
 	}

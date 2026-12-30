@@ -2,37 +2,64 @@ package org.syphercore.gameserver.data.xml;
 
 import java.io.File;
 import java.util.Collections;
-import java.util.HashSet;
+import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
+import java.util.TreeSet;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.logging.Logger;
 
 import org.w3c.dom.Document;
 
 import org.syphercore.commons.util.IXmlReader;
-import org.syphercore.gameserver.enums.SkillEnchantType;
-import org.syphercore.gameserver.model.StatSet;
-import org.syphercore.gameserver.model.holders.EnchantSkillHolder;
-import org.syphercore.gameserver.model.holders.ItemHolder;
 import org.syphercore.gameserver.model.holders.SkillHolder;
 import org.syphercore.gameserver.model.skill.Skill;
 
 /**
- * This class holds the Enchant Groups information.
+ * Skill enchanting with High Five rules: every enchantable route of a skill belongs to a cost group of EnchantSkillGroups.xml.<br>
+ * A skill's sub level is route * 1000 + enchant level, for example 3007 is +7 on the third route.
  */
 public class EnchantSkillGroupsData implements IXmlReader
 {
 	private static final Logger LOGGER = Logger.getLogger(EnchantSkillGroupsData.class.getName());
 	
-	private final Map<Integer, EnchantSkillHolder> _enchantSkillHolders = new ConcurrentHashMap<>();
-	private final Map<SkillHolder, Set<Integer>> _enchantSkillTrees = new ConcurrentHashMap<>();
+	public static final int NORMAL_ENCHANT_BOOK = 6622; // Giant's Codex
+	public static final int SAFE_ENCHANT_BOOK = 9627; // Giant's Codex - Mastery
+	public static final int CHANGE_ENCHANT_BOOK = 9626; // Giant's Codex - Discipline
+	public static final int SAFE_ENCHANT_COST_MULTIPLIER = 5;
 	
-	public static int MAX_ENCHANT_LEVEL;
+	/** Cost of one enchant level and the success rate for character levels 76 to 85. */
+	public static class Entry
+	{
+		private final long _sp;
+		private final long _adena;
+		private final int[] _chances = new int[10];
+		
+		public long getSp()
+		{
+			return _sp;
+		}
+		
+		public long getAdena()
+		{
+			return _adena;
+		}
+		
+		public int getChance(int playerLevel)
+		{
+			return playerLevel < 76 ? 0 : _chances[Math.min(playerLevel, 85) - 76];
+		}
+		
+		private Entry(long sp, long adena)
+		{
+			_sp = sp;
+			_adena = adena;
+		}
+	}
 	
-	/**
-	 * Instantiates a new enchant groups table.
-	 */
+	private final Map<Integer, Map<Integer, Entry>> _groups = new HashMap<>();
+	private final Map<SkillHolder, Map<Integer, Integer>> _routes = new ConcurrentHashMap<>(); // skill and level -> route -> group
+	
 	protected EnchantSkillGroupsData()
 	{
 		load();
@@ -41,65 +68,74 @@ public class EnchantSkillGroupsData implements IXmlReader
 	@Override
 	public void load()
 	{
-		_enchantSkillHolders.clear();
+		_groups.clear();
 		parseDatapackFile("data/EnchantSkillGroups.xml");
-		MAX_ENCHANT_LEVEL = _enchantSkillHolders.size();
-		LOGGER.info(getClass().getSimpleName() + ": Loaded " + _enchantSkillHolders.size() + " enchant routes, max enchant set to " + MAX_ENCHANT_LEVEL + ".");
+		LOGGER.info(getClass().getSimpleName() + ": Loaded " + _groups.size() + " enchant cost groups.");
 	}
 	
 	@Override
 	public void parseDocument(Document doc, File f)
 	{
-		forEach(doc, "list", listNode -> forEach(listNode, "enchant", enchantNode ->
+		forEach(doc, "list", listNode -> forEach(listNode, "group", groupNode ->
 		{
-			final EnchantSkillHolder enchantSkillHolder = new EnchantSkillHolder(new StatSet(parseAttributes(enchantNode)));
-			forEach(enchantNode, "sps", spsNode -> forEach(spsNode, "sp", spNode -> enchantSkillHolder.addSp(parseEnum(spNode.getAttributes(), SkillEnchantType.class, "type"), parseInteger(spNode.getAttributes(), "amount"))));
-			forEach(enchantNode, "chances", chancesNode -> forEach(chancesNode, "chance", chanceNode -> enchantSkillHolder.addChance(parseEnum(chanceNode.getAttributes(), SkillEnchantType.class, "type"), parseInteger(chanceNode.getAttributes(), "value"))));
-			forEach(enchantNode, "levelChances", levelChancesNode -> forEach(levelChancesNode, "levelChance", levelChanceNode -> enchantSkillHolder.addLevelChance(parseEnum(levelChanceNode.getAttributes(), SkillEnchantType.class, "type"), parseInteger(levelChanceNode.getAttributes(), "level"), parseInteger(levelChanceNode.getAttributes(), "value"))));
-			forEach(enchantNode, "items", itemsNode -> forEach(itemsNode, "item", itemNode -> enchantSkillHolder.addRequiredItem(parseEnum(itemNode.getAttributes(), SkillEnchantType.class, "type"), new ItemHolder(new StatSet(parseAttributes(itemNode))))));
-			forEach(enchantNode, "exp", expNode -> enchantSkillHolder.addRequiredExp(parseEnum(expNode.getAttributes(), SkillEnchantType.class, "type"), parseLong(expNode.getAttributes(), "amount")));
-			_enchantSkillHolders.put(parseInteger(enchantNode.getAttributes(), "level"), enchantSkillHolder);
+			final Map<Integer, Entry> levels = new HashMap<>();
+			forEach(groupNode, "enchant", enchantNode ->
+			{
+				final Entry entry = new Entry(parseLong(enchantNode.getAttributes(), "sp"), parseLong(enchantNode.getAttributes(), "adena"));
+				for (int i = 0; i < entry._chances.length; i++)
+				{
+					entry._chances[i] = parseInteger(enchantNode.getAttributes(), "chance" + (76 + i), 0);
+				}
+				levels.put(parseInteger(enchantNode.getAttributes(), "level"), entry);
+			});
+			_groups.put(parseInteger(groupNode.getAttributes(), "id"), levels);
 		}));
 	}
 	
-	public void addRouteForSkill(int skillId, int level, int route)
+	public void addRouteForSkill(int skillId, int level, int route, int group)
 	{
-		addRouteForSkill(new SkillHolder(skillId, level), route);
+		_routes.computeIfAbsent(new SkillHolder(skillId, level), k -> new ConcurrentHashMap<>()).put(route, group);
 	}
 	
-	public void addRouteForSkill(SkillHolder holder, int route)
-	{
-		_enchantSkillTrees.computeIfAbsent(holder, k -> new HashSet<>()).add(route);
-	}
-	
+	/**
+	 * @return the first sub level (1001, 2001, ...) of every route of the skill.
+	 */
 	public Set<Integer> getRouteForSkill(int skillId, int level)
 	{
-		return getRouteForSkill(skillId, level, 0);
+		final Map<Integer, Integer> routes = _routes.get(new SkillHolder(skillId, level));
+		if (routes == null)
+		{
+			return Collections.emptySet();
+		}
+		
+		final Set<Integer> result = new TreeSet<>();
+		routes.keySet().forEach(route -> result.add((route * 1000) + 1));
+		return result;
 	}
 	
-	public Set<Integer> getRouteForSkill(int skillId, int level, int subLevel)
+	/**
+	 * @return the highest enchant level of this route, High Five has 30 for most skills and 15 for some.
+	 */
+	public int getMaxEnchantLevel(int skillId, int level, int route)
 	{
-		return getRouteForSkill(new SkillHolder(skillId, level, subLevel));
+		final Map<Integer, Integer> routes = _routes.get(new SkillHolder(skillId, level));
+		final Integer group = routes == null ? null : routes.get(route);
+		return group == null ? 0 : _groups.getOrDefault(group, Collections.emptyMap()).size();
 	}
 	
-	public Set<Integer> getRouteForSkill(SkillHolder holder)
+	/**
+	 * @return the cost of reaching the given sub level, or {@code null} if the skill cannot have it.
+	 */
+	public Entry getEntry(int skillId, int level, int subLevel)
 	{
-		return _enchantSkillTrees.getOrDefault(holder, Collections.emptySet());
+		final Map<Integer, Integer> routes = _routes.get(new SkillHolder(skillId, level));
+		final Integer group = routes == null ? null : routes.get(subLevel / 1000);
+		return group == null ? null : _groups.getOrDefault(group, Collections.emptyMap()).get(subLevel % 1000);
 	}
 	
 	public boolean isEnchantable(Skill skill)
 	{
-		return isEnchantable(new SkillHolder(skill.getId(), skill.getLevel()));
-	}
-	
-	public boolean isEnchantable(SkillHolder holder)
-	{
-		return _enchantSkillTrees.containsKey(holder);
-	}
-	
-	public EnchantSkillHolder getEnchantSkillHolder(int level)
-	{
-		return _enchantSkillHolders.getOrDefault(level, null);
+		return _routes.containsKey(new SkillHolder(skill.getId(), skill.getLevel()));
 	}
 	
 	public static EnchantSkillGroupsData getInstance()

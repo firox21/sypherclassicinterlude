@@ -3006,6 +3006,14 @@
 						<xs:attribute name="levels" type="xs:unsignedByte" use="optional" />
 						<xs:attribute name="fromLevel" type="xs:unsignedByte" use="optional" />
 						<xs:attribute name="usingServerSideName" type="xs:boolean" use="optional" />
+						<xs:attribute name="enchantGroup1" type="xs:unsignedByte" use="optional" />
+						<xs:attribute name="enchantGroup2" type="xs:unsignedByte" use="optional" />
+						<xs:attribute name="enchantGroup3" type="xs:unsignedByte" use="optional" />
+						<xs:attribute name="enchantGroup4" type="xs:unsignedByte" use="optional" />
+						<xs:attribute name="enchantGroup5" type="xs:unsignedByte" use="optional" />
+						<xs:attribute name="enchantGroup6" type="xs:unsignedByte" use="optional" />
+						<xs:attribute name="enchantGroup7" type="xs:unsignedByte" use="optional" />
+						<xs:attribute name="enchantGroup8" type="xs:unsignedByte" use="optional" />
 						<xs:attribute name="displayId" type="xs:unsignedShort" use="optional" />
 					</xs:complexType>
 				</xs:element>

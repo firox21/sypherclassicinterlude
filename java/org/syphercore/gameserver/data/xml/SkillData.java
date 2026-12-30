@@ -298,6 +298,21 @@ public class SkillData implements IXmlReader
 							levels.computeIfAbsent(i, k -> new HashSet<>()).add(0);
 						}
 						
+						// Every level of an enchant route exists, also when it changes nothing but the magic level.
+						for (int route = 1; route <= 8; route++)
+						{
+							final int group = generalSkillInfo.getInt(".enchantGroup" + route, 0);
+							if (group > 0)
+							{
+								EnchantSkillGroupsData.getInstance().addRouteForSkill(generalSkillInfo.getInt(".id"), toLevel, route, group);
+								final int max = EnchantSkillGroupsData.getInstance().getMaxEnchantLevel(generalSkillInfo.getInt(".id"), toLevel, route);
+								for (int i = 1; i <= max; i++)
+								{
+									levels.computeIfAbsent(toLevel, k -> new HashSet<>()).add((route * 1000) + i);
+								}
+							}
+						}
+						
 						skillInfo.forEach((level, subLevelMap) ->
 						{
 							if (level == -1)
@@ -417,10 +432,6 @@ public class SkillData implements IXmlReader
 							
 							_skills.put(getSkillHashCode(skill), skill);
 							_skillsMaxLevel.merge(skill.getId(), skill.getLevel(), Integer::max);
-							if ((skill.getSubLevel() % 1000) == 1)
-							{
-								EnchantSkillGroupsData.getInstance().addRouteForSkill(skill.getId(), skill.getLevel(), skill.getSubLevel());
-							}
 						}));
 					}
 				}
