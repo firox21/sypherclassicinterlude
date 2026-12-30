@@ -51,9 +51,6 @@ final class BufferSets
 	
 	private static final Map<String, List<Integer>> SETS = Map.of("fighter", FIGHTER, "mage", MAGE);
 	
-	// The names show on the buttons of a player's own sets, their order is the order of the clicks.
-	static final List<String> ICONS = List.of("cards", "sword", "blades", "bow", "staff", "shield", "heart", "wolf", "skull", "coins", "castle", "crown");
-	
 	private BufferSets()
 	{
 	}
