@@ -235,6 +235,7 @@ import handlers.playeractions.ServitorSkillUse;
 import handlers.playeractions.ServitorStop;
 import handlers.playeractions.SitStand;
 import handlers.playeractions.SocialAction;
+import handlers.playeractions.NextTargetMode;
 import handlers.playeractions.TacticalSignTarget;
 import handlers.playeractions.TacticalSignUse;
 import handlers.playeractions.TeleportBookmark;
@@ -694,6 +695,7 @@ public class MasterHandler
 			ServitorStop.class,
 			SitStand.class,
 			SocialAction.class,
+			NextTargetMode.class,
 			TacticalSignTarget.class,
 			TacticalSignUse.class,
 			TeleportBookmark.class,
