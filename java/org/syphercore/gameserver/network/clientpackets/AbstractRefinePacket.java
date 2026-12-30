@@ -1,6 +1,7 @@
 package org.syphercore.gameserver.network.clientpackets;
 
 import java.util.Arrays;
+import java.util.function.Predicate;
 
 import org.syphercore.Config;
 import org.syphercore.gameserver.data.xml.VariationData;
@@ -93,7 +94,14 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 		return true;
 	}
 
+	/** Added to the first option id of the result when the server augments again right after: the window then plays the next animation. */
+	public static final int MORE_TO_COME = 1000000;
+
 	public static final boolean doAugment(final Player player, final int targetItemObjId, final int mineralItemObjId, final int feeItemObjId, final long feeCount, final boolean unequip) {
+		return doAugment(player, targetItemObjId, mineralItemObjId, feeItemObjId, feeCount, unequip, augment -> false);
+	}
+
+	public static final boolean doAugment(final Player player, final int targetItemObjId, final int mineralItemObjId, final int feeItemObjId, final long feeCount, final boolean unequip, final Predicate<VariationInstance> moreToCome) {
 		final Item targetItem = player.getInventory().getItemByObjectId(targetItemObjId);
 		if (targetItem == null)
 			return false;
@@ -136,7 +144,7 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 		if (!player.destroyItem("RequestRefine", feeItem, feeCount, null, false))
 			return false;
 		targetItem.setAugmentation(augment, true);
-		player.sendPacket(new ExVariationResult(augment.getOption1Id(), augment.getOption2Id(), true));
+		player.sendPacket(new ExVariationResult(augment.getOption1Id() + (moreToCome.test(augment) ? MORE_TO_COME : 0), augment.getOption2Id(), true));
 		iu.addModifiedItem(targetItem);
 		player.sendInventoryUpdate(iu);
 		return true;

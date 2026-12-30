@@ -8,6 +8,7 @@ import org.syphercore.commons.threads.ThreadPool;
 import org.syphercore.gameserver.data.xml.OptionData;
 import org.syphercore.gameserver.data.xml.VariationData;
 import org.syphercore.gameserver.handler.IBypassHandler;
+import org.syphercore.gameserver.model.VariationInstance;
 import org.syphercore.gameserver.model.actor.Creature;
 import org.syphercore.gameserver.model.actor.Player;
 import org.syphercore.gameserver.model.item.instance.Item;
@@ -35,8 +36,8 @@ public class AutoAugment implements IBypassHandler
 	private static final int PASSIVE = 2;
 	private static final int CHANCE = 4;
 	
-	/** Time between two attempts, so that the window can show each result. */
-	private static final long DELAY = 700;
+	/** Time between two attempts: the window plays its animation at double speed meanwhile. */
+	private static final long DELAY = 1100;
 	
 	/** The running attempt of each player. A new command replaces it. */
 	private final Map<Integer, Run> _runs = new ConcurrentHashMap<>();
@@ -70,7 +71,7 @@ public class AutoAugment implements IBypassHandler
 		@Override
 		public synchronized void run()
 		{
-			if (_stopped || !_player.isOnline() || !attempt(_player, _itemObjId, _mineralId) || (_mask == 0) || isWanted(_player.getInventory().getItemByObjectId(_itemObjId), _mask))
+			if (_stopped || !_player.isOnline() || !attempt(_player, _itemObjId, _mineralId, _mask) || (_mask == 0) || isWanted(_player.getInventory().getItemByObjectId(_itemObjId).getAugmentation(), _mask))
 			{
 				_stopped = true;
 				_runs.remove(_player.getObjectId(), this);
@@ -121,7 +122,7 @@ public class AutoAugment implements IBypassHandler
 	 * Removes the current augmentation, if any, and augments the item once. Nothing is removed unless everything for both steps is there.
 	 * @return {@code true} if the item was augmented
 	 */
-	private static boolean attempt(Player player, int itemObjId, int mineralId)
+	private static boolean attempt(Player player, int itemObjId, int mineralId, int mask)
 	{
 		final Item item = player.getInventory().getItemByObjectId(itemObjId);
 		if (item == null)
@@ -164,7 +165,7 @@ public class AutoAugment implements IBypassHandler
 			player.sendInventoryUpdate(iu);
 		}
 		
-		return AbstractRefinePacket.doAugment(player, itemObjId, mineral.getObjectId(), gemstone.getObjectId(), fee.getItemCount(), true);
+		return AbstractRefinePacket.doAugment(player, itemObjId, mineral.getObjectId(), gemstone.getObjectId(), fee.getItemCount(), true, augment -> (mask != 0) && !isWanted(augment, mask));
 	}
 	
 	/** The window waits for an answer after each request. A failed result closes it. */
@@ -174,17 +175,12 @@ public class AutoAugment implements IBypassHandler
 		return false;
 	}
 	
-	private static boolean isWanted(Item item, int mask)
+	private static boolean isWanted(VariationInstance augment, int mask)
 	{
-		if ((item == null) || !item.isAugmented())
-		{
-			return true;
-		}
-		
 		for (int id : new int[]
 		{
-			item.getAugmentation().getOption1Id(),
-			item.getAugmentation().getOption2Id()
+			augment.getOption1Id(),
+			augment.getOption2Id()
 		})
 		{
 			final Options option = OptionData.getInstance().getOptions(id);
