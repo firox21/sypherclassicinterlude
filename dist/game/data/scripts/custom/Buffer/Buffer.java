@@ -34,7 +34,7 @@ import ai.AbstractNpcAI;
  * Christina, a free buffer in its own frameless window (the client's tutorial window, so DisableTutorial must stay on).<br>
  * Pages are in data/html/CommunityBoard/Custom/christina, their textures in the client file SysTextures/ChristinaV1.utx.<br>
  * Page buttons use "bypass Christina COMMAND": open PAGE, buff SKILL_ID PAGE, all PAGE, auto, set fighter|mage, repeat,
- * save SLOT, use SLOT, icon SLOT, share SLOT, heal PAGE, cancel PAGE, target PAGE.<br>
+ * save SLOT, use SLOT, clear SLOT, rename SLOT, name SLOT TEXT, heal PAGE, cancel PAGE, target PAGE.<br>
  * Every buff lasts {@link #BUFF_SECONDS}. Buffs already on the player are never taken off, only "cancel" (Remove all) removes buffs.
  */
 public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedCommandHandler
@@ -51,7 +51,6 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	private static final String BYPASS = "Christina";
 	private static final String OPEN_COMMAND = "buff";
 	private static final String NAME_COMMAND = "buffname";
-	private static final String CODE_COMMAND = "buffcode";
 	
 	/** Shortest time between two clicks of one player, in milliseconds. */
 	private static final int CLICK_PAUSE = 400;
@@ -143,8 +142,7 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		return new String[]
 		{
 			OPEN_COMMAND,
-			NAME_COMMAND,
-			CODE_COMMAND
+			NAME_COMMAND
 		};
 	}
 	
@@ -161,10 +159,6 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		{
 			BufferSlots.rename(player, text);
 		}
-		else if (command.equals(CODE_COMMAND))
-		{
-			BufferSlots.load(player, text);
-		}
 		showPage(player, "main");
 		return true;
 	}
@@ -178,7 +172,17 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		}
 		
 		final String[] args = command.trim().split("\\s+");
-		if (args.length > 1)
+		if ((args.length > 2) && args[1].equals("name"))
+		{
+			// The new name can have spaces. An empty box keeps the old name.
+			final String[] parts = command.trim().split("\\s+", 3);
+			if (parts[2].split("\\s+").length > 1)
+			{
+				BufferSlots.rename(player, parts[2]);
+			}
+			showPage(player, "main");
+		}
+		else if (args.length > 1)
 		{
 			run(player, args[1], args.length > 2 ? args[2] : "", args.length > 3 ? args[3] : "main");
 		}
@@ -200,10 +204,9 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 				showPage(player, value);
 				return;
 			}
-			case "icon":
+			case "rename":
 			{
-				BufferSlots.changeIcon(player, parseNumber(value));
-				showPage(player, "main");
+				showPage(player, "main", parseNumber(value));
 				return;
 			}
 			case "repeat":
@@ -252,7 +255,7 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 			}
 			case "save":
 			case "use":
-			case "share":
+			case "clear":
 			{
 				// An empty set has one wide "Save" button made of the three cells, so all three save it.
 				if (emptySlot || action.equals("save"))
@@ -265,7 +268,7 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 				}
 				else
 				{
-					BufferSlots.share(player, parseNumber(value));
+					clearSlot(player, parseNumber(value));
 				}
 				showPage(player, "main");
 				break;
@@ -288,7 +291,7 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	
 	private static boolean isSlotAction(String action)
 	{
-		return action.equals("save") || action.equals("use") || action.equals("share");
+		return action.equals("save") || action.equals("use") || action.equals("clear");
 	}
 	
 	/** Christina works everywhere on the map, only the state of the player counts. Tells the player why when she refuses. */
@@ -359,6 +362,12 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 	
 	private void showPage(Player player, String page)
 	{
+		showPage(player, page, 0);
+	}
+	
+	/** @param renamed the set whose name is shown as a text box, 0 for none */
+	private void showPage(Player player, String page, int renamed)
+	{
 		final String path = HTML_PATH + (BufferSets.isPage(page) ? page : "main") + ".html";
 		String html = HtmCache.getInstance().getHtm(player, path);
 		if (html == null)
@@ -377,7 +386,7 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		html = html.replace(".Set_" + BufferSets.getSetFor(player) + "\"", ".Set_" + BufferSets.getSetFor(player) + "_on\"");
 		for (int slot = 1; slot <= BufferSlots.COUNT; slot++)
 		{
-			html = fillSlot(html, player, slot);
+			html = fillSlot(html, player, slot, slot == renamed);
 		}
 		
 		// Cards of active buffs use their lit texture and end with the minutes left.
@@ -400,15 +409,16 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 		return html.replace("%" + name + "s%", count + " / " + max).replace("%" + name + "bar%", getBarWidth(count, max)).replace("%" + name + "art%", count >= max ? "BarFull" : "Bar");
 	}
 	
-	/** An empty set has one wide button that saves, a saved one can be taken, shared or saved again. */
-	private static String fillSlot(String html, Player player, int slot)
+	/** An empty set has one wide button that saves, a saved one can be taken, cleared or saved again. A click on the name changes it. */
+	private static String fillSlot(String html, Player player, int slot, boolean renamed)
 	{
 		final int count = BufferSlots.read(player, slot).size();
-		return html.replace("%name" + slot + "%", BufferSlots.getName(player, slot)) //
-			.replace("%slot" + slot + "%", count == 0 ? "Empty" : count + " buffs") //
-			.replace("%icon" + slot + "%", "Icon_" + BufferSlots.getIcon(player, slot)) //
+		final String name = renamed ? "<edit var=\"setname\" width=78 height=12>" : "<a action=\"bypass " + BYPASS + " rename " + slot + "\"><font color=\"F1F3F8\">" + BufferSlots.getName(player, slot) + "</font></a>";
+		final String info = renamed ? "<a action=\"bypass " + BYPASS + " name " + slot + " $setname\">OK</a>" : "<font color=\"9AA3B8\">" + (count == 0 ? "Empty" : count + " buffs") + "</font>";
+		return html.replace("%name" + slot + "%", name) //
+			.replace("%slot" + slot + "%", info) //
 			.replace("%use" + slot + "%", count == 0 ? "UseEmpty" : "Use") //
-			.replace("%share" + slot + "%", count == 0 ? "ShareEmpty" : "Share") //
+			.replace("%clear" + slot + "%", count == 0 ? "ShareEmpty" : "Share") // The client file draws an X on "Share".
 			.replace("%save" + slot + "%", count == 0 ? "SaveEmpty" : "Save");
 	}
 	
@@ -614,6 +624,24 @@ public class Buffer extends AbstractNpcAI implements IBypassHandler, IVoicedComm
 			return;
 		}
 		report(player, castAll(player, getTargets(player), ids));
+	}
+	
+	/** Makes the set unsaved again, with its first name. */
+	private void clearSlot(Player player, int slot)
+	{
+		if (!BufferSlots.isSlot(slot))
+		{
+			return;
+		}
+		
+		final String name = BufferSlots.getName(player, slot);
+		BufferSlots.clear(player, slot);
+		// "Repeat" must not save the cleared set again.
+		if (player.getVariables().getString(LAST_VARIABLE, "").equals("use " + slot))
+		{
+			player.getVariables().remove(LAST_VARIABLE);
+		}
+		player.sendMessage(name + " was cleared.");
 	}
 	
 	private void switchTarget(Player player)
