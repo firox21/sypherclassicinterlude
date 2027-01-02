@@ -179,6 +179,11 @@ public class HomeBoard implements IParseBoardHandler {
 			}
 		}
 
+		if ((command.startsWith("_bbsservice") || command.startsWith("_bbstop;services/")) && !player.isInsideZone(ZoneId.PEACE)) {
+			player.sendMessage("Services can only be used in a peaceful zone.");
+			return false;
+		}
+
 		// Old custom conditions check move to here
 		if ((Config.COMMUNITYBOARD_COMBAT_DISABLED || SERVICE_COMMANDS.stream().anyMatch(command::startsWith)) && COMBAT_CHECK.test(command, player)) {
 			player.sendMessage("You can't use the Community Board right now.");
@@ -443,7 +448,7 @@ public class HomeBoard implements IParseBoardHandler {
 
 	/** @return true if the player may use the services that NPCs normally give */
 	private static final boolean canUseServices(final Player player) {
-		return !(COMBAT_CHECK.test("_bbsservice", player) || player.isJailed() || player.hasItemRequest() || player.isProcessingTransaction() || (player.getActiveTradeList() != null));
+		return player.isInsideZone(ZoneId.PEACE) && !(COMBAT_CHECK.test("_bbsservice", player) || player.isJailed() || player.hasItemRequest() || player.isProcessingTransaction() || (player.getActiveTradeList() != null));
 	}
 
 	/**
