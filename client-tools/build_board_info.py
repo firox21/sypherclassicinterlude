@@ -7,7 +7,7 @@ def wr(p,t):
 def one(t,a,b):
     assert t.count(a)==1,(t.count(a),a);return t.replace(a,b)
 B='back="L2UI_CT1.%s_Down" fore="L2UI_CT1.%s"'
-info=['Server Rates','Quest Rates','Profession','Subclass','Noblesse','Olympiad','Enchant Rates','Augmentation','Epic Jewels','Masterwork Items','Cloaks','Sypher Shirt','Autofarm','Visual Armorsets']
+info=['Server Rates','Quest Rates','Profession','Subclass','Noblesse','Olympiad','Enchant Rates','Augmentation','Magic Critical Rate','Epic Jewels','Masterwork Items','Cloaks','Sypher Shirt','Autofarm','Visual Armorsets']
 fn=lambda n:'info/'+n.lower().replace('-','').replace(' ','_')+'.html'
 # info pages, in the style of the user's pictures: small gold title, line, gold headings, muted labels with white values
 W=530

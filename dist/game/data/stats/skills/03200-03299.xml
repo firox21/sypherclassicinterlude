@@ -2039,8 +2039,19 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<effects>
 			<effect name="MagicCriticalRate">
-				<amount>4</amount>
-				<mode>DIFF</mode>
+				<amount>
+					<value level="1">20</value>
+					<value level="2">23</value>
+					<value level="3">27</value>
+					<value level="4">30</value>
+					<value level="5">33</value>
+					<value level="6">37</value>
+					<value level="7">40</value>
+					<value level="8">43</value>
+					<value level="9">47</value>
+					<value level="10">50</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
