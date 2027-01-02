@@ -83,3 +83,6 @@ Right click to toggle potions, percentages saved with OK. Run once on the curren
 
 ## fix_mana_potion_icon.py
 Picture for the Mana Potion buff (skill 26030) in Skillgrp_Classic.dat. Run on the current files. Result: ../potion-icons.
+
+## xp-lock/ (lock on the XP bar)
+Adds the window XpLockWnd: an open and a closed lock right of the letters XP. It sends the server's own `.expoff` and `.expon`, so the server needs no change. Run `xp-lock/build_xplock_u.py` and `xp-lock/build_xplock_x.py` on the player's current Interface.u and Interface.xdat (without the lock). The window count in Interface.xdat is now at offset 21730, not 21708. Result and originals: ../xp-lock.
