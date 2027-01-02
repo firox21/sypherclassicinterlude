@@ -638,6 +638,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="DispelByCategory">
 				<slot>DEBUFF</slot>
@@ -671,6 +672,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="MagicCriticalDamage">
 				<amount>25</amount>
@@ -702,6 +704,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="CriticalDamage">
 				<amount>25</amount>
@@ -741,6 +744,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="PhysicalDefence">
 				<amount>1000</amount>
@@ -780,6 +784,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="DamageBlock">
 				<type>BLOCK_HP</type>
