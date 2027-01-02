@@ -29,6 +29,7 @@ import org.syphercore.gameserver.handler.AffectScopeHandler;
 import org.syphercore.gameserver.handler.IAffectScopeHandler;
 import org.syphercore.gameserver.handler.ITargetTypeHandler;
 import org.syphercore.gameserver.handler.TargetHandler;
+import org.syphercore.gameserver.model.BuffLock;
 import org.syphercore.gameserver.model.StatSet;
 import org.syphercore.gameserver.model.WorldObject;
 import org.syphercore.gameserver.model.actor.Creature;
@@ -1305,7 +1306,8 @@ public class Skill implements IIdentifiable
 			return;
 		}
 		
-		boolean addContinuousEffects = !passive && (_operateType.isToggle() || (_operateType.isContinuous() && Formulas.calcEffectSuccess(effector, effected, this)));
+		// A buff lock refuses only the lasting part, so heals still work.
+		boolean addContinuousEffects = !passive && !BuffLock.isRefused(effector, effected, this) && (_operateType.isToggle() || (_operateType.isContinuous() && Formulas.calcEffectSuccess(effector, effected, this)));
 		if (!self && !passive)
 		{
 			final BuffInfo info = new BuffInfo(effector, effected, this, !instant, item, null);

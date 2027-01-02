@@ -12,6 +12,7 @@ import org.syphercore.gameserver.handler.CommunityBoardHandler;
 import org.syphercore.gameserver.handler.IBypassHandler;
 import org.syphercore.gameserver.instancemanager.CaptchaManager;
 import org.syphercore.gameserver.instancemanager.FishingChampionshipManager;
+import org.syphercore.gameserver.model.BuffLock;
 import org.syphercore.gameserver.model.World;
 import org.syphercore.gameserver.model.WorldObject;
 import org.syphercore.gameserver.model.actor.Npc;
@@ -70,6 +71,13 @@ public class RequestBypassToServer extends ClientPacket {
 				return;
 			}
 			player.setAutoMacroActive(_command.endsWith(" 1"));
+			return;
+		}
+		
+		// The lock button on the buff bar. Also ahead of the flood protector, so that no click is lost.
+		if (_command.equals("bufflock"))
+		{
+			BuffLock.next(player);
 			return;
 		}
 		
