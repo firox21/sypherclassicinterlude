@@ -1217,7 +1217,7 @@
 		</skills>
 		<stats>
 			<stat type="mDef">71</stat>
-			<stat type="maxMp">31</stat>
+			<stat type="maxMp">37</stat>
 		</stats>
 	</item>
 	<item id="6657" name="Necklace of Valakas" type="Armor">
@@ -1238,7 +1238,7 @@
 		</skills>
 		<stats>
 			<stat type="mDef">95</stat>
-			<stat type="maxMp">42</stat>
+			<stat type="maxMp">50</stat>
 		</stats>
 	</item>
 	<item id="6658" name="Ring of Baium" type="Armor">
