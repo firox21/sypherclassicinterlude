@@ -3,7 +3,7 @@ package org.syphercore.gameserver.network.clientpackets;
 import java.util.Arrays;
 import java.util.function.Predicate;
 
-import org.syphercore.gameserver.taskmanagers.AttackStanceTaskManager;
+import org.syphercore.gameserver.taskmanager.AttackStanceTaskManager;
 import org.syphercore.Config;
 import org.syphercore.gameserver.data.xml.VariationData;
 import org.syphercore.gameserver.enums.ItemLocation;
