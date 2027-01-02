@@ -26,13 +26,12 @@ def page(name, *body):
     print(name, len(t))
 
 def skills(title, rows):
+    # One table per skill and a gap table after it: the client counts neither the picture height nor gap rows inside one table.
     out = ''
     for icon, name, desc in rows:
-        lines = textwrap.wrap(desc, 58)
-        out += (f'<tr><td width=10></td><td width=40 valign=top><img src="SypherAugment.{icon}" width=32 height=32></td>'
-                f'<td width=110 valign=top>{white(name)}</td><td width=370 valign=top><font color="B09979">' + '<br1>'.join(lines) + '</font></td></tr>'
-                f'<tr><td height={max(8, 40 - 14 * len(lines) if len(lines) > 2 else 8)}></td></tr>')
-    return head(title) + tab(out) + gap(8)
+        out += tab(f'<tr><td width=10></td><td width=40 height=36 valign=top><img src="SypherAugment.{icon}" width=32 height=32></td>'
+                   f'<td width=110 valign=top>{white(name)}</td><td width=370 valign=top><font color="B09979">' + '<br1>'.join(textwrap.wrap(desc, 58)) + '</font></td></tr>') + gap(12)
+    return head(title) + out + gap(8)
 
 # ---- overview ----
 def pairs(rows, w=150):
