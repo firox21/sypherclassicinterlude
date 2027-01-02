@@ -1684,22 +1684,25 @@
 			<stat type="pDef">20</stat>
 		</stats>
 	</item>
-	<item id="13687" name="Knight's Cloak" type="Armor">
-		<!-- Cloak with luxurious embroidery. Dark Resistance +30. Can be worn by Barons or higher ranks of the clan that owns a castle. When an armor set above the Dynasty level is worn, the Sealed Cloak Slot will be open so that the cloak can be equipped. Cannot be enchanted, augmented, or assigned an attribute. Cannot be transferred between servers. -->
+	<item id="13687" name="Silver Cloak" type="Armor">
+		<!-- CON +1, PvE Damage +25%. -->
 		<set name="icon" val="icon.vesper_cloack_i00" />
 		<set name="default_action" val="EQUIP" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="bodypart" val="back" />
-		<set name="is_oly_restricted" val="true" />
 		<set name="commissionItemType" val="CLOAK" />
 		<set name="immediate_effect" val="true" />
 		<set name="weight" val="0" />
 		<set name="material" val="CLOTH" />
+		<set name="crystal_type" val="B" />
 		<stats>
-			<stat type="pDef">1</stat>
+			<stat type="pDef">20</stat>
 		</stats>
+		<skills>
+			<skill id="55813" level="1" /> <!-- Silver Cloak -->
+		</skills>
 	</item>
 	<item id="13688" name="Knight's Cloak (Light Armor)" type="Armor">
 		<!-- Cloak with luxurious embroidery. Dark Resistance +30, and Can be worn by Barons or higher ranks of the clan that owns a castle. When the entire Vesper Noble or Dynasty set is worn, the Sealed Cloak Slot will be open and one can now wear the cloak. The cloak is exclusively for Bow Masters and Dagger Masters excluding Kamaels. Cannot be enchanted, augmented, or assigned an attribute. Cannot be transferred between servers. -->
