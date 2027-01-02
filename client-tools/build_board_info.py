@@ -7,7 +7,7 @@ def wr(p,t):
 def one(t,a,b):
     assert t.count(a)==1,(t.count(a),a);return t.replace(a,b)
 B='back="L2UI_CT1.%s_Down" fore="L2UI_CT1.%s"'
-info=['Server Rates','Quest Rates','Profession','Subclass','Noblesse','Olympiad','Enchant Rates','Augmentation Rates','Epic Jewels','Masterwork Items','Cloaks','Sypher Shirt','Autofarm','Visual Armorsets']
+info=['Server Rates','Quest Rates','Profession','Subclass','Noblesse','Olympiad','Enchant Rates','Augmentation','Epic Jewels','Masterwork Items','Cloaks','Sypher Shirt','Autofarm','Visual Armorsets']
 fn=lambda n:'info/'+n.lower().replace('-','').replace(' ','_')+'.html'
 # info pages, in the style of the user's pictures: small gold title, line, gold headings, muted labels with white values
 W=530
@@ -63,11 +63,7 @@ page('Enchant Rates',
  rates('Armor (not full body) and Accessory',[('From +0 to +3','100%')]+[(f'From +{k+2} to +{k+3}',A[k]) for k in range(1,8)]),
  rates('Armor (full body)',[('From +0 to +4','100%')]+[(f'From +{k+3} to +{k+4}',A[k]) for k in range(1,7)]),
  sec('If it fails',('Normal scroll','the item breaks into crystals'),('Blessed scroll','the item stays and goes back to +0')))
-page('Augmentation Rates',
- rates('Skill chance',[('Normal Life Stone','1%'),('Mid Life Stone','2.5%'),('High Life Stone','5%'),('Top Life Stone','10%')]),
- sec('General Information','The {grade} of the Life Stone sets the chance. Its level does not change it.','A skill can be active, passive or a chance skill. Without a skill you get only stats.','Augmented weapons cannot be traded.','Hero weapons and boss jewels cannot be augmented.'),
- sec('Price',('C grade weapon','20 Gemstone (D-grade)'),('B grade weapon','30 Gemstone (D-grade)'),('A grade weapon','20 Gemstone (C-grade)'),('S grade weapon','25 Gemstone (C-grade)')),
- sec('Removing an augmentation',('C grade weapon','95,000 - 210,000 Adena'),('B grade weapon','240,000 - 270,000 Adena'),('A grade weapon','330,000 - 420,000 Adena'),('S grade weapon','480,000 Adena')))
+# the Augmentation pages: build_augment_page.py
 J=[('Ring of Queen Ant','Queen Ant','24h (+/- 4h)','Poison 30%, Hold 20%, Accuracy +2, Critical Damage +15%'),
 ('Ring of Core','Core','36h (+/- 4h)','Poison 20%, Accuracy +1'),
 ('Earring of Orfen','Orfen','36h (+/- 4h)','Bleed 20%, received heal +6%, INT +1'),
