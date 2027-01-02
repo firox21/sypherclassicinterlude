@@ -317,7 +317,6 @@ import handlers.usercommandhandlers.SkinToggleCommand;
 import handlers.usercommandhandlers.Time;
 import handlers.usercommandhandlers.Unstuck;
 import handlers.voicedcommandhandlers.AutoPlay;
-import handlers.voicedcommandhandlers.AutoPotion;
 import handlers.voicedcommandhandlers.Banking;
 import handlers.voicedcommandhandlers.ChangePassword;
 import handlers.voicedcommandhandlers.ChatAdmin;
@@ -612,7 +611,6 @@ public class MasterHandler
 			Config.ENABLE_OFFLINE_COMMAND && (Config.OFFLINE_TRADE_ENABLE || Config.OFFLINE_CRAFT_ENABLE) ? Offline.class : null,
 			Config.ENABLE_ONLINE_COMMAND ? Online.class : null,
 			Config.PREMIUM_SYSTEM_ENABLED ? Premium.class : null,
-			Config.AUTO_POTIONS_ENABLED ? AutoPotion.class : null,
 			Config.CUSTOM_VOTE_ENABLE ? VoteSystem.class : null,
 			EventRegistration.class,
 		},

@@ -318,7 +318,7 @@ function ShowCounter(int nType, int nDigits, string sCount)
 	}
 }
 
-function OnClickItem(string strID, int index)
+function OnRClickItem(string strID, int index)
 {
 	local int nType;
 
@@ -359,8 +359,12 @@ function OnClickButton(string strID)
 			}
 			break;
 		case "PotionOkButton":
+			nPercent[1] = GetSliderCtrlHandle("AutoPotionWnd.AutoPotionConfigWnd.PotionSlider1").GetCurrentTick();
+			nPercent[2] = GetSliderCtrlHandle("AutoPotionWnd.AutoPotionConfigWnd.PotionSlider2").GetCurrentTick();
+			nPercent[3] = GetSliderCtrlHandle("AutoPotionWnd.AutoPotionConfigWnd.PotionSlider3").GetCurrentTick();
 			ConfigWnd.HideWindow();
-			SendLater();
+			SaveSettings();
+			SendSettings();
 			break;
 	}
 }
@@ -382,13 +386,7 @@ function OnModifyCurrentTickSliderCtrl(string strID, int iCurrentTick)
 	{
 		iCurrentTick = 100;
 	}
-	if (nPercent[nType] == iCurrentTick)
-	{
-		return;
-	}
-	nPercent[nType] = iCurrentTick;
-	ShowPercent(nType);
-	SendLater();
+	GetTextBoxHandle("AutoPotionWnd.AutoPotionConfigWnd.PotionValue" $ String(nType)).SetText("< " $ String(iCurrentTick) $ "%");
 }
 
 function ShowPercents()
