@@ -1,6 +1,5 @@
 package org.syphercore.gameserver.network.serverpackets;
 
-import org.syphercore.Config;
 import org.syphercore.commons.network.WritableBuffer;
 import org.syphercore.gameserver.network.GameClient;
 import org.syphercore.gameserver.network.ServerPackets;
@@ -28,10 +27,7 @@ public class ShortBuffStatusUpdate extends ServerPacket
 		ServerPackets.SHORT_BUFF_STATUS_UPDATE.writeId(this, buffer);
 		buffer.writeInt(_skillId);
 		buffer.writeShort(_skillLevel);
-		if (Config.ABNORMAL_SEND_SUB_LEVEL)
-		{
-			buffer.writeShort(_skillSubLevel);
-		}
+		buffer.writeShort(_skillSubLevel); // The client always reads it here, unlike in AbnormalStatusUpdate.
 		buffer.writeInt(_duration);
 	}
 }
