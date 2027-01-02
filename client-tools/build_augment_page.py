@@ -151,7 +151,27 @@ page('augmentation_passive.html',
         ('skill1397', 'Skill Clarity', 'MP use of physical skills -4-10%.'),
         ('skill1397', 'Spell Clarity', 'MP use of magic skills -10-20%.'),
         ('skill1397', 'Music Clarity', 'MP use of songs and dances -4-10%.'),
-        ('skill1397', 'Clarity', 'MP use of all skills -4-10%.')]),
+        ('skill1397', 'Clarity', 'MP use of all skills -4-10%.')]))
+
+# ---- chance ----
+page('augmentation_chance.html',
+    text(white('Skills that go off by chance. While you attack, they work on your target:'),
+         white('physical hit ') + gold('1%') + white(', critical hit ') + gold('5%') + white(', magic attack ') + gold('2%') + white('. Reuse 30 sec.'),
+         white('Every attack skill exists in all three kinds.'),
+         white('Others go off when you are hit; their chance is on each line.')), gap(12),
+    skills('While you attack', [
+        ('skill0092', 'Stun', 'Shock for 10 sec.'),
+        ('skill1201', 'Hold', 'Holds the target in place for 15 sec.'),
+        ('skill1069', 'Sleep', 'Sleep for 15 sec.'),
+        ('skill1170', 'Paralyze', 'Speed, Atk. Spd. and Casting Spd. -50% for 15 sec.'),
+        ('skill1540', 'Medusa', 'Petrifies the target for 10 sec.'),
+        ('skill1169', 'Fear', 'The target flees for 10 sec.'),
+        ('skill1206', 'Winter', 'Atk. Spd. -23% for 15 sec.'),
+        ('skill0129', 'Poison', 'Damage over time for 30 sec. Power 41-63.'),
+        ('skill0096', 'Bleed', 'Damage over time for 20 sec. Power 44-67.'),
+        ('skill1064', 'Silence', 'Blocks magic skills for 10 sec.'),
+        ('skill1336', 'Doom', 'Blocks physical and magic skills for 10 sec.'),
+        ('skill1398', 'Mana Burn', "Burns the target's MP. Power 49-88.")]),
     skills('Helps you when you are hit', [
         ('skill1011', 'Heal', own(2, 'restores HP, power 308-552.')),
         ('skill1306', 'Ritual', own(2, 'restores 264-473 CP.')),
@@ -185,22 +205,3 @@ page('augmentation_passive.html',
         ('skill0096', 'Bleed', own(4, 'bleed for 20 sec, power 44-67.')),
         ('skill1064', 'Silence', own(4, 'blocks magic skills for 10 sec.')),
         ('skill1336', 'Doom', own(4, 'blocks all skills for 10 sec.'))]))
-
-# ---- chance ----
-page('augmentation_chance.html',
-    text(white('These work on the target while you attack. The chance depends on the kind:'),
-         white('physical hit ') + gold('1%') + white(', critical hit ') + gold('5%') + white(', magic attack ') + gold('2%') + white('. Reuse 30 sec.'),
-         white('Every skill below exists in all three kinds.')), gap(12),
-    skills('Chance Skills', [
-        ('skill0092', 'Stun', 'Shock for 10 sec.'),
-        ('skill1201', 'Hold', 'Holds the target in place for 15 sec.'),
-        ('skill1069', 'Sleep', 'Sleep for 15 sec.'),
-        ('skill1170', 'Paralyze', 'Speed, Atk. Spd. and Casting Spd. -50% for 15 sec.'),
-        ('skill1540', 'Medusa', 'Petrifies the target for 10 sec.'),
-        ('skill1169', 'Fear', 'The target flees for 10 sec.'),
-        ('skill1206', 'Winter', 'Atk. Spd. -23% for 15 sec.'),
-        ('skill0129', 'Poison', 'Damage over time for 30 sec. Power 41-63.'),
-        ('skill0096', 'Bleed', 'Damage over time for 20 sec. Power 44-67.'),
-        ('skill1064', 'Silence', 'Blocks magic skills for 10 sec.'),
-        ('skill1336', 'Doom', 'Blocks physical and magic skills for 10 sec.'),
-        ('skill1398', 'Mana Burn', "Burns the target's MP. Power 49-88.")]))

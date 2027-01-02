@@ -184,12 +184,18 @@ public class AutoAugment implements IBypassHandler
 		})
 		{
 			final Options option = OptionData.getInstance().getOptions(id);
-			if ((((mask & ACTIVE) != 0) && option.hasActiveSkills()) || (((mask & PASSIVE) != 0) && option.hasPassiveSkills()) || (((mask & CHANCE) != 0) && option.hasActivationSkills()))
+			if ((((mask & ACTIVE) != 0) && option.hasActiveSkills()) || (((mask & PASSIVE) != 0) && option.hasPassiveSkills() && !isHitSkill(option)) || (((mask & CHANCE) != 0) && (option.hasActivationSkills() || isHitSkill(option))))
 			{
 				return true;
 			}
 		}
 		return false;
+	}
+	
+	/** Skills 3207 - 3237 are passive for the server but go off by chance when their owner is hit: players know them as chance skills. */
+	private static boolean isHitSkill(Options option)
+	{
+		return option.hasPassiveSkills() && option.getPassiveSkills().stream().anyMatch(skill -> (skill.getId() >= 3207) && (skill.getId() <= 3237));
 	}
 	
 	@Override
