@@ -450,6 +450,8 @@
 		<set name="material" val="LIQUID" />
 		<set name="weight" val="180" />
 		<set name="price" val="2000" />
+		<set name="reuse_delay" val="10000" />
+		<set name="shared_reuse_group" val="108" />
 		<set name="is_stackable" val="true" />
 		<set name="is_oly_restricted" val="true" />
 		<set name="is_event_restricted" val="true" />

@@ -1092,7 +1092,15 @@ public class EffectList
 							{
 								if (info.getSkill().isHealingPotionSkill())
 								{
-									shortBuffStatusUpdate(info);
+									// The client has one short buff slot. Mana potions go to the buff list, so both potions are visible.
+									if (info.getSkill().getAbnormalType() == AbnormalType.MP_RECOVER)
+									{
+										asu.ifPresent(a -> a.addSkill(info));
+									}
+									else
+									{
+										shortBuffStatusUpdate(info);
+									}
 								}
 								else if (info.isDisplayedForEffected())
 								{

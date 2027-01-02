@@ -819,7 +819,7 @@
 		</effects>
 	</skill>
 	<skill id="26030" toLevel="1" name="Mana Potion">
-		<icon>icon.etc_potion_blue_i00</icon>
+		<icon>icon.etc_reagent_blue_i00</icon>
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>9</abnormalTime>

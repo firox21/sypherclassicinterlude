@@ -80,3 +80,6 @@ Item counts in the bottom left, bold with a black outline. `patch_item_counts.py
 
 ## patch_auto_potion_rclick.py
 Right click to toggle potions, percentages saved with OK. Run once on the current Interface.u (see the file top).
+
+## fix_mana_potion_icon.py
+Picture for the Mana Potion buff (skill 26030) in Skillgrp_Classic.dat. Run on the current files. Result: ../potion-icons.
