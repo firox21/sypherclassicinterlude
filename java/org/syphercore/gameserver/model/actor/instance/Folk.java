@@ -16,7 +16,6 @@ import org.syphercore.gameserver.model.actor.status.FolkStatus;
 import org.syphercore.gameserver.model.actor.templates.NpcTemplate;
 import org.syphercore.gameserver.network.SystemMessageId;
 import org.syphercore.gameserver.network.serverpackets.ExAcquirableSkillListByClass;
-import org.syphercore.gameserver.network.serverpackets.ExEnchantSkillList;
 import org.syphercore.gameserver.network.serverpackets.NpcHtmlMessage;
 import org.syphercore.gameserver.network.serverpackets.SystemMessage;
 
@@ -125,7 +124,8 @@ public class Folk extends Npc
 			return;
 		}
 		
-		final ExEnchantSkillList esl = new ExEnchantSkillList(player, 0);
-		esl.showHtml(player, this);
+		final NpcHtmlMessage html = new NpcHtmlMessage(getObjectId());
+		html.setHtml("<html><body>Skill enchanting is done in your Skills window: open it and press Enchant Skill.</body></html>");
+		player.sendPacket(html);
 	}
 }

@@ -353,7 +353,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<operateType>A2</operateType>
 		<reuseDelay>14400000</reuseDelay>
@@ -384,7 +385,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<operateType>A2</operateType>
 		<reuseDelay>14400000</reuseDelay>
@@ -418,7 +420,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="CanUntransform" />
+			<condition name="CanUntransform"/>
 		</conditions>
 		<effects>
 			<effect name="DispelBySlot">
@@ -430,9 +432,11 @@
 		<!-- Summons between 700 and 2800 silver bolts. Consumes 1 B-grade Crystal. -->
 		<icon>icon.skill0620</icon>
 		<hitTime>3000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>1460</itemConsumeId> <!-- Crystal (B-Grade) -->
+		<itemConsumeId>1460</itemConsumeId>
+		<!-- Crystal (B-Grade) -->
 		<magicLevel>52</magicLevel>
 		<mpConsume>366</mpConsume>
 		<operateType>A1</operateType>
@@ -450,13 +454,16 @@
 			<effect name="RestorationRandom">
 				<items>
 					<item chance="30">
-						<item id="9635" count="700" /> <!-- Silver Bolt -->
+						<item id="9635" count="700"/>
+						<!-- Silver Bolt -->
 					</item>
 					<item chance="50">
-						<item id="9635" count="1400" /> <!-- Silver Bolt -->
+						<item id="9635" count="1400"/>
+						<!-- Silver Bolt -->
 					</item>
 					<item chance="20">
-						<item id="9635" count="2800" /> <!-- Silver Bolt -->
+						<item id="9635" count="2800"/>
+						<!-- Silver Bolt -->
 					</item>
 				</items>
 			</effect>
@@ -466,7 +473,8 @@
 		<!-- Creates a bolt to be used with a special skill. -->
 		<icon>icon.skill0621</icon>
 		<hitTime>3000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>43</magicLevel>
 		<mpConsume>38</mpConsume>
 		<operateType>A1</operateType>
@@ -571,7 +579,7 @@
 		<affectScope>SINGLE</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 	</skill>
-	<skill id="625" toLevel="1" name="Soul Gathering">
+	<skill id="625" toLevel="1" name="Soul Gathering" enchantGroup1="1" enchantGroup2="1">
 		<!-- Gathers in nearby souls. Up to 8 souls can be absorbed at once. Consumes 10 Spirit Ore. -->
 		<!-- Level 1 - SubLevel 1001 (+ 4 Cost): Gathers in nearby souls. Up to 8 souls can be absorbed at once. Consumes 10 Spirit Ore. -->
 		<!-- Level 1 - SubLevel 1002 (+ 3 Cost): Gathers in nearby souls. Up to 8 souls can be absorbed at once. Consumes 10 Spirit Ore. -->
@@ -638,7 +646,8 @@
 		<hitTime>1500</hitTime>
 		<hpConsume>200</hpConsume>
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
+		<!-- Spirit Ore -->
 		<magicLevel>46</magicLevel>
 		<operateType>A1</operateType>
 		<reuseDelay>1800000</reuseDelay>
@@ -647,15 +656,58 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="OpSoulMax" />
+			<condition name="OpSoulMax"/>
 		</conditions>
 		<effects>
 			<effect name="FocusSouls">
 				<charge>50</charge>
 			</effect>
 		</effects>
+		<hpConsume>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1003">{199 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1004" toSubLevel="1006">{189 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1007" toSubLevel="1009">{179 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1012">{169 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1013" toSubLevel="1015">{159 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1016" toSubLevel="1018">{149 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1019" toSubLevel="1021">{139 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1022" toSubLevel="1024">{129 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1025" toSubLevel="1027">{119 + (subIndex * -3)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1028" toSubLevel="1030">{109 + (subIndex * -3)}</value>
+		</hpConsume>
+		<magicLevel>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
+		<reuseDelay>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2001" toSubLevel="2001">1770000</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2002" toSubLevel="2003">1710000</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2004" toSubLevel="2011">{1710000 + (subIndex * -30000)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2012" toSubLevel="2013">1410000</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2014" toSubLevel="2021">{1410000 + (subIndex * -30000)}</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2022" toSubLevel="2023">1110000</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="2024" toSubLevel="2030">{1110000 + (subIndex * -30000)}</value>
+		</reuseDelay>
 	</skill>
-	<skill id="626" toLevel="4" name="Critical Sense">
+	<skill id="626" toLevel="4" name="Critical Sense" enchantGroup1="1" enchantGroup2="1">
 		<!-- Level 1: Increases Critical Rate by 10% and Critical Damage by 111. -->
 		<!-- Level 2: Increases Critical Rate by 15% and Critical Damage by 177. -->
 		<!-- Level 3: Increases Critical Rate by 20% and Critical Damage by 253. -->
@@ -738,6 +790,17 @@
 					<value level="4">317</value>
 				</amount>
 				<mode>DIFF</mode>
+				<amount>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2001" toSubLevel="2001">322</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2002" toSubLevel="2002">327</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2003" toSubLevel="2006">{326 + (subIndex * 5)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2007" toSubLevel="2010">{345 + (subIndex * 5)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2011" toSubLevel="2014">{364 + (subIndex * 5)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2015" toSubLevel="2018">{383 + (subIndex * 5)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2019" toSubLevel="2022">{402 + (subIndex * 5)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2023" toSubLevel="2026">{421 + (subIndex * 5)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="2027" toSubLevel="2030">{440 + (subIndex * 5)}</value>
+				</amount>
 			</effect>
 			<effect name="CriticalRate">
 				<amount>
@@ -747,10 +810,44 @@
 					<value level="4">25</value>
 				</amount>
 				<mode>PER</mode>
+				<amount>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1001" toSubLevel="1003">{24.9 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1004" toSubLevel="1006">{25.4 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1007" toSubLevel="1009">{25.9 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1010" toSubLevel="1012">{26.4 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1013" toSubLevel="1015">{26.9 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1016" toSubLevel="1018">{27.4 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1019" toSubLevel="1021">{27.9 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1022" toSubLevel="1024">{28.4 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1025" toSubLevel="1027">{28.9 + (subIndex * 0.2)}</value>
+					<value fromLevel="4" toLevel="4" fromSubLevel="1028" toSubLevel="1030">{29.4 + (subIndex * 0.2)}</value>
+				</amount>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="4" toLevel="4" fromSubLevel="2028" toSubLevel="2030">85</value>
+		</magicLevel>
 	</skill>
-	<skill id="627" toLevel="40" name="Soul Shock">
+	<skill id="627" toLevel="40" name="Soul Shock" enchantGroup1="2" enchantGroup2="2" enchantGroup3="2" enchantGroup4="2">
 		<!-- Level 1: Attacks the enemy with 344 Power added to P. Atk. and causes fear for 3 seconds. Requires a crossbow. Over-hit. Consumes 5 Souls. -->
 		<!-- Level 2: Attacks the enemy with 367 Power added to P. Atk. and causes fear for 3 seconds. Requires a crossbow. Over-hit. Consumes 5 Souls. -->
 		<!-- Level 3: Attacks the enemy with 391 Power added to P. Atk. and causes fear for 3 seconds. Requires a crossbow. Over-hit. Consumes 5 Souls. -->
@@ -1110,17 +1207,94 @@
 					<value level="40">2192</value>
 				</power>
 				<overHit>true</overHit>
+				<power>
+					<value fromLevel="40" toLevel="40" fromSubLevel="1001" toSubLevel="1004">{2250 + (subIndex * 18)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="1005" toSubLevel="1008">{2321 + (subIndex * 18)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="1009" toSubLevel="1012">{2392 + (subIndex * 18)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="1013" toSubLevel="1017">{2463 + (subIndex * 18)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="1018" toSubLevel="1021">{2552 + (subIndex * 18)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="1022" toSubLevel="1025">{2623 + (subIndex * 18)}</value>
+					<value fromLevel="40" toLevel="40" fromSubLevel="1026" toSubLevel="1030">{2694 + (subIndex * 18)}</value>
+				</power>
 			</effect>
-			<effect name="BlockControl" />
-			<effect name="Fear" />
+			<effect name="BlockControl"/>
+			<effect name="Fear"/>
 		</effects>
+		<magicLevel>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="1028" toSubLevel="1030">85</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2001" toSubLevel="2003">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2004" toSubLevel="2006">77</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2007" toSubLevel="2009">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2010" toSubLevel="2012">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2013" toSubLevel="2015">80</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2016" toSubLevel="2018">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2019" toSubLevel="2021">82</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2022" toSubLevel="2024">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2025" toSubLevel="2027">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2028" toSubLevel="2030">85</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3001" toSubLevel="3003">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3004" toSubLevel="3006">77</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3007" toSubLevel="3009">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3010" toSubLevel="3012">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3013" toSubLevel="3015">80</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3016" toSubLevel="3018">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3019" toSubLevel="3021">82</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3022" toSubLevel="3024">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3025" toSubLevel="3027">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3028" toSubLevel="3030">85</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4001" toSubLevel="4003">76</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4004" toSubLevel="4006">77</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4007" toSubLevel="4009">78</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4010" toSubLevel="4012">79</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4013" toSubLevel="4015">80</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4016" toSubLevel="4018">81</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4019" toSubLevel="4021">82</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4022" toSubLevel="4024">83</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4025" toSubLevel="4027">84</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4028" toSubLevel="4030">85</value>
+		</magicLevel>
+		<mpConsume>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2001" toSubLevel="2005">{109 + (subIndex * -2)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2006" toSubLevel="2010">{100 + (subIndex * -2)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2011" toSubLevel="2016">{91 + (subIndex * -2)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2017" toSubLevel="2021">{80 + (subIndex * -2)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2022" toSubLevel="2027">{71 + (subIndex * -2)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="2028" toSubLevel="2030">{60 + (subIndex * -2)}</value>
+		</mpConsume>
+		<abnormalTime>
+			<value fromLevel="40" toLevel="40" fromSubLevel="3001" toSubLevel="3030">{3 + (subIndex * 1)}</value>
+		</abnormalTime>
+		<activateRate>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4001" toSubLevel="4001">41</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4002" toSubLevel="4002">42</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4003" toSubLevel="4005">{43 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4006" toSubLevel="4008">{47 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4009" toSubLevel="4011">{51 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4012" toSubLevel="4014">{55 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4015" toSubLevel="4017">{59 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4018" toSubLevel="4020">{63 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4021" toSubLevel="4023">{67 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4024" toSubLevel="4026">{71 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4027" toSubLevel="4029">{75 + (subIndex * 1)}</value>
+			<value fromLevel="40" toLevel="40" fromSubLevel="4030" toSubLevel="4030">80</value>
+		</activateRate>
 	</skill>
 	<skill id="628" toLevel="1" name="Warp">
 		<!-- Teleports you to the battlefront. -->
 		<icon>icon.skill0484</icon>
 		<coolTime>200</coolTime>
 		<hitTime>100</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>32</magicLevel>
 		<mpConsume>20</mpConsume>
 		<mpInitialConsume>10</mpInitialConsume>
@@ -1150,7 +1324,8 @@
 		<affectRange>200</affectRange>
 		<effectPoint>1000</effectPoint>
 		<hitTime>1500</hitTime>
-		<isMagic>2</isMagic> <!-- Static Skill -->
+		<isMagic>2</isMagic>
+		<!-- Static Skill -->
 		<magicLevel>85</magicLevel>
 		<operateType>A1</operateType>
 		<reuseDelay>5000</reuseDelay>
@@ -1165,7 +1340,8 @@
 		<effectPoint>-1</effectPoint>
 		<effectRange>400</effectRange>
 		<hitTime>2500</hitTime>
-		<isMagic>2</isMagic> <!-- Static Skill -->
+		<isMagic>2</isMagic>
+		<!-- Static Skill -->
 		<magicLevel>85</magicLevel>
 		<operateType>A1</operateType>
 		<reuseDelay>60000</reuseDelay>
@@ -1721,7 +1897,8 @@
 				<targetType>SELF</targetType>
 				<isCritical>false</isCritical>
 				<allowWeapons>ALL</allowWeapons>
-				<skillId>5572</skillId> <!-- Warrior Ability: Haste -->
+				<skillId>5572</skillId>
+				<!-- Warrior Ability: Haste -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -1740,7 +1917,8 @@
 				<chance>2</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5573</skillId> <!-- Knight Ability: Defense -->
+				<skillId>5573</skillId>
+				<!-- Knight Ability: Defense -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -1761,7 +1939,8 @@
 				<targetType>SELF</targetType>
 				<isCritical>false</isCritical>
 				<allowWeapons>ALL</allowWeapons>
-				<skillId>5574</skillId> <!-- Rogue Ability: Critical Chance -->
+				<skillId>5574</skillId>
+				<!-- Rogue Ability: Critical Chance -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -1782,7 +1961,8 @@
 				<targetType>SELF</targetType>
 				<isCritical>false</isCritical>
 				<allowWeapons>ALL</allowWeapons>
-				<skillId>5575</skillId> <!-- Wizard Ability: Mana Steal -->
+				<skillId>5575</skillId>
+				<!-- Wizard Ability: Mana Steal -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -1801,7 +1981,8 @@
 				<chance>2</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5576</skillId> <!-- Enchanter Ability: Barrier -->
+				<skillId>5576</skillId>
+				<!-- Enchanter Ability: Barrier -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -1815,7 +1996,8 @@
 		<effectPoint>1</effectPoint>
 		<excludedFromCheck>true</excludedFromCheck>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -1852,7 +2034,8 @@
 		<effectPoint>1</effectPoint>
 		<excludedFromCheck>true</excludedFromCheck>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -1889,7 +2072,8 @@
 		<effectPoint>1</effectPoint>
 		<excludedFromCheck>true</excludedFromCheck>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -1926,7 +2110,8 @@
 		<effectPoint>1</effectPoint>
 		<excludedFromCheck>true</excludedFromCheck>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -1963,7 +2148,8 @@
 		<effectPoint>1</effectPoint>
 		<excludedFromCheck>true</excludedFromCheck>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2000,7 +2186,8 @@
 		<effectPoint>1</effectPoint>
 		<excludedFromCheck>true</excludedFromCheck>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2037,7 +2224,8 @@
 		<effectPoint>1</effectPoint>
 		<excludedFromCheck>true</excludedFromCheck>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2074,7 +2262,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2107,7 +2296,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2140,7 +2330,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2173,7 +2364,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2206,7 +2398,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2239,7 +2432,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2272,7 +2466,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2305,7 +2500,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2338,7 +2534,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2371,7 +2568,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2404,7 +2602,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2437,7 +2636,8 @@
 		<blockedInOlympiad>true</blockedInOlympiad>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>31</mpConsume>
 		<operateType>A2</operateType>
@@ -2563,7 +2763,8 @@
 		<affectRange>300</affectRange>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<operateType>A2</operateType>
 		<reuseDelay>1800000</reuseDelay>
@@ -2588,7 +2789,8 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
+				<!-- Transform Sacrifice -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
@@ -2617,7 +2819,7 @@
 		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="TargetMe" />
+			<effect name="TargetMe"/>
 		</effects>
 	</skill>
 	<skill id="681" toLevel="1" name="Divine Knight Aggression Aura">
@@ -2644,7 +2846,7 @@
 		<affectScope>POINT_BLANK</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<effects>
-			<effect name="TargetMe" />
+			<effect name="TargetMe"/>
 		</effects>
 	</skill>
 	<skill id="682" toLevel="1" name="Divine Knight Stun Attack">
@@ -2736,7 +2938,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="BlockMove" />
+			<effect name="BlockMove"/>
 			<effect name="MagicalDefence">
 				<amount>2700</amount>
 				<mode>DIFF</mode>
@@ -2760,7 +2962,8 @@
 		<affectRange>300</affectRange>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<operateType>A2</operateType>
 		<reuseDelay>1800000</reuseDelay>
@@ -2785,7 +2988,8 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
+				<!-- Transform Sacrifice -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
@@ -2925,7 +3129,8 @@
 		<effectPoint>676</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>73</mpConsume>
 		<operateType>A2</operateType>
@@ -2950,7 +3155,8 @@
 		<affectRange>300</affectRange>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<operateType>A2</operateType>
 		<reuseDelay>1800000</reuseDelay>
@@ -2975,7 +3181,8 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
+				<!-- Transform Sacrifice -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
@@ -2990,7 +3197,8 @@
 		<effectPoint>-541</effectPoint>
 		<effectRange>650</effectRange>
 		<hitTime>1500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>73</mpConsume>
 		<operateType>A3</operateType>
@@ -3019,7 +3227,8 @@
 		<attributeType>HOLY</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>5000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>90</mpConsume>
 		<operateType>A1</operateType>
@@ -3045,7 +3254,8 @@
 		<attributeType>HOLY</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>5000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>109</mpConsume>
 		<operateType>A1</operateType>
@@ -3076,7 +3286,8 @@
 		<effectRange>1000</effectRange>
 		<hitTime>5000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>30</lvlBonusRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>109</mpConsume>
@@ -3110,7 +3321,8 @@
 		<effectRange>1250</effectRange>
 		<hitTime>1500</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>30</lvlBonusRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>73</mpConsume>
@@ -3141,7 +3353,8 @@
 		<affectRange>300</affectRange>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<operateType>A2</operateType>
 		<reuseDelay>1800000</reuseDelay>
@@ -3165,7 +3378,8 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
+				<!-- Transform Sacrifice -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
@@ -3177,7 +3391,8 @@
 		<effectPoint>826</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>5000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>84</mpConsume>
 		<operateType>A1</operateType>
@@ -3198,7 +3413,8 @@
 		<effectPoint>661</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>80</magicLevel>
 		<mpConsume>189</mpConsume>
 		<operateType>A1</operateType>

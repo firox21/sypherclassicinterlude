@@ -33,16 +33,26 @@ public class Cubic extends Creature
 	private final Player _owner;
 	private final Player _caster;
 	private final CubicTemplate _template;
+	private final double _powerRate;
 	private ScheduledFuture<?> _skillUseTask;
 	private ScheduledFuture<?> _expireTask;
 	
 	public Cubic(Player owner, Player caster, CubicTemplate template)
+	{
+		this(owner, caster, template, 1);
+	}
+	
+	/**
+	 * @param powerRate multiplies the power of the template (enchanted cubic skills)
+	 */
+	public Cubic(Player owner, Player caster, CubicTemplate template, double powerRate)
 	{
 		super(template);
 		setInstanceType(InstanceType.Cubic);
 		_owner = owner;
 		_caster = caster == null ? owner : caster;
 		_template = template;
+		_powerRate = powerRate;
 		activate();
 	}
 	
@@ -389,13 +399,13 @@ public class Cubic extends Creature
 	@Override
 	public int getPAtk()
 	{
-		return _template.getBasePAtk();
+		return (int) (_template.getBasePAtk() * _powerRate);
 	}
 	
 	@Override
 	public int getMAtk()
 	{
-		return _template.getBaseMAtk();
+		return (int) (_template.getBaseMAtk() * _powerRate);
 	}
 	
 	@Override

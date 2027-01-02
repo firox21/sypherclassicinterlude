@@ -1,13 +1,11 @@
 package org.syphercore.gameserver.network.serverpackets;
 
-import java.util.Set;
-
 import org.syphercore.commons.network.WritableBuffer;
 import org.syphercore.gameserver.data.xml.EnchantSkillGroupsData;
 import org.syphercore.gameserver.enums.SkillEnchantType;
 import org.syphercore.gameserver.model.actor.Player;
-import org.syphercore.gameserver.model.holders.EnchantSkillHolder;
-import org.syphercore.gameserver.model.holders.ItemHolder;
+import org.syphercore.gameserver.model.itemcontainer.Inventory;
+import org.syphercore.gameserver.model.skill.Skill;
 import org.syphercore.gameserver.network.GameClient;
 import org.syphercore.gameserver.network.ServerPackets;
 
@@ -17,7 +15,9 @@ public class ExEnchantSkillInfoDetail extends ServerPacket
 	private final int _skillId;
 	private final int _skillLevel;
 	private final int _skillSubLevel;
-	private final EnchantSkillHolder _enchantSkillHolder;
+	private final EnchantSkillGroupsData.Entry _entry;
+	private final int _playerLevel;
+	private final int _currentSubLevel;
 	
 	public ExEnchantSkillInfoDetail(SkillEnchantType type, int skillId, int skillLevel, int skillSubLevel, Player player)
 	{
@@ -25,7 +25,10 @@ public class ExEnchantSkillInfoDetail extends ServerPacket
 		_skillId = skillId;
 		_skillLevel = skillLevel;
 		_skillSubLevel = skillSubLevel;
-		_enchantSkillHolder = EnchantSkillGroupsData.getInstance().getEnchantSkillHolder(skillSubLevel % 1000);
+		_entry = EnchantSkillGroupsData.getInstance().getEntry(skillId, skillLevel, skillSubLevel);
+		_playerLevel = player.getLevel();
+		final Skill skill = player.getKnownSkill(skillId);
+		_currentSubLevel = skill == null ? 0 : skill.getSubLevel();
 	}
 	
 	@Override
@@ -36,17 +39,30 @@ public class ExEnchantSkillInfoDetail extends ServerPacket
 		buffer.writeInt(_skillId);
 		buffer.writeShort(_skillLevel);
 		buffer.writeShort(_skillSubLevel);
-		if (_enchantSkillHolder != null)
+		if (_entry != null)
 		{
-			buffer.writeLong(_enchantSkillHolder.getSp(_type));
-			buffer.writeInt(_enchantSkillHolder.getChance(_type));
-			final Set<ItemHolder> holders = _enchantSkillHolder.getRequiredItems(_type);
-			buffer.writeInt(holders.size());
-			holders.forEach(holder ->
+			final boolean change = _type == SkillEnchantType.CHANGE;
+			final int multiplier = _type == SkillEnchantType.BLESSED ? EnchantSkillGroupsData.SAFE_ENCHANT_COST_MULTIPLIER : 1;
+			int book = EnchantSkillGroupsData.NORMAL_ENCHANT_BOOK;
+			int count = (_skillSubLevel % 1000) == 1 ? 1 : 0;
+			if (_type == SkillEnchantType.BLESSED)
 			{
-				buffer.writeInt(holder.getId());
-				buffer.writeInt((int) holder.getCount());
-			});
+				book = EnchantSkillGroupsData.SAFE_ENCHANT_BOOK;
+				count = 1;
+			}
+			else if (change)
+			{
+				book = EnchantSkillGroupsData.CHANGE_ENCHANT_BOOK;
+				count = (_currentSubLevel / 1000) == (_skillSubLevel / 1000) ? 0 : 1;
+			}
+			buffer.writeLong(_entry.getSp() * multiplier);
+			buffer.writeInt(change ? 100 : _entry.getChance(_playerLevel));
+			// The client expects both the adena and the codex, even with a count of zero.
+			buffer.writeInt(2);
+			buffer.writeInt(Inventory.ADENA_ID);
+			buffer.writeInt((int) (_entry.getAdena() * multiplier));
+			buffer.writeInt(book);
+			buffer.writeInt(count);
 		}
 	}
 }

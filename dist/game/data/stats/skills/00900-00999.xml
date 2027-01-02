@@ -293,7 +293,8 @@
 		<attributeType>DARK</attributeType>
 		<attributeValue>20</attributeValue>
 		<hitTime>1500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicLevel>
 			<value level="1">80</value>
@@ -320,7 +321,7 @@
 		<affectScope>RANGE</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<conditions>
-			<condition name="ConsumeBody" />
+			<condition name="ConsumeBody"/>
 		</conditions>
 		<effects>
 			<effect name="DamOverTime">
@@ -339,7 +340,7 @@
 					<value level="6">364</value>
 				</power>
 			</effect>
-			<effect name="ConsumeBody" />
+			<effect name="ConsumeBody"/>
 		</pveEffects>
 		<pvpEffects>
 			<effect name="MagicalDamage">
@@ -406,7 +407,7 @@
 		<affectScope>POINT_BLANK</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<effects>
-			<effect name="BlockActions" />
+			<effect name="BlockActions"/>
 		</effects>
 		<pveEffects>
 			<effect name="PhysicalDamage">
@@ -661,7 +662,8 @@
 		<attributeValue>20</attributeValue>
 		<hitTime>1500</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicLevel>
 			<value level="1">80</value>
@@ -890,9 +892,11 @@
 		<!-- Summons an Imperial Phoenix. Requires 2 A-grade Crystals. -->
 		<icon>icon.skill0912</icon>
 		<hitTime>15000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<itemConsumeCount>2</itemConsumeCount>
-		<itemConsumeId>1461</itemConsumeId> <!-- Crystal (A-Grade) -->
+		<itemConsumeId>1461</itemConsumeId>
+		<!-- Crystal (A-Grade) -->
 		<magicLevel>81</magicLevel>
 		<mpConsume>145</mpConsume>
 		<operateType>A1</operateType>
@@ -901,13 +905,15 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="CanSummon" />
+			<condition name="CanSummon"/>
 		</conditions>
 		<effects>
 			<effect name="Summon">
-				<npcId>14918</npcId> <!-- Imperial Phoenix -->
+				<npcId>14918</npcId>
+				<!-- Imperial Phoenix -->
 				<lifeTime>3600</lifeTime>
-				<consumeItemId>1461</consumeItemId> <!-- Crystal (A-grade) -->
+				<consumeItemId>1461</consumeItemId>
+				<!-- Crystal (A-grade) -->
 				<consumeItemCount>1</consumeItemCount>
 			</effect>
 		</effects>
@@ -944,7 +950,8 @@
 		<affectRange>1000</affectRange>
 		<effectPoint>679</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>3</isMagic> <!-- Dance Skill -->
+		<isMagic>3</isMagic>
+		<!-- Dance Skill -->
 		<magicLevel>81</magicLevel>
 		<mpConsume>60</mpConsume>
 		<operateType>A2</operateType>
@@ -979,7 +986,8 @@
 		<affectRange>1000</affectRange>
 		<effectPoint>679</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>3</isMagic> <!-- Dance Skill -->
+		<isMagic>3</isMagic>
+		<!-- Dance Skill -->
 		<magicLevel>81</magicLevel>
 		<mpConsume>60</mpConsume>
 		<operateType>A2</operateType>
@@ -1059,7 +1067,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="EquipShield" />
+			<condition name="EquipShield"/>
 		</conditions>
 		<effects>
 			<effect name="ReflectMagic">
@@ -1123,7 +1131,7 @@
 			</condition>
 		</conditions>
 		<effects>
-			<effect name="FocusMaxMomentum" />
+			<effect name="FocusMaxMomentum"/>
 		</effects>
 	</skill>
 	<skill id="919" toLevel="1" name="Maximum Sonic Focus">
@@ -1151,7 +1159,7 @@
 			</condition>
 		</conditions>
 		<effects>
-			<effect name="FocusMaxMomentum" />
+			<effect name="FocusMaxMomentum"/>
 		</effects>
 	</skill>
 	<skill id="920" toLevel="37" name="Power Crush">
@@ -1424,7 +1432,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="Hide" />
+			<effect name="Hide"/>
 			<effect name="Speed">
 				<amount>-30</amount>
 				<mode>PER</mode>
@@ -1535,7 +1543,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="927" toLevel="14" name="Burning Chop">
+	<skill id="927" toLevel="14" name="Burning Chop" enchantGroup1="2">
 		<!-- Level 1: Attacks the enemy with 167 Power added to P. Atk., causes burns for 10 seconds, and makes him consume 43 HP every second. Cannot be used when a bow/crossbow is equipped. Over-hit. Critical. -->
 		<!-- Level 2: Attacks the enemy with 210 Power added to P. Atk., causes burns for 10 seconds, and makes him consume 43 HP every second. Cannot be used when a bow/crossbow is equipped. Over-hit. Critical. -->
 		<!-- Level 3: Attacks the enemy with 261 Power added to P. Atk., causes burns for 10 seconds, and makes him consume 43 HP every second. Cannot be used when a bow/crossbow is equipped. Over-hit. Critical. -->
@@ -1683,6 +1691,36 @@
 				</power>
 				<overHit>true</overHit>
 				<criticalChance>10</criticalChance>
+				<power>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1001">758</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1002" toSubLevel="1002">766</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1003" toSubLevel="1003">773</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1004" toSubLevel="1004">781</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1005" toSubLevel="1005">788</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1006" toSubLevel="1006">796</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1007" toSubLevel="1007">803</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1008" toSubLevel="1008">811</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1009" toSubLevel="1009">818</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1010" toSubLevel="1010">826</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1011" toSubLevel="1011">833</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1012" toSubLevel="1012">841</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1013" toSubLevel="1013">848</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1014" toSubLevel="1014">856</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1015" toSubLevel="1015">863</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1016" toSubLevel="1016">871</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1017" toSubLevel="1017">878</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1018" toSubLevel="1018">886</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1019" toSubLevel="1019">893</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1020" toSubLevel="1020">901</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1021" toSubLevel="1021">908</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1022" toSubLevel="1022">916</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1023" toSubLevel="1025">{915 + (subIndex * 8)}</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1026" toSubLevel="1026">946</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1027" toSubLevel="1027">954</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1028" toSubLevel="1028">961</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1029" toSubLevel="1029">969</value>
+					<value fromLevel="14" toLevel="14" fromSubLevel="1030" toSubLevel="1030">976</value>
+				</power>
 			</effect>
 			<effect name="DamOverTime">
 				<power>
@@ -1704,6 +1742,18 @@
 				<ticks>1</ticks>
 			</effect>
 		</effects>
+		<magicLevel>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1001" toSubLevel="1003">76</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1004" toSubLevel="1006">77</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1007" toSubLevel="1009">78</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1010" toSubLevel="1012">79</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1013" toSubLevel="1015">80</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1016" toSubLevel="1018">81</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1019" toSubLevel="1021">82</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1022" toSubLevel="1024">83</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1025" toSubLevel="1027">84</value>
+			<value fromLevel="14" toLevel="14" fromSubLevel="1028" toSubLevel="1030">85</value>
+		</magicLevel>
 	</skill>
 	<skill id="928" toLevel="1" name="Dual Blow">
 		<!-- Attacks the target's vital points with 11234 Power added to P. Atk. Lethal Strike is possible. Half Kill is possible. Critical. Over-hit. Requires a dual dagger to be equipped. -->
@@ -1752,7 +1802,8 @@
 		<effectPoint>1</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>58</mpConsume>
 		<mpInitialConsume>15</mpInitialConsume>
@@ -1772,7 +1823,7 @@
 			</condition>
 		</conditions>
 		<effects>
-			<effect name="UnsummonServitors" />
+			<effect name="UnsummonServitors"/>
 			<effect name="Transformation">
 				<transformationId>219</transformationId>
 			</effect>
@@ -1804,7 +1855,8 @@
 		<effectPoint>1</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>58</mpConsume>
 		<mpInitialConsume>15</mpInitialConsume>
@@ -1824,7 +1876,7 @@
 			</condition>
 		</conditions>
 		<effects>
-			<effect name="UnsummonServitors" />
+			<effect name="UnsummonServitors"/>
 			<effect name="Transformation">
 				<transformationId>221</transformationId>
 			</effect>
@@ -1856,7 +1908,8 @@
 		<effectPoint>1</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>-1</magicLevel>
 		<mpConsume>58</mpConsume>
 		<mpInitialConsume>15</mpInitialConsume>
@@ -1876,7 +1929,7 @@
 			</condition>
 		</conditions>
 		<effects>
-			<effect name="UnsummonServitors" />
+			<effect name="UnsummonServitors"/>
 			<effect name="Transformation">
 				<transformationId>220</transformationId>
 			</effect>
@@ -1904,7 +1957,8 @@
 		<castRange>100</castRange>
 		<effectRange>400</effectRange>
 		<hitTime>6000</hitTime>
-		<isMagic>2</isMagic> <!-- Static Skill -->
+		<isMagic>2</isMagic>
+		<!-- Static Skill -->
 		<magicLevel>85</magicLevel>
 		<operateType>A1</operateType>
 		<reuseDelay>10000</reuseDelay>
@@ -1941,7 +1995,7 @@
 		<affectScope>RANGE</affectScope>
 		<affectObject>INVISIBLE</affectObject>
 		<effects>
-			<effect name="Detection" />
+			<effect name="Detection"/>
 		</effects>
 	</skill>
 	<skill id="934" toLevel="1" name="Sigil Mastery">
@@ -2984,7 +3038,7 @@
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<effects>
-			<effect name="CheapShot" />
+			<effect name="CheapShot"/>
 		</effects>
 	</skill>
 	<skill id="947" toLevel="1" name="Lucky Strike">
@@ -3019,7 +3073,7 @@
 				<power>4312</power>
 				<criticalChance>5</criticalChance>
 			</effect>
-			<effect name="Spoil" />
+			<effect name="Spoil"/>
 		</effects>
 	</skill>
 	<skill id="948" toLevel="1" name="Eye for Eye">
@@ -3225,7 +3279,8 @@
 				<!-- Crushing Strike -->
 				<!-- Collector's Fortune -->
 				<castSkillId>997</castSkillId>
-				<skillId>6920</skillId> <!-- Collector's Fortune -->
+				<skillId>6920</skillId>
+				<!-- Collector's Fortune -->
 				<skillLevel>1</skillLevel>
 				<chance>30</chance>
 				<targetType>SELF</targetType>
@@ -3269,7 +3324,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="OpSoulMax" />
+			<condition name="OpSoulMax"/>
 		</conditions>
 		<effects>
 			<effect name="FocusSouls">
@@ -3850,7 +3905,8 @@
 		<abnormalTime>15</abnormalTime>
 		<abnormalType>SIGNAL_A</abnormalType>
 		<effectPoint>495</effectPoint>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>1</magicLevel>
 		<mpConsume>24</mpConsume>
 		<operateType>A2</operateType>
@@ -3873,7 +3929,8 @@
 		<abnormalTime>15</abnormalTime>
 		<abnormalType>SIGNAL_A</abnormalType>
 		<effectPoint>495</effectPoint>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>1</magicLevel>
 		<mpConsume>24</mpConsume>
 		<operateType>A2</operateType>
@@ -3896,7 +3953,8 @@
 		<abnormalTime>15</abnormalTime>
 		<abnormalType>SIGNAL_A</abnormalType>
 		<effectPoint>495</effectPoint>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>1</magicLevel>
 		<mpConsume>24</mpConsume>
 		<operateType>A2</operateType>
@@ -3920,7 +3978,8 @@
 		<abnormalType>SIGNAL_A</abnormalType>
 		<effectPoint>495</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>1</magicLevel>
 		<mpConsume>19</mpConsume>
 		<mpInitialConsume>5</mpInitialConsume>
@@ -4043,7 +4102,8 @@
 		<abnormalTime>5</abnormalTime>
 		<abnormalType>SPEED_UP_SPECIAL</abnormalType>
 		<effectPoint>495</effectPoint>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>85</magicLevel>
 		<mpConsume>30</mpConsume>
 		<mpInitialConsume>8</mpInitialConsume>
@@ -4096,7 +4156,8 @@
 		<effectPoint>438</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>48</magicLevel>
 		<mpConsume>30</mpConsume>
 		<mpInitialConsume>8</mpInitialConsume>
@@ -4130,7 +4191,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="BlockMove" />
+			<effect name="BlockMove"/>
 			<effect name="PhysicalAttack">
 				<amount>199</amount>
 				<mode>DIFF</mode>
@@ -4335,7 +4396,8 @@
 			<value level="7">50</value>
 		</attributeValue>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">80</value>
@@ -4406,7 +4468,8 @@
 			<value level="7">50</value>
 		</attributeValue>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">80</value>
@@ -4480,7 +4543,8 @@
 		</attributeValue>
 		<hitTime>3100</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicLevel>
 			<value level="1">80</value>
@@ -4625,8 +4689,8 @@
 		<targetType>ENEMY_ONLY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="TargetMe" />
-			<effect name="GetAgro" />
+			<effect name="TargetMe"/>
+			<effect name="GetAgro"/>
 		</effects>
 	</skill>
 	<skill id="980" toLevel="6" name="Aggression Aura">
@@ -4677,8 +4741,8 @@
 		<affectScope>POINT_BLANK</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<effects>
-			<effect name="TargetMe" />
-			<effect name="GetAgro" />
+			<effect name="TargetMe"/>
+			<effect name="GetAgro"/>
 		</effects>
 	</skill>
 	<skill id="981" toLevel="6" name="Sleep">
@@ -4702,7 +4766,8 @@
 		<effectRange>1100</effectRange>
 		<hitTime>10000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
+		<!-- Magic Skill -->
 		<lvlBonusRate>30</lvlBonusRate>
 		<magicLevel>
 			<value level="1">80</value>
@@ -4805,7 +4870,8 @@
 				<chance>10</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>6687</skillId> <!-- Patience -->
+				<skillId>6687</skillId>
+				<!-- Patience -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
@@ -4929,7 +4995,7 @@
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<conditions>
-			<condition name="EquipShield" />
+			<condition name="EquipShield"/>
 		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
@@ -4961,7 +5027,7 @@
 					<value level="25">4640</value>
 				</power>
 			</effect>
-			<effect name="GetAgro" />
+			<effect name="GetAgro"/>
 		</effects>
 	</skill>
 	<skill id="985" toLevel="1" name="Challenge for Fate">
@@ -4990,13 +5056,14 @@
 		<affectScope>FAN</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
 		<effects>
-			<effect name="TargetMe" />
-			<effect name="GetAgro" />
+			<effect name="TargetMe"/>
+			<effect name="GetAgro"/>
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
 				<!-- Challenge of Faith -->
-				<skillId>6913</skillId> <!-- Challenge of Faith -->
+				<skillId>6913</skillId>
+				<!-- Challenge of Faith -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
@@ -5214,7 +5281,8 @@
 			<value level="3">448</value>
 		</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>3</isMagic> <!-- Dance Skill -->
+		<isMagic>3</isMagic>
+		<!-- Dance Skill -->
 		<magicLevel>
 			<value level="1">46</value>
 			<value level="2">52</value>
@@ -5266,7 +5334,8 @@
 		<abnormalTime>120</abnormalTime>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>3</isMagic> <!-- Dance Skill -->
+		<isMagic>3</isMagic>
+		<!-- Dance Skill -->
 		<magicLevel>60</magicLevel>
 		<mpConsume>30</mpConsume>
 		<operateType>A2</operateType>
@@ -5414,7 +5483,8 @@
 			<effect name="TriggerSkillByDamageDealt">
 				<!-- Focus Sonic -->
 				<isCritical>false</isCritical>
-				<skillId>6813</skillId> <!-- Sonic Focus -->
+				<skillId>6813</skillId>
+				<!-- Sonic Focus -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -5434,7 +5504,8 @@
 			<effect name="TriggerSkillByDamageDealt">
 				<!-- Focus Sonic -->
 				<isCritical>true</isCritical>
-				<skillId>6813</skillId> <!-- Sonic Focus -->
+				<skillId>6813</skillId>
+				<!-- Sonic Focus -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -5491,7 +5562,8 @@
 			<effect name="TriggerSkillByDamageDealt">
 				<!-- Focus Force -->
 				<isCritical>false</isCritical>
-				<skillId>6814</skillId> <!-- Focus Force -->
+				<skillId>6814</skillId>
+				<!-- Focus Force -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -5511,7 +5583,8 @@
 			<effect name="TriggerSkillByDamageDealt">
 				<!-- Focus Force -->
 				<isCritical>true</isCritical>
-				<skillId>6814</skillId> <!-- Focus Force -->
+				<skillId>6814</skillId>
+				<!-- Focus Force -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>

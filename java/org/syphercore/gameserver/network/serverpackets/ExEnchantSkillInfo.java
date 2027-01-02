@@ -31,7 +31,7 @@ public class ExEnchantSkillInfo extends ServerPacket
 		buffer.writeInt(_skillId);
 		buffer.writeShort(_skillLevel);
 		buffer.writeShort(_skillSubLevel);
-		buffer.writeInt((_skillSubLevel % 1000) != EnchantSkillGroupsData.MAX_ENCHANT_LEVEL);
+		buffer.writeInt((_skillSubLevel == 0) || ((_skillSubLevel % 1000) < EnchantSkillGroupsData.getInstance().getMaxEnchantLevel(_skillId, _skillLevel, _skillSubLevel / 1000)));
 		buffer.writeInt(_skillSubLevel > 1000);
 		buffer.writeInt(_routes.size());
 		_routes.forEach(route ->
@@ -40,7 +40,7 @@ public class ExEnchantSkillInfo extends ServerPacket
 			final int currentRouteId = _skillSubLevel / 1000;
 			final int subLevel = _currentSubLevel > 0 ? (route + (_currentSubLevel % 1000)) - 1 : route;
 			buffer.writeShort(_skillLevel);
-			buffer.writeShort(currentRouteId != routeId ? subLevel : Math.min(subLevel + 1, route + (EnchantSkillGroupsData.MAX_ENCHANT_LEVEL - 1)));
+			buffer.writeShort(currentRouteId != routeId ? Math.min(subLevel, route + (EnchantSkillGroupsData.getInstance().getMaxEnchantLevel(_skillId, _skillLevel, routeId) - 1)) : Math.min(subLevel + 1, route + (EnchantSkillGroupsData.getInstance().getMaxEnchantLevel(_skillId, _skillLevel, routeId) - 1)));
 		});
 	}
 }

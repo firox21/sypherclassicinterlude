@@ -168,6 +168,7 @@ public class EffectMasterHandler
 		EffectHandler.getInstance().registerHandler("HitNumber", HitNumber::new);
 		EffectHandler.getInstance().registerHandler("Hp", Hp::new);
 		EffectHandler.getInstance().registerHandler("HpByLevel", HpByLevel::new);
+		EffectHandler.getInstance().registerHandler("MpByLevel", MpByLevel::new);
 		EffectHandler.getInstance().registerHandler("HpCpHeal", HpCpHeal::new);
 		EffectHandler.getInstance().registerHandler("HpCpHealCritical", HpCpHealCritical::new);
 		EffectHandler.getInstance().registerHandler("HpDrain", HpDrain::new);
