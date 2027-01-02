@@ -220,7 +220,7 @@ public class Formulas
 				final double magicRate = creature.getStat().getValue(Stat.MAGIC_CRITICAL_RATE);
 				if ((target == null) || !skill.isBad())
 				{
-					return Math.min(magicRate, 320) > Rnd.get(1000);
+					return Math.min(magicRate, Config.MAX_MCRIT_RATE) > Rnd.get(1000);
 				}
 				
 				final double defenceMagicCriticalRate = target.getStat().getValue(Stat.DEFENCE_MAGIC_CRITICAL_RATE, 1) - 1;

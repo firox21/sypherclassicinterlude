@@ -3,6 +3,7 @@ package org.syphercore.gameserver.network.clientpackets;
 import java.util.Arrays;
 import java.util.function.Predicate;
 
+import org.syphercore.gameserver.taskmanager.AttackStanceTaskManager;
 import org.syphercore.Config;
 import org.syphercore.gameserver.data.xml.VariationData;
 import org.syphercore.gameserver.enums.ItemLocation;
@@ -65,6 +66,10 @@ public abstract class AbstractRefinePacket extends ClientPacket {
 	}
 
 	public static final boolean isValid(final Player player) {
+		if (AttackStanceTaskManager.getInstance().hasAttackStanceTask(player) || (player.getPvpFlag() != 0)) {
+			player.sendMessage("You cannot augment items while in combat or flagged.");
+			return false;
+		}
 		if (player.isInStoreMode()) {
 			player.sendPacket(SystemMessageId.YOU_CANNOT_AUGMENT_ITEMS_WHILE_A_PRIVATE_STORE_OR_PRIVATE_WORKSHOP_IS_IN_OPERATION);
 			return false;

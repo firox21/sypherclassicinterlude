@@ -2071,23 +2071,23 @@
 		<effects>
 			<effect name="PhysicalAttack">
 				<amount>
-					<value level="1">23.64</value>
-					<value level="2">27.96</value>
-					<value level="3">32.76</value>
-					<value level="4">37.98</value>
-					<value level="5">43.62</value>
-					<value level="6">49.62</value>
-					<value level="7">55.86</value>
-					<value level="8">62.28</value>
-					<value level="9">68.88</value>
-					<value level="10">79.74</value>
-					<value level="11">85</value>
-					<value level="12">89</value>
-					<value level="13">93</value>
-					<value level="14">97</value>
-					<value level="15">101</value>
+					<value level="1">4</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">6</value>
+					<value level="5">7</value>
+					<value level="6">7</value>
+					<value level="7">8</value>
+					<value level="8">9</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">10</value>
+					<value level="12">10</value>
+					<value level="13">10</value>
+					<value level="14">10</value>
+					<value level="15">10</value>
 				</amount>
-				<mode>DIFF</mode>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -2176,23 +2176,23 @@
 		<effects>
 			<effect name="MagicalAttack">
 				<amount>
-					<value level="1">15.9</value>
-					<value level="2">18.65</value>
-					<value level="3">21.6</value>
-					<value level="4">24.9</value>
-					<value level="5">28.4</value>
-					<value level="6">32.15</value>
-					<value level="7">36.05</value>
-					<value level="8">40.1</value>
-					<value level="9">44.2</value>
-					<value level="10">50.95</value>
-					<value level="11">57.7</value>
-					<value level="12">64.45</value>
-					<value level="13">71.2</value>
-					<value level="14">78.05</value>
-					<value level="15">84.75</value>
+					<value level="1">4</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">6</value>
+					<value level="5">7</value>
+					<value level="6">7</value>
+					<value level="7">8</value>
+					<value level="8">9</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">10</value>
+					<value level="12">10</value>
+					<value level="13">10</value>
+					<value level="14">10</value>
+					<value level="15">10</value>
 				</amount>
-				<mode>DIFF</mode>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -2260,11 +2260,33 @@
 		<affectScope>SINGLE</affectScope>
 		<effects>
 			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>5</amount>
+				<amount>
+					<value level="1">4</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">6</value>
+					<value level="5">7</value>
+					<value level="6">7</value>
+					<value level="7">8</value>
+					<value level="8">9</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PvpPhysicalSkillDamageBonus">
-				<amount>5</amount>
+				<amount>
+					<value level="1">4</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">6</value>
+					<value level="5">7</value>
+					<value level="6">7</value>
+					<value level="7">8</value>
+					<value level="8">9</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
@@ -2354,23 +2376,23 @@
 		<effects>
 			<effect name="PhysicalDefence">
 				<amount>
-					<value level="1">30.2</value>
-					<value level="2">33.72</value>
-					<value level="3">37.4</value>
-					<value level="4">41.28</value>
-					<value level="5">45.32</value>
-					<value level="6">49.52</value>
-					<value level="7">53.88</value>
-					<value level="8">58.32</value>
-					<value level="9">62.88</value>
-					<value level="10">70.6</value>
-					<value level="11">79</value>
-					<value level="12">87</value>
-					<value level="13">95</value>
-					<value level="14">103</value>
-					<value level="15">111</value>
+					<value level="1">4</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">6</value>
+					<value level="5">7</value>
+					<value level="6">7</value>
+					<value level="7">8</value>
+					<value level="8">9</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">10</value>
+					<value level="12">10</value>
+					<value level="13">10</value>
+					<value level="14">10</value>
+					<value level="15">10</value>
 				</amount>
-				<mode>DIFF</mode>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -2459,23 +2481,23 @@
 		<effects>
 			<effect name="MagicalDefence">
 				<amount>
-					<value level="1">37</value>
-					<value level="2">40</value>
-					<value level="3">44</value>
-					<value level="4">48</value>
-					<value level="5">52</value>
-					<value level="6">56</value>
-					<value level="7">61</value>
-					<value level="8">65</value>
-					<value level="9">70</value>
-					<value level="10">77</value>
-					<value level="11">85</value>
-					<value level="12">94</value>
-					<value level="13">104</value>
-					<value level="14">115</value>
-					<value level="15">117</value>
+					<value level="1">4</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">6</value>
+					<value level="5">7</value>
+					<value level="6">7</value>
+					<value level="7">8</value>
+					<value level="8">9</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">10</value>
+					<value level="12">10</value>
+					<value level="13">10</value>
+					<value level="14">10</value>
+					<value level="15">10</value>
 				</amount>
-				<mode>DIFF</mode>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -2992,18 +3014,18 @@
 		<effects>
 			<effect name="MagicCriticalRate">
 				<amount>
-					<value level="1">1</value>
-					<value level="2">1</value>
-					<value level="3">1</value>
-					<value level="4">2</value>
-					<value level="5">2</value>
-					<value level="6">2</value>
-					<value level="7">3</value>
-					<value level="8">3</value>
-					<value level="9">3</value>
-					<value level="10">4</value>
+					<value level="1">20</value>
+					<value level="2">23</value>
+					<value level="3">27</value>
+					<value level="4">30</value>
+					<value level="5">33</value>
+					<value level="6">37</value>
+					<value level="7">40</value>
+					<value level="8">43</value>
+					<value level="9">47</value>
+					<value level="10">50</value>
 				</amount>
-				<mode>DIFF</mode>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
