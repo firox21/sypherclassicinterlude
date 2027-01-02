@@ -59,7 +59,6 @@
 		<npc id="30405" x="-115080" y="222168" z="-2928" heading="42000" respawnTime="60sec" /> 
 		<npc id="35103" x="-83536" y="243280" z="-3728" heading="24400" respawnTime="60sec" /> 
 		<npc id="31031" x="-82795" y="243147" z="-3718" heading="16384" respawnTime="5sec" /> 
-		<npc id="30990" x="-84143" y="244637" z="-3728" heading="41000" respawnTime="60sec" /> 
 		<npc id="31032" x="-75001" y="255290" z="-3208" heading="20103" respawnTime="60sec" /> 
 		<npc id="30733" x="-77978" y="250458" z="-3544" heading="36863" respawnTime="60sec" /> 
 		<npc id="31032" x="-82178" y="245112" z="-3720" heading="61401" respawnTime="60sec" /> 
