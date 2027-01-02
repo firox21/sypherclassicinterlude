@@ -96,10 +96,13 @@ page('Visual Armorsets',
  tab(cells(lambda n,c,h:f'<img src="L2Sypher.ArmorSet{n}" width=128 height=256>')+cells(lambda n,c,h:f'<font color="{h}">+{n} {c}</font>')))
 
 # Sypher Shirt: numbers from build_shirt.py. Sold in the GM-Shop for Adena (user, 2026-12-28).
-pic=lambda i:gap(4)+tab(row(f'<img src="{i}" width=32 height=32>'))+gap(6)
-plus=lambda n,t:f'<font color="FFFFFF">+{n}:</font> <font color="B09979">{t}</font>'
+# The client counts neither wrapped lines nor the full height of a picture, so: pictures left of the text, lines broken by hand, one row per level.
+def icon_row(i,*lines):return tab(f'<tr>\n<td width=10></td>\n<td width=44 valign=top><img src="{i}" width=32 height=32></td>\n<td width={W-54} valign=top>{"<br1>".join(map(fmt,lines))}</td>\n</tr>\n')+gap(20)
+def levels(t,*items):
+    return tab(row(f'<font color="LEVEL">{t}:</font>'))+gap(8)+tab(''.join(f'<tr>\n<td width=10></td>\n<td width=60><font color="FFFFFF">+{n}:</font></td>\n<td width={W-70}><font color="B09979">{x}</font></td>\n</tr>\n' for n,x in items))+gap(20)
 page('Sypher Shirt',
- tab(row('<font color="LEVEL">General Information:</font>'))+gap(3)+tab(row(fmt('Sypher Shirt gives {special bonuses} when enchanted to {+4 or more}, up to {+10}. You can buy it in the {GM-Shop} for Adena.')))+pic('BranchSys2.icon.7anni_shirt_i00')
- +tab(row(fmt('Only {Blessed Scroll: Enchant Sypher Shirt} works on it. If the enchant fails, you keep the shirt, but it goes back to {+0}. You can buy the scrolls in the {GM-Shop} for Adena.')))+pic('BranchSys2.icon.etc_scroll_of_enchant_shirt_i00')+gap(4),
- tab(row('<font color="LEVEL">Enchant Bonuses:</font>'))+gap(3)+tab(row('<br1>'.join(plus(*x) for x in ((4,'Increases PvP Defense by 4% and CP by 500.'),(5,'Additionally increases PvP Defense by 1% and Speed by 5.'),(6,'Additionally increases PvP Defense by 1% and +1 MEN and CON.'),(7,'Additionally increases PvP Defense by 1% and +1 STR and INT.'),(8,'Additionally increases PvP Defense by 1% and +1 WIT and DEX.'),(9,'Additionally increases PvP Defense by 1% and +1 STR, INT, WIT, DEX, MEN and CON.'),(10,'Additionally increases PvP Defense by 1% and damage dealt in PvP by 10%.')))))+gap(12),
- tab(row('<font color="LEVEL">Enchant Chances:</font>'))+gap(3)+tab(row('<br1>'.join(plus(*x) for x in (('1 to +3','100%'),(4,'75%'),(5,'66%'),(6,'50%'),(7,'33%'),(8,'25%'),(9,'15%'),(10,'8%'))))))
+ tab(row('<font color="LEVEL">General Information:</font>'))+gap(8),
+ icon_row('BranchSys2.icon.7anni_shirt_i00','Sypher Shirt gives {special bonuses} when enchanted to {+4 or more}, up to {+10}.','You can buy it in the {GM-Shop} for Adena.'),
+ icon_row('BranchSys2.icon.etc_scroll_of_enchant_shirt_i00','Only {Blessed Scroll: Enchant Sypher Shirt} works on it.','If the enchant fails, you keep the shirt, but it goes back to {+0}.','You can buy the scrolls in the {GM-Shop} for Adena.'),
+ levels('Enchant Bonuses',(4,'Increases PvP Defense by 4% and CP by 500.'),(5,'Additionally increases PvP Defense by 1% and Speed by 5.'),(6,'Additionally increases PvP Defense by 1% and +1 MEN and CON.'),(7,'Additionally increases PvP Defense by 1% and +1 STR and INT.'),(8,'Additionally increases PvP Defense by 1% and +1 WIT and DEX.'),(9,'Additionally increases PvP Defense by 1% and +1 STR, INT, WIT, DEX, MEN and CON.'),(10,'Additionally increases PvP Defense by 1% and damage dealt in PvP by 10%.')),
+ levels('Enchant Chances',('1 to +3','100%'),(4,'75%'),(5,'66%'),(6,'50%'),(7,'33%'),(8,'25%'),(9,'15%'),(10,'8%')))

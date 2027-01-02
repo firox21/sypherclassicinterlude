@@ -171,4 +171,10 @@
 		<!-- Avadon Shield -->
 		<production count="1" id="673" />
 	</item>
+	<item>
+		<!-- Adena -->
+		<ingredient count="100000000" id="57" />
+		<!-- Silver Cloak -->
+		<production count="1" id="13687" />
+	</item>
 </list>

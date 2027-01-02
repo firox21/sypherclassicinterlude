@@ -593,6 +593,31 @@
 			</effect>
 		</effects>
 	</skill>
+	<skill id="55813" toLevel="1" name="Silver Cloak">
+		<!-- CON +1, PvE Damage +25%. -->
+		<icon>icon.vesper_cloack_i00</icon>
+		<operateType>P</operateType>
+		<magicLevel>1</magicLevel>
+		<magicCriticalRate>5</magicCriticalRate>
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>CON</stat>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>25</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>25</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>25</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
 	<skill id="55821" toLevel="1" name="Champion's Blessing">
 		<!-- Removes all debuffs from nearby party members and makes them immune to debuffs for 30 seconds. Fixed reuse time: 12 minutes. -->
 		<icon>SypherSkillIcons.champions_blessing</icon>
@@ -613,6 +638,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="DispelByCategory">
 				<slot>DEBUFF</slot>
@@ -646,6 +672,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="MagicCriticalDamage">
 				<amount>25</amount>
@@ -677,6 +704,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="CriticalDamage">
 				<amount>25</amount>
@@ -716,6 +744,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="PhysicalDefence">
 				<amount>1000</amount>
@@ -755,6 +784,7 @@
 		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>720000</reuseDelay>
 		<staticReuse>true</staticReuse>
+		<blockedInOlympiad>true</blockedInOlympiad>
 		<effects>
 			<effect name="DamageBlock">
 				<type>BLOCK_HP</type>
