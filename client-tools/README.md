@@ -78,5 +78,11 @@ Count on stackable item icons (99+ above 99). Sets bShowCount in ParamToItemInfo
 ## patch_item_counts.py, build_count_font.py
 Item counts in the bottom left, bold with a black outline. `patch_item_counts.py <NWindow.dll> <out>` on the current file (after auto macro) moves the number (inventory and shortcut bar) and points the client at SysTextures/SypherCount.utx, which `build_count_font.py <SysTextures folder>` writes. Any later NWindow.dll work must start from the patched file (../item-counts/install/system).
 
+## patch_auto_potion_rclick.py
+Right click to toggle potions, percentages saved with OK. Run once on the current Interface.u (see the file top).
+
+## fix_mana_potion_icon.py
+Picture for the Mana Potion buff (skill 26030) in Skillgrp_Classic.dat. Run on the current files. Result: ../potion-icons.
+
 ## xp-lock/ (lock on the XP bar)
 Adds the window XpLockWnd: an open and a closed lock right of the letters XP. It sends the server's own `.expoff` and `.expon`, so the server needs no change. Run `xp-lock/build_xplock_u.py` and `xp-lock/build_xplock_x.py` on the player's current Interface.u and Interface.xdat (without the lock). The window count in Interface.xdat is now at offset 21730, not 21708. Result and originals: ../xp-lock.

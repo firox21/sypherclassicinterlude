@@ -696,6 +696,7 @@
 		<set name="weight" val="5" />
 		<set name="price" val="90" />
 		<set name="reuse_delay" val="10000" />
+		<set name="shared_reuse_group" val="111" />
 		<set name="is_stackable" val="true" />
 		<set name="is_oly_restricted" val="true" />
 		<set name="handler" val="ItemSkills" />
@@ -719,6 +720,7 @@
 		<set name="weight" val="5" />
 		<set name="price" val="330" />
 		<set name="reuse_delay" val="10000" />
+		<set name="shared_reuse_group" val="110" />
 		<set name="is_stackable" val="true" />
 		<set name="is_oly_restricted" val="true" />
 		<set name="handler" val="ItemSkills" />
@@ -877,6 +879,7 @@
 		<set name="material" val="LIQUID" />
 		<set name="weight" val="5" />
 		<set name="reuse_delay" val="10000" />
+		<set name="shared_reuse_group" val="112" />
 		<set name="is_stackable" val="true" />
 		<set name="is_oly_restricted" val="true" />
 		<set name="handler" val="ItemSkills" />
