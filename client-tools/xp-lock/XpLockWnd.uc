@@ -1,4 +1,4 @@
-// The lock next to the XP bar. Closed: the character gets SP but no XP.
+// The lock next to the XP bar. Closed: the character gets no XP and no SP.
 // It uses the server's .expoff and .expon chat commands.
 class XpLockWnd extends UICommonAPI;
 
@@ -105,8 +105,8 @@ function Send()
 
 function Refresh()
 {
-	GetButtonHandle("XpLockWnd.XpOpenBtn").SetTooltipText("XP on. Click to stop gaining XP.");
-	GetButtonHandle("XpLockWnd.XpLockedBtn").SetTooltipText("XP locked, you get only SP. Click to unlock.");
+	GetButtonHandle("XpLockWnd.XpOpenBtn").SetTooltipText("XP and SP on. Click to stop them");
+	GetButtonHandle("XpLockWnd.XpLockedBtn").SetTooltipText("XP locked: no XP and no SP. Click to unlock.");
 	if (nLocked == 1)
 	{
 		GetButtonHandle("XpLockWnd.XpOpenBtn").HideWindow();

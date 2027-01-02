@@ -173,6 +173,12 @@ public class PlayerStat extends PlayableStat
 			addToSp *= ratioTakenByPlayer;
 		}
 		
+		// A locked XP bar stops SP as well. The pet has already taken its share.
+		if (isExpSpLocked())
+		{
+			return;
+		}
+		
 		final long finalExp = Math.round(addToExp);
 		final long finalSp = Math.round(addToSp);
 		final boolean expAdded = addExp(finalExp);
@@ -313,10 +319,17 @@ public class PlayerStat extends PlayableStat
 		return levelIncreased;
 	}
 	
+	// Set by the XP lock (.expoff). Experience itself is stopped by Player.disableExpGain.
+	private boolean isExpSpLocked()
+	{
+		final Player player = getActiveChar();
+		return !player.isDead() && player.getVariables().getBoolean("EXPOFF", false);
+	}
+	
 	@Override
 	public boolean addSp(long value)
 	{
-		if (!super.addSp(value))
+		if (isExpSpLocked() || !super.addSp(value))
 		{
 			return false;
 		}
