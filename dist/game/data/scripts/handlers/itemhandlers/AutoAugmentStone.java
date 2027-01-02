@@ -58,6 +58,10 @@ public class AutoAugmentStone extends AbstractNpcAI implements IItemHandler {
 			final Object waponObject = player.getQuickVariables().getObject(QUICK_VAR_WAPON);
 			if (!(waponObject instanceof final Item wapon))
 				return;
+			// Checked before removing, so a refused augment cannot cost the old one.
+			if (!AbstractRefinePacket.isValid(player)) {
+				return;
+			}
 			if (!AbstractRefinePacket.removeAugment(player, wapon.getObjectId(), false)) {
 				player.sendMessage("Failed to remove existing augmentation. Please try again.");
 				return;
