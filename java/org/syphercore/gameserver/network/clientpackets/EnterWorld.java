@@ -33,6 +33,7 @@ import org.syphercore.gameserver.instancemanager.PunishmentManager;
 import org.syphercore.gameserver.instancemanager.PreLaunchLockManager;
 import org.syphercore.gameserver.instancemanager.ServerRestartManager;
 import org.syphercore.gameserver.instancemanager.SiegeManager;
+import org.syphercore.gameserver.model.BuffLock;
 import org.syphercore.gameserver.model.World;
 import org.syphercore.gameserver.model.WorldObject;
 import org.syphercore.gameserver.model.actor.Player;
@@ -367,6 +368,12 @@ public class EnterWorld extends ClientPacket
 		
 		// Send EtcStatusUpdate
 		player.sendPacket(new EtcStatusUpdate(player));
+
+		// Show the icon of an active buff lock, also without any buffs.
+		if (BuffLock.of(player) != BuffLock.OFF)
+		{
+			player.updateEffectIcons();
+		}
 		
 		// Clan packets
 		if (clan != null)
