@@ -338,6 +338,9 @@ public class EnterWorld extends ClientPacket
 		// Send Teleport Bookmark List
 		player.sendPacket(new ExGetBookMarkInfoPacket(player));
 		
+		// Send Equipped Items first, the client needs them to know on which side an earring or ring of the item list is worn.
+		player.sendPacket(new ExUserInfoEquipSlot(player));
+		
 		// Send Item List
 		player.sendPacket(new ItemList(player, false));
 		
