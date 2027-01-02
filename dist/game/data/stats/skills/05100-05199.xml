@@ -1819,7 +1819,7 @@
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<effects>
-			<effect name="PvpMagicalSkillDamageBonus">
+			<effect name="MagicalAttack">
 				<amount>
 					<value level="1">6</value>
 					<value level="2">7</value>
